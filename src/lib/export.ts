@@ -78,6 +78,23 @@ CLOUDFLARE_API_TOKEN=… CLOUDFLARE_ACCOUNT_ID=… ADMIN_PASSWORD=… ADMIN_SECR
 `
 }
 
+/** Двоичный файл из public/: на Cloudflare — из статики (binding ASSETS), локально — с диска. */
+async function assetFile(url: string): Promise<ProjectFile> {
+  let bytes: Uint8Array
+  if (process.env.ATLAS_STORE === 'd1') {
+    const { getCloudflareContext } = await import('@opennextjs/cloudflare')
+    const { env } = await getCloudflareContext({ async: true })
+    const r = await (env as unknown as { ASSETS: { fetch(u: string): Promise<Response> } }).ASSETS.fetch(`https://assets.local${url}`)
+    if (!r.ok) throw new Error(`Нет файла ${url} в статике`)
+    bytes = new Uint8Array(await r.arrayBuffer())
+  } else {
+    const { readFile } = await import('node:fs/promises')
+    const path = await import('node:path')
+    bytes = new Uint8Array(await readFile(path.join(/*turbopackIgnore: true*/ process.cwd(), 'public', url)))
+  }
+  return { b64: Buffer.from(bytes).toString('base64') }
+}
+
 export async function buildClientProject(slug: string): Promise<ClientProject> {
   const site = await getSite(slug)
   if (!site) throw new Error('Нет такого сайта')
@@ -97,7 +114,7 @@ export async function buildClientProject(slug: string): Promise<ClientProject> {
     const t = p.match(/^src\/templates\/([^/]+)\//)?.[1]
     if (t && !keep.has(t)) continue
     if (p === 'README.md' || p === 'wrangler.jsonc') continue
-    files[p] = v
+    files[p] = typeof v === 'object' && 'asset' in v ? await assetFile(v.asset) : v
   }
   // реестры шаблонов — только шаблон этого сайта
   for (const reg of ['src/templates/registry.ts', 'src/templates/meta.ts']) {

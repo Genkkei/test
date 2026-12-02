@@ -56,9 +56,11 @@ writeFileSync('src/lib/router-script.generated.ts', `// Сгенерирован
   for (const f of list) {
     if (SKIP.test(f)) continue
     try {
-      files[f] = BIN.test(f) ? { b64: readFileSync(f).toString('base64') } : readFileSync(f, 'utf8')
+      // двоичные файлы из public/ — это статика Cloudflare (binding ASSETS): в код воркера их не вшиваем,
+      // программа переноса забирает их оттуда (export.ts → asset). Иначе шрифты (~33 МБ) упирали воркер в лимит 64 МБ.
+      files[f] = !BIN.test(f) ? readFileSync(f, 'utf8') : f.startsWith('public/') ? { asset: f.slice(6) } : { b64: readFileSync(f).toString('base64') }
     } catch {}
   }
-  writeFileSync('src/lib/export-snapshot.generated.ts', `// Сгенерировано scripts/seeds.mjs — не править руками.\nexport const SNAPSHOT: Record<string, string | { b64: string }> = ${JSON.stringify(files)}\n`)
+  writeFileSync('src/lib/export-snapshot.generated.ts', `// Сгенерировано scripts/seeds.mjs — не править руками.\nexport const SNAPSHOT: Record<string, string | { b64: string } | { asset: string }> = ${JSON.stringify(files)}\n`)
   console.log(`снимок кода: ${Object.keys(files).length} файлов`)
 }
