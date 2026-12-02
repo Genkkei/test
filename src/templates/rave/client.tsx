@@ -1,43 +1,6 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { ShaderCanvas } from '@/motion/shader'
-
-/* Кислотный дизеринг: поле шума крупными «пикселями» проходит через матрицу Байера 8×8 —
- * получается однобитная картинка, как на флаерах и экранах старых пультов. Курсор прожигает пятно,
- * прокрутка разгоняет поле; редкие горизонтальные полосы сдвигаются — глитч. */
-const DITHER = `
-float b2(vec2 a){a=floor(a);return fract(dot(a,vec2(.5,a.y*.75)));}
-float b4(vec2 a){return b2(.5*a)*.25+b2(a);}
-float b8(vec2 a){return b4(.5*a)*.25+b2(a);}
-void main(){
-  float px=3.;
-  vec2 fc=gl_FragCoord.xy;
-  float row=floor(fc.y/18.);
-  float tick=floor(uTime*7.);
-  float g=step(.965,hash(vec2(row,tick)));
-  fc.x+=g*(hash(vec2(row+3.,tick))-.5)*120.;
-  vec2 cell=floor(fc/px)*px;
-  vec2 p=(cell-.5*uRes)/uRes.y;
-  float t=uTime*.12+uScroll*2.;
-  float f=fbm(p*1.6+vec2(t,-t*.6))*.6+.5;
-  f+=.25*sin(p.x*3.+t*2.)*sin(p.y*2.-t);
-  vec2 m=(uMouse-.5)*vec2(uRes.x/uRes.y,1.);
-  f+=.55*exp(-6.*length(p-m));
-  f+=abs(uVel)*.25;
-  f=clamp(f*.95-.18,0.,1.);
-  float on=step(b8(cell/px),f);
-  vec3 col=mix(uC1,uC2,on);
-  // редкие белые «искры» и сдвиг канала на глитч-полосах
-  col=mix(col,uC3,g*on*.6);
-  float scan=.92+.08*sin(gl_FragCoord.y*1.6);
-  col*=scan;
-  gl_FragColor=vec4(col,1.);
-}`
-
-export function DitherCanvas({ colors }: { colors: string[] }) {
-  return <ShaderCanvas frag={DITHER} colors={colors} className="rv-canvas" maxDpr={1} />
-}
 
 /** Строка состояния в шапке: время Ташкента и «LIVE», если клуб сейчас открыт по часам. */
 export function Live({ open, close }: { open: number; close: number }) {
