@@ -31,26 +31,75 @@
 @media (max-width: 1100px) { .rv-nav { display: none; } .rv-header { grid-template-columns: auto 1fr auto; } }
 @media (max-width: 620px) { .rv-live { display: none; } .rv-header .rv-btn { display: none; } .rv-header { grid-template-columns: 1fr auto; } }
 
-/* первый экран */
-.rv-hero { min-height: 100svh; padding: 0; display: flex; align-items: flex-end; overflow: hidden; isolation: isolate; border-top: 0; }
-.rv-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; image-rendering: pixelated; background: repeating-linear-gradient(0deg, var(--bg) 0 2px, color-mix(in srgb, var(--accent) 12%, var(--bg)) 2px 4px); }
-.rv-hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 35%, color-mix(in srgb, var(--bg) 92%, transparent) 78%); pointer-events: none; }
-.rv-hero__inner { width: 100%; padding: 90px var(--pad) clamp(22px, 3vw, 40px); }
-.rv-hero__eyebrow { font-size: 13px; color: var(--accent); margin-bottom: 18px; text-transform: uppercase; background: var(--bg); width: fit-content; padding: 2px 6px; }
-.rv-hero__title { position: relative; font-family: var(--font-display); font-weight: 400; font-size: clamp(38px, 8.4vw, 168px); line-height: .9; letter-spacing: -.055em; text-transform: uppercase; max-width: 11ch; color: var(--fg); text-shadow: 0 0 0 transparent; animation: rvIn 1s steps(6) both; }
-.rv-hero__title::before, .rv-hero__title::after { content: attr(data-text); position: absolute; inset: 0; pointer-events: none; }
-.rv-hero__title::before { color: var(--accent); clip-path: inset(0 0 72% 0); transform: translateX(-.04em); animation: rvSlice 3.2s steps(1) infinite; mix-blend-mode: screen; }
-.rv-hero__title::after { color: #ff3b8d; clip-path: inset(64% 0 8% 0); transform: translateX(.03em); animation: rvSlice 2.6s steps(1) infinite reverse; mix-blend-mode: screen; }
-@keyframes rvSlice { 0%, 86%, 100% { opacity: 0; } 88% { opacity: 1; clip-path: inset(10% 0 70% 0); } 92% { opacity: 1; clip-path: inset(55% 0 20% 0); transform: translateX(-.06em); } 96% { opacity: 1; clip-path: inset(30% 0 52% 0); } }
-@keyframes rvIn { from { opacity: 0; letter-spacing: .2em; } }
-.rv-hero__foot { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) auto; gap: 24px; align-items: end; margin-top: clamp(22px, 3vw, 40px); padding-top: 18px; border-top: 1px dashed color-mix(in srgb, var(--fg) 35%, transparent); }
-.rv-hero__sub { max-width: 52ch; background: color-mix(in srgb, var(--bg) 80%, transparent); }
-.rv-hero__tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.rv-hero__tags li { padding: 4px 9px; border: 1px solid var(--accent); color: var(--accent); font-size: 12px; text-transform: uppercase; background: var(--bg); }
-.rv-hero__ctas { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
-.rv-boot { animation: rvBoot .6s steps(4) both; animation-delay: .3s; }
-@keyframes rvBoot { from { opacity: 0; clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
-@media (max-width: 960px) { .rv-hero__foot { grid-template-columns: 1fr; } .rv-hero__ctas { justify-content: flex-start; } }
+/* первый экран — ремейк basement: спуск в подвал и лазер-скан (craft: stairwell-descent / laser-scan-descent) */
+.tpl-rave { --ease: cubic-bezier(.7, 0, .2, 1); --laser: var(--accent); --gate: 1.25s; --scan: .95s; }
+@property --bm-d { syntax: '<integer>'; inherits: false; initial-value: 0; }
+@property --bm-y { syntax: '<percentage>'; inherits: true; initial-value: 0%; }
+.bm-hero { position: relative; min-height: 100svh; padding: 0; display: flex; align-items: flex-end; overflow: hidden; isolation: isolate; border-top: 0; background: #000; }
+.bm-photo { position: absolute; inset: 0; z-index: -2; }
+.bm-photo .media, .bm-photo img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.8) contrast(1.08) brightness(.78); }
+html.motion .bm-photo .media { animation: bmDrift 24s ease-in-out 2.4s infinite alternate both; }
+@keyframes bmDrift { from { transform: scale(1.04); } to { transform: scale(1.1) translate3d(-1.5%, -1%, 0); } }
+.bm-hero::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(110% 80% at 72% 35%, transparent 0, rgba(0,0,0,.25) 60%, rgba(0,0,0,.75) 100%), linear-gradient(180deg, rgba(0,0,0,.45) 0, transparent 26%, transparent 40%, rgba(0,0,0,.92) 92%); }
+.bm-hero::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .14; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+/* ворота: чёрный экран спуска, который лазер срезает сверху вниз */
+.bm-gate { position: absolute; inset: 0; z-index: 3; display: grid; place-content: center; justify-items: center; gap: 22px; background: #000; color: var(--fg); pointer-events: none;
+  clip-path: inset(var(--bm-y) 0 0 0); animation: bmScan var(--scan) var(--ease) var(--gate) both; }
+@keyframes bmScan { from { --bm-y: 0%; } to { --bm-y: 100%; } }
+.bm-gate__label { display: flex; gap: 18px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.bm-gate__label span + span::before { content: '/'; margin-right: 18px; color: var(--laser); }
+.bm-stairs { display: grid; gap: 7px; width: min(260px, 60vw); }
+.bm-stairs li { height: 1px; background: var(--fg); opacity: .8; transform-origin: 0 50%; margin-left: calc(var(--i) * 14px); width: calc(100% - var(--i) * 14px);
+  animation: bmStep .32s var(--ease) both; animation-delay: calc(.12s + var(--i) * 150ms); }
+@keyframes bmStep { from { transform: scaleX(0); opacity: 0; } }
+.bm-depth { display: flex; align-items: baseline; gap: 6px; font-family: var(--font-display); line-height: 1; color: var(--fg); }
+.bm-depth__n { font-size: clamp(54px, 9vw, 120px); font-weight: 400; letter-spacing: -.04em; font-variant-numeric: tabular-nums; counter-reset: d var(--bm-d); animation: bmDepth 1s steps(6, end) .12s both; }
+.bm-depth__n::before { content: '−' counter(d); }
+.bm-depth small { font-family: var(--font-body); font-size: 12px; letter-spacing: .1em; color: var(--muted); }
+@keyframes bmDepth { from { --bm-d: 0; } to { --bm-d: 6; } }
+/* лазер — 1 px лайма со свечением, едет вместе с краем среза */
+.bm-laser { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--laser); opacity: 0;
+  box-shadow: 0 0 6px var(--laser), 0 0 22px var(--laser), 0 0 60px color-mix(in srgb, var(--laser) 60%, transparent);
+  animation: bmLaser var(--scan) var(--ease) var(--gate) both; }
+@keyframes bmLaser { 0% { opacity: 1; top: 0; } 92% { opacity: 1; } 100% { opacity: 0; top: 100%; } }
+
+/* тихий проход лазера по фото после входа — раз в 9 с, едва заметно */
+.bm-sweep { position: absolute; left: 0; right: 0; top: -2px; height: 1px; z-index: -1; background: var(--laser); opacity: 0; box-shadow: 0 0 18px var(--laser); pointer-events: none; }
+html.motion .bm-sweep { animation: bmSweep 9s linear 4s infinite; }
+@keyframes bmSweep { 0% { top: -2px; opacity: 0; } 4% { opacity: .35; } 30% { top: 100%; opacity: .2; } 31%, 100% { top: 100%; opacity: 0; } }
+
+/* метки пульта по углам */
+.bm-hud { position: absolute; inset: 0; z-index: 1; pointer-events: none; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: color-mix(in srgb, var(--fg) 72%, transparent); }
+.bm-hud__c { position: absolute; top: calc(var(--rv-hdr, 58px) + 18px); animation: bmFade .5s var(--ease) both; animation-delay: calc(var(--gate) + var(--scan) + .2s); }
+.bm-hud__tl { left: var(--pad); }
+.bm-hud__tr { right: var(--pad); display: inline-flex; align-items: center; gap: 8px; }
+.bm-beat { width: 6px; height: 6px; background: var(--laser); box-shadow: 0 0 10px var(--laser); }
+html.motion .bm-beat { animation: bmBeat .46875s steps(1) infinite; }
+@keyframes bmBeat { 50% { opacity: .25; } }
+@keyframes bmFade { from { opacity: 0; } }
+
+.bm-hero__inner { position: relative; width: 100%; padding: 120px var(--pad) clamp(22px, 3vw, 40px); }
+.bm-hero__eyebrow { font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--laser); margin-bottom: clamp(14px, 2vw, 24px); }
+.bm-title { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(34px, 8.2vw, 150px); line-height: .9; letter-spacing: -.05em; text-transform: uppercase; color: var(--fg); }
+.bm-title__mask { display: block; overflow: hidden; padding-bottom: .06em; margin-bottom: -.06em; }
+.bm-title__line { display: block; white-space: nowrap; animation: bmRise .9s var(--ease) both; animation-delay: calc(var(--gate) + var(--scan) * .55 + var(--i) * 70ms); }
+@keyframes bmRise { from { transform: translateY(105%); } }
+.bm-in { animation: bmIn .7s var(--ease) both; animation-delay: calc(var(--gate) + var(--scan) + var(--i) * 90ms); }
+@keyframes bmIn { from { opacity: 0; transform: translateY(10px); } }
+.bm-hero__foot { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) auto; gap: 24px; align-items: end; margin-top: clamp(22px, 3vw, 40px); padding-top: 16px; border-top: 1px solid color-mix(in srgb, var(--fg) 22%, transparent); }
+.bm-hero__sub { max-width: 52ch; color: color-mix(in srgb, var(--fg) 82%, transparent); }
+.bm-hero__tags { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.bm-hero__tags li::before { content: '■ '; color: var(--laser); }
+.bm-hero__ctas { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+@media (max-width: 960px) { .bm-hero__foot { grid-template-columns: 1fr; } .bm-hero__ctas { justify-content: flex-start; } }
+@media (max-width: 620px) { .bm-title__line { white-space: normal; } .bm-hud__tl { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .bm-gate, .bm-laser { display: none; }
+  .bm-title__line, .bm-in, .bm-hud__c { animation: bmFade .4s ease both; animation-delay: 0s; }
+}
 
 /* сводка */
 .tpl-rave .s-answer { padding-block: clamp(40px, 6vw, 80px); }
