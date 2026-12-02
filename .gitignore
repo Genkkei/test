@@ -26,3 +26,6 @@ security/results/
 /src/lib/export-snapshot.generated.ts
 .claude/worktrees/
 __pycache__/
+
+# кандидаты фото scripts/media.py — в git и в снимок переноса не идут
+.media-work/
