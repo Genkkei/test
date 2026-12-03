@@ -67,7 +67,7 @@
 .ht-levels { position: absolute; left: var(--pad); top: 0; bottom: 0; margin: 0; padding: 0; list-style: none; pointer-events: none; }
 .ht-levels li { position: absolute; left: 0; bottom: calc((var(--k) + 1) * var(--h)); translate: 0 50%; display: flex; align-items: center; gap: 8px; font-family: var(--font-body); font-size: 10px; letter-spacing: .04em; white-space: nowrap; color: #fff; text-shadow: 0 1px 6px rgba(0, 0, 0, .7); animation: htUp .5s calc(var(--t0) + var(--k) * var(--fl) + .3s) var(--e) both; }
 .ht-levels li::before { content: ''; width: 14px; height: 1px; background: currentColor; }
-.ht-levels li:last-child { color: var(--accent); font-weight: 600; }
+.ht-levels li:last-child { color: var(--accent); font-weight: 600; translate: 0 160%; }
 /* тень под текстом по центру — читается на любом фасаде */
 .ht-shade { position: absolute; inset: 0; background: radial-gradient(62% 56% at 50% 50%, rgba(12, 11, 10, .62), rgba(12, 11, 10, .22) 75%, rgba(12, 11, 10, .12)); animation: htFade .9s calc(var(--t0) + 10 * var(--fl) + .2s) both; }
 .ht-text { position: relative; z-index: 2; min-height: calc(100svh - 56px); display: grid; align-content: center; justify-items: center; gap: 22px; padding: 64px var(--pad) 120px; text-align: center; }
@@ -100,7 +100,7 @@
 
 @media (max-width: 760px) {
   .ht-levels li { font-size: 9px; }
-  .ht-levels li:nth-child(odd):not(:last-child) { display: none; }
+  .ht-levels li:not(:nth-child(2)):not(:last-child) { display: none; }
   .ht-title { font-size: clamp(38px, 12.4vw, 72px); }
   .ht-text { padding: 48px var(--pad) 150px; gap: 18px; }
   .ht-ctas .btn { flex: 1; }
