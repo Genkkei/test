@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Boxing without fear",
-      "eyebrow": "Fight club · Tashkent",
+      "eyebrow": "Combat sports club · Your city",
       "subtitle": "We teach you to punch properly and not to fear a punch. Beginner groups with no sparring in the first month, personal training and preparation for amateur bouts.",
       "words": [
         "First session free",
@@ -87,7 +87,7 @@
       "type": "about",
       "label": "The club",
       "title": "A ring, twenty bags and coaches who explain",
-      "text": "Your Company is 600 m² in a basement on Bobur St: a full-size ring, twenty heavy bags, a conditioning area and changing rooms with showers. Our coaches fought for the national team and started from zero themselves, so they show rather than shout. Students, developers, new mums and people preparing for a bout all train here.",
+      "text": "Your Company is a gym in a basement: a full-size ring, twenty heavy bags, a conditioning area and changing rooms with showers. Our coaches started from zero themselves, so they show rather than shout. Students, developers, new mums and people preparing for a bout all train here.",
       "image": ""
     },
     {
@@ -136,14 +136,9 @@
       "title": "",
       "items": [
         {
-          "value": "600",
-          "suffix": " m²",
-          "label": "of gym floor on Bobur St"
-        },
-        {
-          "value": "20",
-          "suffix": "",
-          "label": "heavy bags"
+          "value": "3",
+          "suffix": " min",
+          "label": "round, 1 minute rest"
         },
         {
           "value": "12",
@@ -151,9 +146,14 @@
           "label": "people max per group"
         },
         {
-          "value": "6",
+          "value": "1",
           "suffix": "",
-          "label": "coaches on the team"
+          "label": "free first session"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "own gear needed to start"
         }
       ]
     },

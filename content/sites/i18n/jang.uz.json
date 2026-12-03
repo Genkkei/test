@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Qo‘rquvsiz boks",
-      "eyebrow": "Yakkakurash klubi · Toshkent",
+      "eyebrow": "Yakkakurash klubi · Sizning shahringiz",
       "subtitle": "To‘g‘ri zarba berishni va zarbadan qo‘rqmaslikni o‘rgatamiz. Birinchi oy sparringsiz yangi boshlovchilar guruhlari, shaxsiy mashg‘ulotlar va havaskorlar turnirlariga tayyorgarlik.",
       "words": [
         "Birinchi mashg‘ulot bepul",
@@ -87,7 +87,7 @@
       "type": "about",
       "label": "Klub",
       "title": "Ring, yigirmata qop va tushuntiradigan murabbiylar",
-      "text": "«Sizning kompaniyangiz» — Bobur ko‘chasidagi yerto‘ladagi 600 m²: to‘liq o‘lchamli ring, yigirmata qop, funksional zona va dushli kiyinish xonalari. Murabbiylarimiz terma jamoada chiqishgan va o‘zlari noldan boshlashgan, shuning uchun baqirishmaydi, ko‘rsatib berishadi. Bu yerda talabalar, IT mutaxassislar, dekretdan keyingi onalar va turnirga tayyorlanayotganlar shug‘ullanadi.",
+      "text": "«Sizning kompaniyangiz» — yerto‘ladagi zal: to‘liq o‘lchamli ring, yigirmata qop, funksional zona va dushli kiyinish xonalari. Murabbiylarimiz o‘zlari noldan boshlashgan, shuning uchun baqirishmaydi, ko‘rsatib berishadi. Bu yerda talabalar, IT mutaxassislar, dekretdan keyingi onalar va turnirga tayyorlanayotganlar shug‘ullanadi.",
       "image": ""
     },
     {
@@ -136,24 +136,24 @@
       "title": "",
       "items": [
         {
-          "value": "600",
-          "suffix": " m²",
-          "label": "Bobur ko‘chasidagi zal"
-        },
-        {
-          "value": "20",
-          "suffix": "",
-          "label": "boks qopi"
+          "value": "3",
+          "suffix": " daq",
+          "label": "raund, 1 daqiqa dam"
         },
         {
           "value": "12",
           "suffix": "",
-          "label": "guruhda ko‘pi bilan kishi"
+          "label": "guruhda eng ko‘pi bilan kishi"
         },
         {
-          "value": "6",
+          "value": "1",
           "suffix": "",
-          "label": "jamoadagi murabbiy"
+          "label": "birinchi mashg‘ulot bepul"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "boshlash uchun o‘z jihozingiz kerak emas"
         }
       ]
     },
