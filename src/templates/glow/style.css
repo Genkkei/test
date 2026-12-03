@@ -39,35 +39,51 @@
 .glow-hero__ctas { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
 .gs-hero {
   --e: cubic-bezier(.45, 0, .2, 1);
-  --stroke: 1.2s;
-  --sw: min(84svh, 58vw);
-  position: relative; min-height: 100svh; padding: 0; overflow: hidden; isolation: isolate;
+  --stroke: 1s;
+  --wide: calc(.25s + var(--stroke) - .1s);
+  --cover: max(100vw, 100svh);
+  position: relative; min-height: 100svh; padding: 0; overflow: hidden; isolation: isolate; background: #f3e6da;
 }
-/* мазок — квадрат: подписи стоят в % его стороны и совпадают с рисунком viewBox 100×100 */
-.gs-swatch { position: absolute; right: 2vw; top: calc(50svh - var(--sw) / 2 + 4svh); width: var(--sw); height: var(--sw); }
-.gs-swatch svg { width: 100%; height: 100%; display: block; overflow: visible; }
-.gs-stroke { fill: none; stroke: #fff; stroke-width: 25; stroke-linecap: round; stroke-dasharray: 1 1.2; animation: gsBrush var(--stroke) .25s var(--e) both; }
+/*
+ * Мазок крема на весь экран: по молочному фону кистью проводят одну полосу (сквозь неё — снимок),
+ * потом полосу «растирают» — толщина штриха растёт, пока снимок не закроет весь экран, кадр садится
+ * с лёгкого приближения. Квадрат svg покрывает экран (max из сторон), поэтому мазок идёт через центр.
+ */
+.gs-swatch { position: absolute; inset: 0; z-index: 0; }
+.gs-swatch svg { position: absolute; left: 50%; top: 50%; width: var(--cover); height: var(--cover); translate: -50% -50%; display: block; overflow: visible; }
+.gs-stroke { fill: none; stroke: #fff; stroke-width: 22; stroke-linecap: round; stroke-dasharray: 1 1.2; animation: gsBrush var(--stroke) .25s var(--e) both, gsRub 1.1s var(--wide) cubic-bezier(.7, 0, .2, 1) both; }
 .gs-dab { fill: #fff; animation: gsDabA .5s var(--e) both; }
 .gs-dab--a { animation-delay: .15s; }
 .gs-dab--b { animation-name: gsDabB; animation-delay: calc(.25s + var(--stroke) - .15s); }
-.gs-swatch image { filter: saturate(1.05) contrast(1.02); }
+.gs-swatch image { transform-box: fill-box; transform-origin: 50% 50%; animation: gsSettle 2.8s .1s cubic-bezier(.2, .7, .2, 1) both; }
 /* цвет крема под снимком: мазок виден, даже пока фото ещё грузится */
 .gs-fill { fill: color-mix(in srgb, var(--accent) 45%, #e9d2bd); }
-.gs-tag { position: absolute; translate: -50% -50%; padding: 7px 14px; border-radius: 999px; background: color-mix(in srgb, #fff 78%, transparent); backdrop-filter: blur(8px); box-shadow: 0 8px 24px -14px rgba(60, 30, 20, .4); font-size: 12px; font-weight: 600; letter-spacing: .04em; white-space: nowrap; animation: gsTag .6s calc(var(--stroke) + .35s + var(--i) * .12s) cubic-bezier(.3, 1.4, .5, 1) both; }
-.gs-mark { position: absolute; left: 0; bottom: 6%; font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); white-space: nowrap; animation: gsFade .4s .2s both, gsGone .4s calc(var(--stroke) + .1s) forwards; }
-.gs-text { position: relative; z-index: 2; min-height: 100svh; display: grid; align-content: end; justify-items: start; gap: 22px; max-width: min(46vw, 640px); padding: 120px 0 clamp(36px, 7svh, 80px) var(--pad); }
-.gs-title { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(46px, 7.4vw, 132px); line-height: .94; letter-spacing: -.015em; text-transform: uppercase; }
+/* тень под текстом слева и снизу — заголовок читается на любом снимке */
+.gs-swatch::after { content: ''; position: absolute; inset: 0; background: radial-gradient(70% 60% at 50% 58%, rgba(36, 18, 12, .55), rgba(36, 18, 12, .2) 70%, rgba(36, 18, 12, .1)), linear-gradient(0deg, rgba(36, 18, 12, .35), transparent 40%); animation: gsFade .9s calc(var(--wide) + .5s) both; }
+.gs-mark { position: absolute; left: 50%; top: 50%; translate: -50% -50%; font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); white-space: nowrap; animation: gsFade .4s .2s both, gsGone .4s var(--wide) forwards; }
+.gs-text { position: relative; z-index: 2; min-height: 100svh; display: grid; align-content: center; justify-items: center; text-align: center; gap: 22px; max-width: 1200px; margin: 0 auto; padding: 120px var(--pad) clamp(56px, 9svh, 96px); color: #fff; }
+.gs-text .glow-hero__sub { margin: 0 auto; }
+.gs-text .glow-hero__ctas { justify-content: center; }
+.gs-text .glow-pill--dark { background: #fff; color: #2a1710; }
+.gs-text .glow-link { color: #fff; }
+.gs-title { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(46px, 7.4vw, 132px); line-height: .94; letter-spacing: -.015em; text-transform: uppercase; font-size: clamp(44px, 6.2vw, 112px); text-shadow: 0 2px 30px rgba(36, 18, 12, .25); }
 .gs-title__mask { display: block; overflow: hidden; padding-bottom: .05em; }
-.gs-title__line { display: block; white-space: nowrap; animation: gsRise 1.1s calc(var(--stroke) + .4s + var(--i) * 100ms) var(--e) both; }
-.gs-ing { display: none; }
-.gs-in { animation: gsUp .9s calc(var(--stroke) + .85s) var(--e) both; }
-.gs-text > .glow-hero__eyebrow.gs-in { animation-delay: calc(var(--stroke) + .3s); }
-.tpl-glow:has(.gs-hero) .glow-header { animation: gsFade .8s 1.8s both; }
+.gs-title__line { display: block; white-space: nowrap; animation: gsRise 1.1s calc(var(--wide) + .55s + var(--i) * 100ms) var(--e) both; }
+.gs-ing { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 10px !important; list-style: none; margin: 0; padding: 0; }
+.gs-ing li { padding: 8px 16px; border-radius: 999px; background: rgba(255, 255, 255, .16); border: 1px solid rgba(255, 255, 255, .35); backdrop-filter: blur(10px); color: #fff; font-size: 13px; font-weight: 600; letter-spacing: .03em; white-space: nowrap; animation: gsTag .7s calc(var(--wide) + 1s + var(--i) * .1s) cubic-bezier(.3, 1.4, .5, 1) both; }
+.gs-in { animation: gsUp .9s calc(var(--wide) + 1s) var(--e) both; }
+.gs-text > .glow-hero__eyebrow.gs-in { animation-delay: calc(var(--wide) + .45s); }
+.tpl-glow:has(.gs-hero) .glow-header { animation: gsFade .8s 2.4s both; transition: background .5s, color .5s, backdrop-filter .5s; }
+.glow-header.is-over { background: transparent; backdrop-filter: none; color: #fff; }
+.glow-header.is-over .glow-nav a { color: rgba(255, 255, 255, .86); }
+.glow-header.is-over .glow-pill { border-color: rgba(255, 255, 255, .7); }
 
 /* штрих начинается за краем пути: иначе нулевой отрезок с круглым торцом рисует точку на конце */
 @keyframes gsBrush { from { stroke-dashoffset: 1.05; } to { stroke-dashoffset: 0; } }
-@keyframes gsDabA { from { r: 0; } 70% { r: 12.5; } to { r: 11; } }
-@keyframes gsDabB { from { r: 0; } 70% { r: 9; } to { r: 8; } }
+@keyframes gsRub { from { stroke-width: 22; } to { stroke-width: 190; } }
+@keyframes gsDabA { from { r: 0; } 70% { r: 11.5; } to { r: 10; } }
+@keyframes gsDabB { from { r: 0; } 70% { r: 8; } to { r: 7; } }
+@keyframes gsSettle { from { transform: scale(1.18); } }
 @keyframes gsTag { from { opacity: 0; scale: .6; } }
 @keyframes gsRise { from { transform: translateY(108%); } }
 @keyframes gsUp { from { opacity: 0; transform: translateY(14px); } }
@@ -75,17 +91,15 @@
 @keyframes gsGone { to { opacity: 0; } }
 
 @media (max-width: 860px) {
-  .gs-hero { --sw: min(92vw, 50svh); }
-  .gs-swatch { right: auto; left: calc(50vw - var(--sw) / 2); top: 64px; }
-  .gs-tag { display: none; }
-  .gs-mark { left: var(--pad); }
-  .gs-text { min-height: 0; max-width: none; padding: calc(64px + var(--sw) + 12px) var(--pad) 48px; align-content: start; }
+  .gs-swatch::after { background: radial-gradient(90% 60% at 50% 55%, rgba(36, 18, 12, .62), rgba(36, 18, 12, .25)); }
+  .gs-text { padding: 96px var(--pad) 48px; gap: 18px; }
   .gs-title { font-size: clamp(40px, 12vw, 64px); }
-  .gs-ing { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
-  .gs-ing li { padding: 6px 12px; border-radius: 999px; background: var(--surface); font-size: 12px; font-weight: 600; }
+  .gs-ing { gap: 6px; }
+  .gs-ing li { padding: 6px 12px; font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .gs-hero *, .tpl-glow:has(.gs-hero) .glow-header { animation: none !important; }
+  .gs-hero *, .gs-swatch::after, .tpl-glow:has(.gs-hero) .glow-header { animation: none !important; }
+  .gs-stroke { stroke-width: 190; stroke-dashoffset: 0; }
   .gs-mark { display: none; }
 }
 
@@ -96,7 +110,7 @@
 /* о бренде */
 .glow-about .s__inner { display: grid; gap: 30px; }
 .glow-about__body { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 6vw, 110px); align-items: center; }
-.glow-about__media { margin: 0; aspect-ratio: 4 / 5; border-radius: 50% 50% 18px 18px; overflow: hidden; background: var(--surface); }
+.glow-about__media { margin: 0; aspect-ratio: 4 / 5; border-radius: 4px; overflow: hidden; background: var(--surface); }
 .glow-about__title { font-family: var(--font-display); font-weight: 400; font-size: clamp(28px, 3.6vw, 56px); line-height: 1.12; text-transform: uppercase; letter-spacing: .01em; }
 .glow-about__text { margin-top: 26px; max-width: 54ch; color: color-mix(in srgb, var(--fg) 78%, transparent); font-size: clamp(15px, 1.15vw, 18px); }
 @media (max-width: 760px) { .glow-about__body { grid-template-columns: 1fr; } .glow-about__media { max-width: 360px; } }

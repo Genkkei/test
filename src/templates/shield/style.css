@@ -65,7 +65,7 @@
 .tpl-shield .s-about .s__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(30px, 5vw, 80px); align-items: center; }
 .tpl-shield .s-about__body { display: grid; gap: 22px; }
 .tpl-shield .s-about__text { font-size: clamp(17px, 1.35vw, 21px); color: var(--muted); }
-.tpl-shield .s-about__media { aspect-ratio: 1; border-radius: 50% 50% var(--r) var(--r); overflow: hidden; }
+.tpl-shield .s-about__media { aspect-ratio: 1; border-radius: 4px; overflow: hidden; }
 @media (max-width: 860px) { .tpl-shield .s-about .s__inner { grid-template-columns: 1fr; } }
 
 /* выбор полиса */

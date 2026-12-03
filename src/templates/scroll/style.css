@@ -71,7 +71,7 @@
 .scroll-works { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(18px, 3vw, 44px); }
 .scroll-works__item { display: grid; gap: 18px; align-content: start; }
 .scroll-works__item:nth-child(3n + 2) { margin-top: clamp(0px, 6vw, 90px); }
-.scroll-arch { aspect-ratio: 3 / 4; border-radius: 999px 999px 6px 6px; overflow: hidden; outline: 2px solid var(--scroll-iron); outline-offset: 7px; background: var(--surface); }
+.scroll-arch { aspect-ratio: 3 / 4; border-radius: 4px; overflow: hidden; outline: 2px solid var(--scroll-iron); outline-offset: 7px; background: var(--surface); }
 .scroll-arch img, .scroll-arch svg { width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s var(--ease); }
 .scroll-works__item:hover .scroll-arch img, .scroll-works__item:hover .scroll-arch svg { transform: scale(1.05); }
 .scroll-art__bg { fill: var(--surface); }
@@ -99,7 +99,7 @@
 /* базовые блоки в духе шаблона */
 .tpl-scroll .s-about__body { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
 .tpl-scroll .s-about__text { font-family: var(--font-display); font-size: clamp(24px, 2.6vw, 38px); line-height: 1.25; }
-.tpl-scroll .s-about__media { aspect-ratio: 4 / 5; border-radius: 999px 999px 0 0; overflow: hidden; }
+.tpl-scroll .s-about__media { aspect-ratio: 4 / 5; border-radius: 4px; overflow: hidden; }
 @media (max-width: 800px) { .tpl-scroll .s-about__body { grid-template-columns: 1fr; } }
 .tpl-scroll .s-stats { background: var(--fg); color: var(--bg); }
 .tpl-scroll .s-stats .s__label { color: color-mix(in srgb, var(--bg) 70%, var(--accent)); }
@@ -116,7 +116,7 @@
 .tpl-scroll .s-pricing__features li::before { content: '❦ '; color: var(--accent); }
 .tpl-scroll .s-gallery__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .tpl-scroll .s-gallery__item { aspect-ratio: 1; overflow: hidden; border-radius: 12px; position: relative; }
-.tpl-scroll .s-gallery__item:nth-child(4n + 1) { border-radius: 999px 999px 12px 12px; }
+.tpl-scroll .s-gallery__item:nth-child(4n + 1) { border-radius: 4px; }
 .tpl-scroll .s-gallery__item figcaption { position: absolute; left: 10px; bottom: 10px; right: 10px; font-size: 12px; background: color-mix(in srgb, var(--bg) 88%, transparent); padding: 4px 10px; border-radius: 99px; }
 @media (max-width: 700px) { .tpl-scroll .s-gallery__grid { grid-template-columns: 1fr 1fr; } }
 .tpl-scroll .s-testimonials__list { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }

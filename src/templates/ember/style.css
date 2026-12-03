@@ -68,7 +68,7 @@
 .tpl-ember .s-about .s__head { margin-bottom: 40px; }
 .tpl-ember .s-about__body { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 6vw, 100px); align-items: center; }
 .tpl-ember .s-about__text { font-size: clamp(17px, 1.3vw, 20px); line-height: 1.75; color: color-mix(in srgb, var(--fg) 85%, transparent); white-space: pre-line; order: 2; }
-.tpl-ember .s-about__media { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 240px 240px 12px 12px; }
+.tpl-ember .s-about__media { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 4px; }
 @media (max-width: 860px) { .tpl-ember .s-about__body { grid-template-columns: 1fr; } .tpl-ember .s-about__text { order: 0; } }
 
 /* меню-карта */

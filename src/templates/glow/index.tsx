@@ -7,6 +7,7 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
+import { GlowHeader } from './client'
 
 /*
  * СИЯНИЕ — бьюти-бренд в духе Glossier, Aesop и The Ordinary: молочно-розовая бумага,
@@ -58,7 +59,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   const b = site.business
   return (
     <>
-      <header className="glow-header">
+      <GlowHeader>
         <nav className="glow-nav" aria-label={ui(site.lang, 'sections')}>
           {links.slice(0, 4).map((l) => (
             <a key={l.href} href={l.href}>
@@ -90,7 +91,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
           ) : null}
           <MobileMenu links={links} cta={site.nav.cta} lang={site.lang} />
         </div>
-      </header>
+      </GlowHeader>
       <main id="top">{children}</main>
       <footer className="glow-footer">
         <div className="glow-footer__grid">
@@ -157,7 +158,6 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
  * Маска и снимок в одной системе координат (viewBox с обрезкой slice) — мазок не искажается.
  */
 const SWATCH = 'M10 80 C 26 78, 34 56, 50 50 S 78 40, 90 18'
-const TAGS: [number, number][] = [[14, 70], [42, 46], [64, 40], [84, 15]]
 
 function titleLines(title: string): string[] {
   const words = title.split(/\s+/).filter(Boolean)
@@ -192,11 +192,6 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
           <rect className="gs-fill" x="-20" y="-20" width="140" height="140" mask={`url(#${id})`} />
           {s.image ? <image href={s.image} x="-20" y="-20" width="140" height="140" preserveAspectRatio="xMidYMid slice" mask={`url(#${id})`} /> : null}
         </svg>
-        {s.words.slice(0, 4).map((w, i) => (
-          <span key={i} className="gs-tag" style={{ left: `${TAGS[i][0]}%`, top: `${TAGS[i][1]}%`, ['--i' as string]: i }}>
-            {w}
-          </span>
-        ))}
         <span className="gs-mark">{site.name}</span>
       </div>
       <div className="gs-text">
@@ -224,9 +219,9 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
           ) : null}
         </div>
         {s.words.length ? (
-          <ul className="gs-ing gs-in" aria-label={pick(site.lang, { ru: 'Ключевые компоненты', uz: 'Asosiy tarkib', en: 'Key ingredients' })}>
+          <ul className="gs-ing" aria-label={pick(site.lang, { ru: 'Ключевые компоненты', uz: 'Asosiy tarkib', en: 'Key ingredients' })}>
             {s.words.map((w, i) => (
-              <li key={i}>{w}</li>
+              <li key={i} style={{ ['--i' as string]: i }}>{w}</li>
             ))}
           </ul>
         ) : null}

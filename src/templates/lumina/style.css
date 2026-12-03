@@ -127,11 +127,11 @@ html.motion .tpl-lumina [data-lm='switch']:not(.is-in) .lm-steps__strip { opacit
 
 /* ───────── салон ───────── */
 .tpl-lumina .lm-about { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(28px, 5vw, 84px); align-items: center; padding: clamp(56px, 8vw, 120px) var(--pad); }
-.tpl-lumina .lm-about__photo { margin: 0; border-radius: 999px 999px 28px 28px; overflow: hidden; }
+.tpl-lumina .lm-about__photo { margin: 0; border-radius: 4px; overflow: hidden; }
 .tpl-lumina .lm-about__photo .media { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .tpl-lumina .lm-about__text { display: grid; gap: 18px; }
 .tpl-lumina .lm-about__text > p:last-child { margin: 0; color: color-mix(in srgb, var(--fg) 80%, transparent); }
-@media (max-width: 820px) { .tpl-lumina .lm-about { grid-template-columns: minmax(0, 1fr); } .tpl-lumina .lm-about__photo { border-radius: 200px 200px 24px 24px; } }
+@media (max-width: 820px) { .tpl-lumina .lm-about { grid-template-columns: minmax(0, 1fr); } .tpl-lumina .lm-about__photo { border-radius: 4px; } }
 
 /* ───────── каталог: ярлыки на шнурах ───────── */
 .tpl-lumina .lm-prices { padding: clamp(56px, 8vw, 120px) var(--pad); background: var(--night); color: #f4f1ea; }
@@ -159,7 +159,7 @@ html.motion .tpl-lumina [data-lm='switch']:not(.is-in) .lm-steps__strip { opacit
 /* ───────── команда ───────── */
 .tpl-lumina .lm-team { padding: clamp(56px, 8vw, 120px) var(--pad); background: var(--surface); }
 .tpl-lumina .lm-team__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: clamp(16px, 2vw, 28px); }
-.tpl-lumina .lm-team__list figure { margin: 0 0 14px; border-radius: 999px 999px 20px 20px; overflow: hidden; }
+.tpl-lumina .lm-team__list figure { margin: 0 0 14px; border-radius: 4px; overflow: hidden; }
 .tpl-lumina .lm-team__list .media { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .tpl-lumina .lm-team__list h3 { margin: 0; font: 600 26px/1.1 var(--font-display); }
 .tpl-lumina .lm-team__list p { margin: 4px 0 0; color: var(--muted); }
