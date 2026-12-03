@@ -13,7 +13,7 @@
       "laptop on instalments",
       "headphones"
     ],
-    "answer": "Your Company is an electronics store and repair centre at 15 Amir Temur Ave, Tashkent, open daily 10:00–21:00. Phones from 2,900,000 UZS, laptops from 7,400,000 UZS, 6–12 month instalments and trade-in for your old device. Diagnosis is free; screen replacement starts at 450,000 UZS."
+    "answer": "Your Company is an electronics store and repair centre in Tashkent (Your address), open daily 10:00–21:00. Phones from 2,900,000 UZS, laptops from 7,400,000 UZS, 6–12 month instalments and trade-in for your old device. Diagnosis is free; screen replacement starts at 450,000 UZS."
   },
   "nav": {
     "cta": {
@@ -28,7 +28,7 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "15 Amir Temur Ave",
+    "street": "Your address",
     "city": "Tashkent",
     "region": "Tashkent",
     "areaServed": "Uzbekistan",
@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Tech without surprises",
-      "eyebrow": "Store and service · 15 Amir Temur",
+      "eyebrow": "Store and service · Your city",
       "subtitle": "Switch on and try anything in store. Official warranty, interest-free instalments and a repair centre one floor up, so if something breaks you won’t have far to go.",
       "words": [
         "Up to 2-year warranty",

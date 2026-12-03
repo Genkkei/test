@@ -6,7 +6,6 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { DotMatrix } from './client'
 
 /*
  * ПИКСЕЛЬ — магазин электроники в духе Nothing, Teenage Engineering и Apple Store:
@@ -100,47 +99,66 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Самодиагностика (отпечаток gadget, craft.skeleton boot-screen-card): чёрный экран, красная точка
+ * питания пульсирует; моноширинно печатается проверка — фразы сайта («Гарантия до 2 лет … ок»).
+ * Потом экран сжимается в карточку-дисплей справа (clip-path полноэкранного слоя), в ней
+ * проявляется вскрытый смартфон, список проверки остаётся; вокруг светлый фон, слева заголовок.
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
-  const t = site.theme
+  const words = (s.title || site.name).split(/\s+/).filter(Boolean)
+  const checks = s.words.length ? s.words : [site.name]
   return (
-    <section id={s.anchor || undefined} className="s s-hero pixel-hero">
-      <div className="pixel-hero__inner">
-        <div className="pixel-hero__bar" data-reveal="fade">
-          {s.eyebrow ? <span>{s.eyebrow}</span> : null}
-          <span className="pixel-rec" aria-hidden="true">
-            <i /> LIVE
-          </span>
+    <section id={s.anchor || undefined} className="s s-hero gd-hero" style={{ ['--n' as string]: checks.length }}>
+      <div className="gd-text">
+        {s.eyebrow ? <p className="gd-eyebrow gd-in">{s.eyebrow}</p> : null}
+        <h1 className="gd-title" aria-label={s.title || site.name}>
+          {words.map((w, i) => (
+            <span key={i} className="gd-title__mask" aria-hidden="true">
+              <span className="gd-title__line" style={{ ['--i' as string]: i }}>
+                {w}
+              </span>
+            </span>
+          ))}
+        </h1>
+        {s.subtitle ? <p className="gd-sub gd-in">{s.subtitle}</p> : null}
+        <div className="gd-ctas gd-in">
+          {s.cta.label ? (
+            <a className="pixel-btn" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+              <i aria-hidden="true">→</i>
+            </a>
+          ) : null}
+          {s.ctaSecondary.label ? (
+            <a className="pixel-btn pixel-btn--ghost" href={s.ctaSecondary.href || '#'}>
+              {s.ctaSecondary.label}
+            </a>
+          ) : null}
         </div>
-        <DotMatrix text={s.title || site.name} color={t.fg} accent={t.accent} />
-        <div className="pixel-hero__foot">
-          {s.subtitle ? (
-            <p className="pixel-hero__sub" data-reveal="up" data-delay="0.3">
-              {s.subtitle}
-            </p>
-          ) : null}
-          {s.words.length ? (
-            <ul className="pixel-hero__specs" data-reveal="up" data-delay="0.45">
-              {s.words.map((w, i) => (
-                <li key={i}>
-                  <span>{String(i + 1).padStart(2, '0')}</span>
-                  {w}
-                </li>
-              ))}
-            </ul>
-          ) : null}
-          <div className="pixel-hero__ctas" data-reveal="up" data-delay="0.6">
-            {s.cta.label ? (
-              <a className="pixel-btn" href={s.cta.href || '#'} data-magnetic>
-                {s.cta.label}
-                <i aria-hidden="true">→</i>
-              </a>
-            ) : null}
-            {s.ctaSecondary.label ? (
-              <a className="pixel-btn pixel-btn--ghost" href={s.ctaSecondary.href || '#'}>
-                {s.ctaSecondary.label}
-              </a>
-            ) : null}
+      </div>
+      <div className="gd-screen">
+        <div className="gd-screen__in">
+          <div className="gd-screen__photo" aria-hidden="true">
+            {s.image ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+            ) : (
+              <Media alt="" seed={`${site.slug}-screen`} colors={palette(site)} kind="grid" className="media" />
+            )}
           </div>
+          <i className="gd-power" aria-hidden="true" />
+          <p className="gd-boot" aria-hidden="true">
+            {site.name} · {pick(site.lang, { ru: 'проверка', uz: 'tekshiruv', en: 'self-test' })}
+          </p>
+          <ul className="gd-checks" aria-label={pick(site.lang, { ru: 'Что проверено', uz: 'Tekshirilgan', en: 'Checked' })}>
+            {checks.map((w, i) => (
+              <li key={i} style={{ ['--i' as string]: i }}>
+                <span className="gd-checks__k">{w}</span>
+                <span className="gd-checks__dots" aria-hidden="true" />
+                <b>{pick(site.lang, { ru: 'ок', uz: 'ok', en: 'ok' })}</b>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
