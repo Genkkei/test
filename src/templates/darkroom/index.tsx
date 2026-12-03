@@ -110,48 +110,82 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Видоискатель (отпечаток kadr): экран — окно камеры. Рамки кадра и сетка третей, внизу строка
+ * экспозиции. Снимок приходит размытым, объектив наводится на резкость, точка автофокуса
+ * загорается, щёлкает затвор (шторка проходит сверху вниз, вспышка), счётчик кадров
+ * переходит на следующий — и только тогда проявляется заголовок, внизу слева, как подпись к кадру.
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   const t = site.theme
+  const words = (s.title || site.name).split(' ')
   return (
-    <section id={s.anchor || undefined} className="s s-hero dark-hero">
-      <DevelopCanvas colors={[t.bg, t.accent, t.fg, t.muted]} />
-      <Perforation />
-      <div className="dark-hero__edge dark-hero__edge--top" aria-hidden="true">
-        <span>{site.name.toUpperCase()} 400TX</span>
-        <span>▸ 24</span>
-        <span>SAFELIGHT ON</span>
-        <span>▸ 25</span>
+    <section id={s.anchor || undefined} className="s s-hero kd-hero">
+      <div className="kd-shot" aria-hidden="true">
+        {s.image ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+        ) : (
+          <DevelopCanvas colors={[t.bg, t.accent, t.fg, t.muted]} />
+        )}
+        <i className="kd-shade" />
       </div>
-      <div className="dark-hero__inner">
-        {s.eyebrow ? (
-          <p className="dark-hero__eyebrow dark-fade" style={{ ['--d' as string]: '0.2s' }}>
-            <i aria-hidden="true" /> {s.eyebrow}
-          </p>
-        ) : null}
-        <h1 className="dark-hero__title" data-split="words">
-          {s.title || site.name}
+      <div className="kd-finder" aria-hidden="true">
+        <i className="kd-corner kd-corner--tl" />
+        <i className="kd-corner kd-corner--tr" />
+        <i className="kd-corner kd-corner--bl" />
+        <i className="kd-corner kd-corner--br" />
+        <i className="kd-third kd-third--v1" />
+        <i className="kd-third kd-third--v2" />
+        <i className="kd-third kd-third--h1" />
+        <i className="kd-third kd-third--h2" />
+        <i className="kd-af" />
+        <p className="kd-osd">
+          <span>1/250</span>
+          <span>f2.8</span>
+          <span>ISO 400</span>
+          <span className="kd-rec">●</span>
+          <span className="kd-count">
+            <b>24</b>
+            <b>25</b>
+          </span>
+        </p>
+      </div>
+      <i className="kd-curtain" aria-hidden="true" />
+      <i className="kd-flash" aria-hidden="true" />
+      <div className="kd-in">
+        {s.eyebrow ? <p className="kd-eyebrow kd-up">{s.eyebrow}</p> : null}
+        <h1 className="kd-title" aria-label={s.title || site.name}>
+          {words.map((w, i) => (
+            <span key={i} className="kd-title__mask" aria-hidden="true">
+              <span className="kd-title__word" style={{ ['--i' as string]: i }}>
+                {/[,.:;!?]$/.test(w) ? (
+                  <>
+                    {w.slice(0, -1)}
+                    <span className="kd-p">{w.slice(-1)}</span>
+                  </>
+                ) : (
+                  w
+                )}
+              </span>
+            </span>
+          ))}
         </h1>
-        <div className="dark-hero__foot">
-          {s.subtitle ? (
-            <p className="dark-hero__sub dark-fade" style={{ ['--d' as string]: '0.8s' }}>
-              {s.subtitle}
-            </p>
+        {s.subtitle ? <p className="kd-sub kd-up">{s.subtitle}</p> : null}
+        <div className="kd-ctas kd-up">
+          {s.cta.label ? (
+            <a className="dark-btn" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
           ) : null}
-          <div className="dark-hero__ctas dark-fade" style={{ ['--d' as string]: '1s' }}>
-            {s.cta.label ? (
-              <a className="dark-btn" href={s.cta.href || '#'} data-magnetic>
-                {s.cta.label}
-              </a>
-            ) : null}
-            {s.ctaSecondary.label ? (
-              <a className="dark-btn dark-btn--ghost" href={s.ctaSecondary.href || '#'}>
-                {s.ctaSecondary.label}
-              </a>
-            ) : null}
-          </div>
+          {s.ctaSecondary.label ? (
+            <a className="dark-btn dark-btn--ghost" href={s.ctaSecondary.href || '#'}>
+              {s.ctaSecondary.label}
+            </a>
+          ) : null}
         </div>
         {s.words.length ? (
-          <ul className="dark-hero__tags dark-fade" style={{ ['--d' as string]: '1.2s' }}>
+          <ul className="kd-tags kd-up">
             {s.words.map((w, i) => (
               <li key={w}>
                 <small>{pad(i + 1)}</small>
@@ -161,7 +195,6 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
           </ul>
         ) : null}
       </div>
-      <Perforation />
     </section>
   )
 }

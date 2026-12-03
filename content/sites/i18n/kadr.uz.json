@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "Qoladigan yorug‘lik",
-      "eyebrow": "Foto va video · Toshkent · 2016-yildan",
+      "eyebrow": "Foto va video · Sizning shahringiz",
       "subtitle": "To‘ylar, portretlar va brendlar uchun suratga olish. Sahnalashtirilgan pozalar va plastik retushsiz — chop etgingiz keladigan plyonka rangli jonli kadrlar.",
       "words": [
         "To‘ylar",
@@ -75,8 +75,8 @@
       "id": "about",
       "type": "about",
       "label": "Studiya",
-      "title": "Timur Rahimov, fotograf",
-      "text": "O‘n yildan beri odamlarni suratga olaman: ikki yuzdan ortiq to‘y, yuzlab portretlar, restoranlar va kiyim brendlari uchun kampaniyalar. Raqamli va plyonkada ishlayman, rangni har bir hikoya uchun qo‘lda yig‘aman. Suratga olishda deyarli sezilmayman — eng yaxshi kadrlar kamera unutilganda chiqadi.",
+      "title": "Fotograf haqida",
+      "text": "Odamlarni suratga olaman: to‘ylar, portretlar, restoranlar va kiyim brendlari uchun kampaniyalar. Raqamli va plyonkada ishlayman, rangni har bir hikoya uchun qo‘lda yig‘aman. Suratga olishda deyarli sezilmayman — eng yaxshi kadrlar kamera unutilganda chiqadi.",
       "image": ""
     },
     {

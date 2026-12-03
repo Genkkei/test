@@ -17,12 +17,13 @@
     "line": "#232d3d",
     "display": "Cascadia Code",
     "body": "Inter Tight",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "ProfessionalService",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-63",
+    "phone": "+998 00 000-00-00",
     "email": "info@company.uz",
     "street": "ул. Мукими, 7, студия на 3 этаже",
     "city": "Ташкент",
@@ -81,7 +82,7 @@
       "anchor": "",
       "label": "",
       "title": "Свет, который остаётся",
-      "eyebrow": "Фото и видео · Ташкент · с 2016",
+      "eyebrow": "Фото и видео · Ваш город",
       "subtitle": "Свадьбы, портреты и съёмки для брендов. Без постановочных поз и пластиковой ретуши — живые кадры с плёночным цветом, которые хочется печатать.",
       "words": [
         "Свадьбы",
@@ -97,7 +98,7 @@
         "label": "Смотреть серии",
         "href": "#works"
       },
-      "image": "https://images.unsplash.com/photo-1580852300513-9b50125bf293?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8ZmlsbSUyMGNhbWVyYSUyMGRhcmslMjBsaWdodCUyMGxlYWt8ZW58MXwwfHx8MTc5NTQ5ODYwNnww&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/kadr-e39ef089c987d5cff591.webp"
     },
     {
       "id": "mq",
@@ -121,8 +122,8 @@
       "enabled": true,
       "anchor": "about",
       "label": "Студия",
-      "title": "Тимур Рахимов, фотограф",
-      "text": "Десять лет снимаю людей: двести с лишним свадеб, сотни портретов, кампании для ресторанов и брендов одежды. Работаю на цифру и плёнку, цвет собираю вручную под каждую историю. На съёмке почти незаметен — лучшие кадры случаются, когда о камере забывают.",
+      "title": "О фотографе",
+      "text": "Снимаю людей: свадьбы, портреты, кампании для ресторанов и брендов одежды. Работаю на цифру и плёнку, цвет собираю вручную под каждую историю. На съёмке почти незаметен — лучшие кадры случаются, когда о камере забывают.",
       "image": "https://images.unsplash.com/photo-1628453370496-d6da0b9a214e?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8N3x8dmludGFnZSUyMGNhbWVyYSUyMG9uJTIwdGFibGV8ZW58MXwwfHx8MTc5NTQ5ODYxMHww&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
     },
     {
@@ -426,6 +427,28 @@
     {
       "by": "Adnan Ali",
       "url": "https://unsplash.com/@adnanbinali?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Yamato Yamaguchi",
+      "url": "https://unsplash.com/@the314?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Видоискатель: экран — окно камеры, снимок приходит размытым, объектив наводит резкость, точка автофокуса загорается, щёлкает затвор, счётчик кадров +1, проявляется подпись к кадру",
+    "label": "Cascadia Code 400",
+    "skeleton": "viewfinder-osd-caption",
+    "signature": "rack-focus-shutter",
+    "sequence": [
+      "finder-marks",
+      "blur-in",
+      "rack-focus",
+      "af-lock",
+      "shutter-curtain",
+      "flash",
+      "frame-count",
+      "title-words"
+    ],
+    "ease": "0.22,0.8,0.2,1",
+    "surface": "contact-sheet"
+  }
 }

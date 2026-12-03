@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "Light that stays",
-      "eyebrow": "Photo and video · Tashkent · since 2016",
+      "eyebrow": "Photo and video · Your city",
       "subtitle": "Weddings, portraits and shoots for brands. No staged poses or plastic retouching — candid frames with film colour that you’ll want to print.",
       "words": [
         "Weddings",
@@ -75,8 +75,8 @@
       "id": "about",
       "type": "about",
       "label": "Studio",
-      "title": "Timur Rakhimov, photographer",
-      "text": "I’ve been photographing people for ten years: more than two hundred weddings, hundreds of portraits, campaigns for restaurants and clothing brands. I shoot digital and film and build the colour by hand for every story. On a shoot I’m almost invisible — the best frames happen when people forget about the camera.",
+      "title": "About the photographer",
+      "text": "I photograph people: weddings, portraits, campaigns for restaurants and clothing brands. I shoot digital and film and build the colour by hand for every story. On a shoot I’m almost invisible — the best frames happen when people forget about the camera.",
       "image": ""
     },
     {
