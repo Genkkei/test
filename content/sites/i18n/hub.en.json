@@ -50,8 +50,8 @@
       "type": "hero",
       "label": "",
       "title": "Work where you think best",
-      "eyebrow": "Coworking · 107B Amir Temur · 24/7",
-      "subtitle": "Three floors of desks, private rooms and meeting rooms in central Tashkent. Face-ID access, gigabit internet, unlimited coffee and a contract even for a single day.",
+      "eyebrow": "Coworking · Your city · 24/7",
+      "subtitle": "Three floors of desks, private rooms and meeting rooms in the city centre. Face-ID access, gigabit internet, unlimited coffee and a contract even for a single day.",
       "words": [
         "quiet zone",
         "offices for 2–20",
@@ -121,24 +121,24 @@
       "title": "Three floors for work",
       "items": [
         {
-          "value": "1800",
-          "suffix": " m²",
-          "label": "across three floors"
-        },
-        {
-          "value": "160",
+          "value": "24/7",
           "suffix": "",
-          "label": "workstations"
+          "label": "access with face ID"
         },
         {
-          "value": "24",
-          "suffix": " offices",
-          "label": "for 2–20 people"
+          "value": "2–20",
+          "suffix": "",
+          "label": "people per office"
         },
         {
-          "value": "1",
-          "suffix": " Gbit/s",
-          "label": "fibre and a backup line"
+          "value": "3",
+          "suffix": "",
+          "label": "formats: desk, office, meeting room"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "hidden fees"
         }
       ]
     },
@@ -147,7 +147,7 @@
       "type": "about",
       "label": "About the hub",
       "title": "An office without the hassle of a lease",
-      "text": "Your Company opened in 2023 in a business centre on Amir Temur. We take care of everything that distracts from work: cleaning, internet, security, coffee, reception and a registered address. Members are startup teams, freelancers, representative offices of foreign companies and studios.",
+      "text": "Your Company is a coworking space in a business centre in the city centre. We take care of everything that distracts from work: cleaning, internet, security, coffee, reception and a registered address. Members are startup teams, freelancers, representative offices of foreign companies and studios.",
       "image": ""
     },
     {
