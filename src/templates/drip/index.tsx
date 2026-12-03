@@ -16,33 +16,7 @@ import { PourCup } from './client'
 
 const STRIPES = ['#3a1f12', '#a8431f', '#e0662d', '#e8a33d']
 
-/** Радуга из четырёх полос — фирменный знак шаблона. */
-function Rainbow({ className = '' }: { className?: string }) {
-  return (
-    <svg className={`drip-rainbow ${className}`} viewBox="0 0 400 210" aria-hidden="true">
-      {STRIPES.map((c, i) => {
-        const r = 190 - i * 34
-        return <path key={i} d={`M ${200 - r} 210 A ${r} ${r} 0 0 1 ${200 + r} 210`} fill="none" stroke={c} strokeWidth="30" pathLength={1} className="drip-rainbow__arc" style={{ ['--i' as string]: i }} />
-      })}
-    </svg>
-  )
-}
 
-/** Кружка с паром: пар — три кривые, плывут вверх CSS-анимацией. */
-function Mug({ className = '' }: { className?: string }) {
-  return (
-    <svg className={`drip-mug ${className}`} viewBox="0 0 160 170" aria-hidden="true">
-      {[0, 1, 2].map((i) => (
-        <path key={i} className="drip-steam" style={{ ['--i' as string]: i }} d={`M ${52 + i * 22} 52 c -10 -12 10 -20 0 -32 c -8 -10 6 -16 0 -24`} fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" />
-      ))}
-      <path d="M118 84 h10 a18 18 0 0 1 0 36 h-12" fill="none" stroke="#3a1f12" strokeWidth="9" />
-      <path d="M26 68 h96 v58 a30 30 0 0 1 -30 30 h-36 a30 30 0 0 1 -30 -30 z" fill="#fff8ec" stroke="#3a1f12" strokeWidth="6" />
-      {STRIPES.slice(1).map((c, i) => (
-        <rect key={i} x="29" y={92 + i * 12} width="90" height="8" fill={c} />
-      ))}
-    </svg>
-  )
-}
 
 const tel = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`
 
@@ -117,21 +91,70 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Пластинка (отпечаток dripbar, craft.skeleton sleeve-and-record): на загрузке в центре
+ * раскручивается пластинка с крошечным именем на яблоке и «33⅓», тонарм поворачивается и опускает
+ * иглу. Потом выезжает квадратный конверт с фото завтрака — пластинка наполовину уходит в него и
+ * крутится дальше, игла стоит на дорожке. Справа — заголовок Lobster строками.
+ */
+function titleLines(title: string): string[] {
+  const words = title.split(/\s+/).filter(Boolean)
+  const out: string[] = []
+  let cur = ''
+  const max = Math.max(7, Math.ceil(title.length / 3))
+  for (const w of words) {
+    const next = cur ? `${cur} ${w}` : w
+    if (cur && next.length > max) {
+      out.push(cur)
+      cur = w
+    } else cur = next
+  }
+  if (cur) out.push(cur)
+  return out
+}
+
 function Hero({ section: s, site }: SectionProps<'hero'>) {
-  const open = site.business.hours[0] ? humanHours(site.business.hours[0], site.lang) : ''
+  const lines = titleLines(s.title || site.name)
   return (
-    <section id={s.anchor || undefined} className="s s-hero drip-hero">
-      <div className="drip-hero__sun">
-        <Rainbow />
-        <Mug className="drip-hero__mug" />
+    <section id={s.anchor || undefined} className="s s-hero dr-hero">
+      <div className="dr-deck" aria-hidden="true">
+        <div className="dr-sleeve">
+          {s.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+          ) : (
+            <Media alt="" seed={`${site.slug}-sleeve`} colors={['#e0662d', '#f4e6cf', '#3a1f12', '#ecd7b4']} kind="waves" className="media" />
+          )}
+          <span className="dr-sleeve__side">{site.name} · LP</span>
+        </div>
+        <div className="dr-record">
+          <div className="dr-record__disc">
+            <span className="dr-record__label">
+              <b>{site.name}</b>
+              <small>33⅓</small>
+            </span>
+          </div>
+        </div>
+        <svg className="dr-arm" viewBox="0 0 100 220">
+          <circle cx="70" cy="20" r="14" />
+          <circle cx="70" cy="20" r="5" className="dr-arm__pin" />
+          <path d="M70 20 L70 150 L52 196" />
+          <rect x="40" y="190" width="22" height="12" rx="3" transform="rotate(-24 51 196)" />
+        </svg>
       </div>
-      <div className="drip-hero__text">
-        {s.eyebrow ? <p className="drip-hero__eyebrow">{s.eyebrow}</p> : null}
-        <h1 className="drip-hero__title">
-          <span data-split="words">{s.title || site.name}</span>
+      <div className="dr-text">
+        {s.eyebrow ? <p className="drip-hero__eyebrow dr-in">{s.eyebrow}</p> : null}
+        <h1 className="dr-title" aria-label={s.title || site.name}>
+          {lines.map((l, i) => (
+            <span key={i} className="dr-title__mask" aria-hidden="true">
+              <span className="dr-title__line" style={{ ['--i' as string]: i }}>
+                {l}
+              </span>
+            </span>
+          ))}
         </h1>
-        {s.subtitle ? <p className="drip-hero__sub drip-rise">{s.subtitle}</p> : null}
-        <div className="drip-hero__ctas drip-rise" style={{ ['--d' as string]: '.75s' }}>
+        {s.subtitle ? <p className="dr-sub dr-in">{s.subtitle}</p> : null}
+        <div className="dr-ctas dr-in">
           {s.cta.label ? (
             <a className="drip-btn" href={s.cta.href || '#'} data-magnetic>
               {s.cta.label}
@@ -144,12 +167,6 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
           ) : null}
         </div>
       </div>
-      {open ? (
-        <span className="drip-badge" aria-hidden="true">
-          <b>{pick(site.lang, { ru: 'Открыто', uz: 'Ochiq', en: 'Open' })}</b>
-          {open}
-        </span>
-      ) : null}
     </section>
   )
 }
