@@ -99,26 +99,46 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/* Строки мелкого шрифта, которые маркер вычёркивает на входе (язык страницы). */
+const FINE: Record<string, string[]> = {
+  ru: ['п. 4.2.1 Страховщик вправе отказать в выплате в случаях, предусмотренных разделом 9, за исключением', 'случаев, указанных в приложении 3 к настоящим Правилам, если иное не установлено договором', 'п. 7.1.4 Франшиза применяется к каждому страховому случаю, если стороны не согласовали иное', 'Срок рассмотрения заявления исчисляется с даты предоставления полного комплекта документов', 'п. 9.3 Не является страховым случаем событие, произошедшее вне территории страхования', 'Выплата производится за вычетом амортизационного износа заменяемых частей и деталей', 'п. 11.2 Договор может быть расторгнут досрочно с удержанием части страховой премии', 'Подробные условия — в Правилах страхования, размещённых на сайте Страховщика'],
+  uz: ['4.2.1-band. Sug‘urtalovchi 9-bo‘limda nazarda tutilgan hollarda to‘lovdan bosh tortishga haqli', 'ushbu Qoidalarning 3-ilovasida ko‘rsatilgan hollar bundan mustasno, agar shartnomada boshqacha belgilanmagan bo‘lsa', '7.1.4-band. Franshiza har bir sug‘urta hodisasiga nisbatan qo‘llaniladi', 'Arizani ko‘rib chiqish muddati hujjatlar to‘liq taqdim etilgan kundan boshlab hisoblanadi', '9.3-band. Sug‘urta hududidan tashqarida yuz bergan voqea sug‘urta hodisasi hisoblanmaydi', 'To‘lov almashtiriladigan qismlarning eskirishi chegirilgan holda amalga oshiriladi', '11.2-band. Shartnoma sug‘urta mukofotining bir qismini ushlab qolgan holda muddatidan oldin bekor qilinishi mumkin', 'Batafsil shartlar — Sug‘urtalovchi saytidagi Sug‘urta qoidalarida'],
+  en: ['4.2.1 The Insurer may refuse payment in the cases provided for in Section 9, except for the cases', 'listed in Appendix 3 to these Rules, unless otherwise stipulated by the contract', '7.1.4 The deductible applies to each insured event unless the parties have agreed otherwise', 'The review period starts from the date the complete set of documents is provided', '9.3 An event that occurred outside the territory of cover is not an insured event', 'Payment is made less depreciation of the parts and components being replaced', '11.2 The contract may be terminated early with part of the premium withheld', 'Full terms are in the Rules of Insurance published on the Insurer’s website'],
+}
+
+/*
+ * Без мелкого шрифта (отпечаток kafolat): экран начинается с листа договора, забитого мелким
+ * шрифтом. Розовый маркер вычёркивает строку за строкой, и строки исчезают — остаётся крупный
+ * заголовок слева, справа поднимается снимок, и на него ложится штамп «Полис оформлен».
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   const chips = s.words.slice(0, 6)
+  const fine = FINE[site.lang] || FINE.ru
+  // строки длиной во весь экран: по три пункта подряд, сорок строк — лист закрыт целиком
+  const lines = Array.from({ length: 40 }, (_, i) => [0, 3, 5].map((k) => fine[(i + k) % fine.length]).join(' '))
   return (
-    <section id={s.anchor || undefined} className="s s-hero shield-hero">
-      <div className="shield-hero__inner">
-        <div className="shield-hero__text">
-          {s.eyebrow ? (
-            <p className="shield-hero__eyebrow" data-reveal="fade">
-              {s.eyebrow}
-            </p>
-          ) : null}
-          <h1 className="shield-hero__title">
-            <span data-split="words">{s.title || site.name}</span>
+    <section id={s.anchor || undefined} className="s s-hero kf-hero">
+      <div className="kf-fine" aria-hidden="true">
+        {lines.map((l, i) => (
+          <p key={i} className="kf-line" style={{ ['--i' as string]: i }}>
+            <span>{l}</span>
+          </p>
+        ))}
+      </div>
+      <div className="kf-grid">
+        <div className="kf-text">
+          {s.eyebrow ? <p className="shield-hero__eyebrow kf-up kf-up--eye">{s.eyebrow}</p> : null}
+          <h1 className="kf-title" aria-label={s.title || site.name}>
+            {(s.title || site.name).split(' ').map((w, i) => (
+              <span key={i} className="kf-title__mask" aria-hidden="true">
+                <span className="kf-title__word" style={{ ['--i' as string]: i }}>
+                  {w}
+                </span>
+              </span>
+            ))}
           </h1>
-          {s.subtitle ? (
-            <p className="shield-hero__sub" data-reveal="up" data-delay="0.45">
-              {s.subtitle}
-            </p>
-          ) : null}
-          <div className="shield-hero__ctas" data-reveal="up" data-delay="0.6">
+          {s.subtitle ? <p className="shield-hero__sub kf-up">{s.subtitle}</p> : null}
+          <div className="shield-hero__ctas kf-up">
             {s.cta.label ? (
               <a className="shield-btn shield-btn--xl" href={s.cta.href || '#'} data-magnetic>
                 {s.cta.label}
@@ -130,26 +150,29 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
               </a>
             ) : null}
           </div>
+          {chips.length ? (
+            <ul className="kf-chips kf-up">
+              {chips.map((w, i) => (
+                <li key={i} style={{ ['--i' as string]: i }}>
+                  <Icon i={i} />
+                  {w}
+                </li>
+              ))}
+            </ul>
+          ) : null}
         </div>
-        <div className="shield-hero__art" aria-hidden="true">
-          <svg className="shield-big" viewBox="0 0 200 230">
-            <defs>
-              <clipPath id="shield-fill">
-                <path d="M100 12 182 42v64c0 54-34 92-82 112-48-20-82-58-82-112V42Z" />
-              </clipPath>
-            </defs>
-            <path className="shield-big__fill" d="M100 12 182 42v64c0 54-34 92-82 112-48-20-82-58-82-112V42Z" />
-            <rect className="shield-big__water" x="0" y="0" width="200" height="240" clipPath="url(#shield-fill)" />
-            <path className="shield-big__line" d="M100 12 182 42v64c0 54-34 92-82 112-48-20-82-58-82-112V42Z" pathLength={1} />
-            <path className="shield-big__check" d="M64 118 90 144 140 90" pathLength={1} />
-          </svg>
-          {chips.map((w, i) => (
-            <span key={i} className={`shield-chip shield-chip--${i}`} style={{ ['--d' as string]: `${0.9 + i * 0.15}s` }}>
-              <Icon i={i} />
-              {w}
-            </span>
-          ))}
-        </div>
+        <figure className="kf-card" aria-hidden="true">
+          {s.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+          ) : null}
+          <span className="kf-stamp">
+            <svg viewBox="0 0 20 20">
+              <path d="M4 10.5 8.2 14.5 16 6" pathLength={1} />
+            </svg>
+            {pick(site.lang, { ru: 'Полис оформлен', uz: 'Polis rasmiylashtirildi', en: 'Policy issued' })}
+          </span>
+        </figure>
       </div>
     </section>
   )

@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Mayda harflarsiz sug‘urta",
-      "eyebrow": "Sug‘urta brokeri · Toshkent",
+      "eyebrow": "Sug‘urta brokeri · Sizning shahringiz",
       "subtitle": "Sug‘urta kompaniyalari takliflarini solishtiramiz, shartlarni oddiy so‘zlar bilan tushuntiramiz va polisni 10 daqiqada rasmiylashtiramiz. Biror narsa yuz bersa — to‘lovgacha yoningizda bo‘lamiz.",
       "words": [
         "Avto",
@@ -148,12 +148,12 @@
         {
           "value": "10",
           "suffix": " daq",
-          "label": "polisni onlayn rasmiylashtirish uchun"
+          "label": "polisni onlayn rasmiylashtirish"
         },
         {
-          "value": "8",
+          "value": "6",
           "suffix": "",
-          "label": "hamkor sug‘urta kompaniyalari"
+          "label": "turdagi sug‘urta bir joyda"
         },
         {
           "value": "24",

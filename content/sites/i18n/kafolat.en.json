@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Insurance without the small print",
-      "eyebrow": "Insurance broker · Tashkent",
+      "eyebrow": "Insurance broker · Your city",
       "subtitle": "We compare insurers’ offers, explain the terms in plain words and arrange your policy in 10 minutes. And if something happens, we stay with you until the payout.",
       "words": [
         "Car",
@@ -151,19 +151,19 @@
           "label": "to arrange a policy online"
         },
         {
-          "value": "8",
+          "value": "6",
           "suffix": "",
-          "label": "partner insurers"
+          "label": "types of cover in one place"
         },
         {
           "value": "24",
           "suffix": "/7",
-          "label": "claims helpline"
+          "label": "help line for an insured event"
         },
         {
           "value": "0",
           "suffix": " UZS",
-          "label": "our fee to you"
+          "label": "our fee for the client"
         }
       ]
     },
