@@ -186,26 +186,64 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Грядка (отпечаток dala, craft.skeleton soil-band-harvest): внизу полоса тёмной земли с неровным
+ * краем, из неё прорастает росток (стебель прорисовывается, листья раскрываются), под землёй —
+ * «собрано вчера». Потом росток выдёргивают — из земли выходит морковь — и улетает; земля светлеет
+ * и становится окном с фото свежей моркови; сверху встаёт заголовок строками. Край земли — из
+ * детерминированных точек (одинаково на сервере и в браузере).
+ */
+const SOIL = (() => {
+  const pts: string[] = []
+  for (let i = 0; i <= 40; i++) {
+    const x = i * 2.5
+    const y = 2.2 + Math.sin(i * 1.7) * 1.1 + Math.sin(i * 0.53 + 1) * 1.3
+    pts.push(`${x}% ${y.toFixed(2)}%`)
+  }
+  return `polygon(${pts.join(', ')}, 100% 100%, 0% 100%)`
+})()
+
+function titleLines(title: string): string[] {
+  const words = title.split(/\s+/).filter(Boolean)
+  const out: string[] = []
+  let cur = ''
+  const max = Math.max(8, Math.ceil(title.length / 3))
+  for (const w of words) {
+    const next = cur ? `${cur} ${w}` : w
+    if (cur && next.length > max) {
+      out.push(cur)
+      cur = w
+    } else cur = next
+  }
+  if (cur) out.push(cur)
+  return out
+}
+
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const lines = titleLines(s.title || site.name)
   return (
-    <section id={s.anchor || undefined} className="s s-hero field-hero">
-      <div className="field-hero__inner">
-        <div className="field-hero__copy">
+    <section id={s.anchor || undefined} className="s s-hero dl-hero">
+      <div className="dl-top">
+        <div className="dl-head">
           {s.eyebrow ? (
-            <p className="field-hero__eyebrow field-in">
+            <p className="field-hero__eyebrow dl-in">
               <i aria-hidden="true" />
               {s.eyebrow}
             </p>
           ) : null}
-          <h1 className="field-hero__title">
-            <span data-split="lines">{s.title || site.name}</span>
+          <h1 className="dl-title" aria-label={s.title || site.name}>
+            {lines.map((l, i) => (
+              <span key={i} className="dl-title__mask" aria-hidden="true">
+                <span className="dl-title__line" style={{ ['--i' as string]: i }}>
+                  {l}
+                </span>
+              </span>
+            ))}
           </h1>
-          {s.subtitle ? (
-            <p className="field-hero__sub field-in" style={{ ['--d' as string]: '.5s' }}>
-              {s.subtitle}
-            </p>
-          ) : null}
-          <div className="field-hero__ctas field-in" style={{ ['--d' as string]: '.65s' }}>
+        </div>
+        <div className="dl-side">
+          {s.subtitle ? <p className="dl-sub dl-in">{s.subtitle}</p> : null}
+          <div className="dl-ctas dl-in">
             {s.cta.label ? (
               <a className="field-btn" href={s.cta.href || '#'} data-magnetic>
                 {s.cta.label}
@@ -218,25 +256,29 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
             ) : null}
           </div>
           {s.words.length ? (
-            <ul className="field-hero__words field-in" style={{ ['--d' as string]: '.8s' }}>
+            <ul className="field-hero__words dl-in">
               {s.words.map((w) => (
                 <li key={w}>{w}</li>
               ))}
             </ul>
           ) : null}
         </div>
-        <div className="field-crate" aria-hidden="true">
-          <div className="field-crate__pile">
-            {KINDS.map((k, i) => (
-              <span key={k} className={`field-crate__item field-crate__item--${i}`} style={{ ['--i' as string]: i }}>
-                <Veg kind={k} />
-              </span>
-            ))}
-          </div>
-          <div className="field-crate__box">
-            <span className="field-crate__label">{site.name}</span>
-            <span className="field-crate__stamp">{pick(site.lang, { ru: 'с грядки', uz: 'dalanadan', en: 'farm fresh' })}</span>
-          </div>
+      </div>
+      <div className="dl-earth" aria-hidden="true">
+        <svg className="dl-sprout" viewBox="0 0 120 260">
+          <path className="dl-sprout__root" d="M60 140 C 46 150 48 200 60 252 C 72 200 74 150 60 140 Z" />
+          <path className="dl-sprout__ring" d="M50 168 h8 M62 190 h8 M52 212 h7" />
+          <path className="dl-sprout__stem" d="M60 142 C 60 110 58 90 60 60" pathLength={1} />
+          <path className="dl-sprout__leaf dl-sprout__leaf--l" d="M60 92 C 40 88 24 70 22 48 C 44 52 58 68 60 92 Z" />
+          <path className="dl-sprout__leaf dl-sprout__leaf--r" d="M60 74 C 78 66 92 46 92 24 C 72 30 60 50 60 74 Z" />
+        </svg>
+        <div className="dl-band" style={{ ['--soil' as string]: SOIL }}>
+          {s.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+          ) : null}
+          <i className="dl-band__soil" />
+          <span className="dl-band__note">{pick(site.lang, { ru: 'собрано вчера', uz: 'kecha yig‘ilgan', en: 'picked yesterday' })}</span>
         </div>
       </div>
     </section>
