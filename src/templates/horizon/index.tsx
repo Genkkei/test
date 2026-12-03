@@ -6,7 +6,7 @@ import { Clock, MobileMenu } from '@/motion/widgets'
 import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
-import { DawnCanvas, HorizonHeader, HorizontalTrack } from './client'
+import { HorizonHeader, HorizontalTrack } from './client'
 
 /* ГОРИЗОНТ — Aman, Six Senses, Hôtel des Horlogers: рассвет вместо баннера, тишина вместо
    кнопок. Меню прячется за «гамбургером» на любом экране, номера едут вбок, как вид из окна. */
@@ -78,44 +78,80 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Рассвет (отпечаток chimgan, craft.skeleton dawn-horizon-line): ночь, тонкая линия горизонта
+ * прочерчивается от центра, из-за неё поднимается солнце, крошечные часы идут 05:48 → 06:12;
+ * небо светлеет, проявляются горы, заголовок встаёт строками из-за горизонта, как солнце.
+ * Под линией — подпись и запись. Всё — CSS с первой отрисовки.
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
-  const t = site.theme
+  const p = palette(site)
+  const lines = titleLines(s.title || site.name)
   return (
-    <section id={s.anchor || undefined} className="s s-hero hz-hero">
-      <DawnCanvas colors={[t.bg, t.accent, t.fg, t.surface]} />
-      <div className="hz-hero__inner">
-        {s.eyebrow ? (
-          <p className="hz-hero__eyebrow" data-reveal="fade">
-            {s.eyebrow}
-          </p>
-        ) : null}
-        <h1 className="hz-hero__title" data-split="lines">
-          {s.title || site.name}
-        </h1>
-        {s.subtitle ? (
-          <p className="hz-hero__sub" data-reveal="fade" data-delay="0.6">
-            {s.subtitle}
-          </p>
-        ) : null}
+    <section id={s.anchor || undefined} className="s s-hero ch-hero">
+      <div className="ch-sky" aria-hidden="true" />
+      <div className="ch-photo" aria-hidden="true">
+        {s.image ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+        ) : (
+          <Media alt="" seed={`${site.slug}-dawn`} colors={p} kind="waves" className="media" />
+        )}
       </div>
-      <div className="hz-hero__foot" data-reveal="fade" data-delay="0.9">
-        {s.cta.label ? (
-          <a className="hz-btn hz-btn--solid" href={s.cta.href || '#'} data-magnetic>
-            {s.cta.label}
-          </a>
-        ) : null}
-        <span className="hz-scroll" aria-hidden="true">
-          <i />
-          {pick(site.lang, { ru: 'Листайте', uz: 'Suring', en: 'Scroll' })}
-        </span>
-        {s.ctaSecondary.label ? (
-          <a className="hz-btn" href={s.ctaSecondary.href || '#'}>
-            {s.ctaSecondary.label}
-          </a>
-        ) : null}
+      <div className="ch-rise" aria-hidden="true">
+        <i className="ch-sun" />
+      </div>
+      <i className="ch-line" aria-hidden="true" />
+      <p className="ch-clock" aria-hidden="true">
+        <span className="ch-clock__t" />
+        <small>{pick(site.lang, { ru: 'рассвет', uz: 'tong', en: 'sunrise' })}</small>
+      </p>
+      <div className="ch-top">
+        {s.eyebrow ? <p className="ch-eyebrow ch-in">{s.eyebrow}</p> : null}
+        <h1 className="ch-title" aria-label={s.title || site.name}>
+          {lines.map((l, i) => (
+            <span key={i} className="ch-title__mask" aria-hidden="true">
+              <span className="ch-title__line" style={{ ['--i' as string]: lines.length - 1 - i }}>
+                {l}
+              </span>
+            </span>
+          ))}
+        </h1>
+      </div>
+      <div className="ch-bottom">
+        {s.subtitle ? <p className="ch-sub ch-in">{s.subtitle}</p> : null}
+        <div className="ch-ctas ch-in">
+          {s.cta.label ? (
+            <a className="hz-btn hz-btn--solid" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
+          ) : null}
+          {s.ctaSecondary.label ? (
+            <a className="hz-btn" href={s.ctaSecondary.href || '#'}>
+              {s.ctaSecondary.label}
+            </a>
+          ) : null}
+        </div>
       </div>
     </section>
   )
+}
+
+/** Строки заголовка по словам: строка не длиннее трети заголовка, слово не рвётся. */
+function titleLines(title: string): string[] {
+  const words = title.split(/\s+/).filter(Boolean)
+  const out: string[] = []
+  let cur = ''
+  const max = Math.max(8, Math.ceil(title.length / 3))
+  for (const w of words) {
+    const next = cur ? `${cur} ${w}` : w
+    if (cur && next.length > max) {
+      out.push(cur)
+      cur = w
+    } else cur = next
+  }
+  if (cur) out.push(cur)
+  return out
 }
 
 function Works({ section: s, site, art }: SectionProps<'works'>) {

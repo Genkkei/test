@@ -28,7 +28,7 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "7 Gornaya St., Chimgan village, Bostanlyk District",
+    "street": "Your address",
     "city": "Chimgan",
     "region": "Tashkent Region",
     "areaServed": "Chimgan, Tashkent Region"
@@ -235,7 +235,7 @@
       "text": "Write or call — we’ll match you with a room, a transfer and a route for your first day.",
       "cta": {
         "label": "Call reception",
-        "href": "tel:+998712000013"
+        "href": "tel:+998000000000"
       }
     }
   ]
