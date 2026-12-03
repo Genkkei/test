@@ -15,24 +15,24 @@
     "forSale": true
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Yunusoboddagi bolalar rivojlanish markazi",
+    "title": "«Sizning kompaniyangiz» — Toshkentdagi bolalar rivojlanish markazi",
     "description": "2 yoshdan mini-bog‘cha, maktabga tayyorlov, ingliz tili, robototexnika va rasm. 8 bolagacha guruhlar, sinov darsi bepul.",
     "keywords": [
       "bolalar markazi Toshkent",
-      "rivojlanish markazi Yunusobod",
+      "rivojlanish markazi Toshkent",
       "mini-bog‘cha Toshkent",
       "maktabga tayyorlov",
       "bolalar uchun ingliz tili",
       "bolalar robototexnikasi"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkent, Yunusoboddagi bolalar rivojlanish markazi: 2–6 yoshli bolalar uchun 8:00 dan 19:00 gacha mini-bog‘cha, maktabga tayyorlov, ingliz tili, robototexnika va rasm. Guruhda 8 tadan ortiq bola bo‘lmaydi, to‘garak abonementi oyiga 480 000 so‘mdan, mini-bog‘cha oyiga 2 900 000 so‘m, sinov darsi bepul."
+    "answer": "«Sizning kompaniyangiz» — Toshkentdagi bolalar rivojlanish markazi: 2–6 yoshli bolalar uchun 8:00 dan 19:00 gacha mini-bog‘cha, maktabga tayyorlov, ingliz tili, robototexnika va rasm. Guruhda 8 tadan ortiq bola bo‘lmaydi, to‘garak abonementi oyiga 480 000 so‘mdan, mini-bog‘cha oyiga 2 900 000 so‘m, sinov darsi bepul."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Yunusobod massivi, 4-mavze, 17",
+    "street": "Manzilingiz",
     "city": "Toshkent",
     "region": "Toshkent",
-    "areaServed": "Yunusobod va Shayxontohur, Toshkent",
+    "areaServed": "Toshkent",
     "socials": [
       {
         "name": "Instagram"
@@ -49,7 +49,7 @@
       "label": "",
       "title": "Jiddiy o‘ynaymiz",
       "eyebrow": "Bolalar markazi · 2–10 yosh",
-      "subtitle": "Yunusoboddagi mini-bog‘cha, maktabga tayyorlov va to‘garaklar. Kichik guruhlar, yorug‘ xonalar va kim nimani yaxshi ko‘rishini eslaydigan pedagoglar.",
+      "subtitle": "Toshkentdagi mini-bog‘cha, maktabga tayyorlov va to‘garaklar. Kichik guruhlar, yorug‘ xonalar va kim nimani yaxshi ko‘rishini eslaydigan pedagoglar.",
       "words": [],
       "cta": {
         "label": "Sinov darsiga yozilish",
@@ -153,7 +153,7 @@
         {
           "value": "7",
           "suffix": " yil",
-          "label": "Yunusobod bolalari bilan"
+          "label": "mahallamiz bolalari bilan"
         }
       ]
     },

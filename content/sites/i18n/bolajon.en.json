@@ -19,20 +19,20 @@
     "description": "Mini kindergarten from age 2, school readiness, English, robotics and art. Groups of up to 8 children, free trial lesson.",
     "keywords": [
       "kids centre Tashkent",
-      "development centre Yunusabad",
+      "development centre Tashkent",
       "mini kindergarten Tashkent",
       "school readiness",
       "English for kids",
       "robotics for kids"
     ],
-    "answer": "Your Company is a children’s development centre in Yunusabad, Tashkent: a mini kindergarten for ages 2–6 from 8:00 to 19:00, school readiness, English, robotics and art. Groups have no more than 8 children, a club pass starts at 480,000 UZS per month, the mini kindergarten is 2,900,000 UZS per month, and the trial lesson is free."
+    "answer": "Your Company is a children’s development centre in Tashkent: a mini kindergarten for ages 2–6 from 8:00 to 19:00, school readiness, English, robotics and art. Groups have no more than 8 children, a club pass starts at 480,000 UZS per month, the mini kindergarten is 2,900,000 UZS per month, and the trial lesson is free."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "17, Block 4, Yunusabad",
+    "street": "Your address",
     "city": "Tashkent",
     "region": "Tashkent",
-    "areaServed": "Yunusabad and Shaykhantakhur, Tashkent",
+    "areaServed": "Tashkent",
     "socials": [
       {
         "name": "Instagram"
@@ -49,7 +49,7 @@
       "label": "",
       "title": "We play for real",
       "eyebrow": "Kids centre · ages 2–10",
-      "subtitle": "A mini kindergarten, school readiness and clubs in Yunusabad. Small groups, bright rooms and teachers who remember what every child loves.",
+      "subtitle": "A mini kindergarten, school readiness and clubs in Tashkent. Small groups, bright rooms and teachers who remember what every child loves.",
       "words": [],
       "cta": {
         "label": "Book a free trial",
@@ -153,7 +153,7 @@
         {
           "value": "7",
           "suffix": " years",
-          "label": "with Yunusabad kids"
+          "label": "with kids from our neighbourhood"
         }
       ]
     },
