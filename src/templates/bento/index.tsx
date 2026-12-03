@@ -6,7 +6,7 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { Aura, LiveClock, OpenDot, Spot, Ticker } from './client'
+import { LiveClock, OpenDot, Spot, Ticker } from './client'
 
 /*
  * БЕНТО — продуктовая подача в духе Linear, Notion и презентаций Apple: всё собрано из плиток
@@ -130,64 +130,94 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+const ROWS = 4
+
+/** Заголовок в две строки по словам: слова не рвутся, строки примерно равны. */
+function twoLines(title: string): string[] {
+  const words = title.split(/\s+/).filter(Boolean)
+  if (words.length < 2) return words
+  let best = 1
+  let diff = Infinity
+  for (let i = 1; i < words.length; i++) {
+    const d = Math.abs(words.slice(0, i).join(' ').length - words.slice(i).join(' ').length)
+    if (d < diff) (diff = d), (best = i)
+  }
+  return [words.slice(0, best).join(' '), words.slice(best).join(' ')]
+}
+
+/*
+ * Свет рядами (отпечаток hub): зал в темноте, щелчок — и подвесные лампы загораются ряд за рядом
+ * сверху вниз, каждый ряд с коротким мерцанием, как настоящие лампы. Когда светло — по центру
+ * проступает заголовок, снизу встают стеклянные плитки бенто: часы, «открыто», что внутри.
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
-  const t = site.theme
   const b = site.business
+  const lines = twoLines(s.title || site.name)
+  const img = (cls: string, k?: number) =>
+    s.image ? (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img className={cls} src={s.image} alt="" decoding="async" fetchPriority={k === undefined ? 'high' : undefined} style={k === undefined ? undefined : { ['--k' as string]: k }} />
+    ) : (
+      <span className={`${cls} hb-img--empty`} style={k === undefined ? undefined : { ['--k' as string]: k }} />
+    )
   return (
-    <section id={s.anchor || undefined} className="s s-hero bento-hero">
-      <Spot className="bento-grid bento-hero__grid">
-        <div className="bento-tile bento-hero__main" data-tile>
-          {s.eyebrow ? (
-            <p className="bento-chip bento-rise" style={{ ['--d' as string]: '.05s' }}>
-              <i aria-hidden="true" /> {s.eyebrow}
-            </p>
+    <section id={s.anchor || undefined} className="s s-hero hb-hero">
+      <div className="hb-room" aria-hidden="true">
+        {img('hb-img hb-img--dark')}
+        {Array.from({ length: ROWS }, (_, k) => (
+          <span key={k}>{img('hb-img hb-row', k)}</span>
+        ))}
+        <i className="hb-shade" />
+      </div>
+      <div className="hb-text">
+        {s.eyebrow ? (
+          <p className="bento-chip hb-in hb-in--eye">
+            <i aria-hidden="true" /> {s.eyebrow}
+          </p>
+        ) : null}
+        <h1 className="hb-title" aria-label={s.title || site.name}>
+          {lines.map((l, i) => (
+            <span key={i} className="hb-title__mask" aria-hidden="true">
+              <span className="hb-title__line" style={{ ['--i' as string]: i }}>
+                {l}
+              </span>
+            </span>
+          ))}
+        </h1>
+        {s.subtitle ? <p className="hb-sub hb-in">{s.subtitle}</p> : null}
+        <div className="bento-hero__ctas hb-ctas hb-in">
+          {s.cta.label ? (
+            <a className="bento-btn" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label} <span aria-hidden="true">→</span>
+            </a>
           ) : null}
-          <h1 className="bento-hero__title" data-split="words">
-            {s.title || site.name}
-          </h1>
-          {s.subtitle ? (
-            <p className="bento-hero__sub bento-rise" style={{ ['--d' as string]: '.5s' }}>
-              {s.subtitle}
-            </p>
+          {s.ctaSecondary.label ? (
+            <a className="bento-btn bento-btn--ghost" href={s.ctaSecondary.href || '#'}>
+              {s.ctaSecondary.label}
+            </a>
           ) : null}
-          <div className="bento-hero__ctas bento-rise" style={{ ['--d' as string]: '.65s' }}>
-            {s.cta.label ? (
-              <a className="bento-btn" href={s.cta.href || '#'} data-magnetic>
-                {s.cta.label} <span aria-hidden="true">→</span>
-              </a>
-            ) : null}
-            {s.ctaSecondary.label ? (
-              <a className="bento-btn bento-btn--ghost" href={s.ctaSecondary.href || '#'}>
-                {s.ctaSecondary.label}
-              </a>
-            ) : null}
-          </div>
         </div>
-        <div className="bento-tile bento-hero__clock bento-rise" data-tile style={{ ['--d' as string]: '.2s' }}>
-          <p className="bento-k">{b.city || pick(site.lang, { ru: 'Ташкент', uz: 'Toshkent', en: 'Tashkent' })}</p>
+      </div>
+      <div className="hb-dock">
+        <div className="hb-tile" style={{ ['--i' as string]: 0 }}>
+          <p className="bento-k">{b.city || pick(site.lang, { ru: 'Ваш город', uz: 'Sizning shahringiz', en: 'Your city' })}</p>
           <LiveClock lang={site.lang} />
           {b.hours.length ? <OpenDot hours={b.hours} lang={site.lang} /> : null}
         </div>
-        <div className="bento-tile bento-hero__aura bento-rise" data-tile style={{ ['--d' as string]: '.3s' }}>
-          <Aura colors={[t.surface, t.accent, '#38bdf8']} />
-          <p className="bento-hero__aura-cap">
-            {pick(site.lang, { ru: 'Свет, тишина и быстрый интернет', uz: 'Yorug‘lik, sokinlik va tez internet', en: 'Light, quiet and fast internet' })}
-          </p>
-        </div>
         {s.words.length ? (
-          <div className="bento-tile bento-hero__now bento-rise" data-tile style={{ ['--d' as string]: '.4s' }}>
+          <div className="hb-tile hb-tile--wide" style={{ ['--i' as string]: 1 }}>
             <p className="bento-k">{pick(site.lang, { ru: 'Внутри', uz: 'Ichkarida', en: 'Inside' })}</p>
             <p className="bento-hero__now-v">
               <Ticker words={s.words} />
             </p>
-            <ul className="bento-dots" aria-hidden="true">
-              {s.words.map((w) => (
-                <li key={w} />
-              ))}
-            </ul>
           </div>
         ) : null}
-      </Spot>
+        <div className="hb-tile" style={{ ['--i' as string]: 2 }}>
+          <p className="bento-k">{pick(site.lang, { ru: 'Доступ', uz: 'Kirish', en: 'Access' })}</p>
+          <p className="hb-big">24/7</p>
+          <p className="hb-small">{pick(site.lang, { ru: 'пропуск по лицу', uz: 'yuz orqali kirish', en: 'face-ID access' })}</p>
+        </div>
+      </div>
     </section>
   )
 }

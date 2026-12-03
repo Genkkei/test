@@ -50,8 +50,8 @@
       "type": "hero",
       "label": "",
       "title": "Fikr keladigan joyda ishlang",
-      "eyebrow": "Kovorking · Amir Temur, 107B · 24/7",
-      "subtitle": "Toshkent markazida uch qavat ish joylari, xonalar va muzokara xonalari. Yuz orqali kirish, gigabit internet, cheklanmagan qahva va hatto bir kunlik shartnoma.",
+      "eyebrow": "Kovorking · Sizning shahringiz · 24/7",
+      "subtitle": "Shahar markazida uch qavat ish joylari, xonalar va muzokara xonalari. Yuz orqali kirish, gigabit internet, cheklanmagan qahva va hatto bir kunlik shartnoma.",
       "words": [
         "sokin zona",
         "2–20 kishilik xonalar",
@@ -121,24 +121,24 @@
       "title": "Ish uchun uch qavat",
       "items": [
         {
-          "value": "1800",
-          "suffix": " m²",
-          "label": "uch qavat maydoni"
-        },
-        {
-          "value": "160",
+          "value": "24/7",
           "suffix": "",
-          "label": "ish joyi"
+          "label": "yuz orqali kirish"
         },
         {
-          "value": "24",
-          "suffix": " ofis",
-          "label": "2–20 kishilik"
+          "value": "2–20",
+          "suffix": "",
+          "label": "kabinetda kishi"
         },
         {
-          "value": "1",
-          "suffix": " Gbit/s",
-          "label": "optika va zaxira kanal"
+          "value": "3",
+          "suffix": "",
+          "label": "format: joy, kabinet, muzokara xonasi"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "yashirin to‘lov"
         }
       ]
     },
@@ -147,7 +147,7 @@
       "type": "about",
       "label": "Hab haqida",
       "title": "Ijara tashvishisiz ofis",
-      "text": "«Sizning kompaniyangiz» 2023-yilda Amir Temurdagi biznes-markazda ochildi. Ishdan chalg‘itadigan hamma narsani o‘z zimmamizga olamiz: tozalash, internet, qo‘riqlash, qahva, resepshn va yuridik manzil. Rezidentlar — startap jamoalari, frilanserlar, xorijiy kompaniyalar vakolatxonalari va studiyalar.",
+      "text": "«Sizning kompaniyangiz» — shahar markazidagi biznes-markazda joylashgan kovorking. Ishdan chalg‘itadigan hamma narsani o‘z zimmamizga olamiz: tozalash, internet, qo‘riqlash, qahva, resepshn va yuridik manzil. Rezidentlar — startap jamoalari, frilanserlar, xorijiy kompaniyalar vakolatxonalari va studiyalar.",
       "image": ""
     },
     {
