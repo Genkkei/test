@@ -6,7 +6,7 @@ import { Head, Shell as Sec } from '@/components/sections'
 import { humanHours, pick, ui } from '@/lib/i18n'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
-import { Stickers, Trail } from './client'
+import { Trail } from './client'
 
 const tel = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`
 const HUES = ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)', 'var(--c5)']
@@ -21,14 +21,21 @@ const DOODLES = [
   <path key="5" d="M20 80 L35 30 L50 65 L65 25 L80 80" />,
 ]
 
+/** Имя цветными буквами. Буквы держатся внутри слова (слово не рвётся), между словами — обычный пробел. */
 function Logo({ name }: { name: string }) {
+  let n = 0
   return (
     <>
-      {Array.from(name).map((ch, i) => (
-        <span key={i} style={{ color: HUES[i % HUES.length] }}>
-          {ch}
-        </span>
-      ))}
+      {name.split(' ').map((w, wi) => [
+        wi ? ' ' : null,
+        <span key={wi} className="cr-name-nb">
+          {Array.from(w).map((ch, i) => (
+            <span key={i} style={{ color: HUES[n++ % HUES.length] }}>
+              {ch}
+            </span>
+          ))}
+        </span>,
+      ])}
     </>
   )
 }
@@ -89,7 +96,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
               ))}
             </div>
           </div>
-          <p className="cr-footer__name" aria-hidden="true">
+          <p className="cr-footer__name" aria-hidden="true" style={{ ['--len' as string]: Math.max(...site.name.split(' ').map((w) => w.length)) }}>
             <Logo name={site.name} />
           </p>
           <p className="cr-footer__legal">
@@ -101,61 +108,77 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
-const SHAPES = [
-  { k: 'star', d: 'M50 4 L62 36 L96 38 L69 59 L79 93 L50 73 L21 93 L31 59 L4 38 L38 36 Z' },
-  { k: 'flower', d: 'M50 50 m-14 -22 a16 16 0 1 1 28 0 a16 16 0 1 1 8 26 a16 16 0 1 1 -22 18 a16 16 0 1 1 -22 -18 a16 16 0 1 1 8 -26 Z' },
-  { k: 'blob', d: 'M70 12 C92 22 96 52 82 74 C68 96 32 98 16 78 C0 58 8 26 30 14 C44 6 58 6 70 12 Z' },
-  { k: 'tri', d: 'M50 8 L94 88 L6 88 Z' },
-  { k: 'sun', d: 'M50 30 a20 20 0 1 1 0 40 a20 20 0 1 1 0 -40 M50 2 V18 M50 82 V98 M2 50 H18 M82 50 H98 M16 16 L27 27 M73 73 L84 84 M84 16 L73 27 M27 73 L16 84' },
-  { k: 'cloud', d: 'M24 74 a18 18 0 0 1 2 -36 a24 24 0 0 1 46 -6 a20 20 0 0 1 6 42 Z' },
-]
+
+/*
+ * Кубики (отпечаток bolajon, craft.skeleton block-tower-unpack): на загрузке четыре кубика падают
+ * и пружинят в башенку посреди экрана, под ней — крошечное имя. Потом башенка «распаковывается»:
+ * каждый кубик растёт и уезжает на своё место — заголовок, фото, возраст, запись. Предмет загрузки
+ * и есть первый экран. Координаты — в единицах контейнера (cqw/cqh) первого экрана: башенка и места
+ * блоков считаются от одного прямоугольника. На телефоне блоки просто падают по очереди.
+ */
+const AGE = /(\d+\s*[–-]\s*\d+)\s*(лет|yosh|years?)/i
 
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   const words = (s.title || site.name).split(' ')
+  const age = s.eyebrow?.match(AGE)
   return (
-    <section id={s.anchor || undefined} className="s s-hero cr-hero">
-      <Stickers>
-        {SHAPES.map((sh, i) => (
-          <svg key={sh.k} className={`cr-sticker cr-sticker--${i}`} viewBox="0 0 100 100" aria-hidden="true" style={{ ['--h' as string]: HUES[i % HUES.length] }}>
-            <path d={sh.d} />
-          </svg>
-        ))}
-      </Stickers>
-      <div className="cr-hero__inner">
-        {s.eyebrow ? (
-          <p className="cr-hero__eyebrow" data-reveal="scale">
-            {s.eyebrow}
-          </p>
-        ) : null}
-        <h1 className="cr-hero__title">
-          {words.map((w, i) => (
-            <span key={i} className="cr-word" style={{ ['--h' as string]: HUES[i % HUES.length], ['--i' as string]: i }}>
-              {w}{' '}
-            </span>
-          ))}
-        </h1>
-        {s.subtitle ? (
-          <p className="cr-hero__sub" data-reveal="up" data-delay="0.4">
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="cr-hero__ctas" data-reveal="up" data-delay="0.55">
-          {s.cta.label ? (
-            <a className="cr-btn" href={s.cta.href || '#'} data-magnetic>
-              {s.cta.label}
-            </a>
-          ) : null}
-          {s.ctaSecondary.label ? (
-            <a className="cr-btn cr-btn--ghost" href={s.ctaSecondary.href || '#'}>
-              {s.ctaSecondary.label}
-            </a>
-          ) : null}
+    <section id={s.anchor || undefined} className="s s-hero bj-hero">
+      <p className="bj-mark" aria-hidden="true">
+        {site.name}
+      </p>
+      <div className="bj-blk bj-blk--a" style={{ ['--i' as string]: 0 }}>
+        <div className="bj-blk__in">
+          {s.eyebrow ? <p className="bj-eyebrow bj-in">{s.eyebrow}</p> : null}
+          <h1 className="bj-title">
+            {words.map((w, i) => (
+              <span key={i} className="cr-word bj-word" style={{ ['--h' as string]: HUES[i % HUES.length], ['--i' as string]: i }}>
+                {w}{' '}
+              </span>
+            ))}
+          </h1>
+          {s.subtitle ? <p className="bj-sub bj-in">{s.subtitle}</p> : null}
         </div>
-        <p className="cr-hero__hint" data-reveal="fade" data-delay="1">
-          {pick(site.lang, { ru: '↖ наклейки можно двигать', uz: '↖ stikerlarni surish mumkin', en: '↖ drag the stickers around' })}
-        </p>
       </div>
-      <div className="cr-wave" aria-hidden="true" />
+      <div className="bj-blk bj-blk--d" style={{ ['--i' as string]: 1 }} aria-hidden={age ? undefined : true}>
+        <div className="bj-blk__in">
+          {age ? (
+            <p className="bj-age bj-in">
+              <b>{age[1].replace(/\s/g, '')}</b>
+              <span>{age[2]}</span>
+            </p>
+          ) : (
+            <p className="bj-age bj-in">
+              <b>{site.name.slice(0, 1)}</b>
+            </p>
+          )}
+        </div>
+      </div>
+      <div className="bj-blk bj-blk--b" style={{ ['--i' as string]: 2 }} aria-hidden="true">
+        <div className="bj-blk__in">
+          {s.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img className="bj-photo" src={s.image} alt="" fetchPriority="high" decoding="async" />
+          ) : (
+            <Media alt="" seed={`${site.slug}-hero`} colors={['#ffd23f', '#3d7bff', '#ff5a36', '#2bb673']} kind="blobs" className="bj-photo" />
+          )}
+        </div>
+      </div>
+      <div className="bj-blk bj-blk--c" style={{ ['--i' as string]: 3 }}>
+        <div className="bj-blk__in">
+          <div className="bj-ctas bj-in">
+            {s.cta.label ? (
+              <a className="cr-btn" href={s.cta.href || '#'} data-magnetic>
+                {s.cta.label}
+              </a>
+            ) : null}
+            {s.ctaSecondary.label ? (
+              <a className="cr-btn cr-btn--ghost" href={s.ctaSecondary.href || '#'}>
+                {s.ctaSecondary.label}
+              </a>
+            ) : null}
+          </div>
+        </div>
+      </div>
     </section>
   )
 }
