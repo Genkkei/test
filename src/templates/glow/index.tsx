@@ -7,7 +7,6 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { Serum } from './client'
 
 /*
  * СИЯНИЕ — бьюти-бренд в духе Glossier, Aesop и The Ordinary: молочно-розовая бумага,
@@ -151,54 +150,86 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Мазок текстуры (отпечаток gulskin, craft.skeleton swatch-stroke): по экрану широкой кистью ложится
+ * мазок крема — штрих SVG-маски прорисовывается, внутри него макро текстур; в начале и конце — капля.
+ * Вдоль мазка встают компоненты состава (из данных сайта), слева — заголовок строками.
+ * Маска и снимок в одной системе координат (viewBox с обрезкой slice) — мазок не искажается.
+ */
+const SWATCH = 'M10 80 C 26 78, 34 56, 50 50 S 78 40, 90 18'
+const TAGS: [number, number][] = [[14, 70], [42, 46], [64, 40], [84, 15]]
+
+function titleLines(title: string): string[] {
+  const words = title.split(/\s+/).filter(Boolean)
+  const out: string[] = []
+  let cur = ''
+  const max = Math.max(7, Math.ceil(title.length / 3))
+  for (const w of words) {
+    const next = cur ? `${cur} ${w}` : w
+    if (cur && next.length > max) {
+      out.push(cur)
+      cur = w
+    } else cur = next
+  }
+  if (cur) out.push(cur)
+  return out
+}
+
 function Hero({ section: s, site }: SectionProps<'hero'>) {
-  const t = site.theme
+  const lines = titleLines(s.title || site.name)
+  const id = `gs-mask-${site.slug}`
   return (
-    <section id={s.anchor || undefined} className="s s-hero glow-hero">
-      <Serum colors={[t.bg, t.accent, t.surface, t.fg]} />
-      <div className="glow-hero__inner">
-        {s.eyebrow ? (
-          <p className="glow-hero__eyebrow" data-reveal="fade">
-            {s.eyebrow}
-          </p>
-        ) : null}
-        <h1 className="glow-hero__title">
-          <span data-split="lines">{s.title || site.name}</span>
+    <section id={s.anchor || undefined} className="s s-hero gs-hero">
+      <div className="gs-swatch" aria-hidden="true">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <mask id={id} maskUnits="userSpaceOnUse" x="-20" y="-20" width="140" height="140">
+              <path className="gs-stroke" d={SWATCH} pathLength={1} />
+              <circle className="gs-dab gs-dab--a" cx="10" cy="80" r="0" />
+              <circle className="gs-dab gs-dab--b" cx="90" cy="18" r="0" />
+            </mask>
+          </defs>
+          {s.image ? <image href={s.image} x="-20" y="-20" width="140" height="140" preserveAspectRatio="xMidYMid slice" mask={`url(#${id})`} /> : null}
+        </svg>
+        {s.words.slice(0, 4).map((w, i) => (
+          <span key={i} className="gs-tag" style={{ left: `${TAGS[i][0]}%`, top: `${TAGS[i][1]}%`, ['--i' as string]: i }}>
+            {w}
+          </span>
+        ))}
+        <span className="gs-mark">{site.name}</span>
+      </div>
+      <div className="gs-text">
+        {s.eyebrow ? <p className="glow-hero__eyebrow gs-in">{s.eyebrow}</p> : null}
+        <h1 className="gs-title" aria-label={s.title || site.name}>
+          {lines.map((l, i) => (
+            <span key={i} className="gs-title__mask" aria-hidden="true">
+              <span className="gs-title__line" style={{ ['--i' as string]: i }}>
+                {l}
+              </span>
+            </span>
+          ))}
         </h1>
+        {s.subtitle ? <p className="glow-hero__sub gs-in">{s.subtitle}</p> : null}
+        <div className="glow-hero__ctas gs-in">
+          {s.cta.label ? (
+            <a className="glow-pill glow-pill--dark glow-pill--lg" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
+          ) : null}
+          {s.ctaSecondary.label ? (
+            <a className="glow-link" href={s.ctaSecondary.href || '#'}>
+              {s.ctaSecondary.label} →
+            </a>
+          ) : null}
+        </div>
         {s.words.length ? (
-          <ul className="glow-hero__ing" aria-label={pick(site.lang, { ru: 'Ключевые компоненты', uz: 'Asosiy tarkib', en: 'Key ingredients' })}>
+          <ul className="gs-ing" aria-label={pick(site.lang, { ru: 'Ключевые компоненты', uz: 'Asosiy tarkib', en: 'Key ingredients' })}>
             {s.words.map((w, i) => (
-              <li key={i} className="glow-chip" style={{ ['--d' as string]: `${0.5 + i * 0.09}s` }}>
-                {w}
-              </li>
+              <li key={i}>{w}</li>
             ))}
           </ul>
         ) : null}
-        <div className="glow-hero__foot">
-          {s.subtitle ? (
-            <p className="glow-hero__sub" data-reveal="up" data-delay="0.5">
-              {s.subtitle}
-            </p>
-          ) : null}
-          <div className="glow-hero__ctas" data-reveal="up" data-delay="0.65">
-            {s.cta.label ? (
-              <a className="glow-pill glow-pill--dark glow-pill--lg" href={s.cta.href || '#'} data-magnetic>
-                {s.cta.label}
-              </a>
-            ) : null}
-            {s.ctaSecondary.label ? (
-              <a className="glow-link" href={s.ctaSecondary.href || '#'}>
-                {s.ctaSecondary.label} →
-              </a>
-            ) : null}
-          </div>
-        </div>
       </div>
-      <aside className="glow-label" data-reveal="up" data-delay="0.8" aria-hidden="true">
-        <span>{site.name}</span>
-        <span>{pick(site.lang, { ru: 'Сделано в Ташкенте', uz: 'Toshkentda tayyorlangan', en: 'Made in Tashkent' })}</span>
-        <span>{s.words.slice(0, 3).join(' · ')}</span>
-      </aside>
     </section>
   )
 }
