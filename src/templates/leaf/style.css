@@ -16,44 +16,87 @@
 
 /* шапка: логотип по центру, ссылки по сторонам */
 .leaf-header { position: fixed; inset: 0 0 auto; z-index: 50; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; padding: 16px var(--pad); background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(10px); }
-.leaf-nav { display: flex; gap: 26px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
+.leaf-nav { display: flex; gap: clamp(14px, 1.3vw, 24px); font-size: 12px; letter-spacing: .09em; text-transform: uppercase; white-space: nowrap; }
 .leaf-nav a { opacity: .75; transition: opacity .3s; }
 .leaf-nav a:hover { opacity: 1; }
 .leaf-logo { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-size: 30px; font-weight: 500; letter-spacing: .02em; }
 .leaf-logo .leaf-leaf { width: 26px; height: 26px; }
 .leaf-header__side { display: flex; justify-content: flex-end; align-items: center; gap: 22px; }
-.leaf-cta { padding: 10px 18px; border: 1px solid var(--fg); border-radius: 999px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; transition: background .3s, color .3s; }
+.leaf-cta { white-space: nowrap; padding: 10px 18px; border: 1px solid var(--fg); border-radius: 999px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; transition: background .3s, color .3s; }
 .leaf-cta:hover { background: var(--fg); color: var(--bg); }
-@media (max-width: 1100px) { .leaf-nav { display: none; } .leaf-header { grid-template-columns: auto 1fr; } .leaf-logo { order: -1; } }
+@media (max-width: 1360px) { .leaf-nav { display: none; } .leaf-header { grid-template-columns: auto 1fr; } .leaf-logo { order: -1; } }
 @media (max-width: 520px) { .leaf-cta { display: none; } .leaf-logo { font-size: 24px; } }
 .tpl-leaf .mmenu__panel a { font-weight: 400; }
 .tpl-leaf .mmenu__panel .mmenu__cta { background: var(--accent); color: #fff; }
 
-/* первый экран */
-.leaf-hero { min-height: 100svh; display: grid; place-items: center; padding: clamp(110px, 12vw, 150px) 0 clamp(60px, 8vw, 100px); overflow: hidden; text-align: center; background: radial-gradient(60% 50% at 50% 38%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%); }
-.leaf-hero__inner { width: min(100% - 2 * var(--pad), 1100px); display: grid; justify-items: center; }
-.leaf-hero__eyebrow { font-size: 12px; letter-spacing: .32em; text-transform: uppercase; color: var(--muted); }
-.leaf-hero__cup { width: clamp(150px, 16vw, 230px); margin: 18px 0 6px; color: var(--fg); }
-.leaf-cup { overflow: visible; }
-.leaf-cup__steam path { opacity: 0; stroke-dasharray: 4 6; animation: leafSteam 4.2s ease-in-out infinite; }
-.leaf-cup__steam path:nth-child(2) { animation-delay: 1.4s; }
-.leaf-cup__steam path:nth-child(3) { animation-delay: 2.8s; }
-@keyframes leafSteam { 0% { opacity: 0; transform: translateY(18px) scaleY(.7); } 35% { opacity: .55; } 100% { opacity: 0; transform: translateY(-26px) scaleY(1.1) skewX(8deg); } }
-.leaf-cup__steam path { transform-box: fill-box; transform-origin: bottom; stroke-dasharray: none; }
-.leaf-hero__title { font-family: var(--font-display); font-weight: 400; font-size: clamp(54px, 9vw, 156px); line-height: .92; letter-spacing: -.02em; }
+/* первый экран — лист (отпечаток choy, craft.skeleton unfurl-leaf-window).
+   0–1.4 с: три пролива расходятся кругами от центра, счёт 1 → 3; 1.3–2.9 с: шарик раскручивается
+   в окно-лист (scale + rotate от центра экрана к своему месту справа); потом заголовок строками. */
+@property --cy-n { syntax: '<integer>'; inherits: false; initial-value: 3; }
+.cy-hero {
+  --e: cubic-bezier(.3, .9, .2, 1);
+  --unfurl: 1.3s;
+  --H: min(84svh, 64vw);
+  --W: calc(var(--H) * .625);
+  --lx: 72vw;
+  --ly: 52svh;
+  position: relative; min-height: 100svh; padding: 0; overflow: hidden; isolation: isolate;
+}
+.cy-steep i { position: absolute; left: 50vw; top: 50svh; width: 150vmax; aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; scale: 0; opacity: 0; animation: cySteep 1.5s calc(.15s + var(--i) * .38s) cubic-bezier(.2, .7, .3, 1) both; }
+.cy-steep i:nth-child(1) { background: radial-gradient(circle, color-mix(in srgb, #e9d79a 55%, var(--bg)), transparent 60%); }
+.cy-steep i:nth-child(2) { background: radial-gradient(circle, color-mix(in srgb, #d6a85a 55%, var(--bg)), transparent 60%); }
+.cy-steep i:nth-child(3) { background: radial-gradient(circle, color-mix(in srgb, #b9813c 50%, var(--bg)), transparent 60%); }
+.cy-count { position: absolute; left: 50vw; top: calc(50svh + 34px); translate: -50% 0; margin: 0; font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); white-space: nowrap; animation: cyFade .4s .2s both, cyGone .4s calc(var(--unfurl) + .1s) forwards; }
+.cy-count__n { counter-reset: n var(--cy-n); animation: cyCount 1.15s .15s steps(1, end) both; }
+.cy-count__n::after { content: counter(n); font-family: var(--font-display); font-size: 16px; letter-spacing: 0; color: var(--fg); }
+/* окно-лист: на старте — тёмный шарик в центре экрана, затем раскручивается на место */
+.cy-leaf { position: absolute; left: var(--lx); top: var(--ly); width: var(--W); height: var(--H); translate: -50% -50%; rotate: -16deg; z-index: 1;
+  -webkit-mask: var(--leaf) center / 100% 100% no-repeat; mask: var(--leaf) center / 100% 100% no-repeat;
+  animation: cyUnfurl 1.7s var(--unfurl) var(--e) both; }
+.cy-leaf__in { position: absolute; inset: 0; }
+.cy-leaf img, .cy-leaf .media { width: 100%; height: 100%; object-fit: cover; animation: cyLight 1.9s var(--unfurl) ease-out both; }
+.cy-leaf::after { content: ''; position: absolute; inset: 0; background: linear-gradient(160deg, rgba(255, 255, 240, .25), transparent 40%, rgba(20, 30, 20, .25)); }
+
+.cy-text { position: relative; z-index: 2; min-height: 100svh; display: grid; align-content: center; justify-items: start; gap: 18px; padding: 110px 0 70px var(--pad); max-width: 54vw; }
+.cy-eyebrow { margin: 0; font-size: 12px; letter-spacing: .32em; text-transform: uppercase; color: var(--muted); }
+.cy-title { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(60px, 9.4vw, 168px); line-height: .9; letter-spacing: -.025em; }
+.cy-title__mask { display: block; overflow: hidden; padding: 0 .06em .08em 0; margin-bottom: -.08em; }
+.cy-title__line { display: block; white-space: nowrap; animation: cyRise 1.2s calc(var(--unfurl) + .7s + var(--i) * 110ms) var(--e) both; }
+.cy-title__mask:nth-child(2) .cy-title__line { font-style: italic; padding-left: .6em; color: var(--accent); }
+/* строка «Сегодня заваривают» с меняющимся названием чая */
 .leaf-hero__rot { margin-top: 22px; display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: .5em; font-family: var(--font-display); font-size: clamp(20px, 2vw, 28px); }
 .leaf-hero__rot > span:first-child { color: var(--muted); font-size: .7em; letter-spacing: .12em; text-transform: uppercase; font-family: var(--font-body); }
 .leaf-rot { display: inline-grid; font-style: italic; color: var(--accent); }
 .leaf-rot__word { animation: leafWord 1s var(--ease) both; }
 @keyframes leafWord { from { opacity: 0; filter: blur(8px); transform: translateY(10px); } }
-.leaf-hero__sub { margin-top: 18px; max-width: 54ch; color: color-mix(in srgb, var(--fg) 75%, transparent); font-size: clamp(16px, 1.2vw, 19px); }
-.leaf-hero__ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
-.leaf-hero__float { position: absolute; width: clamp(60px, 7vw, 110px); opacity: .5; animation: leafFloat 14s ease-in-out infinite; }
-.leaf-hero__float--a { left: 6%; top: 24%; rotate: -20deg; }
-.leaf-hero__float--b { right: 8%; top: 30%; width: clamp(80px, 9vw, 150px); rotate: 30deg; animation-delay: -5s; opacity: .35; }
-.leaf-hero__float--c { left: 14%; bottom: 10%; rotate: 70deg; animation-delay: -9s; opacity: .25; }
-@keyframes leafFloat { 50% { transform: translate(14px, -22px) rotate(14deg); } }
-.reduce-motion .leaf-hero__float, .reduce-motion .leaf-cup__steam path { animation: none; opacity: .3; }
+.cy-rot { margin-top: 6px; justify-content: flex-start; }
+.cy-sub { margin: 0; max-width: 46ch; color: color-mix(in srgb, var(--fg) 75%, transparent); font-size: clamp(15px, 1.15vw, 18px); }
+.cy-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.cy-in { animation: cyUp 1s calc(var(--unfurl) + 1.15s) var(--e) both; }
+.cy-eyebrow.cy-in { animation-delay: calc(var(--unfurl) + .5s); }
+.cy-ctas.cy-in { animation-delay: calc(var(--unfurl) + 1.3s); }
+.tpl-leaf:has(.cy-hero) .leaf-header { animation: cyFade .8s calc(1.3s + .9s) both; }
+
+@keyframes cySteep { 0% { scale: 0; opacity: 0; } 25% { opacity: 1; } 100% { scale: 1; opacity: 0; } }
+@keyframes cyCount { 0% { --cy-n: 1; } 33% { --cy-n: 2; } 66% { --cy-n: 3; } }
+@keyframes cyUnfurl { 0% { translate: calc(50vw - var(--lx) - 50%) calc(50svh - var(--ly) - 50%); scale: .03; rotate: 260deg; } 100% { rotate: -16deg; } }
+@keyframes cyLight { from { filter: brightness(.25) saturate(.4); scale: 1.3; } }
+@keyframes cyRise { from { transform: translateY(105%); } }
+@keyframes cyUp { from { opacity: 0; transform: translateY(16px); } }
+@keyframes cyFade { from { opacity: 0; } }
+@keyframes cyGone { to { opacity: 0; } }
+
+@media (max-width: 860px) {
+  .cy-hero { --H: min(52svh, 96vw); --lx: 50vw; --ly: calc(76px + var(--H) / 2); }
+  .cy-leaf { rotate: -8deg; }
+  @keyframes cyUnfurl { 0% { translate: calc(50vw - var(--lx) - 50%) calc(50svh - var(--ly) - 50%); scale: .03; rotate: 260deg; } 100% { rotate: -8deg; } }
+  .cy-text { max-width: none; min-height: 0; padding: calc(var(--ly) + var(--H) / 2 + 28px) var(--pad) 56px; align-content: start; }
+  .cy-title { font-size: clamp(52px, 17vw, 84px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cy-hero *, .tpl-leaf:has(.cy-hero) .leaf-header { animation: none !important; }
+  .cy-steep, .cy-count { display: none; }
+}
 
 /* бегущая строка */
 .leaf-band { padding-block: 0 !important; border-block: 1px solid var(--line); }
