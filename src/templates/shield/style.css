@@ -367,3 +367,4 @@ html:not(.motion) .shield-msg__typing { display: none; }
   .tpl-shield .shield-policy.is-on > * { animation: none; }
   .kf-msg__typing i { animation: none; }
 }
+.kf-title { font-size: clamp(40px, 5vw, 84px); }

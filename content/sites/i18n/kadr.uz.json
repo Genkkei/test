@@ -38,9 +38,9 @@
       "id": "hero",
       "type": "hero",
       "label": "",
-      "title": "Qoladigan yorug‘lik",
+      "title": "To‘y, portret va brendlar uchun foto va video",
       "eyebrow": "Foto va video · Sizning shahringiz",
-      "subtitle": "To‘ylar, portretlar va brendlar uchun suratga olish. Sahnalashtirilgan pozalar va plastik retushsiz — chop etgingiz keladigan plyonka rangli jonli kadrlar.",
+      "subtitle": "To‘y reportaji, studiyada portretlar va kompaniyalar uchun kontent. Mualliflik rang tuzatish, prevyu 3 kunda, to‘liq galereya 3 haftada.",
       "words": [
         "To‘ylar",
         "Portretlar",
@@ -75,15 +75,15 @@
       "id": "about",
       "type": "about",
       "label": "Studiya",
-      "title": "Fotograf haqida",
+      "title": "To‘liq siklli fotostudiya",
       "text": "Odamlarni suratga olaman: to‘ylar, portretlar, restoranlar va kiyim brendlari uchun kampaniyalar. Raqamli va plyonkada ishlayman, rangni har bir hikoya uchun qo‘lda yig‘aman. Suratga olishda deyarli sezilmayman — eng yaxshi kadrlar kamera unutilganda chiqadi.",
       "image": ""
     },
     {
       "id": "works",
       "type": "works",
-      "label": "Seriyalar",
-      "title": "Kontakt varag‘i",
+      "label": "Portfolio",
+      "title": "Tanlangan loyihalar",
       "items": [
         {
           "title": "Bog‘dagi to‘y",
@@ -138,8 +138,8 @@
     {
       "id": "film",
       "type": "gallery",
-      "label": "Plyonka",
-      "title": "Kadrlar orasidagi kadrlar",
+      "label": "Galereya",
+      "title": "To‘ylar va portretlar",
       "items": [
         {
           "caption": "Kelinning tayyorgarligi",
@@ -170,8 +170,8 @@
     {
       "id": "packs",
       "type": "pricing",
-      "label": "Paketlar",
-      "title": "Suratga olish qancha turadi",
+      "label": "Narxlar",
+      "title": "Suratga olish paketlari",
       "items": [
         {
           "name": "Portret",
@@ -224,8 +224,8 @@
     {
       "id": "process",
       "type": "process",
-      "label": "Qanday ishlaymiz",
-      "title": "Qo‘ng‘iroqdan bosma suratgacha",
+      "label": "Ish tartibi",
+      "title": "Ish qanday o‘tadi",
       "items": [
         {
           "title": "Tanishuv",
@@ -252,8 +252,8 @@
     {
       "id": "reviews",
       "type": "testimonials",
-      "label": "Sharhlar",
-      "title": "Nima deyishadi",
+      "label": "Fikrlar",
+      "title": "Mijozlar fikrlari",
       "items": [
         {
           "quote": "Uning qachon suratga olganini sezmadik ham. Keyin suratlarda hammasini ko‘rdik: dadamning qo‘llari qanday titragani, buvimning qanday kulgani.",
@@ -271,7 +271,7 @@
       "id": "faq",
       "type": "faq",
       "label": "Savollar",
-      "title": "Suratga olishdan oldin",
+      "title": "Ko‘p beriladigan savollar",
       "items": [
         {
           "q": "Suratlar qachon tayyor bo‘ladi?",
@@ -302,9 +302,9 @@
     {
       "id": "contact",
       "type": "contact",
-      "label": "Bron",
-      "title": "Qaysi sanani band qilamiz?",
-      "text": "Sana, shahar va o‘zingiz haqingizda bir-ikki so‘z yozing — bir kun ichida javob beraman.",
+      "label": "Aloqa",
+      "title": "Suratga olish sanasini band qiling",
+      "text": "Sana, shahar va suratga olish formatini yozing — bir ish kuni ichida javob beramiz.",
       "cta": {
         "label": "Telegramga yozish",
         "href": "https://t.me/yourcompany"

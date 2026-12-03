@@ -38,9 +38,9 @@
       "id": "hero",
       "type": "hero",
       "label": "",
-      "title": "Light that stays",
+      "title": "Wedding, portrait and brand photography and video",
       "eyebrow": "Photo and video · Your city",
-      "subtitle": "Weddings, portraits and shoots for brands. No staged poses or plastic retouching — candid frames with film colour that you’ll want to print.",
+      "subtitle": "Documentary wedding coverage, studio portraits and content for companies. Signature colour grading, previews in 3 days, the full gallery in 3 weeks.",
       "words": [
         "Weddings",
         "Portraits",
@@ -75,15 +75,15 @@
       "id": "about",
       "type": "about",
       "label": "Studio",
-      "title": "About the photographer",
+      "title": "A full-service photo studio",
       "text": "I photograph people: weddings, portraits, campaigns for restaurants and clothing brands. I shoot digital and film and build the colour by hand for every story. On a shoot I’m almost invisible — the best frames happen when people forget about the camera.",
       "image": ""
     },
     {
       "id": "works",
       "type": "works",
-      "label": "Series",
-      "title": "Contact sheet",
+      "label": "Portfolio",
+      "title": "Selected projects",
       "items": [
         {
           "title": "Garden wedding",
@@ -138,8 +138,8 @@
     {
       "id": "film",
       "type": "gallery",
-      "label": "Film",
-      "title": "Frames between frames",
+      "label": "Gallery",
+      "title": "Weddings and portraits",
       "items": [
         {
           "caption": "The bride getting ready",
@@ -170,8 +170,8 @@
     {
       "id": "packs",
       "type": "pricing",
-      "label": "Packages",
-      "title": "What a shoot costs",
+      "label": "Pricing",
+      "title": "Shoot packages",
       "items": [
         {
           "name": "Portrait",
@@ -225,7 +225,7 @@
       "id": "process",
       "type": "process",
       "label": "How we work",
-      "title": "From the first call to the print",
+      "title": "How the work goes",
       "items": [
         {
           "title": "Getting to know you",
@@ -253,7 +253,7 @@
       "id": "reviews",
       "type": "testimonials",
       "label": "Reviews",
-      "title": "What people say",
+      "title": "Client reviews",
       "items": [
         {
           "quote": "We never noticed when he was shooting. Then we saw everything in the photos: how Dad’s hands were shaking and how Grandma was laughing.",
@@ -271,7 +271,7 @@
       "id": "faq",
       "type": "faq",
       "label": "FAQ",
-      "title": "Before the shoot",
+      "title": "Common questions",
       "items": [
         {
           "q": "When will the photos be ready?",
@@ -302,9 +302,9 @@
     {
       "id": "contact",
       "type": "contact",
-      "label": "Booking",
-      "title": "Which date shall we hold?",
-      "text": "Send me the date, the city and a few words about yourselves — I’ll reply within a day.",
+      "label": "Contact",
+      "title": "Book your shoot date",
+      "text": "Tell us the date, the city and the type of shoot — we reply within one working day.",
       "cta": {
         "label": "Message on Telegram",
         "href": "https://t.me/yourcompany"
