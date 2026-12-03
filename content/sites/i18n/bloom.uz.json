@@ -5,7 +5,7 @@
   "nav": {
     "cta": {
       "label": "Yozilish",
-      "href": "tel:+998712000041"
+      "href": "tel:+998000000000"
     }
   },
   "listing": {
@@ -15,20 +15,20 @@
   },
   "seo": {
     "title": "«Sizning kompaniyangiz» — Toshkentdagi go‘zallik saloni va kosmetologiya",
-    "description": "Yuz parvarishi, tozalash va piling, manikyur, qosh va kipriklar, massaj — Mirobodda «Sizning kompaniyangiz» salonida. Steril asboblar, onlayn yozilish, har kuni 9:00–21:00.",
+    "description": "Yuz parvarishi, tozalash va piling, manikyur, qosh va kipriklar, massaj — shahar markazida «Sizning kompaniyangiz» salonida. Steril asboblar, onlayn yozilish, har kuni 9:00–21:00.",
     "keywords": [
       "go‘zallik saloni Toshkent",
       "kosmetolog Toshkent",
       "yuzni tozalash",
-      "manikyur Mirobod",
+      "manikyur Toshkent",
       "qoshni laminatsiya qilish",
       "yuz massaji"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentda Mirobod ko‘chasi, 18 dagi go‘zallik saloni: yuz parvarishi va tozalash 350 000 so‘mdan, qoplamali manikyur 180 000 so‘mdan, qosh va kipriklar 150 000 so‘mdan, massaj 300 000 so‘mdan. Har kuni 9:00 dan 21:00 gacha ishlaymiz, +998 71 200-00-41 telefoni yoki Telegram orqali yoziling."
+    "answer": "«Sizning kompaniyangiz» — Toshkentdagi (Manzilingiz) go‘zallik saloni: yuz parvarishi va tozalash 350 000 so‘mdan, qoplamali manikyur 180 000 so‘mdan, qosh va kipriklar 150 000 so‘mdan, massaj 300 000 so‘mdan. Har kuni 9:00 dan 21:00 gacha ishlaymiz, +998 00 000-00-00 telefoni yoki Telegram orqali yoziling."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Mirobod ko‘chasi, 18",
+    "street": "Manzilingiz",
     "city": "Toshkent",
     "region": "Toshkent",
     "areaServed": "Toshkent"
@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "Tegingiz keladigan teri",
-      "eyebrow": "Beauty bar · Mirobod · har kuni 9–21",
+      "eyebrow": "Beauty bar · shahar markazi · har kuni 9–21",
       "subtitle": "Yuz parvarishi, manikyur, qosh va massaj — bitta yorug‘ maskanda. Bir soatga keling — dam olib keting.",
       "words": [
         "Yuz parvarishi",
@@ -51,7 +51,7 @@
       ],
       "cta": {
         "label": "Yozilish",
-        "href": "tel:+998712000041"
+        "href": "tel:+998000000000"
       },
       "ctaSecondary": {
         "label": "Praysni ko‘rish",
@@ -228,7 +228,7 @@
       "items": [
         {
           "q": "Qanday yozilish mumkin?",
-          "a": "+998 71 200-00-41 telefoni yoki Telegramda @yourcompany orqali. Tashrifdan bir kun oldin yozuvni xabar bilan tasdiqlaymiz."
+          "a": "+998 00 000-00-00 telefoni yoki Telegramda @yourcompany orqali. Tashrifdan bir kun oldin yozuvni xabar bilan tasdiqlaymiz."
         },
         {
           "q": "Tozalash va pilinglarga qarshi ko‘rsatmalar bormi?",
@@ -257,10 +257,10 @@
       "type": "contact",
       "label": "Yozilish",
       "title": "Bir soatlik sokinlikka keling",
-      "text": "Har kuni 9:00 dan 21:00 gacha Mirobodda kutamiz, yaqinida avtoturargoh bor.",
+      "text": "Har kuni 9:00 dan 21:00 gacha shahar markazida kutamiz, yaqinida avtoturargoh bor.",
       "cta": {
         "label": "Qo‘ng‘iroq qilib yozilish",
-        "href": "tel:+998712000041"
+        "href": "tel:+998000000000"
       }
     }
   ]

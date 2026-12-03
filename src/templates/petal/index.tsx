@@ -6,7 +6,7 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { BeforeAfter, DropsCanvas, PetalHeader } from './client'
+import { BeforeAfter, LensGlint, PetalHeader } from './client'
 
 const tel = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`
 
@@ -52,7 +52,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
       <main id="top">{children}</main>
       <footer className="petal-footer">
         <div className="petal-footer__card">
-          <p className="petal-footer__word" aria-hidden="true">
+          <p className="petal-footer__word" aria-hidden="true" style={{ ['--len' as string]: site.name.length }}>
             {site.name}
           </p>
           <div className="petal-footer__cols">
@@ -86,42 +86,96 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/** Строки заголовка по словам: кегль подогнан так, что слово в строке не рвётся. */
+function titleLines(title: string): string[] {
+  const words = title.split(/\s+/).filter(Boolean)
+  const out: string[] = []
+  let cur = ''
+  const max = Math.max(8, Math.ceil(title.length / 3))
+  for (const w of words) {
+    const next = cur ? `${cur} ${w}` : w
+    if (cur && next.length > max) {
+      out.push(cur)
+      cur = w
+    } else cur = next
+  }
+  if (cur) out.push(cur)
+  return out
+}
+
+/*
+ * Капля (отпечаток bloom): с пипетки на молочном фоне набухает капля сыворотки, падает,
+ * от неё расходятся круги — последний раскрывается линзой с лепестками в росе.
+ * Заголовок стекает лесенкой к линзе. Всё — CSS с первой отрисовки; блик под пальцем — LensGlint.
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
-  const t = site.theme
+  const p = palette(site)
+  const lines = titleLines(s.title || site.name)
   return (
-    <section id={s.anchor || undefined} className="s s-hero petal-hero">
-      <DropsCanvas colors={[t.bg, t.surface, t.accent, t.fg]} />
-      <div className="petal-hero__inner">
-        {s.eyebrow ? (
-          <p className="petal-hero__eyebrow petal-rise" style={{ ['--d' as string]: '.1s' }}>
-            {s.eyebrow}
-          </p>
-        ) : null}
-        <h1 className="petal-hero__title" data-split="lines">
-          {s.title || site.name}
+    <section id={s.anchor || undefined} className="s s-hero bl-hero">
+      <div className="bl-drip" aria-hidden="true">
+        <i className="bl-pipette" />
+        <i className="bl-drop" />
+        <span className="bl-mark">{site.name}</span>
+        {[0, 1, 2].map((i) => (
+          <i key={i} className="bl-ripple" style={{ ['--i' as string]: i }} />
+        ))}
+      </div>
+      <LensGlint>
+        {s.image ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img className="bl-lens__img" src={s.image} alt="" fetchPriority="high" decoding="async" />
+        ) : (
+          <Art className="bl-lens__img" seed={`${site.slug}-lens`} colors={p} kind="blobs" label="" />
+        )}
+      </LensGlint>
+      {s.words.length ? (
+        <div className="bl-halo" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <defs>
+              <path id={`bl-ring-${site.slug}`} d="M50 50m-48.6 0a48.6 48.6 0 1 1 97.2 0a48.6 48.6 0 1 1 -97.2 0" />
+            </defs>
+            <circle cx="50" cy="50" r="50" />
+            <text>
+              <textPath href={`#bl-ring-${site.slug}`} textLength="303" lengthAdjust="spacing">
+                {[...s.words, ...s.words].map((w) => `${w} ✦ `).join('')}
+              </textPath>
+            </text>
+          </svg>
+        </div>
+      ) : null}
+      <div className="bl-hero__inner">
+        {s.eyebrow ? <p className="bl-hero__eyebrow bl-in">{s.eyebrow}</p> : null}
+        <h1 className="bl-title" aria-label={s.title || site.name}>
+          {lines.map((l, i) => (
+            <span key={i} className="bl-title__mask" aria-hidden="true">
+              <span className="bl-title__line" style={{ ['--i' as string]: i }}>
+                {l}
+              </span>
+            </span>
+          ))}
         </h1>
-        {s.subtitle ? (
-          <p className="petal-hero__sub petal-rise" style={{ ['--d' as string]: '.5s' }}>
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="petal-hero__ctas petal-rise" style={{ ['--d' as string]: '.65s' }}>
-          {s.cta.label ? (
-            <a className="petal-pill petal-pill--dark petal-pill--lg" href={s.cta.href || '#'} data-magnetic>
-              {s.cta.label}
-            </a>
-          ) : null}
-          {s.ctaSecondary.label ? (
-            <a className="petal-pill petal-pill--lg" href={s.ctaSecondary.href || '#'}>
-              {s.ctaSecondary.label}
-            </a>
-          ) : null}
+        <div className="bl-hero__foot">
+          {s.subtitle ? <p className="bl-hero__sub bl-in">{s.subtitle}</p> : null}
+          <div className="bl-hero__ctas bl-in">
+            {s.cta.label ? (
+              <a className="petal-pill petal-pill--dark petal-pill--lg" href={s.cta.href || '#'} data-magnetic>
+                {s.cta.label}
+              </a>
+            ) : null}
+            {s.ctaSecondary.label ? (
+              <a className="petal-pill petal-pill--lg" href={s.ctaSecondary.href || '#'}>
+                {s.ctaSecondary.label}
+              </a>
+            ) : null}
+          </div>
         </div>
       </div>
       {s.words.length ? (
-        <ul className="petal-hero__chips" aria-label={pick(site.lang, { ru: 'Направления', uz: 'Yo‘nalishlar', en: 'Services' })}>
+        <ul className="bl-words" aria-label={pick(site.lang, { ru: 'Направления', uz: 'Yo‘nalishlar', en: 'Services' })}>
           {s.words.map((w, i) => (
-            <li key={w} className="petal-rise" style={{ ['--d' as string]: `${0.8 + i * 0.08}s` }}>
+            <li key={w} style={{ ['--i' as string]: i }}>
+              <span>{String(i + 1).padStart(2, '0')}</span>
               {w}
             </li>
           ))}
