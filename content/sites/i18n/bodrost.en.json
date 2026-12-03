@@ -18,23 +18,23 @@
     "thanks": ""
   },
   "seo": {
-    "title": "Your Company — coffee to go and roastery at Chilonzor metro",
-    "description": "Coffee to go from 7 am at the Chilonzor metro exit: espresso from 18,000 UZS, pre-order in Telegram, our own roasted beans from 95,000 UZS per 250 g.",
+    "title": "Your Company — coffee to go and roastery by the metro",
+    "description": "Coffee to go from 7 am at the metro exit: espresso from 18,000 UZS, pre-order in Telegram, our own roasted beans from 95,000 UZS per 250 g.",
     "keywords": [
-      "coffee to go Chilonzor",
+      "coffee to go by the metro",
       "coffee by the metro",
       "coffee roastery Tashkent",
       "coffee beans Tashkent",
       "morning coffee Tashkent"
     ],
-    "answer": "Your Company is a coffee shop and roastery at the Chilonzor metro exit (15 Bunyodkor St), open 7:00–21:00 on weekdays and from 8:00 on weekends. Espresso is 18,000 UZS, cappuccino 28,000 UZS, and a Telegram order is ready when you arrive. Our own roasted beans start at 95,000 UZS per 250 g."
+    "answer": "Your Company is a coffee shop and roastery at the metro exit (Your address), open 7:00–21:00 on weekdays and from 8:00 on weekends. Espresso is 18,000 UZS, cappuccino 28,000 UZS, and a Telegram order is ready when you arrive. Our own roasted beans start at 95,000 UZS per 250 g."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "15 Bunyodkor St, Chilonzor metro exit",
+    "street": "Your address, by the metro exit",
     "city": "Tashkent",
     "region": "Tashkent",
-    "areaServed": "Tashkent, Chilonzor",
+    "areaServed": "Tashkent",
     "socials": [
       {
         "name": "Instagram"
@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Coffee before work — in two minutes",
-      "eyebrow": "Roastery · Chilonzor metro",
+      "eyebrow": "Roastery · by the metro",
       "subtitle": "We roast right here, behind the glass. Send your order on Telegram on the way — the cup will be waiting at the counter.",
       "words": [
         "flat white",
@@ -282,7 +282,7 @@
       "items": [
         {
           "q": "Where are you?",
-          "a": "15 Bunyodkor St — to the right of the Chilonzor metro exit, a glass front with the roaster."
+          "a": "Your address — by the metro exit, a glass front with the roaster."
         },
         {
           "q": "How do I pre-order?",
@@ -303,7 +303,7 @@
       "type": "contact",
       "label": "Contact",
       "title": "Drop in on your way",
-      "text": "Weekdays 7:00–21:00, weekends 8:00–21:00. 15 Bunyodkor St, Chilonzor metro exit.",
+      "text": "Weekdays 7:00–21:00, weekends 8:00–21:00. Your address, by the metro exit.",
       "cta": {
         "label": "Message on Telegram",
         "href": "https://t.me/yourcompany"

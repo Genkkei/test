@@ -5,7 +5,7 @@ import { Head, Shell as Sec } from '@/components/sections'
 import { humanHours, pick, ui } from '@/lib/i18n'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
-import { RoastHeader, SteamCanvas, TiltShelf } from './client'
+import { RoastHeader, TiltShelf } from './client'
 
 /* ОБЖАРКА — Blue Bottle, Onyx Coffee Lab, Sey: крафтовая бумага, один синий,
    узкий плакатный гротеск. Сорта — пачки на полке с этикеткой, путь зерна — штампы
@@ -18,20 +18,6 @@ function Bean({ className }: { className?: string }) {
     <svg className={className} viewBox="0 0 40 40" aria-hidden="true">
       <ellipse cx="20" cy="20" rx="12" ry="16" transform="rotate(30 20 20)" fill="currentColor" />
       <path d="M13 9c7 6 7 16 14 22" fill="none" stroke="var(--bg)" strokeWidth="2.2" strokeLinecap="round" transform="rotate(2 20 20)" />
-    </svg>
-  )
-}
-
-function Cup() {
-  return (
-    <svg className="rs-cup" viewBox="0 0 320 200" aria-hidden="true">
-      <ellipse cx="160" cy="176" rx="150" ry="20" fill="color-mix(in srgb, var(--bg) 92%, black)" />
-      <ellipse cx="160" cy="170" rx="132" ry="15" fill="var(--bg)" />
-      <path d="M62 52h196c0 0 4 92-34 112H96C58 144 62 52 62 52z" fill="var(--bg)" />
-      <path d="M256 74c38-6 46 46 6 58" fill="none" stroke="var(--bg)" strokeWidth="14" strokeLinecap="round" />
-      <ellipse cx="160" cy="52" rx="98" ry="16" fill="color-mix(in srgb, var(--fg) 82%, var(--accent))" />
-      <ellipse cx="160" cy="49" rx="80" ry="10" fill="color-mix(in srgb, var(--fg) 60%, #b07a4a)" opacity=".7" />
-      <path d="M120 49c18-6 42-6 66 0" stroke="#f3e6d2" strokeWidth="3" fill="none" opacity=".55" strokeLinecap="round" />
     </svg>
   )
 }
@@ -108,7 +94,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
             </div>
           </div>
         </div>
-        <p className="rs-footer__word" aria-hidden="true">
+        <p className="rs-footer__word" aria-hidden="true" style={{ ['--len' as string]: site.name.length }}>
           {site.name}
         </p>
         <p className="rs-footer__legal">
@@ -119,24 +105,95 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/* Кривая обжарки (отпечаток bodrost, craft.skeleton roast-curve-horizon): температура зерна
+   две минуты ползёт вверх, на первом крэке кривая трескается, и под ней поднимается фото
+   лотка с горячим зерном. Кривая остаётся горизонтом экрана: над ней — заголовок, под ней — зерно.
+   y в процентах высоты: у загрузки — короткий провал (зерно забрало тепло), потом рост. */
+const CRACK = 0.78
+function curveY(x: number, lo: number, hi: number) {
+  const dip = 4 * Math.exp(-(((x - 0.06) / 0.05) ** 2))
+  return lo + dip - (lo - hi) * x ** 2.1
+}
+function curve(lo: number, hi: number) {
+  const pts = Array.from({ length: 41 }, (_, i) => [i * 2.5, curveY(i / 40, lo, hi)] as const)
+  return {
+    d: pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(2)} ${y.toFixed(2)}`).join(' '),
+    clip: `polygon(${pts.map(([x, y]) => `${x.toFixed(2)}% ${y.toFixed(2)}%`).join(', ')}, 100% 100%, 0% 100%)`,
+  }
+}
+const DESK = { lo: 88, hi: 20 }
+const MOB = { lo: 95, hi: 66 }
+const pct = (n: number) => `${n.toFixed(2)}%`
+
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const desk = curve(DESK.lo, DESK.hi)
+  const mob = curve(MOB.lo, MOB.hi)
+  const lines = titleLines(s.title || site.name)
+  const points = [0.46, 0.6, 0.7, 0.9].slice(0, s.words.length)
   return (
-    <section id={s.anchor || undefined} className="s s-hero rs-hero">
-      <div className="rs-hero__text">
-        {s.eyebrow ? (
-          <p className="rs-hero__eyebrow rs-rise" style={{ ['--d' as string]: '.1s' }}>
-            <Bean className="rs-mini-bean" /> {s.eyebrow}
-          </p>
-        ) : null}
-        <h1 className="rs-hero__title" data-split="lines">
-          {s.title || site.name}
+    <section
+      id={s.anchor || undefined}
+      className="s s-hero bd-hero"
+      style={{
+        ['--clip' as string]: desk.clip,
+        ['--clip-m' as string]: mob.clip,
+        ['--kx' as string]: pct(CRACK * 100),
+        ['--ky' as string]: pct(curveY(CRACK, DESK.lo, DESK.hi)),
+        ['--ky-m' as string]: pct(curveY(CRACK, MOB.lo, MOB.hi)),
+      }}
+    >
+      <div className="bd-photo" aria-hidden="true">
+        <div className="bd-photo__rise">
+          {s.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+          ) : null}
+        </div>
+      </div>
+      <svg className="bd-curve bd-curve--d" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d={desk.d} pathLength={1} vectorEffect="non-scaling-stroke" />
+      </svg>
+      <svg className="bd-curve bd-curve--m" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d={mob.d} pathLength={1} vectorEffect="non-scaling-stroke" />
+      </svg>
+      <div className="bd-crack" aria-hidden="true">
+        <svg viewBox="-50 -50 100 100">
+          <path d="M0 0 L-9 -6 L-14 -17 L-26 -21 M0 0 L7 -10 L5 -22 L13 -34 M0 0 L14 2 L24 -6 L37 -4 M0 0 L-6 11 L-17 15 M0 0 L9 12 L8 24" pathLength={1} />
+        </svg>
+        <span className="bd-crack__tag">{pick(site.lang, { ru: '1-й крэк', uz: '1-chi krek', en: '1st crack' })}</span>
+      </div>
+      <dl className="bd-readout" aria-hidden="true">
+        <div>
+          <dt>{pick(site.lang, { ru: 'время', uz: 'vaqt', en: 'time' })}</dt>
+          <dd className="bd-readout__time" />
+        </div>
+        <div>
+          <dt>{pick(site.lang, { ru: 'зерно', uz: 'don', en: 'bean' })}</dt>
+          <dd className="bd-readout__temp" />
+        </div>
+      </dl>
+      {s.words.length ? (
+        <ul className="bd-points" aria-label={pick(site.lang, { ru: 'Напитки', uz: 'Ichimliklar', en: 'Drinks' })}>
+          {s.words.map((w, i) => (
+            <li key={w} className={(points[i] ?? 0) > 0.8 ? 'is-left' : undefined} style={{ ['--x' as string]: pct((points[i] ?? 0.5) * 100), ['--y' as string]: pct(curveY(points[i] ?? 0.5, DESK.lo, DESK.hi)), ['--i' as string]: i }}>
+              <span>{w}</span>
+            </li>
+          ))}
+        </ul>
+      ) : null}
+      <div className="bd-hero__text">
+        {s.eyebrow ? <p className="bd-hero__eyebrow bd-in">{s.eyebrow}</p> : null}
+        <h1 className="bd-title" aria-label={s.title || site.name}>
+          {lines.map((l, i) => (
+            <span key={i} className="bd-title__mask" aria-hidden="true">
+              <span className="bd-title__line" style={{ ['--i' as string]: i }}>
+                {l}
+              </span>
+            </span>
+          ))}
         </h1>
-        {s.subtitle ? (
-          <p className="rs-hero__sub rs-rise" style={{ ['--d' as string]: '.45s' }}>
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="rs-hero__ctas rs-rise" style={{ ['--d' as string]: '.6s' }}>
+        {s.subtitle ? <p className="bd-hero__sub bd-in">{s.subtitle}</p> : null}
+        <div className="bd-hero__ctas bd-in">
           {s.cta.label ? (
             <a className="rs-btn rs-btn--blue" href={s.cta.href || '#'} data-magnetic>
               {s.cta.label}
@@ -149,26 +206,25 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
           ) : null}
         </div>
       </div>
-      <div className="rs-hero__window">
-        <SteamCanvas color={site.theme.bg} />
-        <Cup />
-        {s.words.length ? (
-          <ul className="rs-hero__notes" aria-label={pick(site.lang, { ru: 'Ноты вкуса', uz: 'Ta’m notalari', en: 'Tasting notes' })}>
-            {s.words.map((w, i) => (
-              <li key={w} style={{ ['--i' as string]: i }}>
-                {w}
-              </li>
-            ))}
-          </ul>
-        ) : null}
-        <span className="rs-hero__badge rs-rise" style={{ ['--d' as string]: '.8s' }}>
-          {pick(site.lang, { ru: 'обжарка', uz: 'qovurish', en: 'roasted' })}
-          <br />
-          {pick(site.lang, { ru: 'каждый вторник', uz: 'har seshanba', en: 'every Tuesday' })}
-        </span>
-      </div>
     </section>
   )
+}
+
+/** Строки заголовка по словам: строка не длиннее трети заголовка, слово не рвётся. */
+function titleLines(title: string): string[] {
+  const words = title.split(/\s+/).filter(Boolean)
+  const out: string[] = []
+  let cur = ''
+  const max = Math.max(8, Math.ceil(title.length / 3))
+  for (const w of words) {
+    const next = cur ? `${cur} ${w}` : w
+    if (cur && next.length > max) {
+      out.push(cur)
+      cur = w
+    } else cur = next
+  }
+  if (cur) out.push(cur)
+  return out
 }
 
 const BAG_TONES = ['#2f5bd3', '#c9572f', '#5f6b3a', '#d8a531', '#2b1d14', '#8a3b5c']

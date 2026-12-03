@@ -17,14 +17,15 @@
     "line": "#26384f",
     "display": "Rubik Distressed",
     "body": "Onest",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "CafeOrCoffeeShop",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-02-11",
+    "phone": "+998 00 000-00-00",
     "email": "info@company.uz",
-    "street": "ул. Бунёдкор, 15, выход метро «Чиланзар»",
+    "street": "Ваш адрес, у выхода метро",
     "city": "Ташкент",
     "region": "Ташкент",
     "country": "UZ",
@@ -37,7 +38,7 @@
     ],
     "priceRange": "$$",
     "founded": "2022",
-    "areaServed": "Ташкент, Чиланзар",
+    "areaServed": "Ташкент",
     "socials": [
       {
         "name": "Instagram",
@@ -50,16 +51,16 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — кофе с собой и обжарка у метро Чиланзар",
-    "description": "Кофе с собой с 7 утра у выхода метро «Чиланзар»: эспрессо от 18 000 сум, предзаказ в Telegram, зерно своей обжарки от 95 000 сум за 250 г.",
+    "title": "«Ваша компания» — кофе с собой и обжарка у метро",
+    "description": "Кофе с собой с 7 утра у выхода метро: эспрессо от 18 000 сум, предзаказ в Telegram, зерно своей обжарки от 95 000 сум за 250 г.",
     "keywords": [
-      "кофе с собой Чиланзар",
+      "кофе с собой у метро",
       "кофейня у метро",
       "обжарка кофе Ташкент",
       "кофе в зёрнах Ташкент",
       "кофе утром"
     ],
-    "answer": "«Ваша компания» — кофейня-обжарочная у выхода метро «Чиланзар» (ул. Бунёдкор, 15), открыта в будни с 7:00 до 21:00, в выходные с 8:00. Эспрессо — 18 000 сум, капучино — 28 000 сум, заказ в Telegram готов к приходу. Зерно своей обжарки — от 95 000 сум за 250 г.",
+    "answer": "«Ваша компания» — кофейня-обжарочная у выхода метро (Ваш адрес), открыта в будни с 7:00 до 21:00, в выходные с 8:00. Эспрессо — 18 000 сум, капучино — 28 000 сум, заказ в Telegram готов к приходу. Зерно своей обжарки — от 95 000 сум за 250 г.",
     "ogImage": "",
     "index": true
   },
@@ -89,7 +90,7 @@
       "anchor": "",
       "label": "",
       "title": "Кофе до работы — за две минуты",
-      "eyebrow": "Обжарочная · метро «Чиланзар»",
+      "eyebrow": "Обжарочная · у метро",
       "subtitle": "Обжариваем зерно здесь же, за стеклом. Напишите заказ в Telegram по дороге — стакан будет ждать на стойке.",
       "words": [
         "флэт уайт",
@@ -105,7 +106,7 @@
         "label": "Меню",
         "href": "#menu"
       },
-      "image": "https://images.unsplash.com/photo-1768913651339-ed049ce26fa1?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fHRha2Vhd2F5JTIwY29mZmVlJTIwY3VwJTIwbW9ybmluZ3xlbnwxfDB8fHwxNzk1NDY1NjA0fDA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/bodrost-119fbeeef598fd02288f.webp"
     },
     {
       "id": "tape",
@@ -430,7 +431,7 @@
       "items": [
         {
           "q": "Где вы находитесь?",
-          "a": "Ул. Бунёдкор, 15 — справа от выхода из метро «Чиланзар», стеклянная витрина с ростером."
+          "a": "Ваш адрес — у выхода из метро, стеклянная витрина с ростером."
         },
         {
           "q": "Как сделать предзаказ?",
@@ -453,7 +454,7 @@
       "anchor": "contact",
       "label": "Контакты",
       "title": "Заходите по пути",
-      "text": "Будни 7:00–21:00, выходные 8:00–21:00. Ул. Бунёдкор, 15, выход метро «Чиланзар».",
+      "text": "Будни 7:00–21:00, выходные 8:00–21:00. Ваш адрес, у выхода метро.",
       "cta": {
         "label": "Написать в Telegram",
         "href": "https://t.me/yourcompany"
@@ -497,6 +498,27 @@
     {
       "by": "Victoria Shes",
       "url": "https://unsplash.com/@victoriakosmo?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Battlecreek Coffee Roasters",
+      "url": "https://unsplash.com/@battlecreekcoffeeroasters?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Кривая обжарки: температура зерна растёт две минуты до первого крэка, кривая трескается и под ней поднимается лоток с горячим зерном",
+    "label": "Onest Tabular",
+    "skeleton": "roast-curve-horizon",
+    "signature": "first-crack-reveal",
+    "sequence": [
+      "readout",
+      "curve-draw",
+      "first-crack",
+      "photo-rise",
+      "title-lines",
+      "drink-points",
+      "order"
+    ],
+    "ease": "0.5,0,0.1,1",
+    "surface": "roast-log"
+  }
 }
