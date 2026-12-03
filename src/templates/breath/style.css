@@ -131,7 +131,7 @@
 
 /* работы и галерея */
 .tpl-breath .s-works__grid, .tpl-breath .s-gallery__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 30px; }
-.tpl-breath .s-works__media, .tpl-breath .s-gallery__item { aspect-ratio: 4 / 5; border-radius: 300px 300px 0 0; overflow: hidden; }
+.tpl-breath .s-works__media, .tpl-breath .s-gallery__item { aspect-ratio: 4 / 5; border-radius: 4px; overflow: hidden; }
 .tpl-breath .s-works__cap { padding-top: 16px; text-align: center; }
 .tpl-breath .s-works__name { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: 24px; }
 .tpl-breath .s-works__meta, .tpl-breath .s-works__text { color: var(--muted); font-size: 14px; }

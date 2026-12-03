@@ -151,7 +151,7 @@
 
 /* педагоги */
 .cr-team__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 30px; text-align: center; }
-.cr-teacher__media { margin: 0 0 14px; aspect-ratio: 1; overflow: hidden; background: var(--h); border: 3px solid var(--ink); border-radius: 50% 50% 46% 54% / 56% 48% 52% 44%; transition: border-radius .8s var(--soft), transform .5s var(--ease); }
+.cr-teacher__media { margin: 0 0 14px; aspect-ratio: 1; overflow: hidden; background: var(--h); border: 3px solid var(--ink); border-radius: 4px; transition: border-radius .8s var(--soft), transform .5s var(--ease); }
 .cr-teacher:hover .cr-teacher__media { border-radius: 42% 58% 60% 40% / 46% 56% 44% 54%; transform: rotate(-3deg); }
 .cr-teacher h3 { font-family: var(--font-display); font-weight: 800; font-size: 22px; }
 .cr-teacher p { color: var(--muted); font-size: 14px; }

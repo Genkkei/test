@@ -168,7 +168,7 @@
 @media (max-width: 900px) { .tpl-leaf .s-testimonials__list { grid-template-columns: 1fr; } }
 .tpl-leaf .s-gallery__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .tpl-leaf .s-gallery__item { overflow: hidden; }
-.tpl-leaf .s-gallery__item .media { aspect-ratio: 4 / 5; border-radius: 200px 200px 0 0; }
+.tpl-leaf .s-gallery__item .media { aspect-ratio: 4 / 5; border-radius: 4px; }
 .tpl-leaf .s-gallery__item figcaption { padding-top: 10px; font-family: var(--font-display); font-style: italic; font-size: 18px; }
 @media (max-width: 700px) { .tpl-leaf .s-gallery__grid { grid-template-columns: 1fr 1fr; } }
 .tpl-leaf .s-stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }

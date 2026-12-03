@@ -15,7 +15,7 @@
 .derma-link { font-size: 14px; letter-spacing: .06em; border-bottom: 1px solid currentColor; padding-bottom: 3px; }
 .tpl-derma .btn { letter-spacing: .06em; }
 .tpl-derma .btn--primary:hover { background: var(--accent); }
-.derma-arch { border-radius: 999px 999px 0 0; overflow: hidden; aspect-ratio: 3 / 4; background: var(--surface); }
+.derma-arch { border-radius: 4px; overflow: hidden; aspect-ratio: 3 / 4; background: var(--surface); }
 .derma-arch .media { transition: transform 1.6s var(--ease); }
 .derma-arch:hover .media { transform: scale(1.05); }
 
@@ -57,7 +57,7 @@
 
 /* о клинике */
 .tpl-derma .s-about__body { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(28px, 6vw, 110px); align-items: center; }
-.tpl-derma .s-about__media { aspect-ratio: 3 / 4; border-radius: 999px 999px 0 0; overflow: hidden; order: -1; }
+.tpl-derma .s-about__media { aspect-ratio: 3 / 4; border-radius: 4px; overflow: hidden; order: -1; }
 .tpl-derma .s-about__text { font-size: clamp(18px, 1.5vw, 23px); line-height: 1.65; }
 @media (max-width: 860px) { .tpl-derma .s-about__body { grid-template-columns: 1fr; } .tpl-derma .s-about__media { max-width: 340px; } }
 
@@ -128,7 +128,7 @@
 .tpl-derma .s-pricing__features { display: grid; gap: 8px; font-size: 15px; opacity: .85; }
 @media (max-width: 900px) { .tpl-derma .s-pricing__grid { grid-template-columns: 1fr; } }
 .tpl-derma .s-gallery__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
-.tpl-derma .s-gallery__item .media { aspect-ratio: 3 / 4; border-radius: 999px 999px 0 0; }
+.tpl-derma .s-gallery__item .media { aspect-ratio: 3 / 4; border-radius: 4px; }
 .tpl-derma .s-gallery__item:nth-child(even) { margin-top: 50px; }
 .tpl-derma .s-gallery__item figcaption { padding-top: 10px; font-size: 14px; color: var(--muted); text-align: center; }
 @media (max-width: 700px) { .tpl-derma .s-gallery__grid { grid-template-columns: 1fr 1fr; } }

@@ -1,6 +1,26 @@
 'use client'
 
 import { ShaderCanvas } from '@/motion/shader'
+import { useEffect, useRef } from 'react'
+
+/** Шапка: прозрачная и белая, пока под ней снимок первого экрана, дальше — молочное стекло. */
+export function GlowHeader({ children }: { children: React.ReactNode }) {
+  const ref = useRef<HTMLElement>(null)
+  useEffect(() => {
+    const el = ref.current!
+    const hero = document.querySelector('.gs-hero')
+    if (!hero) return
+    const on = () => el.classList.toggle('is-over', window.scrollY < (hero as HTMLElement).offsetHeight - el.offsetHeight)
+    on()
+    window.addEventListener('scroll', on, { passive: true })
+    return () => window.removeEventListener('scroll', on)
+  }, [])
+  return (
+    <header ref={ref} className="glow-header">
+      {children}
+    </header>
+  )
+}
 
 /*
  * Капля сыворотки: три метабола медленно дышат и тянутся к курсору; нормаль — по градиенту поля,

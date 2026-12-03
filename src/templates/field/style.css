@@ -115,7 +115,7 @@
 /* о нас */
 .tpl-field .s-about__body { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(28px, 5vw, 90px); align-items: center; }
 .tpl-field .s-about__text { font-size: clamp(17px, 1.4vw, 21px); line-height: 1.7; }
-.tpl-field .s-about__media { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 200px 200px 24px 24px; }
+.tpl-field .s-about__media { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 4px; }
 @media (max-width: 860px) { .tpl-field .s-about__body { grid-template-columns: 1fr; } }
 
 /* урожай недели */

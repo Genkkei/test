@@ -110,7 +110,7 @@ html.motion .tpl-macaron [data-mc='swag']:not(.is-in) li { opacity: 0; transform
 
 /* ───────── о нас ───────── */
 .tpl-macaron .mc-about { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(28px, 5vw, 84px); align-items: center; padding: clamp(56px, 8vw, 120px) var(--pad); }
-.tpl-macaron .mc-about__photo { margin: 0; border-radius: 999px 999px 18px 18px; overflow: hidden; }
+.tpl-macaron .mc-about__photo { margin: 0; border-radius: 4px; overflow: hidden; }
 .tpl-macaron .mc-about__photo .media { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .tpl-macaron .mc-about__text { display: grid; gap: 18px; }
 .tpl-macaron .mc-about__text > p:last-child { margin: 0; color: color-mix(in srgb, var(--fg) 80%, transparent); }
@@ -144,7 +144,7 @@ html.motion .tpl-macaron [data-mc='swag']:not(.is-in) li { opacity: 0; transform
 .tpl-macaron .mc-gallery { padding: clamp(56px, 8vw, 120px) var(--pad); background: var(--surface); }
 .tpl-macaron .mc-gallery__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: clamp(14px, 2vw, 24px); }
 .tpl-macaron .mc-gallery figure { margin: 0; display: grid; gap: 10px; }
-.tpl-macaron .mc-gallery .media { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 999px 999px 10px 10px; }
+.tpl-macaron .mc-gallery .media { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 4px; }
 .tpl-macaron .mc-gallery figcaption { font: italic 400 16px/1.4 var(--font-body); color: var(--muted); text-align: center; }
 
 /* ───────── этапы, цифры, команда (если есть) ───────── */
@@ -163,7 +163,7 @@ html.motion .tpl-macaron [data-mc='swag']:not(.is-in) li { opacity: 0; transform
 .tpl-macaron .mc-stats dt { color: var(--muted); }
 .tpl-macaron .mc-team { padding: clamp(56px, 8vw, 120px) var(--pad); }
 .tpl-macaron .mc-team__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 24px; }
-.tpl-macaron .mc-team__list figure { margin: 0 0 14px; border-radius: 999px 999px 12px 12px; overflow: hidden; }
+.tpl-macaron .mc-team__list figure { margin: 0 0 14px; border-radius: 4px; overflow: hidden; }
 .tpl-macaron .mc-team__list .media { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 .tpl-macaron .mc-team__list h3 { margin: 0; font: 400 24px/1.2 var(--font-display); }
 .tpl-macaron .mc-team__list p { margin: 4px 0 0; color: var(--muted); }
