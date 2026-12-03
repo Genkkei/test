@@ -128,24 +128,24 @@
       "title": "",
       "items": [
         {
-          "value": "40",
-          "suffix": "+",
-          "label": "xizmatdagi kompaniyalar"
-        },
-        {
-          "value": "9",
+          "value": "1",
           "suffix": "",
-          "label": "jamoadagi buxgalterlar"
+          "label": "har kompaniyaga shaxsiy buxgalter"
         },
         {
           "value": "24",
           "suffix": " soat",
-          "label": "ish kunlarida javob berish"
+          "label": "ish kunlari javob berish"
+        },
+        {
+          "value": "12",
+          "suffix": "",
+          "label": "yiliga oy yopish"
         },
         {
           "value": "0",
           "suffix": "",
-          "label": "o‘tgan yildagi kechiktirilgan hisobotlar"
+          "label": "yashirin qo‘shimcha to‘lov"
         }
       ]
     },

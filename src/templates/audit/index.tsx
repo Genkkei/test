@@ -5,7 +5,7 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { Checklist } from './client'
+import { DepthFrame } from './client'
 
 /*
  * БАЛАНС — бухгалтерия в духе Pilot.com, Bench, Deloitte: спокойный тёмно-синий, один зелёный
@@ -117,48 +117,83 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/** Заголовок в две строки по словам: слова не рвутся, строки примерно равны. */
+function twoLines(title: string): string[] {
+  const words = title.split(/\s+/).filter(Boolean)
+  if (words.length < 2) return words
+  let best = 1
+  let diff = Infinity
+  for (let i = 1; i < words.length; i++) {
+    const d = Math.abs(words.slice(0, i).join(' ').length - words.slice(i).join(' ').length)
+    if (d < diff) (diff = d), (best = i)
+  }
+  return [words.slice(0, best).join(' '), words.slice(best).join(' ')]
+}
+
+/*
+ * Окно сверки (отпечаток hisob): рамка-паспарту прочерчивается по линейке, окно в ней открывается
+ * строкой ведомости, и снимок пера подъезжает из глубины. Вокруг рамки по одной ставятся галочки
+ * закрытия месяца. Окно живёт в 3D: за курсором наклоняется, при прокрутке снимок уходит глубже.
+ * Текст — под окном, не на снимке.
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
-  const month = pick(site.lang, { ru: 'Закрытие месяца', uz: 'Oyni yopish', en: 'Month-end close' })
-  const rows = s.words.length ? s.words : [pick(site.lang, { ru: 'Сверка с банком', uz: 'Bank bilan solishtirish', en: 'Bank reconciliation' })]
+  const lines = twoLines(s.title || site.name)
+  const marks = s.words.slice(0, 4)
   return (
-    <section id={s.anchor || undefined} className="s s-hero audit-hero">
-      <div className="audit-hero__inner">
-        <div className="audit-hero__text">
-          {s.eyebrow ? (
-            <p className="audit-hero__eyebrow" data-reveal="fade">
-              {s.eyebrow}
-            </p>
-          ) : null}
-          <h1 className="audit-hero__title">
-            <span data-split="lines">{s.title || site.name}</span>
-          </h1>
-          {s.subtitle ? (
-            <p className="audit-hero__sub" data-reveal="up" data-delay="0.45">
-              {s.subtitle}
-            </p>
-          ) : null}
-          <div className="audit-hero__ctas" data-reveal="up" data-delay="0.6">
-            {s.cta.label ? (
-              <a className="audit-btn" href={s.cta.href || '#'} data-magnetic>
-                {s.cta.label}
-              </a>
-            ) : null}
-            {s.ctaSecondary.label ? (
-              <a className="audit-btn audit-btn--ghost" href={s.ctaSecondary.href || '#'}>
-                {s.ctaSecondary.label}
-              </a>
-            ) : null}
+    <section id={s.anchor || undefined} className="s s-hero hs-hero">
+      <DepthFrame>
+        <div className="hs-frame">
+          <i className="hs-rule hs-rule--t" />
+          <i className="hs-rule hs-rule--r" />
+          <i className="hs-rule hs-rule--b" />
+          <i className="hs-rule hs-rule--l" />
+          <div className="hs-window">
+            {s.image ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img className="hs-photo" src={s.image} alt="" fetchPriority="high" decoding="async" />
+            ) : (
+              <span className="hs-photo hs-photo--empty" />
+            )}
+            <i className="hs-depth" />
           </div>
         </div>
-        <div className="audit-ledger" data-reveal="up" data-delay="0.3">
-          <div className="audit-ledger__head">
-            <span>{month}</span>
-            <span className="audit-ledger__tab">{site.business.legalName ? site.name : month}</span>
-          </div>
-          <Checklist items={rows} done={pick(site.lang, { ru: 'Всё сходится · отчёты сданы в срок', uz: 'Hammasi mos · hisobotlar o‘z vaqtida topshirildi', en: 'Everything balances · filed on time' })} />
-          <svg className="audit-ledger__spark" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M0 52 L30 48 L60 50 L90 38 L120 41 L150 30 L180 33 L210 22 L240 25 L270 14 L300 10" pathLength={1} />
-          </svg>
+        {marks.length ? (
+          <ul className="hs-marks" aria-label={pick(site.lang, { ru: 'Что сходится каждый месяц', uz: 'Har oy nimalar mos keladi', en: 'What balances every month' })}>
+            {marks.map((w, i) => (
+              <li key={w} className={`hs-mark hs-mark--${i}`} style={{ ['--i' as string]: i }}>
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <rect x="1" y="1" width="18" height="18" />
+                  <path d="M5 10.5 L8.5 14 L15 6.5" pathLength={1} />
+                </svg>
+                {w}
+              </li>
+            ))}
+          </ul>
+        ) : null}
+      </DepthFrame>
+      <div className="hs-text">
+        {s.eyebrow ? <p className="hs-eyebrow hs-in">{s.eyebrow}</p> : null}
+        <h1 className="hs-title" aria-label={s.title || site.name}>
+          {lines.map((l, i) => (
+            <span key={i} className="hs-title__mask" aria-hidden="true">
+              <span className="hs-title__line" style={{ ['--i' as string]: i }}>
+                {l}
+              </span>
+            </span>
+          ))}
+        </h1>
+        {s.subtitle ? <p className="hs-sub hs-in">{s.subtitle}</p> : null}
+        <div className="hs-ctas hs-in">
+          {s.cta.label ? (
+            <a className="audit-btn" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
+          ) : null}
+          {s.ctaSecondary.label ? (
+            <a className="audit-btn audit-btn--ghost" href={s.ctaSecondary.href || '#'}>
+              {s.ctaSecondary.label}
+            </a>
+          ) : null}
         </div>
       </div>
     </section>
