@@ -128,14 +128,9 @@
       "title": "",
       "items": [
         {
-          "value": "40",
-          "suffix": "+",
-          "label": "companies we support"
-        },
-        {
-          "value": "9",
+          "value": "1",
           "suffix": "",
-          "label": "accountants on the team"
+          "label": "personal accountant per company"
         },
         {
           "value": "24",
@@ -143,9 +138,14 @@
           "label": "to reply on working days"
         },
         {
+          "value": "12",
+          "suffix": "",
+          "label": "month-end closes a year"
+        },
+        {
           "value": "0",
           "suffix": "",
-          "label": "late returns last year"
+          "label": "hidden extra charges"
         }
       ]
     },
