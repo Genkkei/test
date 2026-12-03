@@ -2,50 +2,58 @@
 
 import { pick } from '@/lib/i18n'
 import { useEffect, useRef, useState } from 'react'
-import { ShaderCanvas } from '@/motion/shader'
 
-/* Глянцевые капли: поле метаболов (сумма r²/d²), нормаль из градиента поля, сверху —
- * узкий белый блик и мягкий рефлекс, как у блеска для губ Rhode. Одна капля следует за курсором. */
-const DROPS = `
-float field(vec2 p){
-  float f=0.;
-  for(int i=0;i<6;i++){
-    float fi=float(i);
-    vec2 c=vec2(sin(uTime*.12*(1.+fi*.17)+fi*1.7)*.62+.18, cos(uTime*.1*(1.+fi*.13)+fi*2.3)*.34-.02);
-    f+=min((.016+.005*fi)/max(dot(p-c,p-c),1e-4),3.);
-  }
-  vec2 m=(uMouse-.5)*vec2(uRes.x/uRes.y,1.);
-  f+=min(.012/max(dot(p-m,p-m),1e-4),3.);
-  return f;
-}
-void main(){
-  vec2 p=(gl_FragCoord.xy-.5*uRes)/uRes.y;
-  p.y+=uScroll*.4;
-  float f=field(p);
-  float e=.004;
-  vec2 g=vec2(field(p+vec2(e,0.))-f,field(p+vec2(0.,e))-f)/e;
-  float mask=smoothstep(.85,1.05,f);
-  // у центров капель поле обрезано, градиент там нулевой — без клампа там были тёмные точки
-  vec2 gg=g*.012; float gl=length(gg); if(gl>2.5) gg*=2.5/gl;
-  vec3 n=normalize(vec3(-gg,1.));
-  vec3 l=normalize(vec3(-.45,.6,.75));
-  float diff=clamp(dot(n,l),0.,1.);
-  float spec=pow(max(dot(n,normalize(l+vec3(0.,0.,1.))),0.),70.);
-  float rim=pow(1.-n.z,2.);
-  vec2 uv=gl_FragCoord.xy/uRes;
-  vec3 bg=mix(uC1,uC2,smoothstep(0.,1.,uv.y*.8+.1*snoise(uv*2.+uTime*.03)));
-  vec3 drop=mix(uC2,uC3,.28+.25*diff);
-  drop+=rim*.18*vec3(1.,.9,.92);
-  drop+=spec*.85;
-  // мягкая тень под каплей
-  float sh=smoothstep(.55,.95,field(p+vec2(.015,.03)))*(1.-mask);
-  vec3 col=mix(bg*(1.-sh*.08),drop,mask);
-  col+=(hash(gl_FragCoord.xy+fract(uTime))-.5)*.02;
-  gl_FragColor=vec4(col,1.);
-}`
-
-export function DropsCanvas({ colors }: { colors: string[] }) {
-  return <ShaderCanvas frag={DROPS} colors={colors} className="petal-canvas" maxDpr={1.25} scale={0.8} />
+/*
+ * Линза первого экрана: блик на стекле капли идёт за курсором, фото чуть смещается навстречу —
+ * как лупа над лепестком. Без мыши (телефон) блик медленно плывёт сам. Только transform и
+ * custom properties, без перерисовки; при reduced-motion — неподвижно.
+ */
+export function LensGlint({ children }: { children: React.ReactNode }) {
+  const ref = useRef<HTMLElement>(null)
+  useEffect(() => {
+    const el = ref.current
+    if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    let tx = 0.35, ty = 0.3, x = tx, y = ty, raf = 0, t0 = performance.now(), mouse = false
+    const tick = (t: number) => {
+      if (!mouse) {
+        const k = (t - t0) / 1000
+        tx = 0.5 + Math.cos(k * 0.35) * 0.18
+        ty = 0.4 + Math.sin(k * 0.27) * 0.14
+      }
+      x += (tx - x) * 0.08
+      y += (ty - y) * 0.08
+      el.style.setProperty('--gx', `${(x * 100).toFixed(2)}%`)
+      el.style.setProperty('--gy', `${(y * 100).toFixed(2)}%`)
+      el.style.setProperty('--px', `${((0.5 - x) * 14).toFixed(2)}px`)
+      el.style.setProperty('--py', `${((0.5 - y) * 14).toFixed(2)}px`)
+      raf = requestAnimationFrame(tick)
+    }
+    const move = (e: PointerEvent) => {
+      if (e.pointerType !== 'mouse') return
+      const r = el.getBoundingClientRect()
+      mouse = true
+      tx = Math.min(1.1, Math.max(-0.1, (e.clientX - r.left) / r.width))
+      ty = Math.min(1.1, Math.max(-0.1, (e.clientY - r.top) / r.height))
+    }
+    // кадры только пока линза на экране
+    const io = new IntersectionObserver(([en]) => {
+      cancelAnimationFrame(raf)
+      if (en.isIntersecting) raf = requestAnimationFrame(tick)
+    })
+    io.observe(el)
+    window.addEventListener('pointermove', move, { passive: true })
+    return () => {
+      io.disconnect()
+      cancelAnimationFrame(raf)
+      window.removeEventListener('pointermove', move)
+    }
+  }, [])
+  return (
+    <figure ref={ref} className="bl-lens" aria-hidden="true">
+      <div className="bl-lens__glass">{children}</div>
+      <i className="bl-lens__glint" />
+    </figure>
+  )
 }
 
 /** Шапка: прозрачная над каплями, дальше — молочная с тонкой линией. */

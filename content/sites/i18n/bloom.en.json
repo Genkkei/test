@@ -5,7 +5,7 @@
   "nav": {
     "cta": {
       "label": "Book",
-      "href": "tel:+998712000041"
+      "href": "tel:+998000000000"
     }
   },
   "listing": {
@@ -15,20 +15,20 @@
   },
   "seo": {
     "title": "Your Company — beauty salon and cosmetology in Tashkent",
-    "description": "Facials, cleansing and peels, manicure, brows and lashes, massage at Your Company on Mirabad. Sterile tools, online booking, open daily 9:00–21:00.",
+    "description": "Facials, cleansing and peels, manicure, brows and lashes, massage at Your Company in the city centre. Sterile tools, online booking, open daily 9:00–21:00.",
     "keywords": [
       "beauty salon Tashkent",
       "cosmetologist Tashkent",
       "facial cleansing",
-      "manicure Mirabad",
+      "manicure Tashkent",
       "brow lamination",
       "facial massage"
     ],
-    "answer": "Your Company is a beauty salon at 18 Mirabad St in Tashkent: facials and cleansing from 350,000 UZS, manicure with polish from 180,000 UZS, brows and lashes from 150,000 UZS, massage from 300,000 UZS. Open daily 9:00–21:00, book by phone +998 71 200-00-41 or on Telegram."
+    "answer": "Your Company is a beauty salon in Tashkent, Your address: facials and cleansing from 350,000 UZS, manicure with polish from 180,000 UZS, brows and lashes from 150,000 UZS, massage from 300,000 UZS. Open daily 9:00–21:00, book by phone +998 00 000-00-00 or on Telegram."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "18 Mirabad St",
+    "street": "Your address",
     "city": "Tashkent",
     "region": "Tashkent",
     "areaServed": "Tashkent"
@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "Skin you want to touch",
-      "eyebrow": "Beauty bar · Mirabad · daily 9–21",
+      "eyebrow": "Beauty bar · city centre · daily 9–21",
       "subtitle": "Facials, manicure, brows and massage in one light-filled space. Come for an hour — leave rested.",
       "words": [
         "Facials",
@@ -51,7 +51,7 @@
       ],
       "cta": {
         "label": "Book",
-        "href": "tel:+998712000041"
+        "href": "tel:+998000000000"
       },
       "ctaSecondary": {
         "label": "See prices",
@@ -228,7 +228,7 @@
       "items": [
         {
           "q": "How do I book?",
-          "a": "By phone +998 71 200-00-41 or on Telegram @yourcompany. We confirm your booking by message the day before."
+          "a": "By phone +998 00 000-00-00 or on Telegram @yourcompany. We confirm your booking by message the day before."
         },
         {
           "q": "Are there contraindications for cleansing and peels?",
@@ -257,10 +257,10 @@
       "type": "contact",
       "label": "Booking",
       "title": "Come for an hour of quiet",
-      "text": "We’re open daily 9:00–21:00 on Mirabad, with parking nearby.",
+      "text": "We’re open daily 9:00–21:00 in the city centre, with parking nearby.",
       "cta": {
         "label": "Call to book",
-        "href": "tel:+998712000041"
+        "href": "tel:+998000000000"
       }
     }
   ]
