@@ -16,7 +16,7 @@
   },
   "seo": {
     "title": "Your Company — tea shop and tea room in Tashkent",
-    "description": "Loose-leaf green, black, oolong and pu-erh, teaware and tastings. A tea room on Sebzor, tea delivery across Uzbekistan, loose tea from 50 g.",
+    "description": "Loose-leaf green, black, oolong and pu-erh, teaware and tastings. A tea room in the old town, tea delivery across Uzbekistan, loose tea from 50 g.",
     "keywords": [
       "tea shop Tashkent",
       "loose leaf tea",
@@ -25,11 +25,11 @@
       "tea room Tashkent",
       "tea ceremony Tashkent"
     ],
-    "answer": "Your Company is a tea shop and tea room at 14 Sebzor Street in Tashkent, open daily from 10:00 to 22:00. Loose tea is sold from 50 g: Sencha green tea is 65,000 UZS and Tie Guan Yin oolong 95,000 UZS per 50 g. A pot of tea in the tea room starts at 45,000 UZS, a five-tea tasting is 180,000 UZS, and delivery in Tashkent takes one day."
+    "answer": "Your Company is a tea shop and tea room in Tashkent (Your address), open daily from 10:00 to 22:00. Loose tea is sold from 50 g: Sencha green tea is 65,000 UZS and Tie Guan Yin oolong 95,000 UZS per 50 g. A pot of tea in the tea room starts at 45,000 UZS, a five-tea tasting is 180,000 UZS, and delivery in Tashkent takes one day."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "14 Sebzor St",
+    "street": "Your address",
     "city": "Tashkent",
     "region": "Tashkent",
     "areaServed": "Tashkent, delivery across Uzbekistan",
@@ -48,7 +48,7 @@
       "type": "hero",
       "label": "",
       "title": "Time to brew",
-      "eyebrow": "Tea house · 14 Sebzor",
+      "eyebrow": "Tea house · Your city",
       "subtitle": "Loose-leaf tea from China, Japan, India and Sri Lanka, handmade teaware and a tea room where you can try everything before you buy.",
       "words": [
         "Tie Guan Yin",
@@ -84,7 +84,7 @@
       "type": "about",
       "label": "The house",
       "title": "Tea, unhurried",
-      "text": "We opened the tea house in an old building on Sebzor so that tea could be a pause again, not a teabag on the run. The shelves hold about 60 teas that we bring directly from small growers and taste ourselves. In the tea room we brew in gaiwans and piyalas, and in the shop we’ll help you choose a tea for your taste and the water you have at home.",
+      "text": "We opened the tea house in an old building so that tea could be a pause again, not a teabag on the run. The shelves hold about 60 teas that we bring directly from small growers and taste ourselves. In the tea room we brew in gaiwans and piyalas, and in the shop we’ll help you choose a tea for your taste and the water you have at home.",
       "image": ""
     },
     {
@@ -243,7 +243,7 @@
       "id": "gallery",
       "type": "gallery",
       "label": "Tea room",
-      "title": "A quiet courtyard on Sebzor",
+      "title": "A quiet courtyard in an old house",
       "items": [
         {
           "caption": "The room overlooking the yard",

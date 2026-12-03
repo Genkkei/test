@@ -17,32 +17,6 @@ import { Rotator } from './client'
 const tel = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`
 const TIN = ['#2f4a2e', '#7a2f2a', '#c49a3a', '#24384f', '#5b3a5a', '#3f6b5c']
 
-/** Пиала с паром: три струйки пара поднимаются и тают по очереди. */
-function Cup() {
-  return (
-    <svg className="leaf-cup" viewBox="0 0 240 240" aria-hidden="true">
-      <g className="leaf-cup__steam" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round">
-        <path d="M96 96 C84 78 108 66 96 46 C88 32 100 22 98 12" />
-        <path d="M120 100 C108 80 132 70 120 50 C112 36 124 24 122 10" />
-        <path d="M144 96 C132 78 156 66 144 46 C136 32 148 22 146 12" />
-      </g>
-      <ellipse cx="120" cy="196" rx="70" ry="10" fill="currentColor" opacity=".12" />
-      <path d="M48 120 h144 c0 44 -30 74 -72 74 s-72 -30 -72 -74 z" fill="var(--accent)" />
-      <path d="M48 120 h144 c0 44 -30 74 -72 74 s-72 -30 -72 -74 z" fill="url(#leafGlaze)" />
-      <ellipse cx="120" cy="120" rx="72" ry="12" fill="var(--fg)" />
-      <ellipse cx="120" cy="121" rx="64" ry="8" fill="#b9873a" />
-      <path d="M70 140 q50 22 100 0" stroke="#fff" strokeOpacity=".35" strokeWidth="3" fill="none" />
-      <defs>
-        <linearGradient id="leafGlaze" x1="0" x2="1">
-          <stop offset="0" stopColor="#fff" stopOpacity=".25" />
-          <stop offset=".5" stopColor="#fff" stopOpacity="0" />
-          <stop offset="1" stopColor="#000" stopOpacity=".18" />
-        </linearGradient>
-      </defs>
-    </svg>
-  )
-}
-
 function Leaf({ className = '' }: { className?: string }) {
   return (
     <svg className={`leaf-leaf ${className}`} viewBox="0 0 100 100" aria-hidden="true">
@@ -143,36 +117,55 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Лист (отпечаток choy, craft.skeleton unfurl-leaf-window): посреди экрана — крошечный скрученный
+ * шарик улуна, вокруг него трижды расходится настой (три пролива, каждый темнее), под ним счёт
+ * пролива. Потом шарик раскручивается в большое окно-лист — внутри лист на просвет, — и отходит
+ * вправо; слева заголовок строками. Маска окна — та же форма листа, что у значка шаблона.
+ */
+const LEAF_MASK = `url("data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 160"><path d="M50 2C90 32 98 96 50 158C2 96 10 32 50 2Z"/></svg>')}")`
+
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const lines = (s.title || site.name).split(/\s+/).filter(Boolean)
   return (
-    <section id={s.anchor || undefined} className="s s-hero leaf-hero">
-      <Leaf className="leaf-hero__float leaf-hero__float--a" />
-      <Leaf className="leaf-hero__float leaf-hero__float--b" />
-      <Leaf className="leaf-hero__float leaf-hero__float--c" />
-      <div className="leaf-hero__inner">
-        {s.eyebrow ? (
-          <p className="leaf-hero__eyebrow leaf-in" style={{ ['--d' as string]: '.1s' }}>
-            {s.eyebrow}
-          </p>
-        ) : null}
-        <div className="leaf-hero__cup leaf-in" style={{ ['--d' as string]: '.2s' }}>
-          <Cup />
+    <section id={s.anchor || undefined} className="s s-hero cy-hero" style={{ ['--leaf' as string]: LEAF_MASK }}>
+      <div className="cy-steep" aria-hidden="true">
+        <i style={{ ['--i' as string]: 0 }} />
+        <i style={{ ['--i' as string]: 1 }} />
+        <i style={{ ['--i' as string]: 2 }} />
+      </div>
+      <p className="cy-count" aria-hidden="true">
+        <span className="cy-count__n" /> {pick(site.lang, { ru: 'пролив', uz: 'damlash', en: 'steep' })}
+      </p>
+      <div className="cy-leaf" aria-hidden="true">
+        <div className="cy-leaf__in">
+          {s.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+          ) : (
+            <Media alt="" seed={`${site.slug}-leaf`} colors={palette(site)} kind="waves" className="media" />
+          )}
         </div>
-        <h1 className="leaf-hero__title">
-          <span data-split="lines">{s.title || site.name}</span>
+      </div>
+      <div className="cy-text">
+        {s.eyebrow ? <p className="cy-eyebrow cy-in">{s.eyebrow}</p> : null}
+        <h1 className="cy-title" aria-label={s.title || site.name}>
+          {lines.map((l, i) => (
+            <span key={i} className="cy-title__mask" aria-hidden="true">
+              <span className="cy-title__line" style={{ ['--i' as string]: i }}>
+                {l}
+              </span>
+            </span>
+          ))}
         </h1>
         {s.words.length ? (
-          <p className="leaf-hero__rot leaf-in" style={{ ['--d' as string]: '.7s' }}>
+          <p className="leaf-hero__rot cy-rot cy-in">
             <span>{pick(site.lang, { ru: 'Сегодня заваривают', uz: 'Bugun damlanmoqda', en: 'Brewing today' })}</span>
             <Rotator words={s.words} />
           </p>
         ) : null}
-        {s.subtitle ? (
-          <p className="leaf-hero__sub leaf-in" style={{ ['--d' as string]: '.85s' }}>
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="leaf-hero__ctas leaf-in" style={{ ['--d' as string]: '1s' }}>
+        {s.subtitle ? <p className="cy-sub cy-in">{s.subtitle}</p> : null}
+        <div className="cy-ctas cy-in">
           {s.cta.label ? (
             <a className="btn btn--primary" href={s.cta.href || '#'} data-magnetic>
               {s.cta.label}
