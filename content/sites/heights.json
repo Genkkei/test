@@ -17,7 +17,8 @@
     "line": "#bdb7ab",
     "display": "Geist",
     "body": "JetBrains Mono",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "RealEstateAgent",
@@ -82,13 +83,13 @@
       "anchor": "",
       "label": "",
       "title": "Дома выше ожиданий",
-      "eyebrow": "Девелопер · Ташкент · с 2014",
-      "subtitle": "Четыре жилых комплекса в Ташкенте: монолитный каркас, вентилируемые фасады, двор без машин и квартиры с готовой отделкой.",
+      "eyebrow": "Девелопер · Ваш город",
+      "subtitle": "Жилые комплексы бизнес-класса: монолитный каркас, вентилируемый фасад, двор без машин и квартиры с готовой отделкой.",
       "words": [
-        "9 сданных домов",
-        "1 860 квартир",
-        "4 района",
-        "Рассрочка 0%"
+        "Монолитный каркас",
+        "Вентфасад",
+        "Двор без машин",
+        "Готовая отделка"
       ],
       "cta": {
         "label": "Выбрать квартиру",
@@ -98,7 +99,7 @@
         "label": "Проекты",
         "href": "#projects"
       },
-      "image": "https://images.unsplash.com/photo-1626705337675-c5b4c5756172?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwcmVzaWRlbnRpYWwlMjB0b3dlciUyMGZhY2FkZXxlbnwxfDB8fHwxNzk1NDk0NTA5fDA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/heights-f2a91e4b9f72525216ee.webp"
     },
     {
       "id": "mq",
@@ -124,7 +125,7 @@
       "label": "Компания",
       "title": "Строим медленно, чтобы жить было долго",
       "text": "Мы проектируем дом от двора, а не от этажности: сначала свет, тишина и маршруты, потом — квадратные метры. Каждый проект проходит независимую экспертизу, строительство ведёт наш генподрядчик, а после сдачи домом управляет своя управляющая компания.",
-      "image": "https://images.unsplash.com/photo-1563166423-482a8c14b2d6?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NHx8Y29uc3RydWN0aW9uJTIwY29uY3JldGUlMjBidWlsZGluZyUyMHNpdGV8ZW58MXwwfHx8MTc5NTQ5NDUxNHww&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "image": "/media/heights-838c5d5603bb5a4369b2.webp"
     },
     {
       "id": "projects",
@@ -169,24 +170,24 @@
       "title": "",
       "items": [
         {
-          "value": "9",
-          "suffix": "домов",
-          "label": "сдано в срок или раньше"
+          "value": "3,1",
+          "suffix": "м",
+          "label": "высота потолков"
         },
         {
-          "value": "1 860",
+          "value": "0",
           "suffix": "",
-          "label": "семей уже живут в наших домах"
+          "label": "машин во дворе"
         },
         {
-          "value": "12",
-          "suffix": "лет",
-          "label": "на рынке Ташкента"
+          "value": "2",
+          "suffix": "",
+          "label": "лифта в каждом подъезде"
         },
         {
-          "value": "36",
-          "suffix": "мес",
-          "label": "рассрочка без переплаты"
+          "value": "100",
+          "suffix": "%",
+          "label": "квартир с готовой отделкой"
         }
       ]
     },
@@ -361,6 +362,35 @@
     {
       "by": "Marija Zaric",
       "url": "https://unsplash.com/@simplicity?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Matt Reames",
+      "url": "https://unsplash.com/@mattreames?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "G",
+      "url": "https://unsplash.com/@visualsbying?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Pierre Châtel-Innocenti",
+      "url": "https://unsplash.com/@chatelp?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Этажи: по тёмной площадке проводят нулевую отметку, и дом со снимка встаёт перекрытиями снизу вверх, слева растут высотные отметки",
+    "label": "JetBrains Mono 400",
+    "skeleton": "floor-stack-elevation",
+    "signature": "floor-by-floor-pour",
+    "sequence": [
+      "ground-line",
+      "floors-pour",
+      "level-marks",
+      "slab-flash",
+      "title-lines",
+      "ctas",
+      "spec-strip"
+    ],
+    "ease": "0.7,0,0.15,1",
+    "surface": "spec-sheet"
+  }
 }

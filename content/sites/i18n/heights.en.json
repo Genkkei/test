@@ -39,13 +39,13 @@
       "type": "hero",
       "label": "",
       "title": "Homes above expectations",
-      "eyebrow": "Developer · Tashkent · since 2014",
-      "subtitle": "Four residential complexes in Tashkent: monolithic frames, ventilated facades, car-free courtyards and apartments with a ready finish.",
+      "eyebrow": "Developer · Your city",
+      "subtitle": "Business-class residential complexes: monolithic frame, ventilated facade, car-free courtyard and apartments with a ready finish.",
       "words": [
-        "9 buildings delivered",
-        "1,860 apartments",
-        "4 districts",
-        "0% instalments"
+        "Monolithic frame",
+        "Ventilated facade",
+        "Car-free courtyard",
+        "Ready finish"
       ],
       "cta": {
         "label": "Choose an apartment",
@@ -118,24 +118,24 @@
       "title": "",
       "items": [
         {
-          "value": "9",
-          "suffix": "buildings",
-          "label": "delivered on time or early"
+          "value": "3.1",
+          "suffix": "m",
+          "label": "ceiling height"
         },
         {
-          "value": "1 860",
+          "value": "0",
           "suffix": "",
-          "label": "families already live in our buildings"
+          "label": "cars in the courtyard"
         },
         {
-          "value": "12",
-          "suffix": "yrs",
-          "label": "on the Tashkent market"
+          "value": "2",
+          "suffix": "",
+          "label": "lifts in every entrance"
         },
         {
-          "value": "36",
-          "suffix": "mo",
-          "label": "instalments with no mark-up"
+          "value": "100",
+          "suffix": "%",
+          "label": "apartments with a ready finish"
         }
       ]
     },

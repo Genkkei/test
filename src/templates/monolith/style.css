@@ -44,7 +44,75 @@
 .tpl-monolith .mmenu__panel .mmenu__cta { border-radius: 0; font-weight: 500; text-transform: none; letter-spacing: 0; }
 @media (max-width: 960px) { .mono-header { grid-template-columns: 1fr auto; } .mono-nav, .mono-floor, .mono-header__cta { display: none; } }
 
-/* первый экран */
+/* первый экран heights: дом встаёт этажами */
+.ht-hero {
+  --e: cubic-bezier(.7, 0, .15, 1);
+  --h: calc(100% / 10);
+  --t0: .55s;
+  --fl: .11s;
+  position: relative; min-height: 100svh; padding: 56px 0 0 !important; overflow: hidden; isolation: isolate; background: #151515; color: #fff;
+}
+.ht-build { position: absolute; inset: 56px 0 0; transform-origin: 50% 100%; animation: htSettle 2.8s var(--t0) cubic-bezier(.2, .7, .2, 1) both; }
+/* каждый этаж — тот же снимок, обрезанный своей полосой; заливка растёт от плиты вверх */
+.ht-floor {
+  position: absolute; inset: 0; background: #2a2724 center / cover no-repeat;
+  clip-path: inset(calc(100% - (var(--k) + 1) * var(--h)) 0 calc(var(--k) * var(--h)) 0);
+  animation: htPour .75s calc(var(--t0) + var(--k) * var(--fl)) var(--e) both;
+}
+.ht-floor > * { position: absolute; inset: 0; }
+/* плита: тонкая терракотовая кромка вспыхивает на верху каждого этажа и гаснет */
+.ht-floor::after { content: ''; position: absolute; left: 0; right: 0; bottom: calc((var(--k) + 1) * var(--h)); height: 2px; background: var(--accent); box-shadow: 0 0 18px var(--accent); opacity: 0; animation: htSlab .9s calc(var(--t0) + var(--k) * var(--fl) + .35s) ease-out both; }
+.ht-ground { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--accent); transform-origin: 0 50%; animation: htGround .5s .1s var(--e) both, htFade .6s calc(var(--t0) + .4s) reverse forwards; }
+.ht-zero { position: absolute; left: var(--pad); bottom: 10px; font-family: var(--font-body); font-size: 11px; color: #fff; opacity: .8; animation: htUp .4s .25s both, htFade .5s calc(var(--t0) + .3s) reverse forwards; }
+.ht-levels { position: absolute; left: var(--pad); top: 0; bottom: 0; margin: 0; padding: 0; list-style: none; pointer-events: none; }
+.ht-levels li { position: absolute; left: 0; bottom: calc((var(--k) + 1) * var(--h)); translate: 0 50%; display: flex; align-items: center; gap: 8px; font-family: var(--font-body); font-size: 10px; letter-spacing: .04em; white-space: nowrap; color: #fff; text-shadow: 0 1px 6px rgba(0, 0, 0, .7); animation: htUp .5s calc(var(--t0) + var(--k) * var(--fl) + .3s) var(--e) both; }
+.ht-levels li::before { content: ''; width: 14px; height: 1px; background: currentColor; }
+.ht-levels li:last-child { color: var(--accent); font-weight: 600; }
+/* тень под текстом по центру — читается на любом фасаде */
+.ht-shade { position: absolute; inset: 0; background: radial-gradient(62% 56% at 50% 50%, rgba(12, 11, 10, .62), rgba(12, 11, 10, .22) 75%, rgba(12, 11, 10, .12)); animation: htFade .9s calc(var(--t0) + 10 * var(--fl) + .2s) both; }
+.ht-text { position: relative; z-index: 2; min-height: calc(100svh - 56px); display: grid; align-content: center; justify-items: center; gap: 22px; padding: 64px var(--pad) 120px; text-align: center; }
+.ht-eyebrow { margin: 0; font-family: var(--font-body); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; display: flex; gap: 10px; align-items: center; }
+.ht-eyebrow::before { content: '▲'; color: var(--accent); font-size: 9px; }
+.ht-title { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: clamp(48px, 9.6vw, 184px); line-height: .94; letter-spacing: -.065em; text-transform: uppercase; }
+.ht-title__mask { display: block; overflow: hidden; padding: .2em .04em .06em; margin-top: -.2em; }
+.ht-title__line { display: block; white-space: nowrap; animation: htRise 1s calc(var(--t0) + 10 * var(--fl) + .35s + var(--i) * .12s) var(--e) both; }
+.ht-sub { margin: 0; max-width: 52ch; font-size: 14px; line-height: 1.6; color: rgba(255, 255, 255, .86); }
+.ht-ctas { display: flex; justify-content: center; flex-wrap: wrap; }
+.ht-hero .btn--primary { background: #fff; color: #151515; }
+.ht-hero .btn--primary:hover { background: var(--accent); color: #fff; }
+.ht-hero .btn--ghost { border-color: #fff; color: #fff; border-left: 0; }
+.ht-hero .btn--ghost:hover { background: #fff; color: #151515; }
+.ht-in { animation: htUp .8s calc(var(--t0) + 10 * var(--fl) + .75s) var(--e) both; }
+.ht-eyebrow.ht-in { animation-delay: calc(var(--t0) + 10 * var(--fl) + .2s); }
+.ht-words { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; padding: 0; list-style: none; }
+.ht-words li { display: flex; gap: 10px; align-items: baseline; padding: 14px var(--pad); border-top: 1px solid rgba(255, 255, 255, .3); border-left: 1px solid rgba(255, 255, 255, .3); background: rgba(12, 11, 10, .35); backdrop-filter: blur(6px); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; animation: htUp .7s calc(var(--t0) + 10 * var(--fl) + 1s + var(--i) * .08s) var(--e) both; }
+.ht-words li:first-child { border-left: 0; }
+.ht-words small { color: var(--accent); font-size: 9px; }
+.tpl-monolith:has(.ht-hero) .mono-header { animation: htFade .7s calc(.55s + 1.1s + .4s) both; }
+
+@keyframes htPour { from { clip-path: inset(calc(100% - var(--k) * var(--h)) 0 calc(var(--k) * var(--h)) 0); } }
+@keyframes htSettle { from { transform: scale(1.06); } }
+@keyframes htSlab { 0% { opacity: 0; } 25% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes htGround { from { transform: scaleX(0); } }
+@keyframes htRise { from { transform: translateY(140%); } }
+@keyframes htUp { from { opacity: 0; transform: translateY(12px); } }
+@keyframes htFade { from { opacity: 0; } }
+
+@media (max-width: 760px) {
+  .ht-levels li { font-size: 9px; }
+  .ht-levels li:nth-child(odd):not(:last-child) { display: none; }
+  .ht-title { font-size: clamp(38px, 12.4vw, 72px); }
+  .ht-text { padding: 48px var(--pad) 150px; gap: 18px; }
+  .ht-ctas .btn { flex: 1; }
+  .ht-words { grid-template-columns: 1fr 1fr; }
+  .ht-words li:nth-child(3) { border-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ht-hero *, .ht-hero *::after, .tpl-monolith:has(.ht-hero) .mono-header { animation: none !important; }
+  .ht-ground, .ht-zero { display: none; }
+}
+
+/* первый экран (прежний) */
 .mono-hero { padding: 56px 0 0; }
 .mono-hero__top { padding: clamp(28px, 4vw, 56px) var(--pad) clamp(18px, 2vw, 28px); }
 .mono-hero__meta { display: flex; justify-content: space-between; gap: 16px; font-size: 11px; text-transform: uppercase; color: var(--muted); margin-bottom: clamp(14px, 2vw, 26px); }

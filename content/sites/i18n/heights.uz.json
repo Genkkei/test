@@ -39,13 +39,13 @@
       "type": "hero",
       "label": "",
       "title": "Kutilganidan baland uylar",
-      "eyebrow": "Quruvchi · Toshkent · 2014 yildan",
-      "subtitle": "Toshkentdagi to‘rtta turar-joy majmuasi: monolit karkas, shamollatiladigan fasadlar, mashinasiz hovli va tayyor pardozli kvartiralar.",
+      "eyebrow": "Quruvchi · Sizning shahringiz",
+      "subtitle": "Biznes-klass turar-joy majmualari: monolit karkas, ventilyatsiyalanadigan fasad, mashinasiz hovli va tayyor pardozli kvartiralar.",
       "words": [
-        "9 ta topshirilgan uy",
-        "1 860 ta kvartira",
-        "4 ta tuman",
-        "0% muddatli to‘lov"
+        "Monolit karkas",
+        "Ventfasad",
+        "Mashinasiz hovli",
+        "Tayyor pardoz"
       ],
       "cta": {
         "label": "Kvartira tanlash",
@@ -118,24 +118,24 @@
       "title": "",
       "items": [
         {
-          "value": "9",
-          "suffix": "uy",
-          "label": "muddatida yoki oldinroq topshirilgan"
+          "value": "3,1",
+          "suffix": "m",
+          "label": "shift balandligi"
         },
         {
-          "value": "1 860",
+          "value": "0",
           "suffix": "",
-          "label": "oila allaqachon uylarimizda yashaydi"
+          "label": "hovlida mashina"
         },
         {
-          "value": "12",
-          "suffix": "yil",
-          "label": "Toshkent bozorida"
+          "value": "2",
+          "suffix": "",
+          "label": "har bir kirishda lift"
         },
         {
-          "value": "36",
-          "suffix": "oy",
-          "label": "ortiqcha to‘lovsiz muddatli to‘lov"
+          "value": "100",
+          "suffix": "%",
+          "label": "tayyor pardozli kvartiralar"
         }
       ]
     },
