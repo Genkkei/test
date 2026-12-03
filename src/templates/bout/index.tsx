@@ -92,58 +92,63 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Удар (отпечаток jang): на тёмном экране отсчёт 3 · 2 · 1, затем удар — вспышка, ударная волна
+ * раскрывает снимок зала на весь экран, кадр вздрагивает. Заголовок вбивается слева по слову,
+ * справа — табло раунда. Асимметрия: текст держит левую треть, удар приходит в центр снимка.
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   const words = (s.title || site.name).split(' ')
   return (
-    <section id={s.anchor || undefined} className="s s-hero bout-hero">
-      <div className="bout-hero__slash" aria-hidden="true" />
-      <div className="bout-hero__ropes" aria-hidden="true">
-        <i />
-        <i />
-        <i />
+    <section id={s.anchor || undefined} className="s s-hero jg-hero">
+      <div className="jg-count" aria-hidden="true">
+        {['3', '2', '1'].map((n, i) => (
+          <b key={n} style={{ ['--i' as string]: i }}>
+            {n}
+          </b>
+        ))}
       </div>
-      <div className="bout-hero__inner">
-        {s.eyebrow ? (
-          <p className="bout-hero__eyebrow" data-reveal="fade">
-            {s.eyebrow}
-          </p>
+      <div className="jg-shot" aria-hidden="true">
+        {s.image ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={s.image} alt="" fetchPriority="high" decoding="async" />
         ) : null}
-        <h1 className="bout-hero__title">
+        <i className="jg-shade" />
+      </div>
+      <i className="jg-flash" aria-hidden="true" />
+      <i className="jg-ring" aria-hidden="true" />
+      <div className="jg-in">
+        {s.eyebrow ? <p className="jg-eyebrow jg-up">{s.eyebrow}</p> : null}
+        <h1 className="jg-title" aria-label={s.title || site.name}>
           {words.map((w, i) => (
-            <span key={i} className="bout-hero__word" style={{ ['--bout-i' as string]: i }}>
-              <span>{w}</span>{' '}
+            <span key={i} className="jg-word" aria-hidden="true" style={{ ['--i' as string]: i }}>
+              {w}
             </span>
           ))}
         </h1>
-        <div className="bout-hero__foot">
-          <RoundTimer labels={{ round: pick(site.lang, { ru: 'Раунд', uz: 'Raund', en: 'Round' }), fight: pick(site.lang, { ru: 'Бой', uz: 'Jang', en: 'Fight' }), rest: pick(site.lang, { ru: 'Отдых', uz: 'Dam olish', en: 'Rest' }) }} />
-          <div className="bout-hero__copy">
-            {s.subtitle ? (
-              <p className="bout-hero__sub" data-reveal="up" data-delay="0.6">
-                {s.subtitle}
-              </p>
-            ) : null}
-            <div className="bout-hero__ctas" data-reveal="up" data-delay="0.75">
-              {s.cta.label ? (
-                <a className="bout-btn" href={s.cta.href || '#'} data-magnetic>
-                  {s.cta.label}
-                </a>
-              ) : null}
-              {s.ctaSecondary.label ? (
-                <a className="bout-btn bout-btn--ghost" href={s.ctaSecondary.href || '#'}>
-                  {s.ctaSecondary.label}
-                </a>
-              ) : null}
-            </div>
-          </div>
+        {s.subtitle ? <p className="jg-sub jg-up">{s.subtitle}</p> : null}
+        <div className="jg-ctas jg-up">
+          {s.cta.label ? (
+            <a className="bout-btn" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
+          ) : null}
+          {s.ctaSecondary.label ? (
+            <a className="bout-btn bout-btn--ghost" href={s.ctaSecondary.href || '#'}>
+              {s.ctaSecondary.label}
+            </a>
+          ) : null}
         </div>
         {s.words.length ? (
-          <ul className="bout-hero__card" data-reveal="up" data-delay="0.9">
+          <ul className="jg-tags jg-up">
             {s.words.map((w, i) => (
               <li key={i}>{w}</li>
             ))}
           </ul>
         ) : null}
+      </div>
+      <div className="jg-timer">
+        <RoundTimer labels={{ round: pick(site.lang, { ru: 'Раунд', uz: 'Raund', en: 'Round' }), fight: pick(site.lang, { ru: 'Бой', uz: 'Jang', en: 'Fight' }), rest: pick(site.lang, { ru: 'Отдых', uz: 'Dam olish', en: 'Rest' }) }} />
       </div>
     </section>
   )

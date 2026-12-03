@@ -17,12 +17,13 @@
     "line": "#2a3240",
     "display": "Oswald",
     "body": "Golos Text",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "ExerciseGym",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-84",
+    "phone": "+998 00 000-00-00",
     "email": "info@company.uz",
     "street": "ул. Бабура, 54",
     "city": "Ташкент",
@@ -88,7 +89,7 @@
       "anchor": "",
       "label": "",
       "title": "Бокс без страха",
-      "eyebrow": "Клуб единоборств · Ташкент",
+      "eyebrow": "Клуб единоборств · Ваш город",
       "subtitle": "Учим бить правильно и не бояться удара. Группы для новичков без спаррингов в первый месяц, персональные тренировки и подготовка к любительским турнирам.",
       "words": [
         "Первая тренировка бесплатно",
@@ -103,7 +104,7 @@
         "label": "Программы",
         "href": "#programs"
       },
-      "image": "https://images.unsplash.com/photo-1666374791604-4ab2490485ce?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8N3x8Ym94aW5nJTIwZ2xvdmVzJTIwbWFjcm8lMjBkYXJrfGVufDF8MHx8fDE3OTU0OTg2MDB8MA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/jang-decdfabccd00647736c0.webp"
     },
     {
       "id": "mq",
@@ -129,7 +130,7 @@
       "anchor": "about",
       "label": "Клуб",
       "title": "Ринг, двадцать мешков и тренеры, которые объясняют",
-      "text": "«Ваша компания» — это 600 м² в подвале на Бабура: полноразмерный ринг, двадцать мешков, зона функционала и раздевалки с душем. Наши тренеры выступали за сборную и сами начинали с нуля, поэтому не кричат, а показывают. Здесь занимаются студенты, айтишники, мамы после декрета и те, кто готовится к турниру.",
+      "text": "«Ваша компания» — это зал в подвале: полноразмерный ринг, двадцать мешков, зона функционала и раздевалки с душем. Наши тренеры сами начинали с нуля, поэтому не кричат, а показывают. Здесь занимаются студенты, айтишники, мамы после декрета и те, кто готовится к турниру.",
       "image": "https://images.unsplash.com/photo-1716306886418-f84f6d4c2f3a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NHx8Ym94aW5nJTIwZ3ltJTIwcHVuY2hpbmclMjBiYWdzfGVufDF8MHx8fDE3OTU0OTg2MDN8MA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
     },
     {
@@ -182,14 +183,9 @@
       "title": "",
       "items": [
         {
-          "value": "600",
-          "suffix": " м²",
-          "label": "зал на Бабура"
-        },
-        {
-          "value": "20",
-          "suffix": "",
-          "label": "боксёрских мешков"
+          "value": "3",
+          "suffix": " мин",
+          "label": "раунд, 1 минута отдыха"
         },
         {
           "value": "12",
@@ -197,9 +193,14 @@
           "label": "человек максимум в группе"
         },
         {
-          "value": "6",
+          "value": "1",
           "suffix": "",
-          "label": "тренеров в команде"
+          "label": "первая тренировка бесплатно"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "своей экипировки на старте"
         }
       ]
     },
@@ -379,6 +380,27 @@
     {
       "by": "Temple Noble Art",
       "url": "https://unsplash.com/@templenobleart?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Peter Scherbatykh",
+      "url": "https://unsplash.com/@sm83?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Удар: отсчёт 3-2-1 на тёмном экране, затем удар — вспышка и ударная волна раскрывают зал, кадр вздрагивает, заголовок вбивается по слову слева",
+    "label": "Oswald 600",
+    "skeleton": "left-slam-round-timer",
+    "signature": "punch-shockwave-shake",
+    "sequence": [
+      "countdown",
+      "impact-flash",
+      "shockwave-reveal",
+      "screen-shake",
+      "title-slam",
+      "ctas",
+      "round-timer"
+    ],
+    "ease": "0.2,0.9,0.1,1",
+    "surface": "round-card"
+  }
 }
