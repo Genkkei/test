@@ -49,9 +49,9 @@
       "id": "hero",
       "type": "hero",
       "label": "",
-      "title": "Insurance without the small print",
+      "title": "Car, home and health insurance with no mark-up",
       "eyebrow": "Insurance broker · Your city",
-      "subtitle": "We compare insurers’ offers, explain the terms in plain words and arrange your policy in 10 minutes. And if something happens, we stay with you until the payout.",
+      "subtitle": "We compare policies from several insurers, explain the terms before you sign and support you through a claim until it is paid. Online or in the office.",
       "words": [
         "Car",
         "Home",
@@ -73,8 +73,8 @@
     {
       "id": "services",
       "type": "services",
-      "label": "Policies",
-      "title": "What would you like to protect?",
+      "label": "Types of cover",
+      "title": "Choose what to insure",
       "intro": "Prices are a guide. We calculate the exact cost with several insurers based on your details.",
       "items": [
         {
@@ -119,23 +119,23 @@
       "id": "process",
       "type": "process",
       "label": "How it works",
-      "title": "Four messages to a policy",
+      "title": "How to get a policy",
       "items": [
         {
-          "title": "Tell us what to insure",
-          "text": "A car, a flat or a trip — plus a couple of details."
+          "title": "Request",
+          "text": "Tell us what to insure and the key details: a car, a home, a trip or a business."
         },
         {
-          "title": "Here are three options",
-          "text": "We compare insurers and explain the difference like a human."
+          "title": "Comparing offers",
+          "text": "We request terms from several insurers and show the differences: cover, deductible, exclusions."
         },
         {
-          "title": "I’ll take the second",
-          "text": "Pay by card, Payme or Click."
+          "title": "Payment",
+          "text": "Pay for the chosen policy by card, Payme or Click — at the insurer’s price."
         },
         {
-          "title": "Your policy is in Telegram",
-          "text": "The e-policy arrives at once; a paper original on request."
+          "title": "Your policy",
+          "text": "The e-policy arrives in Telegram or by email right after payment; a paper original on request."
         }
       ]
     },
@@ -171,7 +171,7 @@
       "id": "testimonials",
       "type": "testimonials",
       "label": "Reviews",
-      "title": "What people write",
+      "title": "Client reviews",
       "items": [
         {
           "quote": "Our upstairs neighbours flooded our new renovation. Your Company gathered the paperwork for me and I was paid in three weeks.",
@@ -218,7 +218,7 @@
       "id": "contact",
       "type": "contact",
       "label": "Contact",
-      "title": "Message us — we’ll find a policy today",
+      "title": "Get a policy quote today",
       "text": "We reply on Telegram within 15 minutes during working hours.",
       "cta": {
         "label": "Message on Telegram",

@@ -18,23 +18,23 @@
     "thanks": ""
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentda ayvon va metall konstruksiyalar",
+    "title": "«Sizning kompaniyangiz» — ayvon va metall konstruksiyalar",
     "description": "Avtomobil va terassa uchun ayvonlar, angarlar, omborlar va bino karkaslari kalit topshirish bilan: yuk hisobi, KM loyiha, tayyorlash va montaj. Onlayn narx kalkulyatori.",
     "keywords": [
-      "ayvon Toshkent",
+      "ayvon",
       "metall konstruksiyalar",
       "kalit topshiriladigan angar",
       "polikarbonat ayvon",
       "metall konstruksiyali ombor"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi Farg‘ona yo‘li, 31 da joylashgan muhandislik kompaniyasi: ayvon, angar va bino karkaslarini loyihalaydi, tayyorlaydi va o‘rnatadi. Polikarbonatli profil quvur ayvon — m² uchun 450 000 so‘mdan, profnastilli — 520 000 so‘mdan, angar — m² uchun 900 000 so‘mdan. Muhandis chaqiruvi va hisob bepul, konstruksiyalarga 10 yil kafolat."
+    "answer": "«Sizning kompaniyangiz» — muhandislik kompaniyasi: ayvonlar, angarlar va bino karkaslarini loyihalaydi, tayyorlaydi va o‘rnatadi. Polikarbonatli profil quvur ayvon — m² uchun 450 000 so‘mdan, profnastil bilan — 520 000 so‘mdan, angar — m² uchun 900 000 so‘mdan. Muhandis chiqishi va hisob bepul."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Farg‘ona yo‘li, 31",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent va O‘zbekiston viloyatlari",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
+    "areaServed": "Sizning shahringiz va viloyatlar",
     "socials": [
       {
         "name": "Telegram"
@@ -52,9 +52,9 @@
       "id": "hero",
       "type": "hero",
       "label": "",
-      "title": "Hisob-kitobli ayvon va karkaslar",
+      "title": "Metall konstruksiyalarni kalit topshirish asosida loyihalash va o‘rnatish",
       "eyebrow": "Loyiha · ishlab chiqarish · montaj",
-      "subtitle": "Metallni kesishdan oldin qor, shamol va gruntni hisoblaymiz. 1 200 m² o‘z sexi, montajchilar brigadalari va konstruksiyalarga 10 yil kafolat.",
+      "subtitle": "Metallni kesishdan oldin qor, shamol va gruntni hisoblaymiz. O‘z sexmizda payvandlaymiz, o‘z brigadalarimiz bilan o‘rnatamiz, kafolatni shartnomaga yozamiz.",
       "cta": {
         "label": "Muhandisni chaqirish",
         "href": "#order"
@@ -89,8 +89,8 @@
       "id": "services",
       "type": "services",
       "label": "Konstruksiyalar",
-      "title": "Nima quramiz",
-      "intro": "Narxlar — Toshkentda montaj bilan kalit topshirish uchun taxminiy; aniq smetani muhandis joyga borgandan keyin beradi.",
+      "title": "Konstruksiya turlari",
+      "intro": "Narxlar — montaj bilan kalit topshirish uchun taxminiy; aniq smetani muhandis joyga borgandan keyin beradi.",
       "items": [
         {
           "title": "Avtomobil ayvoni",
@@ -134,7 +134,7 @@
       "id": "calc",
       "type": "pricing",
       "label": "Kalkulyator",
-      "title": "Ayvon qancha turadi",
+      "title": "Ayvon narxini hisoblash",
       "intro": "",
       "items": [
         {
@@ -231,24 +231,24 @@
       "title": "",
       "items": [
         {
-          "value": "310",
-          "suffix": "+",
-          "label": "topshirilgan obyekt"
-        },
-        {
           "value": "36",
           "suffix": " m",
-          "label": "maksimal oraliq"
+          "label": "fermaning eng katta oralig‘i"
+        },
+        {
+          "value": "3",
+          "suffix": "",
+          "label": "har bir hisobda yuk: qor, shamol, grunt"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "joyida payvandlash — hammasi sexda"
         },
         {
           "value": "10",
           "suffix": " yil",
-          "label": "konstruksiyalarga kafolat"
-        },
-        {
-          "value": "1200",
-          "suffix": " m²",
-          "label": "o‘z sexi"
+          "label": "yuk ko‘taruvchi konstruksiyalarga kafolat"
         }
       ]
     },
@@ -284,21 +284,21 @@
       "id": "testimonials",
       "type": "testimonials",
       "label": "Fikrlar",
-      "title": "Mijozlar fikri",
+      "title": "Buyurtmachilar fikrlari",
       "items": [
         {
           "quote": "Muhandis eskizimiz qorga chidamasligini darhol aytdi va fermani qayta hisobladi. Narx 8% oshdi, lekin xotirjammiz.",
-          "author": "Rustam",
+          "author": "Buyurtmachi",
           "role": "logistika kompaniyasi"
         },
         {
           "quote": "6 mashinalik ayvonni bir haftada o‘rnatishdi, hovlida chang bo‘lmadi: hammasini sexda payvandlashdi.",
-          "author": "Gulnora",
-          "role": "XUJMSH, Mirzo Ulug‘bek"
+          "author": "Buyurtmachi",
+          "role": "XUJMSh"
         },
         {
           "quote": "Angarni ekspertiza izohsiz qabul qilgan chizmalar bo‘yicha qurishdi.",
-          "author": "Farrux",
+          "author": "Buyurtmachi",
           "role": "agroxolding"
         }
       ]
@@ -315,7 +315,7 @@
         },
         {
           "q": "Ayvon oddiy bo‘lsa, hisob nima uchun?",
-          "a": "Toshkentda qor va shamol yuki ko‘ringandan yuqori bo‘ladi: hisobsiz ferma ortiqcha metall bilan og‘irlashadi yoki egiladi. Hisobni bepul qilamiz."
+          "a": " qor va shamol yuki ko‘ringandan yuqori bo‘ladi: hisobsiz ferma ortiqcha metall bilan og‘irlashadi yoki egiladi. Hisobni bepul qilamiz."
         },
         {
           "q": "Qurilish ruxsatnomasi kerakmi?",
@@ -335,8 +335,8 @@
       "id": "contact",
       "type": "contact",
       "label": "Aloqa",
-      "title": "Muhandis chaqiruvi bepul",
-      "text": "Ariza qoldiring — muhandis qo‘ng‘iroq qilib, vazifani aniqlaydi va qulay kuni joyga keladi.",
+      "title": "Muhandisning bepul chiqishi",
+      "text": "Ariza qoldiring — muhandis qo‘ng‘iroq qilib, vazifani aniqlaydi va qulay kuni joyga keladi.",
       "cta": {
         "label": "Muhandisni chaqirish",
         "href": "#order"

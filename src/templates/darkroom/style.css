@@ -454,3 +454,7 @@
   .kd-h2 { font-size: clamp(30px, 8.6vw, 44px); overflow-wrap: break-word; }
   .kd-book__title { font-size: clamp(38px, 11vw, 60px); }
 }
+/* деловой заголовок длиннее слогана — кегль под 3 строки */
+.kd-title { font-size: clamp(40px, 5vw, 90px); }
+.kd-in { max-width: 1100px; }
+@media (max-width: 760px) { .kd-title { font-size: clamp(30px, 8.8vw, 46px); } }

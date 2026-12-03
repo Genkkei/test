@@ -206,3 +206,154 @@
   .rivet-footer tr { display: grid; grid-template-columns: 1fr; }
   .rivet-footer th { width: auto; border-bottom: 0; }
 }
+
+/* ===== karkas: вся страница (REMAKE.md) — чертёж становится сталью; PT Sans Narrow, Roboto Mono ===== */
+.tpl-rivet { --mono: 'Roboto Mono', ui-monospace, monospace; }
+.tpl-rivet .s__label, .kk-label { font-family: var(--mono); font-weight: 500; letter-spacing: .14em; }
+.kk-label { margin: 0; font-size: 12px; text-transform: uppercase; color: var(--accent); }
+.kk-h2 { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: clamp(38px, 5.6vw, 92px); line-height: .95; letter-spacing: -.01em; text-transform: uppercase; text-wrap: balance; }
+.kk-wrap { width: min(100% - 2 * var(--pad), 1360px); margin: 0 auto; }
+.kk-head { display: grid; gap: 12px; margin-bottom: clamp(30px, 4vw, 60px); }
+.kk-split { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(30px, 6vw, 100px); align-items: start; }
+.kk-split > .kk-head { position: sticky; top: 100px; }
+.tpl-rivet .s__title { font-family: var(--font-display); }
+
+/* первый экран: синька → металл */
+.kk-hero { position: relative; min-height: 100svh; padding: 0 !important; overflow: hidden; isolation: isolate; display: grid; align-items: center; }
+.kk-hero__photo { position: absolute; inset: 0; z-index: -2; }
+.kk-hero__photo img { width: 100%; height: 115%; object-fit: cover; filter: saturate(.55) contrast(1.05) brightness(.6); }
+.kk-hero__photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15, 26, 36, .96) 0%, rgba(15, 26, 36, .82) 42%, rgba(15, 26, 36, .45) 100%); }
+.kk-hero__grid { position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(rgba(140, 190, 235, .1) 1px, transparent 1px), linear-gradient(90deg, rgba(140, 190, 235, .1) 1px, transparent 1px); background-size: 48px 48px; }
+.kk-hero__inner { width: min(100% - 2 * var(--pad), 1440px); margin: 0 auto; display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: clamp(30px, 5vw, 80px); align-items: center; padding: 120px 0 70px; }
+.kk-hero__text { display: grid; gap: 22px; justify-items: start; }
+.kk-eyebrow { margin: 0; font-family: var(--mono); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+.kk-title { margin: 0; display: flex; flex-wrap: wrap; column-gap: .22em; font-family: var(--font-display); font-weight: 700; font-size: clamp(44px, 5.6vw, 96px); line-height: .95; letter-spacing: -.01em; text-transform: uppercase; }
+.kk-title__mask { display: block; overflow: hidden; padding: .12em 0 .06em; margin-top: -.12em; }
+.kk-title__word { display: block; white-space: nowrap; }
+.kk-sub { margin: 0; max-width: 50ch; font-size: 17px; line-height: 1.55; color: color-mix(in srgb, var(--fg) 78%, transparent); }
+.kk-hero__draw { position: relative; padding: clamp(16px, 2vw, 28px); border: 1px solid rgba(140, 190, 235, .25); background: rgba(15, 26, 36, .55); backdrop-filter: blur(2px); }
+.kk-truss { width: 100%; height: auto; }
+.kk-truss path { transition: none !important; }
+.kk-loads { position: absolute; inset: 0; pointer-events: none; }
+.kk-snow { position: absolute; left: var(--x); top: 6%; width: 2px; height: 26px; background: linear-gradient(#cfe6ff, transparent); }
+.kk-snow::after { content: ''; position: absolute; left: -4px; bottom: -2px; border: 5px solid transparent; border-top: 7px solid #cfe6ff; border-bottom: 0; }
+.kk-wind { position: absolute; left: 2%; top: var(--y); width: 70px; height: 2px; background: linear-gradient(90deg, transparent, #8fd0ff); transform-origin: 0 50%; }
+.kk-wind::after { content: ''; position: absolute; right: -2px; top: -4px; border: 5px solid transparent; border-left: 7px solid #8fd0ff; border-right: 0; }
+.kk-calc { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 14px 0 0; }
+.kk-calc div { padding: 10px 12px; border: 1px solid rgba(140, 190, 235, .22); }
+.kk-calc dt { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.kk-calc dd { margin: 4px 0 0; font-family: var(--mono); font-size: 13px; color: var(--fg); }
+.kk-calc dd b { font-size: 22px; font-weight: 500; color: var(--accent); font-variant-numeric: tabular-nums; }
+
+/* рулетка */
+.kk-ruler { padding-block: 0 !important; overflow: hidden; background: #f5a524; color: #15120a; }
+.kk-ruler__tape { display: flex; width: max-content; will-change: transform; }
+.kk-ruler__row { display: flex; flex: none; }
+.kk-ruler__m { position: relative; display: grid; align-content: end; width: 300px; height: 74px; padding: 0 0 10px 10px; border-left: 2px solid #15120a;
+  background-image: linear-gradient(90deg, #15120a 1px, transparent 1px), linear-gradient(90deg, #15120a 1px, transparent 1px);
+  background-size: 30px 22px, 6px 10px; background-repeat: repeat-x; background-position: 0 0, 0 0; }
+.kk-ruler__m b { position: absolute; left: 8px; top: 24px; font-family: var(--mono); font-size: 13px; font-weight: 600; }
+.kk-ruler__m em { font-style: normal; font-family: var(--font-display); font-weight: 700; font-size: 22px; text-transform: uppercase; letter-spacing: .02em; padding-left: 60px; }
+
+/* листы КМ: фото под чертежом */
+.rivet-sheet__media { position: relative; }
+.kk-sheet__plan { position: absolute; inset: 20px 30px 0; display: grid; place-items: center; pointer-events: none; }
+.kk-sheet__plan svg { width: 100%; height: 100%; }
+.kk-sheet__plan .rivet-draw path { stroke-dashoffset: 0; }
+
+/* цифры — размерные линии */
+.kk-dims { padding-block: clamp(70px, 9vw, 130px) !important; }
+.kk-dims__list { margin: 26px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 36px); }
+.kk-dim { display: grid; gap: 10px; align-content: start; }
+.kk-dim__line { position: relative; height: 14px; border-left: 1px solid var(--accent); border-right: 1px solid var(--accent); transform-origin: 50% 50%; }
+.kk-dim__line::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--accent); }
+.kk-dim dd { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: clamp(54px, 6.4vw, 110px); line-height: .9; letter-spacing: -.01em; }
+.kk-dim dd small { font-size: .38em; color: var(--accent); margin-left: 4px; }
+.kk-dim dt { color: color-mix(in srgb, var(--fg) 72%, transparent); line-height: 1.45; max-width: 24ch; }
+
+/* акты приёмки */
+.kk-acts__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 26px); }
+.kk-act { margin: 0; display: grid; gap: 16px; align-content: start; padding: 22px; border: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 88%, transparent); }
+.kk-act__head { margin: 0; display: flex; justify-content: space-between; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.kk-act blockquote { margin: 0; font-size: 17px; line-height: 1.55; }
+.kk-act figcaption { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.kk-act__ok { padding: 6px 10px; border: 2px solid var(--accent); color: var(--accent); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+
+/* вопросы */
+.kk-faq__item { border-bottom: 1px solid var(--line); }
+.kk-faq__item:first-child { border-top: 1px solid var(--line); }
+.kk-faq__item summary { display: grid; grid-template-columns: 50px minmax(0, 1fr) 16px; gap: 14px; align-items: baseline; padding: 22px 0; cursor: pointer; list-style: none; }
+.kk-faq__item summary::-webkit-details-marker { display: none; }
+.kk-faq__no { font-family: var(--mono); font-size: 12px; color: var(--accent); }
+.kk-faq__q { font-family: var(--font-display); font-weight: 700; font-size: clamp(19px, 1.6vw, 24px); text-transform: uppercase; letter-spacing: .01em; }
+.kk-faq__item summary i { position: relative; width: 14px; height: 14px; align-self: center; }
+.kk-faq__item summary i::before, .kk-faq__item summary i::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: var(--accent); transition: transform .35s ease; }
+.kk-faq__item summary i::after { transform: rotate(90deg); }
+.kk-faq__item[open] summary i::after { transform: rotate(0); }
+.kk-faq__a { overflow: hidden; }
+.kk-faq__a p { margin: 0; padding: 0 0 22px 64px; max-width: 64ch; line-height: 1.6; color: color-mix(in srgb, var(--fg) 75%, transparent); }
+
+/* связь — уровень */
+.kk-level-sec { padding-block: clamp(100px, 13vw, 200px) !important; }
+.kk-level { display: grid; gap: 22px; justify-items: start; }
+.kk-level__tool { display: flex; align-items: center; gap: 14px; }
+.kk-level__vial { position: relative; display: block; width: 220px; height: 30px; border-radius: 15px; border: 2px solid var(--accent); background: linear-gradient(180deg, rgba(245, 165, 36, .18), rgba(245, 165, 36, .32)); overflow: hidden; }
+.kk-level__mark { position: absolute; top: 0; bottom: 0; left: calc(50% - 22px); width: 2px; background: var(--accent); }
+.kk-level__mark--r { left: calc(50% + 20px); }
+.kk-level__bubble { position: absolute; left: 50%; top: 4px; width: 38px; height: 18px; border-radius: 9px; background: radial-gradient(60% 60% at 40% 35%, #fff, #cfe6c0 60%, #9fc58a); box-shadow: 0 0 10px rgba(255, 255, 255, .4); }
+.kk-level__tool small { font-family: var(--mono); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.kk-level-sec.is-level .kk-level__tool small { color: #7fe08e; }
+.kk-level__title { max-width: 18ch; }
+.kk-level__text { margin: 0; max-width: 54ch; color: color-mix(in srgb, var(--fg) 75%, transparent); font-size: 17px; }
+.kk-level__row { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+.kk-level__tel { font-family: var(--font-display); font-weight: 700; font-size: clamp(24px, 2.4vw, 34px); letter-spacing: .02em; }
+
+@media (max-width: 960px) {
+  .kk-hero__inner { grid-template-columns: 1fr; padding-top: 100px; }
+  .kk-split { grid-template-columns: 1fr; }
+  .kk-split > .kk-head { position: static; }
+  .kk-dims__list, .kk-acts__list { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .kk-title { font-size: clamp(36px, 10.4vw, 56px); }
+  .kk-h2 { font-size: clamp(32px, 9vw, 48px); }
+  .kk-dims__list, .kk-acts__list { grid-template-columns: 1fr; }
+  .kk-calc { grid-template-columns: 1fr 1fr 1fr; }
+  .kk-faq__a p { padding-left: 0; }
+  .kk-faq__item summary { grid-template-columns: 34px minmax(0, 1fr) 16px; }
+}
+
+/* karkas: вход первого экрана — CSS с первой отрисовки (без вспышки до скрипта) */
+@media (min-width: 961px) { .kk-hero__inner { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); } }
+.kk-title { font-size: clamp(40px, 4.6vw, 84px); }
+@media (max-width: 600px) { .kk-title { font-size: clamp(30px, 8.6vw, 46px); } .kk-calc dd b { font-size: 18px; } }
+.kk-hero__photo img { filter: saturate(.7) contrast(1.05) brightness(.78); }
+.kk-hero__photo::after { background: linear-gradient(90deg, rgba(15, 26, 36, .96) 0%, rgba(15, 26, 36, .78) 45%, rgba(15, 26, 36, .25) 100%); }
+.kk-hero__grid { animation: kkFade .6s .05s both; }
+.kk-truss path:not(.rivet-dim path) { stroke-dasharray: 1; animation: kkDraw .6s cubic-bezier(.65, 0, .35, 1) both; }
+.kk-truss .rivet-ground { animation-delay: .2s; }
+.kk-truss .rivet-col { animation-delay: .5s; }
+.kk-truss .rivet-base { animation-delay: .75s; }
+.kk-truss .rivet-chord { animation-delay: .95s; }
+.kk-truss .rivet-chord + .rivet-chord { animation-delay: 1.1s; }
+.kk-truss .rivet-web { animation-duration: .9s; animation-delay: 1.3s; }
+.kk-truss .rivet-dim, .kk-truss .rivet-node { animation: kkFade .5s 1.9s both; }
+.kk-snow { animation: kkFall .7s calc(2s + var(--i) * .05s) cubic-bezier(.5, 0, .75, 0) both; }
+.kk-wind { animation: kkBlow .6s calc(2.25s + var(--i) * .08s) cubic-bezier(.16, 1, .3, 1) both; }
+.kk-hero__photo { animation: kkPhoto 1.6s 2.3s cubic-bezier(.2, .7, .2, 1) both; }
+.kk-title__word { animation: kkRise 1s calc(.3s + var(--i) * .07s) cubic-bezier(.16, 1, .3, 1) both; }
+.kk-in { animation: kkUp .8s .8s cubic-bezier(.16, 1, .3, 1) both; }
+.kk-sub.kk-in { animation-delay: .9s; } .kk-hero .rivet-hero__ctas.kk-in { animation-delay: 1s; }
+.kk-calc div { animation: kkUp .6s calc(2.1s) cubic-bezier(.16, 1, .3, 1) both; }
+.kk-specs li { animation: kkUp .5s calc(2.6s + var(--i) * .06s) cubic-bezier(.16, 1, .3, 1) both; }
+.tpl-rivet:has(.kk-hero) .rivet-header { animation: kkFade .6s 1.2s both; }
+@keyframes kkDraw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes kkFade { from { opacity: 0; } }
+@keyframes kkFall { from { opacity: 0; transform: translateY(-40px); } }
+@keyframes kkBlow { from { opacity: 0; transform: scaleX(0); } }
+@keyframes kkPhoto { from { opacity: 0; transform: scale(1.06); } }
+@keyframes kkRise { from { transform: translateY(110%); } }
+@keyframes kkUp { from { opacity: 0; transform: translateY(14px); } }
+@media (prefers-reduced-motion: reduce) {
+  .kk-hero *, .tpl-rivet:has(.kk-hero) .rivet-header { animation: none !important; }
+}

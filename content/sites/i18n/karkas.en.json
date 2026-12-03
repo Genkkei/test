@@ -18,23 +18,23 @@
     "thanks": ""
   },
   "seo": {
-    "title": "Your Company — canopies and steel structures in Tashkent",
+    "title": "Your Company — canopies and steel structures",
     "description": "Turnkey car and terrace canopies, hangars, warehouses and building frames: load calculations, KM drawings, fabrication and erection. Online cost calculator.",
     "keywords": [
-      "canopies Tashkent",
+      "canopies",
       "steel structures",
       "turnkey hangar",
       "polycarbonate canopy",
       "steel warehouse"
     ],
-    "answer": "Your Company is an engineering company at 31 Fargona Yuli Street, Tashkent, that designs, fabricates and erects canopies, hangars and building frames. A tube canopy with polycarbonate starts at 450,000 sum per m², with metal sheeting at 520,000 sum and a hangar at 900,000 sum per m². The site visit and calculation are free and structures carry a 10-year guarantee."
+    "answer": "Your Company is an engineering company: it designs, fabricates and installs canopies, hangars and building frames. A steel-tube canopy with polycarbonate starts at 450,000 sum per m², with profiled sheeting at 520,000 sum, a hangar at 900,000 sum per m². The engineer’s visit and calculation are free."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "31 Fargona Yuli St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent and the regions of Uzbekistan",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
+    "areaServed": "Your city and the regions",
     "socials": [
       {
         "name": "Telegram"
@@ -52,9 +52,9 @@
       "id": "hero",
       "type": "hero",
       "label": "",
-      "title": "Canopies and frames, engineered",
+      "title": "Turnkey design and erection of steel structures",
       "eyebrow": "Design · fabrication · erection",
-      "subtitle": "We account for snow, wind and soil before cutting any steel. Our own 1,200 m² shop, erection crews and a 10-year structural guarantee.",
+      "subtitle": "We calculate snow, wind and soil before cutting any steel. We weld in our own workshop, install with our own crews and put the warranty in the contract.",
       "cta": {
         "label": "Book an engineer",
         "href": "#order"
@@ -89,8 +89,8 @@
       "id": "services",
       "type": "services",
       "label": "Structures",
-      "title": "What we build",
-      "intro": "Prices are turnkey guides including erection in Tashkent; the engineer gives an exact estimate after a visit.",
+      "title": "Types of structures",
+      "intro": "Prices are turnkey guides including erection; the engineer gives an exact estimate after a visit.",
       "items": [
         {
           "title": "Carport",
@@ -134,7 +134,7 @@
       "id": "calc",
       "type": "pricing",
       "label": "Calculator",
-      "title": "What a canopy costs",
+      "title": "Canopy cost estimate",
       "intro": "",
       "items": [
         {
@@ -231,24 +231,24 @@
       "title": "",
       "items": [
         {
-          "value": "310",
-          "suffix": "+",
-          "label": "projects handed over"
-        },
-        {
           "value": "36",
           "suffix": " m",
-          "label": "maximum span"
+          "label": "maximum truss span"
+        },
+        {
+          "value": "3",
+          "suffix": "",
+          "label": "loads in every calculation: snow, wind, soil"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "welding on site — all in the workshop"
         },
         {
           "value": "10",
           "suffix": " yrs",
-          "label": "structural guarantee"
-        },
-        {
-          "value": "1200",
-          "suffix": " m²",
-          "label": "own workshop"
+          "label": "warranty on load-bearing structures"
         }
       ]
     },
@@ -284,22 +284,22 @@
       "id": "testimonials",
       "type": "testimonials",
       "label": "Reviews",
-      "title": "Client feedback",
+      "title": "Client reviews",
       "items": [
         {
           "quote": "The engineer told us right away that our sketch would not carry the snow and recalculated the truss. The price went up 8%, but we sleep easy.",
-          "author": "Rustam",
+          "author": "Client",
           "role": "logistics company"
         },
         {
           "quote": "A six-car canopy went up in a week with no dust in the yard; everything was welded in the shop.",
-          "author": "Gulnora",
-          "role": "residents’ association, Mirzo Ulugbek"
+          "author": "Client",
+          "role": "homeowners’ association"
         },
         {
           "quote": "They built the hangar to drawings that later passed the state review without comments.",
-          "author": "Farrukh",
-          "role": "agricultural group"
+          "author": "Client",
+          "role": "agricultural holding"
         }
       ]
     },
@@ -315,14 +315,14 @@
         },
         {
           "q": "Why calculate a simple canopy?",
-          "a": "Snow and wind loads in Tashkent can be higher than they look: without a calculation a truss is either overbuilt or it sags. We do the calculation for free."
+          "a": "Snow and wind loads can be higher than they look: without a calculation a truss is either overbuilt or it sags. We do the calculation for free."
         },
         {
           "q": "Do I need a building permit?",
           "a": "Usually not for a canopy in a private yard. For hangars and warehouses we prepare KM drawings and help with the approval paperwork."
         },
         {
-          "q": "Do you work outside Tashkent?",
+          "q": "Do you work outside the city?",
           "a": "Yes, across Uzbekistan. Structures ship from the plant and crews work on rotation; an engineer’s regional visit is 300,000 sum, deducted from the contract."
         },
         {
@@ -335,7 +335,7 @@
       "id": "contact",
       "type": "contact",
       "label": "Contact",
-      "title": "Free engineer visit",
+      "title": "Free engineer site visit",
       "text": "Leave a request and an engineer will call, clarify the brief and visit the site on a day that suits you.",
       "cta": {
         "label": "Book an engineer",

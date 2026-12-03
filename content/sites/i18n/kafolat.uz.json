@@ -49,9 +49,9 @@
       "id": "hero",
       "type": "hero",
       "label": "",
-      "title": "Mayda harflarsiz sug‘urta",
+      "title": "Avto, uy-joy va sog‘liq sug‘urtasi ortiqcha to‘lovsiz",
       "eyebrow": "Sug‘urta brokeri · Sizning shahringiz",
-      "subtitle": "Sug‘urta kompaniyalari takliflarini solishtiramiz, shartlarni oddiy so‘zlar bilan tushuntiramiz va polisni 10 daqiqada rasmiylashtiramiz. Biror narsa yuz bersa — to‘lovgacha yoningizda bo‘lamiz.",
+      "subtitle": "Bir nechta sug‘urta kompaniyasidan polis tanlaymiz, shartlarni imzolashdan oldin tushuntiramiz va sug‘urta hodisasida to‘lovgacha kuzatamiz. Onlayn yoki ofisda rasmiylashtirish.",
       "words": [
         "Avto",
         "Kvartira",
@@ -73,8 +73,8 @@
     {
       "id": "services",
       "type": "services",
-      "label": "Polislar",
-      "title": "Nimani himoya qilmoqchisiz?",
+      "label": "Sug‘urta turlari",
+      "title": "Nimani sug‘urtalashni tanlang",
       "intro": "Narxlar — taxminiy. Aniq narxni ma’lumotlaringiz bo‘yicha bir nechta sug‘urtachida hisoblaymiz.",
       "items": [
         {
@@ -118,24 +118,24 @@
     {
       "id": "process",
       "type": "process",
-      "label": "Bu qanday ishlaydi",
-      "title": "Polisgacha to‘rt xabar",
+      "label": "Rasmiylashtirish tartibi",
+      "title": "Polisni qanday rasmiylashtirish mumkin",
       "items": [
         {
-          "title": "Nimani sug‘urtalayotganimizni ayting",
-          "text": "Mashina, kvartira yoki safar — va bir-ikki tafsilot."
+          "title": "Ariza",
+          "text": "Nimani sug‘urtalash kerakligini va asosiy ma’lumotlarni ayting: avtomobil, uy-joy, sayohat yoki biznes."
         },
         {
-          "title": "Mana uchta variant",
-          "text": "Sug‘urtachilarni solishtiramiz va farqni odamcha tushuntiramiz."
+          "title": "Takliflarni solishtirish",
+          "text": "Bir nechta sug‘urtalovchidan shartlarni so‘raymiz va farqlarni ko‘rsatamiz: qoplama, franshiza, istisnolar."
         },
         {
-          "title": "Ikkinchisini olaman",
-          "text": "Karta, Payme yoki Click orqali to‘lov."
+          "title": "To‘lov",
+          "text": "Tanlangan polisni karta, Payme yoki Click orqali sug‘urta kompaniyasi narxida to‘laysiz."
         },
         {
-          "title": "Polis Telegramingizda",
-          "text": "Elektron polis darhol keladi, asl nusxasi — so‘rov bo‘yicha."
+          "title": "Polisni olish",
+          "text": "Elektron polis to‘lovdan so‘ng darhol Telegram yoki pochtaga keladi; asl nusxasi — so‘rov bo‘yicha."
         }
       ]
     },
@@ -171,7 +171,7 @@
       "id": "testimonials",
       "type": "testimonials",
       "label": "Fikrlar",
-      "title": "Bizga yozishadi",
+      "title": "Mijozlar fikrlari",
       "items": [
         {
           "quote": "Yuqoridagi qo‘shnilar ta’mirni suv bosdi. «Sizning kompaniyangiz» hujjatlarni men uchun yig‘di, to‘lovni uch haftada oldim.",
@@ -218,7 +218,7 @@
       "id": "contact",
       "type": "contact",
       "label": "Aloqa",
-      "title": "Yozing — bugun polis tanlaymiz",
+      "title": "Bugun polis hisobini oling",
       "text": "Ish vaqtida Telegramda 15 daqiqa ichida javob beramiz.",
       "cta": {
         "label": "Telegramga yozish",
