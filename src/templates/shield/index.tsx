@@ -6,6 +6,7 @@ import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
 import { Picker } from './client'
+import { KafolatMotion } from './motion'
 import { Icon } from './icons'
 
 /*
@@ -51,6 +52,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </header>
       <main id="top">{children}</main>
+      <KafolatMotion />
       <footer className="shield-footer">
         <div className="shield-footer__card">
           <p className="shield-footer__name">{site.brand?.logo ? <Logo site={site} variant="footer" /> : site.name}</p>
@@ -195,86 +197,161 @@ function Services({ section: s, site }: SectionProps<'services'>) {
   )
 }
 
-/** Этапы — переписка: сообщение «печатается», потом появляется пузырь. */
+const pad2 = (n: number) => String(n).padStart(2, '0')
+const T = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+
+/** Этапы — переписка: каждое сообщение сначала «печатается» (три точки), потом встаёт пузырём; время у каждого своё. */
 function Process({ section: s, site }: SectionProps<'process'>) {
   return (
-    <Sec id={s.anchor} type="process" className="shield-chat-sec">
-      <Head label={s.label} title={s.title} />
-      <div className="shield-chat">
-        <div className="shield-chat__top">
-          <span className="shield-chat__avatar" aria-hidden="true">
-            {site.name.slice(0, 1)}
-          </span>
-          <div>
-            <b>{site.name}</b>
-            <small>{pick(site.lang, { ru: 'в сети', uz: 'onlayn', en: 'online' })}</small>
+    <section id={s.anchor || undefined} className="s s-process kf-chat-sec">
+      <div className="kf-wrap kf-split">
+        <header className="kf-head">
+          {s.label ? <p className="kf-label">{s.label}</p> : null}
+          {s.title ? <h2 className="kf-h2">{s.title}</h2> : null}
+          <p className="kf-note">{T(site.lang, 'Без визита в офис: всё — в одном чате.', 'Ofisga bormasdan: hammasi bitta chatda.', 'No office visit: everything in one chat.')}</p>
+        </header>
+        <div className="kf-chat" data-kf-chat>
+          <div className="kf-chat__top">
+            <span className="kf-chat__ava" aria-hidden="true">
+              {site.name.replace(/[«»"]/g, '').slice(0, 1)}
+            </span>
+            <div>
+              <b>{site.name}</b>
+              <small>{T(site.lang, 'в сети', 'onlayn', 'online')}</small>
+            </div>
           </div>
+          <ol className="kf-chat__list">
+            {s.items.map((it, i) => (
+              <li key={i} className={`kf-msg${i % 2 ? ' kf-msg--me' : ''}`} data-kf-msg>
+                <span className="kf-msg__typing" aria-hidden="true">
+                  <i />
+                  <i />
+                  <i />
+                </span>
+                <div className="kf-msg__bubble">
+                  <b>{it.title}</b>
+                  <span>{it.text}</span>
+                  <time aria-hidden="true">{`10:${pad2(12 + i * 3)}`}</time>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
-        <ol className="shield-chat__list">
-          {s.items.map((it, i) => (
-            <li key={i} className={`shield-msg${i % 2 ? ' shield-msg--me' : ''}`} data-reveal="up" data-delay={String(i * 0.35)}>
-              <span className="shield-msg__typing" aria-hidden="true">
-                <i />
-                <i />
-                <i />
-              </span>
-              <div className="shield-msg__bubble">
-                <b>{it.title}</b>
-                <span>{it.text}</span>
-              </div>
-            </li>
-          ))}
-        </ol>
       </div>
-    </Sec>
+    </section>
   )
 }
 
+/** Цифры — как строки договора: название, отточие и значение; отточие протягивается слева направо. */
 function Stats({ section: s }: SectionProps<'stats'>) {
   return (
-    <Sec id={s.anchor} type="stats" className="shield-stats-sec">
-      <Head label={s.label} title={s.title} />
-      <dl className="shield-stats">
-        {s.items.map((it, i) => (
-          <div key={i} className="shield-stat" data-reveal="scale" data-delay={String(i * 0.08)}>
-            <dd>
-              <span data-count>{it.value}</span>
-              {it.suffix ? <span className="shield-stat__suffix">{it.suffix}</span> : null}
-            </dd>
-            <dt>{it.label}</dt>
-          </div>
-        ))}
-      </dl>
-    </Sec>
+    <section id={s.anchor || undefined} className="s s-stats kf-terms-sec">
+      <div className="kf-wrap">
+        <dl className="kf-terms" data-kf-terms>
+          {s.items.map((it, i) => (
+            <div key={i} className="kf-term">
+              <dt>
+                <span className="kf-term__no">{pad2(i + 1)}</span>
+                {it.label}
+              </dt>
+              <i className="kf-term__dots" aria-hidden="true" />
+              <dd>
+                <span>{it.value}</span>
+                {it.suffix ? <small>{it.suffix}</small> : null}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </section>
   )
 }
 
+/** Отзывы — письма клиентов: лежат стопкой и раскладываются веером при прокрутке. */
 function Testimonials({ section: s }: SectionProps<'testimonials'>) {
   return (
-    <Sec id={s.anchor} type="testimonials" className="shield-reviews-sec">
-      <Head label={s.label} title={s.title} />
-      <div className="shield-reviews">
-        {s.items.map((it, i) => (
-          <figure key={i} className="shield-review" data-reveal="up" data-delay={String(i * 0.1)} style={{ ['--tilt' as string]: `${[-1.5, 1, -0.6][i % 3]}deg` }}>
-            <blockquote>{it.quote}</blockquote>
-            <figcaption>
-              <span className="shield-review__ava" aria-hidden="true">
-                {it.author.slice(0, 1)}
+    <section id={s.anchor || undefined} className="s s-testimonials kf-letters-sec">
+      <div className="kf-wrap">
+        <header className="kf-head">
+          {s.label ? <p className="kf-label">{s.label}</p> : null}
+          {s.title ? <h2 className="kf-h2">{s.title}</h2> : null}
+        </header>
+        <div className="kf-letters" data-kf-letters>
+          {s.items.map((it, i) => (
+            <figure key={i} className="kf-letter" style={{ ['--i' as string]: i }}>
+              <span className="kf-letter__no" aria-hidden="true">
+                № {pad2(i + 1)}
               </span>
-              <span>
+              <blockquote>{it.quote}</blockquote>
+              <figcaption>
                 <b>{it.author}</b>
-                {it.role ? <small>{it.role}</small> : null}
-              </span>
-            </figcaption>
-          </figure>
-        ))}
+                {it.role ? <span>{it.role}</span> : null}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
       </div>
-    </Sec>
+    </section>
+  )
+}
+
+/** Вопросы — пункты договора: номер, вопрос, ответ раскрывается по высоте. */
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-faq kf-faq-sec">
+      <div className="kf-wrap kf-split">
+        <header className="kf-head">
+          {s.label ? <p className="kf-label">{s.label}</p> : null}
+          {s.title ? <h2 className="kf-h2">{s.title}</h2> : null}
+        </header>
+        <div className="kf-faq">
+          {s.items.map((it, i) => (
+            <details key={i} className="kf-faq__item" data-kf-faq open={i === 0}>
+              <summary>
+                <span className="kf-faq__no">п. {i + 1}</span>
+                <span className="kf-faq__q">{it.q}</span>
+                <i aria-hidden="true" />
+              </summary>
+              <div className="kf-faq__a">
+                <p>{it.a}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/** Связь — подпись под полисом: заголовок, кнопка, и подпись пером прорисовывается под ними. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  const b = site.business
+  return (
+    <section id={s.anchor || undefined} className="s s-contact kf-sign-sec" data-kf-sign>
+      <div className="kf-wrap kf-sign">
+        {s.label ? <p className="kf-label">{s.label}</p> : null}
+        {s.title ? <h2 className="kf-h2 kf-sign__title">{s.title}</h2> : null}
+        {s.text ? <p className="kf-sign__text">{s.text}</p> : null}
+        <div className="kf-sign__row">
+          {s.cta.label ? (
+            <a className="shield-btn shield-btn--xl" href={s.cta.href || (b.phone ? tel(b.phone) : '#')} data-magnetic>
+              {s.cta.label}
+            </a>
+          ) : null}
+          <div className="kf-sign__line">
+            <svg viewBox="0 0 320 90" aria-hidden="true">
+              <path d="M8 62 C 30 20, 46 20, 44 52 C 42 78, 64 70, 78 44 C 90 22, 96 64, 112 58 C 128 52, 130 30, 146 34 C 160 38, 150 66, 170 62 C 196 56, 206 30, 226 40 C 244 50, 250 66, 312 48" pathLength={1} />
+            </svg>
+            <small>{T(site.lang, 'подпись клиента · полис действует с сегодняшнего дня', 'mijoz imzosi · polis bugundan amal qiladi', 'client signature · policy valid from today')}</small>
+          </div>
+        </div>
+      </div>
+    </section>
   )
 }
 
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, services: Services, process: Process, stats: Stats, testimonials: Testimonials },
+  sections: { hero: Hero, services: Services, process: Process, stats: Stats, testimonials: Testimonials, faq: Faq, contact: Contact },
 }

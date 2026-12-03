@@ -14,23 +14,23 @@
     "features": []
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentdagi sug‘urta brokeri: OSAGO, KASKO, uy",
+    "title": "«Sizning kompaniyangiz» — sug‘urta brokeri: OSAGO, KASKO, uy",
     "description": "Sug‘urta kompaniyalari takliflarini solishtiramiz va OSAGO, KASKO, kvartira, sog‘liq va sayohat sug‘urtasini rasmiylashtiramiz. Onlayn 10 daqiqada, sug‘urta hodisasida yordam.",
     "keywords": [
-      "sug‘urta Toshkent",
+      "sug‘urta",
       "OSAGO onlayn",
-      "KASKO Toshkent",
+      "KASKO",
       "kvartira sug‘urtasi",
       "sayohat sug‘urtasi",
       "sug‘urta brokeri O‘zbekiston"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi sug‘urta brokeri: bir nechta sug‘urta kompaniyalari shartlarini solishtiramiz va polisni onlayn yoki Bobur ko‘chasi, 22 dagi ofisda rasmiylashtiramiz. OSAGO — sug‘urtachi tarifi bo‘yicha, KASKO — yiliga 2 400 000 so‘mdan, kvartira sug‘urtasi — 300 000 so‘mdan, safar polisi — 90 000 so‘mdan. Sug‘urta hodisasida hujjat yig‘ishga yordam beramiz va to‘lovni kuzatib boramiz."
+    "answer": "«Sizning kompaniyangiz» — sug‘urta brokeri: bir nechta sug‘urta kompaniyalari shartlarini solishtiramiz va polisni onlayn yoki ofisda rasmiylashtiramiz. OSAGO — sug‘urtalovchi tarifi bo‘yicha, KASKO, kvartira, sog‘liq, sayohat va biznes — hisob bo‘yicha. Sug‘urta hodisasida hujjatlarni yig‘ishga yordam beramiz va to‘lovgacha kuzatamiz."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Bobur ko‘chasi, 22",
-    "city": "Toshkent",
-    "region": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
     "areaServed": "O‘zbekiston",
     "socials": [
       {
@@ -51,7 +51,7 @@
       "label": "",
       "title": "Mayda harflarsiz sug‘urta",
       "eyebrow": "Sug‘urta brokeri · Sizning shahringiz",
-      "subtitle": "Sug‘urta kompaniyalari takliflarini solishtiramiz, shartlarni oddiy so‘zlar bilan tushuntiramiz va polisni 10 daqiqada rasmiylashtiramiz. Biror narsa yuz bersa — to‘lovgacha yoningizda bo‘lamiz.",
+      "subtitle": "Sug‘urta kompaniyalari takliflarini solishtiramiz, shartlarni oddiy so‘zlar bilan tushuntiramiz va polisni 10 daqiqada rasmiylashtiramiz. Biror narsa yuz bersa — to‘lovgacha yoningizda bo‘lamiz.",
       "words": [
         "Avto",
         "Kvartira",
@@ -175,18 +175,18 @@
       "items": [
         {
           "quote": "Yuqoridagi qo‘shnilar ta’mirni suv bosdi. «Sizning kompaniyangiz» hujjatlarni men uchun yig‘di, to‘lovni uch haftada oldim.",
-          "author": "Malika",
+          "author": "Mijoz",
           "role": "kvartira sug‘urtasi"
         },
         {
           "quote": "Uchta KASKO o‘rtasidagi farqni shunday tushuntirishdiki, birinchi marta nima uchun to‘layotganimni tushundim.",
-          "author": "Temur",
+          "author": "Mijoz",
           "role": "KASKO"
         },
         {
           "quote": "Viza uchun polisni bir kechada Telegramda rasmiylashtirishdi, hech qayerga borish shart bo‘lmadi.",
-          "author": "Sevara",
-          "role": "sayohat sug‘urtasi"
+          "author": "Mijoz",
+          "role": "sayohat polisi"
         }
       ]
     },
@@ -218,7 +218,7 @@
       "id": "contact",
       "type": "contact",
       "label": "Aloqa",
-      "title": "Yozing — bugun polis tanlaymiz",
+      "title": "Yozing — bugun polis tanlaymiz",
       "text": "Ish vaqtida Telegramda 15 daqiqa ichida javob beramiz.",
       "cta": {
         "label": "Telegramga yozish",
