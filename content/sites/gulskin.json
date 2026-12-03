@@ -481,17 +481,17 @@
     }
   ],
   "craft": {
-    "concept": "Мазок текстуры: кисть широко ведёт мазок крема по экрану, внутри него макро сывороток и кремов, вдоль мазка встают компоненты состава",
+    "concept": "Мазок текстуры: кисть ведёт мазок крема по экрану, внутри него макро сыворотки, потом мазок растирается на весь экран",
     "label": "Manrope 600",
     "skeleton": "swatch-stroke",
     "signature": "brush-swatch-reveal",
     "sequence": [
       "dab",
       "brush-stroke",
-      "end-dab",
-      "ingredient-tags",
+      "rub-full-bleed",
       "title-lines",
-      "ctas"
+      "ctas",
+      "ingredient-tags"
     ],
     "ease": "0.45,0,0.2,1",
     "surface": "ingredient-label"

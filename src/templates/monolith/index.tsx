@@ -86,43 +86,62 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+const FLOORS = 10
+
+/** Заголовок в две строки по словам: слова не рвутся, строки примерно равны. */
+function twoLines(title: string): string[] {
+  const words = title.split(/\s+/).filter(Boolean)
+  if (words.length < 2) return words
+  let best = 1
+  let diff = Infinity
+  for (let i = 1; i < words.length; i++) {
+    const d = Math.abs(words.slice(0, i).join(' ').length - words.slice(i).join(' ').length)
+    if (d < diff) (diff = d), (best = i)
+  }
+  return [words.slice(0, best).join(' '), words.slice(best).join(' ')]
+}
+
+/*
+ * Этажи (отпечаток heights): по тёмной площадке проводят нулевую отметку, и дом из снимка
+ * встаёт перекрытиями снизу вверх — каждый этаж заливается своей полосой, на кромке вспыхивает
+ * плита, слева растут высотные отметки. Последним этажом поднимается заголовок по центру.
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   const t = site.theme
-  const b = site.business
+  const lines = twoLines(s.title || site.name)
+  const step = pick(site.lang, { ru: 'м', uz: 'm', en: 'm' })
   return (
-    <section id={s.anchor || undefined} className="s s-hero mono-hero">
-      <div className="mono-hero__top">
-        <div className="mono-hero__meta" data-reveal="fade">
-          <span>{s.eyebrow}</span>
-          {b.lat && b.lng ? (
-            <span>
-              {Number(b.lat).toFixed(2)}°N {Number(b.lng).toFixed(2)}°E
-            </span>
-          ) : null}
-        </div>
-        <h1 className="mono-hero__title" data-split="lines">
-          {s.title || site.name}
-        </h1>
+    <section id={s.anchor || undefined} className="s s-hero ht-hero">
+      <div className="ht-build" aria-hidden="true">
+        {Array.from({ length: FLOORS }, (_, k) => (
+          <div key={k} className="ht-floor" style={{ ['--k' as string]: k, backgroundImage: s.image ? `url(${s.image})` : undefined }}>
+            {s.image ? null : <FacadeCanvas colors={[t.bg, t.surface, t.accent, t.fg]} />}
+          </div>
+        ))}
+        <i className="ht-ground" />
+        <span className="ht-zero">±0.000</span>
+        <ol className="ht-levels">
+          {Array.from({ length: FLOORS }, (_, k) => (
+            <li key={k} style={{ ['--k' as string]: k }}>
+              +{((k + 1) * 3.3).toFixed(1)} {step}
+            </li>
+          ))}
+        </ol>
+        <i className="ht-shade" />
       </div>
-      <div className="mono-hero__band" data-reveal="clip">
-        <div className="mono-hero__img">
-          <FacadeCanvas colors={[t.bg, t.surface, t.accent, t.fg]} />
-        </div>
-        <div className="mono-hero__overlay">
-          {s.words.slice(0, 4).map((w, i) => (
-            <span key={w} style={{ ['--i' as string]: i }}>
-              {w}
+      <div className="ht-text">
+        {s.eyebrow ? <p className="ht-eyebrow ht-in">{s.eyebrow}</p> : null}
+        <h1 className="ht-title" aria-label={s.title || site.name}>
+          {lines.map((l, i) => (
+            <span key={i} className="ht-title__mask" aria-hidden="true">
+              <span className="ht-title__line" style={{ ['--i' as string]: i }}>
+                {l}
+              </span>
             </span>
           ))}
-        </div>
-      </div>
-      <div className="mono-hero__bottom">
-        {s.subtitle ? (
-          <p className="mono-hero__sub" data-reveal="up">
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="mono-hero__ctas" data-reveal="up" data-delay="0.15">
+        </h1>
+        {s.subtitle ? <p className="ht-sub ht-in">{s.subtitle}</p> : null}
+        <div className="ht-ctas ht-in">
           {s.cta.label ? (
             <a className="btn btn--primary" href={s.cta.href || '#'} data-magnetic>
               {s.cta.label}
@@ -135,6 +154,16 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
           ) : null}
         </div>
       </div>
+      {s.words.length ? (
+        <ul className="ht-words" aria-label={pick(site.lang, { ru: 'Главное', uz: 'Asosiy', en: 'Key points' })}>
+          {s.words.slice(0, 4).map((w, i) => (
+            <li key={w} style={{ ['--i' as string]: i }}>
+              <small>{String(i + 1).padStart(2, '0')}</small>
+              {w}
+            </li>
+          ))}
+        </ul>
+      ) : null}
     </section>
   )
 }
