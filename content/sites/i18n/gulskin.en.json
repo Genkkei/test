@@ -13,7 +13,7 @@
       "niacinamide",
       "moisturiser"
     ],
-    "answer": "Your Company is a skincare brand from Tashkent: serums from 145,000 UZS, creams from 165,000 UZS, SPF 50 sunscreen at 175,000 UZS. The showroom at 18 Mirobod St is open Mon–Sat, 10:00–20:00; delivery in Tashkent is same-day, across Uzbekistan 2–4 days."
+    "answer": "Your Company is a skincare brand from Tashkent: serums from 145,000 UZS, creams from 165,000 UZS, SPF 50 sunscreen at 175,000 UZS. The showroom (Your address) is open Mon–Sat, 10:00–20:00; delivery in Tashkent is same-day, across Uzbekistan 2–4 days."
   },
   "nav": {
     "cta": {
@@ -28,7 +28,7 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "18 Mirobod St",
+    "street": "Your address",
     "city": "Tashkent",
     "region": "Tashkent",
     "areaServed": "Uzbekistan",
@@ -263,7 +263,7 @@
         },
         {
           "q": "Where can I buy in person?",
-          "a": "At our showroom at 18 Mirobod St, where you can try every texture. We’re also on Uzum Market."
+          "a": "At our showroom (Your address), where you can try every texture. We’re also on Uzum Market."
         }
       ]
     },

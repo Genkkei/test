@@ -13,7 +13,7 @@
       "niatsinamid",
       "namlovchi krem"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi teri parvarishi brendi: zardoblar 145 000 so‘mdan, kremlar 165 000 so‘mdan, SPF 50 quyoshdan himoya — 175 000 so‘m. Mirobod ko‘chasi, 18 dagi shourum du–sh 10:00 dan 20:00 gacha ishlaydi; Toshkent bo‘ylab yetkazib berish — buyurtma kuni, O‘zbekiston bo‘ylab — 2–4 kun."
+    "answer": "«Sizning kompaniyangiz» — Toshkentdagi teri parvarishi brendi: zardoblar 145 000 so‘mdan, kremlar 165 000 so‘mdan, SPF 50 quyoshdan himoya — 175 000 so‘m. Shourum (Manzilingiz) du–sh 10:00 dan 20:00 gacha ishlaydi; Toshkent bo‘ylab yetkazib berish — buyurtma kuni, O‘zbekiston bo‘ylab — 2–4 kun."
   },
   "nav": {
     "cta": {
@@ -28,7 +28,7 @@
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Mirobod ko‘chasi, 18",
+    "street": "Manzilingiz",
     "city": "Toshkent",
     "region": "Toshkent",
     "areaServed": "O‘zbekiston",
@@ -263,7 +263,7 @@
         },
         {
           "q": "Oflayn qayerdan sotib olish mumkin?",
-          "a": "Mirobod, 18 dagi shourumda — u yerda barcha teksturalarni sinab ko‘rish mumkin. Bizni Uzum Market’da ham topasiz."
+          "a": "Shourumda (Manzilingiz) — u yerda barcha teksturalarni sinab ko‘rish mumkin. Bizni Uzum Market’da ham topasiz."
         }
       ]
     },
