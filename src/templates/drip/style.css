@@ -88,12 +88,12 @@
 @keyframes drSpin { to { rotate: 360deg; } }
 @keyframes drArm { 0% { rotate: -34deg; scale: 1.04; } 75% { rotate: 1deg; scale: 1.04; } 100% { rotate: 0deg; scale: 1; } }
 @keyframes drSleeve { from { translate: calc(-1 * var(--S) - var(--pad) - 20px) 0; rotate: -4deg; } }
-@keyframes drRise { from { transform: translateY(105%); } }
+@keyframes drRise { from { transform: translateY(130%); } }
 @keyframes drUp { from { opacity: 0; transform: translateY(14px); } }
 @keyframes drFade { from { opacity: 0; } }
 
 @media (max-width: 860px) {
-  .dr-hero { --S: 60vw; }
+  .dr-hero { --S: 54vw; }
   .dr-deck { top: 96px; }
   .dr-text { min-height: 0; margin-left: 0; padding: calc(96px + var(--S) + 36px) var(--pad) 56px; align-content: start; }
   .dr-title { font-size: clamp(44px, 13vw, 66px); }
