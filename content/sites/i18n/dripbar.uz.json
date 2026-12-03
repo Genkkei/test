@@ -1,6 +1,6 @@
 {
   "name": "Sizning kompaniyangiz",
-  "tagline": "Afrosiyobdagi retro-qahvaxona: filtr-qahva, sirniki va yetmishinchi yillar musiqasi",
+  "tagline": "Markazdagi retro-qahvaxona: filtr-qahva, sirniki va yetmishinchi yillar musiqasi",
   "niche": "Nonushta va pishiriqli qahvaxona",
   "nav": {
     "cta": {
@@ -19,20 +19,20 @@
   },
   "seo": {
     "title": "«Sizning kompaniyangiz» — Toshkentdagi nonushtali retro-qahvaxona",
-    "description": "Afrosiyob ko‘chasi, 12 da filtr-qahva, espresso va soat 15:00 gacha nonushta. Sirniki, granola, o‘z novvoyxonamizdan kruassanlar. Du–ju 8:00–22:00, sh–ya 9:00–23:00.",
+    "description": "Manzilingizda filtr-qahva, espresso va soat 15:00 gacha nonushta. Sirniki, granola, o‘z novvoyxonamizdan kruassanlar. Du–ju 8:00–22:00, sh–ya 9:00–23:00.",
     "keywords": [
       "Toshkent qahvaxona",
       "Toshkent nonushta",
       "filtr-qahva",
       "sirniki",
-      "Mirobod qahvaxona",
+      "Toshkent qahvaxona",
       "retro-kafe"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentning Mirobod tumanidagi Afrosiyob ko‘chasi, 12 da joylashgan qahvaxona. Nonushta soat 15:00 gacha: sirniki — 42 000 so‘m, granola — 38 000 so‘m; filtr-qahva — 24 000 so‘mdan, kapuchino — 28 000 so‘m. Ish kunlari 8:00 dan 22:00 gacha, dam olish kunlari 9:00 dan 23:00 gacha ochiq."
+    "answer": "«Sizning kompaniyangiz» — Toshkent markazida (Manzilingiz) joylashgan qahvaxona. Nonushta soat 15:00 gacha: sirniki — 42 000 so‘m, granola — 38 000 so‘m; filtr-qahva — 24 000 so‘mdan, kapuchino — 28 000 so‘m. Ish kunlari 8:00 dan 22:00 gacha, dam olish kunlari 9:00 dan 23:00 gacha ochiq."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Afrosiyob ko‘chasi, 12",
+    "street": "Manzilingiz",
     "city": "Toshkent",
     "region": "Toshkent",
     "areaServed": "Toshkent",
@@ -54,7 +54,7 @@
       "type": "hero",
       "label": "",
       "title": "Tong bir tomchidan boshlanadi",
-      "eyebrow": "«Sizning kompaniyangiz» · Afrosiyob 12 · 8:00 dan",
+      "eyebrow": "«Sizning kompaniyangiz» · Manzilingiz · 8:00 dan",
       "subtitle": "Voronkadan filtr-qahva, eritilgan sariyog‘da sirniki va ertalabdan kechgacha aylanadigan plastinkalar. Nonushta kunduzi soat uchgacha, shanba kuni ham.",
       "words": [],
       "cta": {
@@ -86,7 +86,7 @@
       "type": "about",
       "label": "Qahvaxona",
       "title": "Shoshilmasa bo‘ladigan joy ochdik",
-      "text": "Zalda yigirma sakkiz o‘rin, patefon, plastinkalar javoni va Afrosiyobning keksa chinorlariga qaragan deraza bor. Ertalab bu yerda ishdan oldin nonushta qilishadi, kunduzi noutbuk bilan ishlashadi, kechqurun desertga kelishadi. Donni biz uchun haftada bir marta qovurishadi, kruassanlarni esa o‘zimiz ertalab oltidan pishiramiz.",
+      "text": "Zalda yigirma sakkiz o‘rin, patefon, plastinkalar javoni va keksa chinorlarga qaragan deraza bor. Ertalab bu yerda ishdan oldin nonushta qilishadi, kunduzi noutbuk bilan ishlashadi, kechqurun desertga kelishadi. Donni biz uchun haftada bir marta qovurishadi, kruassanlarni esa o‘zimiz ertalab oltidan pishiramiz.",
       "image": ""
     },
     {
@@ -266,7 +266,7 @@
       "type": "contact",
       "label": "Aloqa",
       "title": "Nonushtaga kiring",
-      "text": "Afrosiyob, 12 — «Kosmonavtlar» metrosidan besh daqiqa piyoda. Hovlida avtoturargoh bor.",
+      "text": "Manzilingiz — metrodan besh daqiqa piyoda. Hovlida avtoturargoh bor.",
       "cta": {
         "label": "Olib ketishga buyurtma",
         "href": "#order"
