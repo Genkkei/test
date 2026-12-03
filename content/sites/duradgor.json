@@ -15,14 +15,15 @@
     "line": "#cdbda3",
     "display": "Literata",
     "body": "Jost",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "FurnitureStore",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-93",
+    "phone": "+998 00 000-00-00",
     "email": "info@company.uz",
-    "street": "ул. Богишамол, 210",
+    "street": "Ваш адрес",
     "city": "Ташкент",
     "region": "Ташкент",
     "country": "UZ",
@@ -77,7 +78,7 @@
       "кровать из дуба"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — столярная мастерская на ул. Богишамол, 210 в Ташкенте. Делаем мебель из массива дуба, ореха, ясеня и местного карагача без ДСП: стол из слэба — от 9 500 000 сум, кровать из дуба — от 12 000 000 сум, журнальный стол — от 3 800 000 сум. Срок от 3 недель, покрытие маслом и воском, доску для своего стола можно выбрать в мастерской. Работаем пн–сб с 9:00 до 18:00.",
+    "answer": "«Ваша компания» — столярная мастерская в Ташкенте (Ваш адрес). Делаем мебель из массива дуба, ореха, ясеня и местного карагача без ДСП: стол из слэба — от 9 500 000 сум, кровать из дуба — от 12 000 000 сум, журнальный стол — от 3 800 000 сум. Срок от 3 недель, покрытие маслом и воском, доску для своего стола можно выбрать в мастерской. Работаем пн–сб с 9:00 до 18:00.",
     "index": true
   },
   "listing": {
@@ -104,7 +105,7 @@
         "label": "Что делаем",
         "href": "#works"
       },
-      "image": "https://images.unsplash.com/photo-1633175105622-a012012e0270?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OHx8d2FsbnV0JTIwd29vZCUyMG1hY3JvJTIwZ3JhaW58ZW58MXwwfHx8MTc5NTQ4NjE5OXww&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop",
+      "image": "/media/duradgor-2a80975731809ee651b0.webp",
       "words": [
         "массив без ДСП",
         "масло и воск",
@@ -546,6 +547,26 @@
     {
       "by": "David Marquez",
       "url": "https://unsplash.com/@mark_ez_estudio?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "MeSSrro",
+      "url": "https://unsplash.com/@messrro?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Ласточкин хвост: две доски — дуб и орех — съезжаются и сцепляются шипами, удар киянкой, сцепленная доска вырастает в полосу через весь экран",
+    "label": "Jost 500",
+    "skeleton": "dovetail-band",
+    "signature": "dovetail-lock-grow",
+    "sequence": [
+      "boards-slide",
+      "dovetail-lock",
+      "mallet-tap",
+      "band-grow",
+      "title-lines",
+      "foot"
+    ],
+    "ease": "0.2,0.9,0.25,1",
+    "surface": "workshop-tag"
+  }
 }
