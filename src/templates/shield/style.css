@@ -191,3 +191,55 @@ html:not(.motion) .shield-msg__typing { display: none; }
 
 .tpl-shield .mmenu__panel a { font-weight: 700; letter-spacing: -.03em; }
 .tpl-shield .mmenu__panel .mmenu__cta { background: var(--accent); color: #fff; }
+
+/* первый экран kafolat: мелкий шрифт вычёркивается маркером */
+.kf-hero {
+  --e: cubic-bezier(.3, .8, .2, 1);
+  --clear: 1.55s;
+  position: relative; padding: clamp(28px, 6svh, 72px) var(--pad, 20px) clamp(48px, 8svh, 90px) !important; overflow: hidden; isolation: isolate;
+  min-height: calc(100svh - 80px); display: grid; align-items: center;
+}
+.kf-fine { position: absolute; inset: 0; z-index: 3; padding: 28px clamp(16px, 4vw, 64px); display: grid; align-content: start; gap: 4px; background: var(--bg); pointer-events: none; animation: kfAway .5s calc(var(--clear) - .1s) ease forwards; }
+.kf-line { margin: 0; font-size: clamp(10px, .82vw, 12.5px); line-height: 1.5; color: color-mix(in srgb, var(--fg) 62%, transparent); white-space: nowrap; overflow: hidden; text-overflow: clip; }
+.kf-line span { position: relative; display: inline-block; animation: kfFade .35s calc(.62s + var(--i) * .022s) ease forwards; }
+/* маркер: розовая полоса идёт слева направо по строке */
+.kf-line span::after { content: ''; position: absolute; left: -4px; right: -4px; top: 50%; height: .62em; translate: 0 -40%; background: var(--accent); opacity: .7; transform: scaleX(0); transform-origin: 0 50%; animation: kfMark .3s calc(.3s + var(--i) * .022s) cubic-bezier(.6, 0, .3, 1) forwards; border-radius: 2px; }
+.kf-grid { position: relative; z-index: 1; width: min(100%, 1240px); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.kf-text { display: grid; gap: 20px; justify-items: start; }
+.kf-title { margin: 0; display: flex; flex-wrap: wrap; column-gap: .24em; font-family: var(--font-display); font-weight: 700; font-size: clamp(44px, 6.4vw, 104px); line-height: 1; letter-spacing: -.035em; }
+.kf-title__mask { display: block; overflow: hidden; padding: .12em 0 .1em; margin-top: -.12em; }
+.kf-title__word { display: block; white-space: nowrap; animation: kfRise .85s calc(var(--clear) + var(--i) * .08s) var(--e) both; }
+.kf-title__mask:nth-last-child(-n + 2) .kf-title__word { color: var(--accent); }
+.kf-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 0; padding: 0; list-style: none; }
+.kf-chips li { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: var(--surface); font-weight: 600; font-size: 14px; }
+.kf-chips svg { width: 18px; height: 18px; color: var(--accent); }
+.kf-up { animation: kfUp .7s calc(var(--clear) + .45s) var(--e) both; }
+.kf-up--eye { animation-delay: calc(var(--clear) - .05s); }
+.kf-card { position: relative; margin: 0; aspect-ratio: 4 / 5; max-height: 74svh; justify-self: center; width: 100%; border-radius: 28px; overflow: visible; rotate: 2deg; animation: kfCard 1s calc(var(--clear) + .15s) var(--e) both; }
+.kf-card img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 28px; background: var(--surface); box-shadow: 0 40px 80px -40px color-mix(in srgb, var(--fg) 45%, transparent); }
+/* штамп падает на снимок и чуть подпрыгивает, галочка прорисовывается */
+.kf-stamp { position: absolute; left: -6%; bottom: 12%; display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border: 3px solid var(--accent); border-radius: 14px; background: color-mix(in srgb, var(--bg) 88%, transparent); color: var(--accent); font-family: var(--font-display); font-weight: 700; font-size: clamp(15px, 1.4vw, 20px); text-transform: uppercase; letter-spacing: .04em; rotate: -9deg; animation: kfStamp .5s calc(var(--clear) + 1s) cubic-bezier(.2, 1.6, .4, 1) both; }
+.kf-stamp svg { width: 22px; height: 22px; }
+.kf-stamp path { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: kfTick .35s calc(var(--clear) + 1.35s) ease-out forwards; }
+
+@keyframes kfMark { to { transform: scaleX(1); } }
+@keyframes kfFade { to { opacity: 0; } }
+@keyframes kfAway { to { opacity: 0; visibility: hidden; } }
+@keyframes kfRise { from { transform: translateY(120%); } }
+@keyframes kfUp { from { opacity: 0; transform: translateY(14px); } }
+@keyframes kfCard { from { opacity: 0; transform: translateY(40px) scale(.96); } }
+@keyframes kfStamp { from { opacity: 0; transform: scale(2.2); } }
+@keyframes kfTick { to { stroke-dashoffset: 0; } }
+
+@media (max-width: 860px) {
+  .kf-grid { grid-template-columns: 1fr; }
+  .kf-card { max-width: 340px; max-height: none; rotate: 1.5deg; }
+  .kf-stamp { left: -4%; }
+  .kf-title { font-size: clamp(40px, 11vw, 60px); }
+  .kf-line { font-size: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kf-hero *, .kf-hero *::after { animation: none !important; }
+  .kf-fine { display: none; }
+  .kf-stamp path { stroke-dashoffset: 0; }
+}

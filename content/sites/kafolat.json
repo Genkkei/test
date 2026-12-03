@@ -17,12 +17,13 @@
     "line": "#f0dce2",
     "display": "Rubik",
     "body": "Nunito",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "InsuranceAgency",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-84",
+    "phone": "+998 00 000-00-00",
     "email": "info@company.uz",
     "street": "ул. Бобура, 22",
     "city": "Ташкент",
@@ -88,7 +89,7 @@
       "anchor": "",
       "label": "",
       "title": "Страховка без мелкого шрифта",
-      "eyebrow": "Страховой брокер · Ташкент",
+      "eyebrow": "Страховой брокер · Ваш город",
       "subtitle": "Сравним предложения страховых компаний, объясним условия простыми словами и оформим полис за 10 минут. А если что-то случится — будем рядом до выплаты.",
       "words": [
         "Авто",
@@ -106,7 +107,7 @@
         "label": "Как это работает",
         "href": "#process"
       },
-      "image": ""
+      "image": "/media/kafolat-861aadd15e1f42485061.webp"
     },
     {
       "id": "services",
@@ -195,9 +196,9 @@
           "label": "на оформление полиса онлайн"
         },
         {
-          "value": "8",
+          "value": "6",
           "suffix": "",
-          "label": "страховых компаний-партнёров"
+          "label": "видов страхования в одном окне"
         },
         {
           "value": "24",
@@ -275,5 +276,28 @@
         "href": "https://t.me/yourcompany"
       }
     }
-  ]
+  ],
+  "credits": [
+    {
+      "by": "yahdi yasya",
+      "url": "https://unsplash.com/@yayi1077?utm_source=atlas&utm_medium=referral"
+    }
+  ],
+  "craft": {
+    "concept": "Без мелкого шрифта: лист договора забит мелким шрифтом, розовый маркер вычёркивает строку за строкой, остаётся крупный заголовок, на снимок ложится штамп «Полис оформлен»",
+    "label": "Nunito 700",
+    "skeleton": "fineprint-split-stamp",
+    "signature": "highlighter-strike-clear",
+    "sequence": [
+      "fine-print",
+      "marker-strikes",
+      "lines-vanish",
+      "title-words",
+      "photo-card",
+      "stamp",
+      "ctas"
+    ],
+    "ease": "0.3,0.8,0.2,1",
+    "surface": "policy-stamp"
+  }
 }
