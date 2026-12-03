@@ -14,24 +14,24 @@
     "features": []
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentdagi to‘y va portret fotografi",
+    "title": "«Sizning kompaniyangiz» —dagi to‘y va portret fotografi",
     "description": "To‘ylar, portretlar, brendlar uchun kontent va qisqa filmlar. Sahnalashtirishsiz jonli reportaj, plyonka ranglari, tayyor suratlar 3 haftada.",
     "keywords": [
-      "to‘y fotografi Toshkent",
-      "fotograf Toshkent",
+      "to‘y fotografi",
+      "fotograf",
       "portret suratga olish",
       "to‘yga videograf",
       "brendlar uchun suratga olish",
-      "fotostudiya Toshkent"
+      "fotostudiya"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi foto va video studiya: to‘y reportaji kuniga 6 000 000 so‘mdan, studiyada portret soatiga 1 200 000 so‘mdan, brendlar uchun kontent 4 500 000 so‘mdan. Tayyor suratlarni 3 haftada, prevyuni 3 kunda beramiz; sanani band qilish — 30% oldindan to‘lov."
+    "answer": "«Sizning kompaniyangiz» — foto va video: to‘y reportaji, studiyada portretlar va brendlar uchun suratga olish. Prevyu 3 kunda, to‘liq galereya 3 haftada; sana shartnoma bilan band qilinadi."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Muqimiy ko‘chasi, 7, 3-qavatdagi studiya",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent, Samarqand, Buxoro, O‘zbekiston bo‘ylab chiqish"
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
+    "areaServed": "Sizning shahringiz va mamlakat bo‘ylab"
   },
   "sections": [
     {
@@ -86,7 +86,7 @@
       "title": "Kontakt varag‘i",
       "items": [
         {
-          "title": "Malika va Aziz",
+          "title": "Bog‘dagi to‘y",
           "category": "To‘y",
           "year": "2026",
           "text": "Bo‘stonliqdagi bog‘da yozgi to‘y: tongdagi tayyorgarlikdan chiroqlar ostidagi raqsgacha.",
@@ -146,7 +146,7 @@
           "image": ""
         },
         {
-          "caption": "Toshkent, ertalab 6:40",
+          "caption": "Shahar, ertalab 6:40",
           "image": ""
         },
         {
@@ -257,13 +257,13 @@
       "items": [
         {
           "quote": "Uning qachon suratga olganini sezmadik ham. Keyin suratlarda hammasini ko‘rdik: dadamning qo‘llari qanday titragani, buvimning qanday kulgani.",
-          "author": "Malika va Aziz",
-          "role": "to‘y, 2026"
+          "author": "Juftlik",
+          "role": "bog‘dagi to‘y"
         },
         {
           "quote": "Kampaniyani o‘n kunda topshirishdi, rang aynan bizning uslubimizga tushdi. Suratlar hali ham reklamada ishlayapti.",
-          "author": "Lola N.",
-          "role": "kiyim brendi"
+          "author": "Kiyim brendi",
+          "role": "kolleksiya kampaniyasi"
         }
       ]
     },
@@ -295,7 +295,7 @@
         },
         {
           "q": "O‘z studiyangiz bormi?",
-          "a": "Ha, Muqimiyda kunduzgi yorug‘likdagi 90 m² studiya — portretlar, kataloglar va predmet suratlari uchun."
+          "a": "Ha — portret, katalog va predmet suratlari uchun kunduzgi yorug‘likli studiya."
         }
       ]
     },
