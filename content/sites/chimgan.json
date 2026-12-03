@@ -17,14 +17,15 @@
     "line": "#cbc1b2",
     "display": "Tenor Sans",
     "body": "Montserrat",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "Hotel",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-13",
+    "phone": "+998 00 000-00-00",
     "email": "info@company.uz",
-    "street": "Бостанлыкский район, пос. Чимган, ул. Горная, 7",
+    "street": "Ваш адрес",
     "city": "Чимган",
     "region": "Ташкентская область",
     "country": "UZ",
@@ -88,7 +89,7 @@
         "label": "Номера",
         "href": "#rooms"
       },
-      "image": "https://images.unsplash.com/photo-1758407909328-6b46fbfc5f98?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8bW91bnRhaW4lMjBzdW5yaXNlJTIwdmFsbGV5fGVufDF8MHx8fDE3OTU0Njk3MjV8MA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/chimgan-c94178f2f80c1b5e437a.webp"
     },
     {
       "id": "about",
@@ -289,7 +290,7 @@
       "text": "Напишите или позвоните — подберём номер, трансфер и маршрут на первый день.",
       "cta": {
         "label": "Позвонить на ресепшен",
-        "href": "tel:+998712000013"
+        "href": "tel:+998000000000"
       }
     }
   ],
@@ -340,6 +341,27 @@
     {
       "by": "Rachel Reinhardt",
       "url": "https://unsplash.com/@rreinhardt?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "simon",
+      "url": "https://unsplash.com/@simon_berger?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Рассвет над хребтом: ночь, прочерчивается горизонт, из-за него встаёт солнце и часы идут до 06:12, небо светлеет, заголовок поднимается строками из-за линии",
+    "label": "Tenor Sans 15",
+    "skeleton": "dawn-horizon-line",
+    "signature": "sunrise-clock-lines",
+    "sequence": [
+      "horizon-draw",
+      "sun-rise",
+      "clock",
+      "sky-warm",
+      "photo",
+      "title-up",
+      "booking"
+    ],
+    "ease": "0.25,0.8,0.25,1",
+    "surface": "room-key"
+  }
 }

@@ -28,7 +28,7 @@
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Bo‘stonliq tumani, Chimyon qishlog‘i, Tog‘ ko‘chasi, 7",
+    "street": "Manzilingiz",
     "city": "Chimyon",
     "region": "Toshkent viloyati",
     "areaServed": "Chimyon, Toshkent viloyati"
@@ -235,7 +235,7 @@
       "text": "Yozing yoki qo‘ng‘iroq qiling — xona, transfer va birinchi kun marshrutini tanlaymiz.",
       "cta": {
         "label": "Resepshnga qo‘ng‘iroq qilish",
-        "href": "tel:+998712000013"
+        "href": "tel:+998000000000"
       }
     }
   ]
