@@ -14,24 +14,24 @@
     "features": []
   },
   "seo": {
-    "title": "Your Company — wedding and portrait photographer in Tashkent",
+    "title": "Your Company — wedding and portrait photographer",
     "description": "Weddings, portraits, content for brands and short films. Candid reportage without posing, film-style colour, finished photos in 3 weeks.",
     "keywords": [
-      "wedding photographer Tashkent",
-      "photographer Tashkent",
+      "wedding photographer",
+      "photographer",
       "portrait photography",
       "wedding videographer",
       "brand photography",
-      "photo studio Tashkent"
+      "photo studio"
     ],
-    "answer": "Your Company is a photo and video studio in Tashkent: wedding reportage from 6,000,000 UZS per day, a studio portrait from 1,200,000 UZS per hour, brand content from 4,500,000 UZS. Finished photos are delivered in 3 weeks, previews in 3 days; a date is booked with a 30% deposit."
+    "answer": "Your Company — photo and video: wedding reportage, studio portraits and brand shoots. Previews in 3 days, the full gallery in 3 weeks; dates are booked by contract."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "7 Mukimi St, studio on the 3rd floor",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent, Samarkand, Bukhara, travel across Uzbekistan"
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
+    "areaServed": "Your city and travel across the country"
   },
   "sections": [
     {
@@ -86,7 +86,7 @@
       "title": "Contact sheet",
       "items": [
         {
-          "title": "Malika & Aziz",
+          "title": "Garden wedding",
           "category": "Wedding",
           "year": "2026",
           "text": "A summer garden wedding in Bostanlyk: from getting ready at dawn to dancing under the string lights.",
@@ -110,7 +110,7 @@
           "href": ""
         },
         {
-          "title": "Dinner on the roof",
+          "title": "Rooftop dinner",
           "category": "Restaurant",
           "year": "2024",
           "text": "Menu, interior and guests of a restaurant for the season launch.",
@@ -146,7 +146,7 @@
           "image": ""
         },
         {
-          "caption": "Tashkent, 6:40 a.m.",
+          "caption": "The city, 6:40 a.m.",
           "image": ""
         },
         {
@@ -257,13 +257,13 @@
       "items": [
         {
           "quote": "We never noticed when he was shooting. Then we saw everything in the photos: how Dad’s hands were shaking and how Grandma was laughing.",
-          "author": "Malika & Aziz",
-          "role": "wedding, 2026"
+          "author": "A couple",
+          "role": "garden wedding"
         },
         {
           "quote": "The campaign was delivered in ten days, and the colour matched our style exactly. The photos still work in our ads.",
-          "author": "Lola N.",
-          "role": "clothing brand"
+          "author": "Clothing brand",
+          "role": "collection campaign"
         }
       ]
     },
@@ -295,7 +295,7 @@
         },
         {
           "q": "Do you have your own studio?",
-          "a": "Yes, a 90 m² daylight studio on Mukimi St — for portraits, catalogues and product shots."
+          "a": "Yes — a daylight studio for portraits, catalogues and product shoots."
         }
       ]
     },
