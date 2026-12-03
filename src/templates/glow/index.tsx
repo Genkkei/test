@@ -189,6 +189,7 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
               <circle className="gs-dab gs-dab--b" cx="90" cy="18" r="0" />
             </mask>
           </defs>
+          <rect className="gs-fill" x="-20" y="-20" width="140" height="140" mask={`url(#${id})`} />
           {s.image ? <image href={s.image} x="-20" y="-20" width="140" height="140" preserveAspectRatio="xMidYMid slice" mask={`url(#${id})`} /> : null}
         </svg>
         {s.words.slice(0, 4).map((w, i) => (
@@ -223,7 +224,7 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
           ) : null}
         </div>
         {s.words.length ? (
-          <ul className="gs-ing" aria-label={pick(site.lang, { ru: 'Ключевые компоненты', uz: 'Asosiy tarkib', en: 'Key ingredients' })}>
+          <ul className="gs-ing gs-in" aria-label={pick(site.lang, { ru: 'Ключевые компоненты', uz: 'Asosiy tarkib', en: 'Key ingredients' })}>
             {s.words.map((w, i) => (
               <li key={i}>{w}</li>
             ))}

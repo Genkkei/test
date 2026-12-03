@@ -51,6 +51,8 @@
 .gs-dab--a { animation-delay: .15s; }
 .gs-dab--b { animation-name: gsDabB; animation-delay: calc(.25s + var(--stroke) - .15s); }
 .gs-swatch image { filter: saturate(1.05) contrast(1.02); }
+/* цвет крема под снимком: мазок виден, даже пока фото ещё грузится */
+.gs-fill { fill: color-mix(in srgb, var(--accent) 45%, #e9d2bd); }
 .gs-tag { position: absolute; translate: -50% -50%; padding: 7px 14px; border-radius: 999px; background: color-mix(in srgb, #fff 78%, transparent); backdrop-filter: blur(8px); box-shadow: 0 8px 24px -14px rgba(60, 30, 20, .4); font-size: 12px; font-weight: 600; letter-spacing: .04em; white-space: nowrap; animation: gsTag .6s calc(var(--stroke) + .35s + var(--i) * .12s) cubic-bezier(.3, 1.4, .5, 1) both; }
 .gs-mark { position: absolute; left: 0; bottom: 6%; font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); white-space: nowrap; animation: gsFade .4s .2s both, gsGone .4s calc(var(--stroke) + .1s) forwards; }
 .gs-text { position: relative; z-index: 2; min-height: 100svh; display: grid; align-content: end; justify-items: start; gap: 22px; max-width: min(46vw, 640px); padding: 120px 0 clamp(36px, 7svh, 80px) var(--pad); }
