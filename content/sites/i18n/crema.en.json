@@ -14,21 +14,21 @@
     "features": []
   },
   "seo": {
-    "title": "Your Company — coffee to go in Tashkent City",
-    "description": "A minimalist coffee window in Tashkent City: espresso, latte, mochi and seasonal drinks to go. Open daily from 7:30, order ahead on the site.",
+    "title": "Your Company — coffee to go in the city centre",
+    "description": "A minimalist coffee window in the city centre: espresso, latte, mochi and seasonal drinks to go. Open daily from 7:30, order ahead on the site.",
     "keywords": [
       "coffee to go Tashkent",
-      "coffee Tashkent City",
+      "coffee Tashkent",
       "latte",
       "espresso",
       "Japanese coffee",
       "matcha latte"
     ],
-    "answer": "Your Company is a coffee-to-go window in Tashkent City at 1 Furqat St, open daily from 7:30 to 22:00. An espresso costs 22,000 UZS, a latte 32,000 UZS and a matcha latte 38,000 UZS. You can order on the site and collect without queueing."
+    "answer": "Your Company is a coffee-to-go window in the city centre (Your address), open daily from 7:30 to 22:00. An espresso costs 22,000 UZS, a latte 32,000 UZS and a matcha latte 38,000 UZS. You can order on the site and collect without queueing."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "Tashkent City, 1 Furqat St",
+    "street": "Your address",
     "city": "Tashkent",
     "region": "Tashkent",
     "areaServed": "Tashkent",
@@ -46,7 +46,7 @@
       "id": "hero",
       "type": "hero",
       "title": "Your Company",
-      "eyebrow": "Coffee to go · Tashkent City",
+      "eyebrow": "Coffee to go · city centre",
       "subtitle": "A ground-floor window, one espresso machine and three baristas. Espresso in a minute in the morning, latte and mochi by day, quiet white light in the evening.",
       "words": [],
       "cta": {
@@ -68,7 +68,7 @@
         "Matcha",
         "Hojicha",
         "Mochi",
-        "Tashkent City"
+        "Tashkent"
       ]
     },
     {
@@ -231,7 +231,7 @@
       "type": "contact",
       "label": "Where",
       "title": "Ground floor, the white window",
-      "text": "Tashkent City, on the park side. Look for the white light and a queue of three.",
+      "text": "Your address, on the park side. Look for the white light and a queue of three.",
       "cta": {
         "label": "Order",
         "href": "#order"

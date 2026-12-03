@@ -14,21 +14,21 @@
     "features": []
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Tashkent Cityda olib ketish uchun qahva",
-    "description": "Tashkent Citydagi minimalistik qahvaxona-deraza: espresso, latte, moti va mavsumiy ichimliklar olib ketish uchun. Har kuni 7:30 dan ochiq, sayt orqali oldindan buyurtma.",
+    "title": "«Sizning kompaniyangiz» — shahar markazida olib ketish uchun qahva",
+    "description": "shahar markazidagi minimalistik qahvaxona-deraza: espresso, latte, moti va mavsumiy ichimliklar olib ketish uchun. Har kuni 7:30 dan ochiq, sayt orqali oldindan buyurtma.",
     "keywords": [
       "olib ketish qahva Toshkent",
-      "Tashkent City qahvaxona",
+      "Toshkent qahvaxona",
       "latte",
       "espresso",
       "yapon qahvaxonasi",
       "matcha latte"
     ],
-    "answer": "«Sizning kompaniyangiz» — Tashkent City, Furqat ko‘chasi, 1 dagi olib ketish qahvaxonasi. Har kuni 7:30 dan 22:00 gacha ochiq. Espresso — 22 000 so‘m, latte — 32 000 so‘m, matcha-latte — 38 000 so‘m. Buyurtmani saytda qoldirib, navbatsiz olib ketish mumkin."
+    "answer": "«Sizning kompaniyangiz» — shahar markazidagi (Manzilingiz) olib ketish qahvaxonasi. Har kuni 7:30 dan 22:00 gacha ochiq. Espresso — 22 000 so‘m, latte — 32 000 so‘m, matcha-latte — 38 000 so‘m. Buyurtmani saytda qoldirib, navbatsiz olib ketish mumkin."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Tashkent City, Furqat ko‘chasi, 1",
+    "street": "Manzilingiz",
     "city": "Toshkent",
     "region": "Toshkent",
     "areaServed": "Toshkent",
@@ -46,7 +46,7 @@
       "id": "hero",
       "type": "hero",
       "title": "«Sizning kompaniyangiz»",
-      "eyebrow": "Olib ketish uchun qahva · Tashkent City",
+      "eyebrow": "Olib ketish uchun qahva · shahar markazi",
       "subtitle": "Birinchi qavatda deraza, bitta qahva mashinasi va uchta barista. Ertalab — bir daqiqada espresso, kunduzi — latte va moti, kechqurun — sukunat va oq yorug‘lik.",
       "words": [],
       "cta": {
@@ -68,7 +68,7 @@
         "Matcha",
         "Hojicha",
         "Mochi",
-        "Tashkent City"
+        "Toshkent"
       ]
     },
     {
@@ -231,7 +231,7 @@
       "type": "contact",
       "label": "Qayerda",
       "title": "Birinchi qavat, oq deraza",
-      "text": "Tashkent City, park tomonidan. Oq yorug‘lik va uch kishilik navbatni qidiring.",
+      "text": "Manzilingiz, park tomonidan. Oq yorug‘lik va uch kishilik navbatni qidiring.",
       "cta": {
         "label": "Buyurtma",
         "href": "#order"
