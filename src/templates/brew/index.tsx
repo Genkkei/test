@@ -26,27 +26,6 @@ function Mark({ className = '' }: { className?: string }) {
   )
 }
 
-/** Капельница над чашкой: капли падают по одной, на поверхности расходятся круги. */
-function Drip() {
-  return (
-    <svg className="brew-drip" viewBox="0 0 240 320" aria-hidden="true">
-      <g fill="none" stroke="currentColor" strokeWidth="1.4">
-        {/* воронка */}
-        <path d="M60 30 H180 L132 104 H108 Z" />
-        <path d="M78 30 L112 92 M162 30 L128 92" opacity=".35" />
-        <path d="M104 104 h32 v8 h-32 z" />
-        {/* чашка */}
-        <path d="M58 214 H182 V246 C182 286 156 300 120 300 C84 300 58 286 58 246 Z" />
-        <path d="M182 226 C206 226 210 262 182 266" />
-      </g>
-      <ellipse className="brew-drip__surface" cx="120" cy="216" rx="60" ry="6" />
-      <ellipse className="brew-drip__ring" cx="120" cy="216" rx="8" ry="2" />
-      <ellipse className="brew-drip__ring brew-drip__ring--2" cx="120" cy="216" rx="8" ry="2" />
-      <path className="brew-drip__drop" d="M120 116 c-3 5 -5 8 -5 11 a5 5 0 0 0 10 0 c0 -3 -2 -6 -5 -11z" />
-      <path className="brew-drip__drop brew-drip__drop--2" d="M120 116 c-3 5 -5 8 -5 11 a5 5 0 0 0 10 0 c0 -3 -2 -6 -5 -11z" />
-    </svg>
-  )
-}
 
 function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   const links = navLinks(site)
@@ -133,51 +112,112 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Пролив (отпечаток brewlab, craft.skeleton top-view-dripper): вид сверху на воронку. Синяя спираль
+ * пролива рисуется от центра наружу — так бариста льёт воду; потом круг заполняется кофейной таблеткой
+ * развёрткой по ходу пролива, вокруг — шкала с делениями, от неё выноски к способам заваривания, как
+ * подписи на лабораторной схеме. Справа — заголовок строками.
+ */
+const SPIRAL = (() => {
+  const n = 240, turns = 4.5
+  return Array.from({ length: n + 1 }, (_, i) => {
+    const t = i / n, a = t * turns * Math.PI * 2, r = 47 * t
+    return `${i ? 'L' : 'M'}${(Math.cos(a) * r).toFixed(2)} ${(Math.sin(a) * r).toFixed(2)}`
+  }).join(' ')
+})()
+const TICKS = Array.from({ length: 72 }, (_, i) => i)
+const ANGLES = [-62, 62, 128, -128]
+
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const lines = titleLines(s.title || site.name)
   return (
-    <section id={s.anchor || undefined} className="s s-hero brew-hero">
-      <div className="brew-hero__inner">
-        <div className="brew-hero__text">
-          {s.eyebrow ? (
-            <p className="brew-hero__eyebrow brew-in" style={{ ['--d' as string]: '.1s' }}>
-              <span className="brew-dot" aria-hidden="true" /> {s.eyebrow}
-            </p>
+    <section id={s.anchor || undefined} className="s s-hero bw-hero">
+      <div className="bw-stage" aria-hidden="true">
+        <svg className="bw-ticks" viewBox="-50 -50 100 100">
+          {TICKS.map((i) => (
+            <line key={i} x1="0" y1={i % 6 ? -49 : -47.6} x2="0" y2="-50" transform={`rotate(${i * 5})`} />
+          ))}
+        </svg>
+        <div className="bw-cup">
+          {s.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+          ) : (
+            <Media alt="" seed={`${site.slug}-cup`} colors={palette(site)} kind="waves" className="media" />
+          )}
+        </div>
+        <svg className="bw-spiral" viewBox="-50 -50 100 100">
+          <path d={SPIRAL} pathLength={1} />
+        </svg>
+        <span className="bw-mark">{site.name}</span>
+        {s.words.length ? (
+          <ul className="bw-calls">
+            {s.words.slice(0, 4).map((w, i) => (
+              <li key={w} className={Math.abs(ANGLES[i]) > 90 ? 'is-left' : undefined} style={{ ['--a' as string]: `${ANGLES[i]}deg`, ['--i' as string]: i }}>
+                <span className="bw-calls__line" />
+                <span className="bw-calls__label">
+                  <b>{String(i + 1).padStart(2, '0')}</b> {w}
+                </span>
+              </li>
+            ))}
+          </ul>
+        ) : null}
+      </div>
+      <div className="bw-text">
+        {s.eyebrow ? (
+          <p className="bw-eyebrow bw-in">
+            <span className="brew-dot" aria-hidden="true" /> {s.eyebrow}
+          </p>
+        ) : null}
+        <h1 className="bw-title" aria-label={s.title || site.name}>
+          {lines.map((l, i) => (
+            <span key={i} className="bw-title__mask" aria-hidden="true">
+              <span className="bw-title__line" style={{ ['--i' as string]: i }}>
+                {l}
+              </span>
+            </span>
+          ))}
+        </h1>
+        {s.subtitle ? <p className="bw-sub bw-in">{s.subtitle}</p> : null}
+        <div className="bw-ctas bw-in">
+          {s.cta.label ? (
+            <a className="brew-btn" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
           ) : null}
-          <h1 className="brew-hero__title">
-            <span data-split="lines">{s.title || site.name}</span>
-          </h1>
-          {s.subtitle ? (
-            <p className="brew-hero__sub brew-in" style={{ ['--d' as string]: '.6s' }}>
-              {s.subtitle}
-            </p>
-          ) : null}
-          <div className="brew-hero__ctas brew-in" style={{ ['--d' as string]: '.75s' }}>
-            {s.cta.label ? (
-              <a className="brew-btn" href={s.cta.href || '#'} data-magnetic>
-                {s.cta.label}
-              </a>
-            ) : null}
-            {s.ctaSecondary.label ? (
-              <a className="brew-link" href={s.ctaSecondary.href || '#'}>
-                {s.ctaSecondary.label} →
-              </a>
-            ) : null}
-          </div>
-          {s.words.length ? (
-            <ul className="brew-hero__words brew-in" style={{ ['--d' as string]: '.9s' }} aria-label={pick(site.lang, { ru: 'Способы заваривания', uz: 'Damlash usullari', en: 'Brew methods' })}>
-              {s.words.map((w) => (
-                <li key={w}>{w}</li>
-              ))}
-            </ul>
+          {s.ctaSecondary.label ? (
+            <a className="brew-link" href={s.ctaSecondary.href || '#'}>
+              {s.ctaSecondary.label} →
+            </a>
           ) : null}
         </div>
-        <div className="brew-hero__art brew-in" style={{ ['--d' as string]: '.3s' }}>
-          <div className="brew-hero__circle" aria-hidden="true" />
-          <Drip />
-        </div>
+        {s.words.length ? (
+          <ul className="bw-words bw-in" aria-label={pick(site.lang, { ru: 'Способы заваривания', uz: 'Damlash usullari', en: 'Brew methods' })}>
+            {s.words.map((w) => (
+              <li key={w}>{w}</li>
+            ))}
+          </ul>
+        ) : null}
       </div>
     </section>
   )
+}
+
+/** Строки заголовка по словам: строка не длиннее трети заголовка, слово не рвётся. */
+function titleLines(title: string): string[] {
+  const words = title.split(/\s+/).filter(Boolean)
+  const out: string[] = []
+  let cur = ''
+  const max = Math.max(8, Math.ceil(title.length / 3))
+  for (const w of words) {
+    const next = cur ? `${cur} ${w}` : w
+    if (cur && next.length > max) {
+      out.push(cur)
+      cur = w
+    } else cur = next
+  }
+  if (cur) out.push(cur)
+  return out
 }
 
 function About({ section: s, site }: SectionProps<'about'>) {
