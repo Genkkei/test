@@ -16,14 +16,15 @@
     "line": "#e4e0d9",
     "display": "Montserrat",
     "body": "Golos Text",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "CafeOrCoffeeShop",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-01-02",
+    "phone": "+998 00 000-00-00",
     "email": "info@company.uz",
-    "street": "Tashkent City, ул. Фуркат, 1",
+    "street": "Ваш адрес",
     "city": "Ташкент",
     "region": "Ташкент",
     "country": "UZ",
@@ -48,17 +49,17 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — кофе навынос в Tashkent City",
-    "description": "Минималистичная кофейня-окно в Tashkent City: эспрессо, латте, моти и сезонные напитки навынос. Открыто с 7:30 каждый день, заказ заранее через сайт.",
+    "title": "«Ваша компания» — кофе навынос в центре города",
+    "description": "Минималистичная кофейня-окно в центре города: эспрессо, латте, моти и сезонные напитки навынос. Открыто с 7:30 каждый день, заказ заранее через сайт.",
     "keywords": [
       "кофе с собой Ташкент",
-      "кофейня Tashkent City",
+      "кофейня Ташкент",
       "латте",
       "эспрессо",
       "японская кофейня",
       "матча латте"
     ],
-    "answer": "«Ваша компания» — кофейня навынос в Tashkent City, ул. Фуркат, 1. Открыта каждый день с 7:30 до 22:00. Эспрессо — 22 000 сум, латте — 32 000 сум, матча-латте — 38 000 сум. Заказ можно оставить на сайте и забрать без очереди."
+    "answer": "«Ваша компания» — кофейня навынос в центре города (Ваш адрес). Открыта каждый день с 7:30 до 22:00. Эспрессо — 22 000 сум, латте — 32 000 сум, матча-латте — 38 000 сум. Заказ можно оставить на сайте и забрать без очереди."
   },
   "nav": {
     "cta": {
@@ -83,7 +84,7 @@
       "id": "hero",
       "type": "hero",
       "title": "«Ваша компания»",
-      "eyebrow": "Кофе навынос · Tashkent City",
+      "eyebrow": "Кофе навынос · центр города",
       "subtitle": "Окно на первом этаже, одна кофемашина и три бариста. Утром — эспрессо за минуту, днём — латте и моти, вечером — тишина и белый свет.",
       "words": [],
       "cta": {
@@ -94,7 +95,7 @@
         "label": "Заказать заранее",
         "href": "#order"
       },
-      "image": "https://images.unsplash.com/photo-1656248779809-21b67a2fbc7a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8bWluaW1hbCUyMGphcGFuZXNlJTIwY29mZmVlJTIwbGF0dGUlMjBhcnR8ZW58MXwwfHx8MTc5NTQ3NzkyMHww&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop",
+      "image": "/media/crema-b873ca7e92e25db36b11.webp",
       "enabled": true,
       "anchor": "",
       "label": ""
@@ -108,7 +109,7 @@
         "Matcha",
         "Hojicha",
         "Mochi",
-        "Tashkent City"
+        "Ташкент"
       ],
       "enabled": true,
       "anchor": "",
@@ -377,7 +378,7 @@
       "anchor": "contact",
       "label": "Где",
       "title": "Первый этаж, белое окно",
-      "text": "Tashkent City, со стороны парка. Ищите белый свет и очередь из трёх человек.",
+      "text": "Ваш адрес, со стороны парка. Ищите белый свет и очередь из трёх человек.",
       "cta": {
         "label": "Заказать",
         "href": "#order"
@@ -451,6 +452,26 @@
     {
       "by": "nameless 3791",
       "url": "https://unsplash.com/@unidentifieduser?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Marie G.",
+      "url": "https://unsplash.com/@mindandcoffee?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Окно кофейни за норэном: три чёрных полотна опускаются и расходятся, как будто гость вошёл, за ними стойка с латте; название — вертикальной колонкой",
+    "label": "Golos Text 11 разрядка",
+    "skeleton": "noren-window-vertical",
+    "signature": "noren-part-reveal",
+    "sequence": [
+      "noren-drop",
+      "sway",
+      "part",
+      "window",
+      "vertical-title",
+      "text"
+    ],
+    "ease": "0.7,0,0.15,1",
+    "surface": "order-ticket"
+  }
 }

@@ -25,29 +25,6 @@ function Mark({ className = '' }: { className?: string }) {
   )
 }
 
-/** Чашка сверху: блюдце, край, крема и розетта из сердечек по стеблю. */
-function Cup() {
-  const leaves = [0, 1, 2, 3, 4, 5]
-  return (
-    <svg className="crema-cup" viewBox="-160 -160 320 320" aria-hidden="true">
-      <circle r="156" className="crema-cup__saucer" />
-      <circle r="150" className="crema-cup__line" />
-      <circle r="104" className="crema-cup__rim" />
-      <circle r="92" className="crema-cup__coffee" />
-      <circle r="92" className="crema-cup__line crema-cup__line--in" />
-      <g className="crema-cup__art">
-        {leaves.map((i) => {
-          const y = -58 + i * 19
-          const w = 40 - i * 5
-          return <path key={i} pathLength={1} className="crema-cup__draw" style={{ ['--i' as string]: i }} d={`M${-w} ${y + 6} C ${-w * 0.6} ${y - 10}, ${w * 0.6} ${y - 10}, ${w} ${y + 6}`} />
-        })}
-        <path pathLength={1} className="crema-cup__draw" style={{ ['--i' as string]: 6 }} d="M0 -66 V 62" />
-        <path pathLength={1} className="crema-cup__draw" style={{ ['--i' as string]: 7 }} d="M-9 54 C -9 66, 9 66, 9 54 C 9 46, 0 44, 0 40 C 0 44, -9 46, -9 54 Z" />
-      </g>
-      <path className="crema-cup__handle" d="M104 -12 C 140 -12 140 12 104 12" />
-    </svg>
-  )
-}
 
 function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   const links = navLinks(site)
@@ -127,27 +104,40 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Норэн (отпечаток crema, craft.skeleton noren-window-vertical): белый куб, окно в тонкой рамке.
+ * На загрузке сверху опускаются три чёрных полотна норэна с крошечным именем и чуть качаются;
+ * потом расходятся, как будто гость вошёл, — за ними стойка с латте. Название — вертикальной
+ * колонкой рядом с окном, текст — узкой колонкой справа.
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const title = s.title || site.name
   return (
-    <section id={s.anchor || undefined} className="s s-hero crema-hero">
-      <div className="crema-hero__cup crema-in" style={{ ['--d' as string]: '.1s' }}>
-        <Cup />
+    <section id={s.anchor || undefined} className="s s-hero cm-hero">
+      <div className="cm-window" aria-hidden="true">
+        <div className="cm-window__view">
+          {s.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+          ) : (
+            <Media alt="" seed={`${site.slug}-window`} colors={palette(site)} kind="waves" className="media" />
+          )}
+        </div>
+        <div className="cm-noren">
+          <i style={{ ['--i' as string]: 0 }} />
+          <i style={{ ['--i' as string]: 1 }}>
+            <span>{site.name}</span>
+          </i>
+          <i style={{ ['--i' as string]: 2 }} />
+        </div>
       </div>
-      <div className="crema-hero__text">
-        {s.eyebrow ? (
-          <p className="crema-hero__eyebrow crema-in" style={{ ['--d' as string]: '.5s' }}>
-            {s.eyebrow}
-          </p>
-        ) : null}
-        <h1 className="crema-hero__title">
-          <span data-split="chars">{s.title || site.name}</span>
-        </h1>
-        {s.subtitle ? (
-          <p className="crema-hero__sub crema-in" style={{ ['--d' as string]: '.9s' }}>
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="crema-hero__ctas crema-in" style={{ ['--d' as string]: '1.05s' }}>
+      <h1 className="cm-title">
+        <span>{title}</span>
+      </h1>
+      <div className="cm-text">
+        {s.eyebrow ? <p className="cm-eyebrow cm-in">{s.eyebrow}</p> : null}
+        {s.subtitle ? <p className="cm-sub cm-in">{s.subtitle}</p> : null}
+        <div className="cm-ctas cm-in">
           {s.cta.label ? (
             <a className="crema-btn" href={s.cta.href || '#'}>
               {s.cta.label}
