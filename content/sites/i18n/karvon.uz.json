@@ -24,13 +24,13 @@
       "yig‘ma yuklar",
       "Toshkentda ombor"
     ],
-    "answer": "«Sizning kompaniyangiz» Toshkentga yuklarni Xitoydan (avto 18–22 kun, 1,9 $/kg dan; temir yo‘l 25–30 kun, 120 $/m³ dan), Turkiyadan (10–14 kun, 2,4 $/kg dan) va Yevropadan (14–20 kun, 2,9 $/kg dan) olib keladi, bojxonani deklaratsiya uchun 150 $ dan rasmiylashtiradi va yukni Sergelidagi o‘z omborida saqlaydi."
+    "answer": "«Sizning kompaniyangiz» Toshkentga yuklarni Xitoydan (avto 18–22 kun, 1,9 $/kg dan; temir yo‘l 25–30 kun, 120 $/m³ dan), Turkiyadan (10–14 kun, 2,4 $/kg dan) va Yevropadan (14–20 kun, 2,9 $/kg dan) olib keladi, bojxonani deklaratsiya uchun 150 $ dan rasmiylashtiradi va yukni o‘z omborida saqlaydi."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Sergeli tumani, Yangi Sergeli ko‘chasi, 22, 4-ombor",
-    "city": "Toshkent",
-    "region": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
     "areaServed": "O‘zbekiston, Qozog‘iston, Qirg‘iziston, Tojikiston"
   },
   "sections": [
@@ -46,7 +46,7 @@
         "TR → UZ · 10–14 kun",
         "EU → UZ · 14–20 kun",
         "Guanchjoudan avia · 5–7 kun",
-        "Sergelidagi ombor · 6 000 m²",
+        "7 kun bepul saqlash",
         "Bojxona 1–2 kunda"
       ],
       "cta": {
@@ -57,14 +57,14 @@
         "label": "Yo‘nalishlar",
         "href": "#routes"
       },
-      "image": ""
+      "image": "/media/karvon-f79cfbee659e8255206f.webp"
     },
     {
       "id": "about",
       "type": "about",
       "label": "Kompaniya",
       "title": "«Ertaga aniqlayman»siz logistika",
-      "text": "2017-yildan beri chakana savdo, ishlab chiqarish va marketpleyslar uchun yuk tashiymiz. Iu va Istanbulda o‘z konsolidatsiya omborlarimiz, o‘z bojxona brokerimiz va Toshkentda vaqtincha saqlash omborimiz bor. Har bir jo‘natma trekingda ko‘rinadi: yuk qayerda, chegaradan qachon o‘tadi, qachon tushiriladi. Muddat surilsa — birinchi bo‘lib xabar beramiz va sababini tushuntiramiz.",
+      "text": "Chakana savdo, ishlab chiqarish va marketpleyslar uchun yuk tashiymiz. Iu va Istanbulda o‘z konsolidatsiya omborlarimiz, o‘z bojxona brokerimiz va Toshkentda vaqtincha saqlash omborimiz bor. Har bir jo‘natma trekingda ko‘rinadi: yuk qayerda, chegaradan qachon o‘tadi, qachon tushiriladi. Muddat surilsa — birinchi bo‘lib xabar beramiz va sababini tushuntiramiz.",
       "image": ""
     },
     {
@@ -171,24 +171,24 @@
       "title": "",
       "items": [
         {
-          "value": "3800",
-          "suffix": "+",
-          "label": "o‘tgan yilgi jo‘natmalar"
+          "value": "3",
+          "suffix": "",
+          "label": "yo‘nalish: Xitoy, Turkiya, Yevropa"
         },
         {
-          "value": "6000",
-          "suffix": " m²",
-          "label": "Toshkentdagi ombor"
+          "value": "7",
+          "suffix": "",
+          "label": "kun bepul saqlash"
         },
         {
-          "value": "94",
-          "suffix": "%",
-          "label": "yuklar o‘z vaqtida yetib keladi"
+          "value": "5",
+          "suffix": "",
+          "label": "bosqich bitta shartnomada"
         },
         {
           "value": "1",
-          "suffix": " soat",
-          "label": "narxni hisoblashga"
+          "suffix": " soat",
+          "label": "stavka hisobiga"
         }
       ]
     },
@@ -228,18 +228,18 @@
       "items": [
         {
           "quote": "Iudan oyiga ikki marta idish-tovoq olib kelamiz. Bir yilda birorta quti yo‘qolmadi, treking esa «yuk qayerda» qo‘ng‘iroqlaridan qutqardi.",
-          "author": "Dilshod R.",
-          "role": "uy-ro‘zg‘or tovarlari do‘konlari tarmog‘i"
+          "author": "Uy-ro‘zg‘or tovarlari do‘konlari tarmog‘i",
+          "role": "Mijoz"
         },
         {
           "quote": "Germaniyadan uskunani birinchi urinishda bojxonadan o‘tkazishdi: broker kerakli kodni oldindan topib, sertifikatlarni yig‘di.",
-          "author": "Anna K.",
-          "role": "qadoq ishlab chiqarish"
+          "author": "Qadoq ishlab chiqarish",
+          "role": "Mijoz"
         },
         {
           "quote": "Narxni tez hisoblashadi va chegarada o‘zgartirishmaydi. Marketpleys sotuvchisi uchun eng muhimi shu.",
-          "author": "Behzod T.",
-          "role": "marketpleys sotuvchisi"
+          "author": "Marketpleys sotuvchisi",
+          "role": "Mijoz"
         }
       ]
     },
@@ -267,7 +267,7 @@
         },
         {
           "q": "Yuk kelgandan keyin qayerda saqlanadi?",
-          "a": "Sergelidagi omborimizda: dastlabki 7 kun bepul, keyin sutkasiga har m³ uchun 1 $. O‘zingiz olib ketishingiz yoki shahar bo‘ylab yetkazishni buyurtma qilishingiz mumkin."
+          "a": "Omborimizda: dastlabki 7 kun bepul, keyin sutkasiga har m³ uchun 1 $. O‘zingiz olib ketishingiz yoki shahar bo‘ylab yetkazishni buyurtma qilishingiz mumkin."
         },
         {
           "q": "Qanday to‘lanadi?",

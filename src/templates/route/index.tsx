@@ -2,10 +2,12 @@ import type { Site } from '@/lib/schema'
 import { Logo } from '@/components/brand/Logo'
 import { Clock, Marquee, MobileMenu } from '@/motion/widgets'
 import { Head, Shell as Sec, humanHours } from '@/components/sections'
-import { navLinks, type SectionProps, type TemplateDef } from '../types'
+import { Media } from '@/motion/art'
+import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { ProgressLine, RouteCanvas, RouteHeader } from './client'
+import { ProgressLine, RouteHeader } from './client'
+import { KarvonMotion } from './motion'
 
 /*
  * МАРШРУТ — Flexport, Maersk, Linear: тёмная навигационная карта, сигнальный оранжевый,
@@ -49,6 +51,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </RouteHeader>
       <main id="top">{children}</main>
+      <KarvonMotion />
       <footer className="route-footer">
         <div className="route-footer__grid">
           <div className="route-footer__brand">
@@ -113,62 +116,113 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+const T = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+const p2 = (n: number) => String(n).padStart(2, '0')
+
+/* Карта маршрутов: Европа и Турция — слева, Китай — справа, точка назначения — в центре. */
+const HUB = { x: 560, y: 250 }
+const ORIGINS = [
+  { key: 'eu', x: 120, y: 150, d: 'M120 150 C 260 60, 430 120, 560 250' },
+  { key: 'tr', x: 250, y: 330, d: 'M250 330 C 340 260, 450 230, 560 250' },
+  { key: 'cn', x: 1010, y: 300, d: 'M1010 300 C 880 160, 700 170, 560 250' },
+  { key: 'gz', x: 960, y: 420, d: 'M960 420 C 860 420, 700 360, 560 250' },
+]
+
+/*
+ * Маршруты (отпечаток karvon): на снимке порта проступает точечная карта, из Европы, Турции и Китая
+ * прочерчиваются дуги к точке назначения, по ним идут грузы; карточка отслеживания считает срок.
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
-  const t = site.theme
   const routes = site.sections.find((x) => x.type === 'services' && x.enabled)
   const first = routes && routes.type === 'services' ? routes.items[0] : undefined
+  const city = site.business.city || T(site.lang, 'Ваш город', 'Sizning shahringiz', 'Your city')
+  const labels: Record<string, string> = {
+    eu: T(site.lang, 'Европа', 'Yevropa', 'Europe'),
+    tr: T(site.lang, 'Стамбул', 'Istanbul', 'Istanbul'),
+    cn: T(site.lang, 'Иу', 'Iu', 'Yiwu'),
+    gz: T(site.lang, 'Гуанчжоу', 'Guanchjou', 'Guangzhou'),
+  }
+  const words = (s.title || site.name).split(' ')
   return (
-    <section id={s.anchor || undefined} className="s s-hero route-hero">
-      <RouteCanvas colors={[t.bg, t.accent, t.fg, t.muted]} />
-      <div className="route-hero__inner">
-        {s.eyebrow ? (
-          <p className="route-eyebrow route-rise" style={{ ['--d' as string]: '0.1s' }}>
-            <i aria-hidden="true" />
-            {s.eyebrow}
-          </p>
+    <section id={s.anchor || undefined} className="s s-hero kv-hero" data-kv-hero>
+      <div className="kv-hero__photo" aria-hidden="true">
+        {s.image ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={s.image} alt="" fetchPriority="high" decoding="async" />
         ) : null}
-        <h1 className="route-hero__title" data-split="lines">
-          {s.title || site.name}
-        </h1>
-        {s.subtitle ? (
-          <p className="route-hero__sub route-rise" style={{ ['--d' as string]: '0.5s' }}>
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="route-hero__ctas route-rise" style={{ ['--d' as string]: '0.65s' }}>
-          {s.cta.label ? (
-            <a className="route-btn" href={s.cta.href || '#'} data-magnetic>
-              {s.cta.label}
-              <i aria-hidden="true">→</i>
-            </a>
-          ) : null}
-          {s.ctaSecondary.label ? (
-            <a className="route-btn route-btn--ghost" href={s.ctaSecondary.href || '#'}>
-              {s.ctaSecondary.label}
-            </a>
-          ) : null}
+      </div>
+      <svg className="kv-map" viewBox="60 60 1010 420" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <defs>
+          <pattern id={`kv-dots-${site.slug}`} width="14" height="14" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1.3" />
+          </pattern>
+        </defs>
+        <rect className="kv-map__dots" width="1100" height="520" fill={`url(#kv-dots-${site.slug})`} />
+        {ORIGINS.map((o, i) => (
+          <g key={o.key} style={{ ['--i' as string]: i }}>
+            <path className="kv-arc" d={o.d} pathLength={1} />
+            <circle className="kv-node" cx={o.x} cy={o.y} r="5" />
+            <text className="kv-city" x={o.x} y={o.y - 14}>
+              {labels[o.key]}
+            </text>
+            <circle className="kv-cargo" r="4" style={{ offsetPath: `path('${o.d}')` }} />
+          </g>
+        ))}
+        <circle className="kv-hub__pulse" cx={HUB.x} cy={HUB.y} r="9" />
+        <circle className="kv-hub" cx={HUB.x} cy={HUB.y} r="7" />
+        <text className="kv-city kv-city--hub" x={HUB.x} y={HUB.y + 32}>
+          {city}
+        </text>
+      </svg>
+      <div className="kv-hero__inner">
+        <div className="kv-hero__text">
+          {s.eyebrow ? <p className="kv-eyebrow kv-in">{s.eyebrow}</p> : null}
+          <h1 className="kv-title" aria-label={s.title || site.name}>
+            {words.map((w, i) => (
+              <span key={i} className="kv-title__mask" aria-hidden="true">
+                <span className="kv-title__word" style={{ ['--i' as string]: i }}>
+                  {w}
+                </span>
+              </span>
+            ))}
+          </h1>
+          {s.subtitle ? <p className="kv-sub kv-in">{s.subtitle}</p> : null}
+          <div className="route-hero__ctas kv-in">
+            {s.cta.label ? (
+              <a className="route-btn" href={s.cta.href || '#'} data-magnetic>
+                {s.cta.label}
+                <i aria-hidden="true">→</i>
+              </a>
+            ) : null}
+            {s.ctaSecondary.label ? (
+              <a className="route-btn route-btn--ghost" href={s.ctaSecondary.href || '#'}>
+                {s.ctaSecondary.label}
+              </a>
+            ) : null}
+          </div>
         </div>
         {first ? (
-          <div className="route-track route-rise" style={{ ['--d' as string]: '0.85s' }} aria-label={pick(site.lang, { ru: 'Пример направления', uz: 'Yo‘nalish namunasi', en: 'Sample route' })}>
-            <div className="route-track__row">
-              <span className="route-track__code">{first.tag || pick(site.lang, { ru: 'В пути', uz: 'Yo‘lda', en: 'In transit' })}</span>
-              <span className="route-track__live">
-                <i aria-hidden="true" /> {pick(site.lang, { ru: 'в пути', uz: 'yo‘lda', en: 'in transit' })}
+          <aside className="kv-track" aria-label={T(site.lang, 'Пример отправки', 'Jo‘natma namunasi', 'Sample shipment')}>
+            <p className="kv-track__head">
+              <span>{T(site.lang, 'Отслеживание', 'Kuzatuv', 'Tracking')}</span>
+              <span className="kv-track__live">
+                <i aria-hidden="true" /> {T(site.lang, 'в пути', 'yo‘lda', 'in transit')}
               </span>
-            </div>
-            <p className="route-track__name">{first.title}</p>
-            <div className="route-track__bar" aria-hidden="true">
+            </p>
+            <p className="kv-track__id">KV-{p2(24)}-0{p2(7)}</p>
+            <p className="kv-track__name">{first.title}</p>
+            <div className="kv-track__bar" aria-hidden="true">
               <span />
             </div>
-            <div className="route-track__row route-track__row--muted">
+            <p className="kv-track__row">
+              <span>{first.tag}</span>
               <span>{first.price}</span>
-              <span>{site.business.city || pick(site.lang, { ru: 'Ташкент', uz: 'Toshkent', en: 'Tashkent' })}</span>
-            </div>
-          </div>
+            </p>
+          </aside>
         ) : null}
       </div>
       {s.words.length ? (
-        <div className="route-hero__ticker" aria-hidden="true">
+        <div className="route-hero__ticker kv-ticker" aria-hidden="true">
           <Marquee items={s.words} speed={36} sep="●" />
         </div>
       ) : null}
@@ -203,14 +257,14 @@ function Services({ section: s, site }: SectionProps<'services'>) {
         {s.items.map((it, i) => {
           const [from, to] = split(it.title)
           return (
-            <div key={i} className="route-board__row" role="row" data-reveal="up" data-delay={String(i * 0.05)}>
+            <div key={i} className="route-board__row" role="row" data-kv-row>
               <span role="cell" className="route-board__from">
                 <b>{String(i + 1).padStart(2, '0')}</b>
-                {from}
+                <span>{from}</span>
               </span>
               <span role="cell" className="route-board__to">
                 <i aria-hidden="true">→</i>
-                {to}
+                <span>{to}</span>
               </span>
               <span role="cell" className="route-board__tag">
                 {it.tag}
@@ -237,7 +291,8 @@ function Pricing({ section: s, site }: SectionProps<'pricing'>) {
       <Head label={s.label} title={s.title} />
       <div className="route-calc">
         {s.items.map((it, i) => (
-          <article key={i} className={`route-calc__row${it.featured ? ' is-featured' : ''}`} data-reveal="up" data-delay={String(i * 0.06)}>
+          <article key={i} className={`route-calc__row${it.featured ? ' is-featured' : ''}`} data-kv-bill>
+            <i className="kv-barcode" aria-hidden="true" />
             <div className="route-calc__name">
               <span className="route-calc__idx">{String.fromCharCode(65 + i)}</span>
               <h3>{it.name}</h3>
@@ -270,9 +325,12 @@ function Process({ section: s, site }: SectionProps<'process'>) {
     <Sec id={s.anchor} type="process" className="route-process">
       <Head label={s.label} title={s.title} />
       <ProgressLine>
+        <i className="kv-pin" aria-hidden="true">
+          <b />
+        </i>
         <ol className="route-steps__list">
           {s.items.map((it, i) => (
-            <li key={i} className="route-steps__item" data-reveal="up" data-delay={String(i * 0.08)}>
+            <li key={i} className="route-steps__item" data-kv-step>
               <span className="route-steps__node" aria-hidden="true">
                 <i />
               </span>
@@ -287,8 +345,136 @@ function Process({ section: s, site }: SectionProps<'process'>) {
   )
 }
 
+/** О компании — двери контейнера: створки расходятся от центра, открывая снимок склада. */
+function About({ section: s, site, art }: SectionProps<'about'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-about kv-about" data-kv-about>
+      <div className="kv-wrap kv-about__grid">
+        <figure className="kv-box">
+          <Media src={s.image} alt={s.title || site.name} seed={`${site.slug}-about`} colors={palette(site)} kind={art} className="media" />
+          <i className="kv-box__door kv-box__door--l" aria-hidden="true" />
+          <i className="kv-box__door kv-box__door--r" aria-hidden="true" />
+          <span className="kv-box__code" aria-hidden="true">KVNU 402417 · 40&apos; HC</span>
+        </figure>
+        <div className="kv-about__text">
+          {s.label ? <p className="s__label">{s.label}</p> : null}
+          {s.title ? <h2 className="kv-h2">{s.title}</h2> : null}
+          <p className="kv-about__body">{s.text}</p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/** Цифры — борта контейнеров: число набирается счётчиком, рёбра контейнера проступают. */
+function Stats({ section: s }: SectionProps<'stats'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-stats kv-stats">
+      <div className="kv-wrap kv-stats__grid">
+        {s.items.map((it, i) => (
+          <div key={i} className="kv-stat" data-kv-stat>
+            <p className="kv-stat__v">
+              <b data-kv-count={it.value.replace(/\s/g, '')}>{it.value}</b>
+              {it.suffix ? <small>{it.suffix}</small> : null}
+            </p>
+            <p className="kv-stat__l">{it.label}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+/** Отзывы — статусы доставки: точка на линии загорается, карточка встаёт со штампом «Доставлено». */
+function Testimonials({ section: s, site }: SectionProps<'testimonials'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-testimonials kv-log">
+      <div className="kv-wrap">
+        <header className="kv-head">
+          {s.label ? <p className="s__label">{s.label}</p> : null}
+          {s.title ? <h2 className="kv-h2">{s.title}</h2> : null}
+        </header>
+        <ol className="kv-log__list">
+          {s.items.map((it, i) => (
+            <li key={i} className="kv-log__item" data-kv-log>
+              <span className="kv-log__dot" aria-hidden="true" />
+              <p className="kv-log__status">
+                ✓ {T(site.lang, 'Доставлено', 'Yetkazildi', 'Delivered')} · <span>{it.role}</span>
+              </p>
+              <blockquote>{it.quote}</blockquote>
+              <p className="kv-log__who">{it.author}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )
+}
+
+/** Вопросы — ответ раскрывается по высоте. */
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-faq kv-faq">
+      <div className="kv-wrap kv-split">
+        <header className="kv-head">
+          {s.label ? <p className="s__label">{s.label}</p> : null}
+          {s.title ? <h2 className="kv-h2">{s.title}</h2> : null}
+        </header>
+        <div>
+          {s.items.map((it, i) => (
+            <details key={i} className="kv-faq__item" data-kv-faq open={i === 0}>
+              <summary>
+                <span className="kv-faq__no">{p2(i + 1)}</span>
+                <span className="kv-faq__q">{it.q}</span>
+                <i aria-hidden="true" />
+              </summary>
+              <div className="kv-faq__a">
+                <p>{it.a}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/** Связь — инвойс под сканером: луч проходит по листу, строки считаются, справа — кнопка. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  const b = site.business
+  return (
+    <section id={s.anchor || undefined} className="s s-contact kv-scan" data-kv-scan>
+      <div className="kv-wrap kv-scan__grid">
+        <div className="kv-scan__text">
+          {s.label ? <p className="s__label">{s.label}</p> : null}
+          {s.title ? <h2 className="kv-h2">{s.title}</h2> : null}
+          {s.text ? <p className="kv-scan__lead">{s.text}</p> : null}
+          <div className="route-hero__ctas">
+            {s.cta.label ? (
+              <a className="route-btn" href={s.cta.href || (b.phone ? `tel:${b.phone.replace(/[^\d+]/g, '')}` : '#')} data-magnetic>
+                {s.cta.label}
+                <i aria-hidden="true">→</i>
+              </a>
+            ) : null}
+          </div>
+        </div>
+        <div className="kv-invoice" aria-hidden="true">
+          <p className="kv-invoice__h">INVOICE · CN → UZ</p>
+          {['HS 8516.71', 'GW 420 kg', 'CBM 2.8 m³', 'INCOTERMS FCA', 'ETA 18–22'].map((r, i) => (
+            <p key={r} className="kv-invoice__row" style={{ ['--i' as string]: i }}>
+              <span>{r}</span>
+              <b>✓</b>
+            </p>
+          ))}
+          <i className="kv-invoice__beam" />
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, services: Services, pricing: Pricing, process: Process },
+  sections: { hero: Hero, about: About, services: Services, pricing: Pricing, stats: Stats, process: Process, testimonials: Testimonials, faq: Faq, contact: Contact },
 }
