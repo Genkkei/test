@@ -23,11 +23,11 @@
       "ofis uchun qahva",
       "qahvaga obuna"
     ],
-    "answer": "«Sizning kompaniyangiz» — Sergelida tayyorlanadigan va Toshkentning 40 ta nuqtasida sotiladigan 330 ml li shishadagi kold-bryu. Bir shisha 26 000 so‘m, oltitalik to‘plam — 145 000 so‘m, ofis uchun haftalik obuna — 420 000 so‘mdan. Toshkent bo‘ylab dushanbadan shanbagacha 9:00 dan 20:00 gacha yetkazib beriladi."
+    "answer": "«Sizning kompaniyangiz» — Toshkentda tayyorlanadigan va Toshkentning 40 ta nuqtasida sotiladigan 330 ml li shishadagi kold-bryu. Bir shisha 26 000 so‘m, oltitalik to‘plam — 145 000 so‘m, ofis uchun haftalik obuna — 420 000 so‘mdan. Toshkent bo‘ylab dushanbadan shanbagacha 9:00 dan 20:00 gacha yetkazib beriladi."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Sergeli, Yangi Sergeli ko‘chasi, 7",
+    "street": "Manzilingiz",
     "city": "Toshkent",
     "region": "Toshkent",
     "areaServed": "Toshkent",
@@ -114,7 +114,7 @@
       "type": "about",
       "label": "Qanday tayyorlaymiz",
       "title": "Harorat o‘rniga vaqt",
-      "text": "Issiq suv qahvadan achchiqlikni daqiqalarda, sovuq suv shirinlikni soatlarda tortib oladi. Biz donni Sergelidagi sexda +4 °C da 18 soat damlaymiz, qog‘oz orqali filtrlaymiz va o‘sha kuni quyamiz. Shishalar shishadan — bo‘shlarini chegirma bilan qaytarib olamiz.",
+      "text": "Issiq suv qahvadan achchiqlikni daqiqalarda, sovuq suv shirinlikni soatlarda tortib oladi. Biz donni sexemizda +4 °C da 18 soat damlaymiz, qog‘oz orqali filtrlaymiz va o‘sha kuni quyamiz. Shishalar shishadan — bo‘shlarini chegirma bilan qaytarib olamiz.",
       "image": ""
     },
     {
@@ -237,7 +237,7 @@
       "type": "contact",
       "label": "Buyurtma",
       "title": "Ertalabga sovuq qahva",
-      "text": "Sex Sergelida, Yangi Sergeli, 7. Toshkent bo‘ylab dushanbadan shanbagacha, 9:00–20:00 yetkazib beramiz.",
+      "text": "Sex: Manzilingiz. Toshkent bo‘ylab dushanbadan shanbagacha, 9:00–20:00 yetkazib beramiz.",
       "cta": {
         "label": "Buyurtma berish",
         "href": "#order"

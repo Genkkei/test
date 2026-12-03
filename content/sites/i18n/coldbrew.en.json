@@ -23,11 +23,11 @@
       "coffee for the office",
       "coffee subscription"
     ],
-    "answer": "Your Company is cold brew in 330 ml bottles, made in Sergeli and sold at 40 points across Tashkent. A bottle costs 26,000 UZS, a six-pack 145,000 UZS and a weekly office subscription from 420,000 UZS. Delivery across Tashkent Monday to Saturday, 9 am to 8 pm."
+    "answer": "Your Company is cold brew in 330 ml bottles, made in Tashkent and sold at 40 points across Tashkent. A bottle costs 26,000 UZS, a six-pack 145,000 UZS and a weekly office subscription from 420,000 UZS. Delivery across Tashkent Monday to Saturday, 9 am to 8 pm."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "7 Yangi Sergeli St, Sergeli",
+    "street": "Your address",
     "city": "Tashkent",
     "region": "Tashkent",
     "areaServed": "Tashkent",
@@ -114,7 +114,7 @@
       "type": "about",
       "label": "How we brew",
       "title": "Time instead of heat",
-      "text": "Hot water pulls bitterness out of coffee in minutes, cold water pulls sweetness out in hours. We steep the beans for 18 hours at 4 °C in our Sergeli workshop, filter through paper and bottle the same day. The bottles are glass, and we take empties back for a discount.",
+      "text": "Hot water pulls bitterness out of coffee in minutes, cold water pulls sweetness out in hours. We steep the beans for 18 hours at 4 °C in our workshop, filter through paper and bottle the same day. The bottles are glass, and we take empties back for a discount.",
       "image": ""
     },
     {
@@ -237,7 +237,7 @@
       "type": "contact",
       "label": "Order",
       "title": "Cold coffee by morning",
-      "text": "Workshop at 7 Yangi Sergeli St, Sergeli. Delivery across Tashkent Monday to Saturday, 9 am–8 pm.",
+      "text": "Workshop at Your address. Delivery across Tashkent Monday to Saturday, 9 am–8 pm.",
       "cta": {
         "label": "Order",
         "href": "#order"

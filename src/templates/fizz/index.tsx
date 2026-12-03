@@ -5,7 +5,7 @@ import { Marquee, MobileMenu } from '@/motion/widgets'
 import { Head, Shell as Sec } from '@/components/sections'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
-import { Can, Curtain, FizzHeader } from './client'
+import { Can, FizzHeader } from './client'
 
 /** Цвета вкусов: акцент сайта первым, дальше фиксированная «газировочная» палитра. */
 const FLAVORS = ['#ff4d1c', '#c8f53b', '#ff5fa2', '#3f7bff', '#ffcf2e', '#22c9a0']
@@ -17,7 +17,6 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   const links = navLinks(site)
   return (
     <>
-      <Curtain word={site.name} />
       <FizzHeader>
         <a href="#top" className="fizz-logo" aria-label={`${site.name} — ${pick(site.lang, { ru: 'наверх', uz: 'yuqoriga', en: 'back to top' })}`}>
           {site.brand?.logo ? (
@@ -66,7 +65,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
             ))}
           </div>
         </div>
-        <p className="fizz-footer__word" aria-hidden="true">
+        <p className="fizz-footer__word" aria-hidden="true" style={{ ['--len' as string]: site.name.length }}>
           {site.name}
         </p>
         <p className="fizz-footer__legal">
@@ -77,42 +76,72 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Запотевшее стекло (отпечаток coldbrew, craft.skeleton fogged-glass-bands): экран — матовое
+ * холодное стекло с каплями конденсата, в центре крошечный счёт настаивания 0 → 18 ч. Потом три
+ * мазка ладонью расчищают три полосы: в каждой — резкое макро колд-брю со льдом и одно слово
+ * заголовка. Полосы и размытый слой показывают один и тот же кадр (одна сетка координат), поэтому
+ * расчищенное место точно совпадает с тем, что под стеклом.
+ */
+function bands(title: string): string[] {
+  const parts = title.split(/(?<=[.!?])\s+/).filter(Boolean)
+  if (parts.length > 1 && parts.length <= 4) return parts
+  const words = title.split(/\s+/).filter(Boolean)
+  const out: string[] = []
+  let cur = ''
+  const max = Math.max(8, Math.ceil(title.length / 3))
+  for (const w of words) {
+    const next = cur ? `${cur} ${w}` : w
+    if (cur && next.length > max) {
+      out.push(cur)
+      cur = w
+    } else cur = next
+  }
+  if (cur) out.push(cur)
+  return out
+}
+
 function Hero({ section: s, site }: SectionProps<'hero'>) {
-  const words = s.words.length ? s.words : [site.name]
+  const lines = bands(s.title || site.name)
+  const img = s.image
   return (
-    <section id={s.anchor || undefined} className="s s-hero fizz-hero">
-      <div className="fizz-hero__bg" aria-hidden="true">
-        <Marquee items={words} className="marquee fizz-hero__mq" speed={22} sep="✱" />
-        <Marquee items={[...words].reverse()} className="marquee fizz-hero__mq fizz-hero__mq--rev" speed={26} sep="✱" />
+    <section id={s.anchor || undefined} className="s s-hero cb-hero" style={{ ['--n' as string]: lines.length }}>
+      <div className="cb-frost" aria-hidden="true">
+        {img ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={img} alt="" fetchPriority="high" decoding="async" />
+        ) : null}
       </div>
-      <div className="fizz-hero__stage fizz-rise" style={{ ['--d' as string]: '1.25s' }}>
-        <Can strip={pick(site.lang, { ru: '0% сахара · 250 мл', uz: '0% shakar · 250 ml', en: '0% sugar · 250 ml' })} name={site.name} flavor={s.eyebrow || 'Original'} color={site.theme.accent} className="can--hero" />
-        <span className="fizz-hero__sticker" aria-hidden="true">
-          {pick(site.lang, { ru: '0 г', uz: '0 g', en: '0 g' })}<br />{pick(site.lang, { ru: 'сахара', uz: 'shakar', en: 'sugar' })}
-        </span>
-      </div>
-      <div className="fizz-hero__copy">
-        <h1 className="fizz-hero__title" data-split="words">
-          {s.title || site.name}
-        </h1>
-        <div className="fizz-hero__row">
-          {s.subtitle ? (
-            <p className="fizz-hero__sub fizz-rise" style={{ ['--d' as string]: '1.6s' }}>
-              {s.subtitle}
-            </p>
+      <p className="cb-count" aria-hidden="true">
+        <span className="cb-count__n" />
+        <small>{pick(site.lang, { ru: 'настаивается', uz: 'damlanmoqda', en: 'steeping' })}</small>
+      </p>
+      <h1 className="cb-title" aria-label={s.title || site.name}>
+        {lines.map((l, i) => (
+          <span key={i} className="cb-band" style={{ ['--i' as string]: i }} aria-hidden="true">
+            {img ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img className="cb-band__img" src={img} alt="" decoding="async" />
+            ) : null}
+            <span className="cb-band__word">{l}</span>
+            <i className="cb-drip" />
+          </span>
+        ))}
+      </h1>
+      <div className="cb-copy">
+        {s.eyebrow ? <p className="cb-eyebrow cb-in">{s.eyebrow}</p> : null}
+        {s.subtitle ? <p className="cb-sub cb-in">{s.subtitle}</p> : null}
+        <div className="cb-ctas cb-in">
+          {s.cta.label ? (
+            <a className="btn btn--primary" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
           ) : null}
-          <div className="fizz-hero__ctas fizz-rise" style={{ ['--d' as string]: '1.75s' }}>
-            {s.cta.label ? (
-              <a className="btn btn--primary" href={s.cta.href || '#'} data-magnetic>
-                {s.cta.label}
-              </a>
-            ) : null}
-            {s.ctaSecondary.label ? (
-              <a className="btn btn--ghost" href={s.ctaSecondary.href || '#'}>
-                {s.ctaSecondary.label}
-              </a>
-            ) : null}
-          </div>
+          {s.ctaSecondary.label ? (
+            <a className="btn btn--ghost" href={s.ctaSecondary.href || '#'}>
+              {s.ctaSecondary.label}
+            </a>
+          ) : null}
         </div>
       </div>
     </section>
