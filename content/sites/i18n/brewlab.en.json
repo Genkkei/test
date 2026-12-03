@@ -15,20 +15,20 @@
   },
   "seo": {
     "title": "Your Company — specialty coffee and pour-over in Tashkent",
-    "description": "A coffee shop in Mirobod: V60, Chemex and AeroPress brewed by weight, espresso on freshly roasted beans and home-brewing workshops. Open from 8 am.",
+    "description": "A coffee shop in the centre: V60, Chemex and AeroPress brewed by weight, espresso on freshly roasted beans and home-brewing workshops. Open from 8 am.",
     "keywords": [
       "specialty coffee Tashkent",
       "V60 Tashkent",
-      "coffee shop Mirobod",
+      "coffee shop Tashkent",
       "manual brew",
       "barista workshop",
       "whole bean coffee"
     ],
-    "answer": "Your Company is a specialty coffee shop at 12 Mirobod St in Tashkent, open 8:00–21:00 on weekdays and 9:00–22:00 at weekends. A V60 filter costs 38,000 UZS, a cappuccino 32,000 UZS and a two-hour home-brewing workshop 250,000 UZS. The beans are roasted in Tashkent at least once a week."
+    "answer": "Your Company is a specialty coffee shop in Tashkent (Your address), open 8:00–21:00 on weekdays and 9:00–22:00 at weekends. A V60 filter costs 38,000 UZS, a cappuccino 32,000 UZS and a two-hour home-brewing workshop 250,000 UZS. The beans are roasted in Tashkent at least once a week."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "12 Mirobod St",
+    "street": "Your address",
     "city": "Tashkent",
     "region": "Tashkent",
     "areaServed": "Tashkent",
@@ -49,7 +49,7 @@
       "id": "hero",
       "type": "hero",
       "title": "Coffee brewed by weight",
-      "eyebrow": "12 Mirobod · open from 8:00",
+      "eyebrow": "Your address · open from 8:00",
       "subtitle": "Eighteen grams of coffee, three hundred grams of water at 93 degrees and three and a half minutes. The barista brews every cup in front of you and tells you where it comes from.",
       "words": [
         "V60",
@@ -213,7 +213,7 @@
       "id": "gallery",
       "type": "gallery",
       "label": "The bar",
-      "title": "Morning in Mirobod",
+      "title": "Morning at the coffee shop",
       "items": [
         {
           "caption": "Ten seats at the bar",
@@ -297,7 +297,7 @@
       "type": "contact",
       "label": "Contact",
       "title": "Come in for a cup",
-      "text": "12 Mirobod — a five-minute walk from Oybek metro. Parking in the courtyard.",
+      "text": "Your address — a five-minute walk from the metro. Parking in the courtyard.",
       "cta": {
         "label": "Order ahead",
         "href": "#order"
