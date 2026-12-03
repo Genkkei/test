@@ -22,5 +22,7 @@ export const craftSchema = z.object({
   ease: z.string().regex(/^-?[0-9.]+,\s*-?[0-9.]+,\s*-?[0-9.]+,\s*-?[0-9.]+$/),
   /** форма «предмета» вместо карточек: билет, бирка, табло, полка… */
   surface: word,
+  /** «full» — переделана вся страница по REMAKE.md; без поля — только первый экран (долг) */
+  page: z.enum(['full']).optional(),
 })
 export type Craft = z.infer<typeof craftSchema>
