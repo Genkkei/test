@@ -5,7 +5,7 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { Grain, Slab, speciesOf } from './wood'
+import { Grain, speciesOf } from './wood'
 
 /*
  * СТОЛЯРКА — мастерская мебели из массива в духе Benchmark и George Nakashima:
@@ -101,51 +101,76 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Ласточкин хвост (отпечаток duradgor, craft.skeleton dovetail-band): на загрузке две доски —
+ * светлый дуб и тёмный орех — съезжаются с двух сторон и сцепляются шипами, лёгкий удар киянкой;
+ * потом сцепленная доска вырастает в широкую полосу посреди экрана. Над ней заголовок в две
+ * строки, под ней — подпись, запись и материалы. Шипы — clip-path в долях полосы, два куска —
+ * один и тот же снимок дерева: орех — тот же дуб, затемнённый.
+ */
+function halves(title: string): string[] {
+  const words = title.split(/\s+/).filter(Boolean)
+  if (words.length < 3) return [title]
+  let best = 1, diff = Infinity
+  for (let i = 1; i < words.length; i++) {
+    const a = words.slice(0, i).join(' ').length, b = words.slice(i).join(' ').length
+    if (Math.abs(a - b) < diff) { diff = Math.abs(a - b); best = i }
+  }
+  return [words.slice(0, best).join(' '), words.slice(best).join(' ')]
+}
+
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const lines = halves(s.title || site.name)
+  const piece = (side: 'l' | 'r') => (
+    <div className={`dg-piece dg-piece--${side}`}>
+      {s.image ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={s.image} alt="" fetchPriority={side === 'l' ? 'high' : undefined} decoding="async" />
+      ) : null}
+    </div>
+  )
   return (
-    <section id={s.anchor || undefined} className="s s-hero joinery-hero">
-      <div className="joinery-hero__inner">
-        <div className="joinery-hero__text">
-          {s.eyebrow ? (
-            <p className="joinery-eyebrow joinery-in" style={{ ['--d' as string]: '.1s' }}>
-              {s.eyebrow}
-            </p>
-          ) : null}
-          <h1 className="joinery-hero__title">
-            <span data-split="lines">{s.title || site.name}</span>
-          </h1>
-          {s.subtitle ? (
-            <p className="joinery-hero__sub joinery-in" style={{ ['--d' as string]: '.6s' }}>
-              {s.subtitle}
-            </p>
-          ) : null}
-          <div className="joinery-hero__ctas joinery-in" style={{ ['--d' as string]: '.75s' }}>
-            {s.cta.label ? (
-              <a className="joinery-btn" href={s.cta.href || '#'} data-magnetic>
-                {s.cta.label}
-              </a>
-            ) : null}
-            {s.ctaSecondary.label ? (
-              <a className="joinery-link" href={s.ctaSecondary.href || '#'}>
-                {s.ctaSecondary.label} →
-              </a>
-            ) : null}
-          </div>
+    <section id={s.anchor || undefined} className="s s-hero dg-hero">
+      <div className="dg-head">
+        {s.eyebrow ? <p className="joinery-eyebrow dg-in">{s.eyebrow}</p> : null}
+        <h1 className="dg-title" aria-label={s.title || site.name}>
+          {lines.map((l, i) => (
+            <span key={i} className="dg-title__mask" aria-hidden="true">
+              <span className="dg-title__line" style={{ ['--i' as string]: i }}>
+                {l}
+              </span>
+            </span>
+          ))}
+        </h1>
+      </div>
+      <div className="dg-band" aria-hidden="true">
+        <div className="dg-joint">
+          {piece('l')}
+          {piece('r')}
         </div>
-        <figure className="joinery-hero__slab">
-          <div data-parallax="0.12">
-            <Slab />
-          </div>
-          {s.words.length ? (
-            <figcaption className="joinery-hero__notes">
-              {s.words.map((w, i) => (
-                <span key={w} className="joinery-in" style={{ ['--d' as string]: `${1 + i * 0.15}s` }}>
-                  {w}
-                </span>
-              ))}
-            </figcaption>
+        <span className="dg-mark">{site.name}</span>
+      </div>
+      <div className="dg-foot">
+        {s.subtitle ? <p className="dg-sub dg-in">{s.subtitle}</p> : null}
+        <div className="dg-ctas dg-in">
+          {s.cta.label ? (
+            <a className="joinery-btn" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
           ) : null}
-        </figure>
+          {s.ctaSecondary.label ? (
+            <a className="joinery-link" href={s.ctaSecondary.href || '#'}>
+              {s.ctaSecondary.label} →
+            </a>
+          ) : null}
+        </div>
+        {s.words.length ? (
+          <p className="joinery-hero__notes dg-notes dg-in">
+            {s.words.map((w) => (
+              <span key={w}>{w}</span>
+            ))}
+          </p>
+        ) : null}
       </div>
     </section>
   )
