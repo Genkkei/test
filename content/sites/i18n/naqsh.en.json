@@ -3,17 +3,17 @@
   "tagline": "We design houses, interiors and public spaces — from the first sketch to on-site supervision",
   "niche": "Architecture practice and interior design",
   "seo": {
-    "title": "Your Company — architecture and interior design studio in Tashkent",
+    "title": "Your Company — architecture and interior design studio",
     "description": "Private houses, apartment interiors, restaurants and offices. Concept, construction drawings, visualisation and architect's supervision on site.",
     "keywords": [
-      "architecture firm Tashkent",
-      "interior design Tashkent",
+      "architecture firm",
+      "interior design",
       "house design",
       "apartment design",
       "architect supervision",
-      "architect Tashkent"
+      "architect"
     ],
-    "answer": "Your Company is an architecture practice in Tashkent: a private house design from 120,000 UZS per m², an interior design project from 180,000 UZS per m², on-site supervision from 4,000,000 UZS a month. A concept takes 3–4 weeks, a full set of construction drawings 2–3 months."
+    "answer": "Your Company is an architecture practice: a private house design from 120,000 UZS per m², an interior design project from 180,000 UZS per m², on-site supervision from 4,000,000 UZS a month. A concept takes 3–4 weeks, a full set of construction drawings 2–3 months."
   },
   "nav": {
     "cta": {
@@ -28,10 +28,10 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "41 Shota Rustaveli St, 4th floor",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent, Tashkent region, Samarkand, Fergana",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
+    "areaServed": "Your city and other regions",
     "socials": [
       {
         "name": "Instagram"
@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Architecture that holds its shape",
-      "eyebrow": "Architecture practice · Tashkent · since 2014",
+      "eyebrow": "Architecture practice · Your city",
       "subtitle": "We design private houses, interiors and public spaces. We work out light, ventilation and budget as carefully as the proportions of a facade — and stay with the build down to the last socket.",
       "words": [
         "Private houses",
@@ -86,8 +86,8 @@
       "id": "about",
       "type": "about",
       "label": "Studio",
-      "title": "Twelve years, forty buildings, not one off the shelf",
-      "text": "Your Company is a team of nine architects, a structural engineer and a services engineer. We start with the site and the people, not with a picture from the internet: how the sun falls in July, where the neighbour's shadow lies, who will live in these rooms in ten years. Drawings are made in BIM — estimates and schedules come from the same model, so the build holds no surprises. On every project our architect visits the site once a week.",
+      "title": "Not one off-the-shelf project",
+      "text": "The team brings together architects, a structural engineer and a services engineer. We start with the site and the people, not with a picture from the internet: how the sun falls in July, where the neighbour's shadow lies, who will live in these rooms in ten years. Drawings are made in BIM — estimates and schedules come from the same model, so the build holds no surprises. On every project our architect visits the site once a week.",
       "image": ""
     },
     {
@@ -99,31 +99,31 @@
         {
           "title": "Courtyard house",
           "category": "Private house",
-          "year": "2025",
-          "text": "A house around an inner courtyard with an aivan and a vineyard · Area: 420 m² · Plot: 1,200 m² · Location: Yunusabad",
+          "year": "",
+          "text": "A house around an inner courtyard with an aivan and a vineyard · Area: 420 m² · Plot: 1,200 m²",
           "image": "",
           "href": ""
         },
         {
-          "title": "Mirabad apartment",
+          "title": "1950s apartment",
           "category": "Interior",
-          "year": "2025",
+          "year": "",
           "text": "Replanning a 1950s apartment: restored ceiling heights and oak parquet · Area: 138 m² · Duration: 7 months",
           "image": "",
           "href": ""
         },
         {
-          "title": "Kamar restaurant",
+          "title": "Vaulted restaurant",
           "category": "Restaurant",
-          "year": "2024",
-          "text": "A 90-seat hall under fired-brick vaults · Area: 310 m² · Location: Tashkent City",
+          "year": "",
+          "text": "A 90-seat hall under fired-brick vaults · Area: 310 m²",
           "image": "",
           "href": ""
         },
         {
           "title": "IT company office",
           "category": "Office",
-          "year": "2024",
+          "year": "",
           "text": "An open floor with timber meeting-room boxes · Area: 860 m² · Seats: 120",
           "image": "",
           "href": ""
@@ -131,8 +131,8 @@
         {
           "title": "Country house",
           "category": "Private house",
-          "year": "2023",
-          "text": "A single-storey stone and concrete house at the foot of the mountains · Area: 260 m² · Location: Bostanlyk",
+          "year": "",
+          "text": "A single-storey stone and concrete house at the foot of the mountains · Area: 260 m²",
           "image": "",
           "href": ""
         }
@@ -145,24 +145,19 @@
       "title": "",
       "items": [
         {
-          "value": "40",
-          "suffix": "+",
-          "label": "completed projects"
+          "value": "3",
+          "suffix": "",
+          "label": "stages: concept, working design, supervision"
         },
         {
-          "value": "12",
-          "suffix": "",
-          "label": "years of practice"
+          "value": "1",
+          "suffix": " a week",
+          "label": "architect on site"
         },
         {
-          "value": "58",
+          "value": "1",
           "suffix": "",
-          "label": "thousand m² designed"
-        },
-        {
-          "value": "11",
-          "suffix": "",
-          "label": "people on the team"
+          "label": "BIM model for drawings and costs"
         }
       ]
     },
@@ -273,13 +268,13 @@
       "items": [
         {
           "quote": "What amazed us was that the estimate in the drawings almost matched the final cost. The difference was three per cent — and that only because we changed the tiles ourselves.",
-          "author": "Shakhzod and Nigora",
-          "role": "private house, Yunusabad"
+          "author": "Private house clients",
+          "role": ""
         },
         {
           "quote": "The restaurant opened on time. The architect came every week and settled things with the contractors on site, not over the phone.",
-          "author": "Bobur A.",
-          "role": "restaurant owner"
+          "author": "Restaurant owner",
+          "role": ""
         }
       ]
     },
@@ -298,7 +293,7 @@
           "a": "A concept takes 3–4 weeks, a full set of construction drawings for a house 2–3 months, an apartment interior project 6–10 weeks."
         },
         {
-          "q": "Do you work outside Tashkent?",
+          "q": "Do you work outside the city?",
           "a": "Yes, across Uzbekistan. Site visits are billed separately at actual travel cost."
         },
         {
