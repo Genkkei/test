@@ -14,22 +14,23 @@
     "muted": "#a8977f",
     "surface": "#241c16",
     "line": "#3a2e24",
-    "display": "Marmelad",
-    "body": "Raleway",
-    "motion": 1
+    "display": "Pacifico",
+    "body": "Rubik",
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "CafeOrCoffeeShop",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-05-16",
-    "email": "info@company.uz",
-    "street": "Шайхантахур, ул. Алишера Навои, 30",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "",
     "country": "UZ",
-    "postalCode": "100011",
-    "lat": "41.3222",
-    "lng": "69.2434",
+    "postalCode": "",
+    "lat": "",
+    "lng": "",
     "hours": [
       "Mo-Th 11:00-00:00",
       "Fr-Sa 11:00-01:00",
@@ -37,7 +38,7 @@
     ],
     "priceRange": "$$",
     "founded": "",
-    "areaServed": "Ташкент",
+    "areaServed": "Ваш город",
     "socials": [
       {
         "name": "Instagram",
@@ -50,16 +51,16 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — кофейня с виниловыми вечерами в Ташкенте",
-    "description": "Кофе, десерты и полторы тысячи пластинок на Навои, 30. По пятницам и субботам — виниловые вечера с приглашёнными коллекционерами, можно принести свою пластинку.",
+    "title": "«Ваша компания» — кофейня с виниловыми вечерами",
+    "description": "Кофе, десерты и полторы тысячи пластинок. По пятницам и субботам — виниловые вечера с приглашёнными коллекционерами, можно принести свою пластинку.",
     "keywords": [
-      "кофейня с винилом Ташкент",
+      "кофейня с винилом",
       "виниловые вечера",
-      "кофе на Навои",
-      "пластинки Ташкент",
-      "музыкальное кафе"
+      "кофе и пластинки",
+      "музыкальное кафе",
+      "винил"
     ],
-    "answer": "«Ваша компания» — кофейня на ул. Алишера Навои, 30 в Ташкенте с коллекцией из 1 500 виниловых пластинок. Открыто с 11:00 до полуночи, в пятницу и субботу — до 1:00. Капучино стоит 27 000 сум, вход на виниловый вечер — 50 000 сум с напитком."
+    "answer": "«Ваша компания» — кофейня в вашем городе с коллекцией из 1 500 виниловых пластинок. Открыто с 11:00 до полуночи, в пятницу и субботу — до 1:00. Капучино стоит 27 000 сум, вход на виниловый вечер — 50 000 сум с напитком."
   },
   "nav": {
     "cta": {
@@ -84,7 +85,7 @@
       "id": "hero",
       "type": "hero",
       "title": "Поставь пластинку",
-      "eyebrow": "Кофейня и винил · Навои 30",
+      "eyebrow": "Кофейня и винил · Ваш город",
       "subtitle": "Полторы тысячи пластинок от советского джаза до узбекской эстрады 70-х. Выберите конверт на полке — бариста поставит её, пока варит ваш кофе.",
       "words": [
         "джаз",
@@ -101,7 +102,7 @@
         "label": "Заказать столик",
         "href": "#order"
       },
-      "image": "https://images.unsplash.com/photo-1542395118-9d95347995bc?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8dmlueWwlMjByZWNvcmQlMjBtYWNybyUyMG5lZWRsZXxlbnwxfDB8fHwxNzk1NTI3NTg0fDA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop",
+      "image": "/media/plastinka-025cc16cb4051757961c.webp",
       "enabled": true,
       "anchor": "",
       "label": ""
@@ -136,7 +137,7 @@
           "text": "Наш кофе в алюминиевых капсулах.",
           "price": 77000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1692456515584-a0fbb88d926c?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NHx8Y29mZmVlJTIwY2Fwc3VsZXN8ZW58MXwyfHx8MTc5NTQ3Mzk3MXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/plastinka-0a98ac02b60c51f5730e.webp",
           "category": "Дрип и капсулы",
           "badge": "",
           "unit": "10 шт"
@@ -146,7 +147,7 @@
           "text": "Для чистой чашки фильтра дома.",
           "price": 235000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1512486651355-02f2abeb48b9?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8Y29mZmVlJTIwYnJld2luZyUyMGVxdWlwbWVudCUyMGZsYXQlMjBsYXl8ZW58MXwyfHx8MTc5NTUyNzU4OXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/plastinka-1a7c1e5bd29fbc4450e3.webp",
           "category": "Для заваривания",
           "badge": "",
           "unit": "шт"
@@ -156,7 +157,7 @@
           "text": "Стекло и сталь, на три чашки.",
           "price": 206000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1509395595438-0a9e68bffa4a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8Y29mZmVlJTIwYnJld2luZyUyMGVxdWlwbWVudCUyMGZsYXQlMjBsYXl8ZW58MXwyfHx8MTc5NTUyNzU4OXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/plastinka-3fb8876cbd71e3394814.webp",
           "category": "Для заваривания",
           "badge": "",
           "unit": "шт"
@@ -166,7 +167,7 @@
           "text": "Стальные жернова, помол от эспрессо до френча.",
           "price": 676000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1614439395776-1e55f353fcbf?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8bWFudWFsJTIwY29mZmVlJTIwZ3JpbmRlcnxlbnwxfDJ8fHwxNzk1NDc3OTMyfDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/plastinka-a483a3dbf82ac395d6b6.webp",
           "category": "Для заваривания",
           "badge": "Новинка",
           "unit": "шт"
@@ -176,7 +177,7 @@
           "text": "350 мл, держит тепло три часа.",
           "price": 181000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1633395903767-c6c494c126fd?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8Y29mZmVlJTIwZ2lmdCUyMGJveHxlbnwxfDJ8fHwxNzk1NTI3NTkwfDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/plastinka-dc10bb19efa9ce30e676.webp",
           "category": "Мерч",
           "badge": "",
           "unit": "шт"
@@ -186,7 +187,7 @@
           "text": "Три пачки по 100 г и открытка с описанием вкуса.",
           "price": 255000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1678016941477-a55e349d0020?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8Y29mZmVlJTIwZ2lmdCUyMGJveHxlbnwxfDJ8fHwxNzk1NTI3NTkwfDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/plastinka-243bb22c63b8a4046b5c.webp",
           "category": "Мерч",
           "badge": "Хит",
           "unit": "набор"
@@ -196,7 +197,7 @@
           "text": "Жасмин, бергамот, лимонная цедра. Светлая обжарка.",
           "price": 185000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1683546460505-a74e27adc96c?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTJ8fGNvZmZlZSUyMGJlYW5zJTIwYmFnfGVufDF8Mnx8fDE3OTU1Mjc1OTR8MA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/plastinka-0dcbcf3f82d2d3f4f847.webp",
           "category": "Зерно",
           "badge": "Хит",
           "unit": "250 г"
@@ -206,7 +207,7 @@
           "text": "Карамель, красное яблоко, мягкая кислотность.",
           "price": 162000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1563117975-6c407a45f21f?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTV8fGNvZmZlZSUyMGJlYW5zJTIwYmFnfGVufDF8Mnx8fDE3OTU1Mjc1OTR8MA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/plastinka-85b5c32bd8cca58f0739.webp",
           "category": "Зерно",
           "badge": "",
           "unit": "250 г"
@@ -219,8 +220,8 @@
       "anchor": "about",
       "label": "История",
       "title": "Коллекция, которая начиналась с одного проигрывателя",
-      "text": "Основатель «Ваша компания» тридцать лет собирал винил на барахолках Ташкента и Бухары. Когда пластинки перестали помещаться дома, он открыл кофейню в старом доме на Навои. Здесь играет только винил: никаких плейлистов, только иголка, шипение и сторона Б.",
-      "image": "https://images.unsplash.com/photo-1762704452358-1a65ea252529?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8cmVjb3JkJTIwcGxheWVyJTIwc2hlbGYlMjB2aW55bCUyMGNvbGxlY3Rpb258ZW58MXwwfHx8MTc5NTUyNzU4N3ww&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop",
+      "text": "Коллекция собиралась годами — на барахолках, у коллекционеров и в чемоданах друзей. Когда пластинки перестали помещаться дома, появилась кофейня. Здесь играет только винил: никаких плейлистов, только иголка, шипение и сторона Б.",
+      "image": "/media/plastinka-ee3b56644c16b84454ab.webp",
       "enabled": true
     },
     {
@@ -346,22 +347,22 @@
       "type": "team",
       "anchor": "hosts",
       "label": "Ведущие",
-      "title": "Кто ставит пластинки",
+      "title": "Кто и что ставит",
       "items": [
         {
-          "name": "Рахим ака",
-          "role": "основатель, джаз и эстрада",
-          "image": ""
+          "name": "Джаз и эстрада",
+          "role": "пятница — вечер коллекционера",
+          "image": "/media/plastinka-2647bbadf62f9273b1b1.webp"
         },
         {
-          "name": "Лола",
-          "role": "соул и фанк",
-          "image": ""
+          "name": "Соул и фанк",
+          "role": "суббота — принеси свою пластинку",
+          "image": "/media/plastinka-c4dbbe67994c3f2b20c9.webp"
         },
         {
-          "name": "Даврон",
-          "role": "бариста, классика",
-          "image": ""
+          "name": "Классика",
+          "role": "днём — выбирает бариста",
+          "image": "/media/plastinka-fa271048f5d809930838.webp"
         }
       ],
       "enabled": true
@@ -398,12 +399,13 @@
       "anchor": "contact",
       "label": "Контакты",
       "title": "Иголка уже на дорожке",
-      "text": "Навои, 30, вход со двора. С 11:00 до полуночи, в пятницу и субботу — до часу. Забронируйте столик на виниловый вечер.",
+      "text": "Ваш адрес, вход со двора. С 11:00 до полуночи, в пятницу и субботу — до часу. Забронируйте столик на виниловый вечер.",
       "cta": {
         "label": "Заказать столик",
         "href": "#order"
       },
-      "enabled": true
+      "enabled": true,
+      "image": "/media/plastinka-af02efc4e11b95146402.webp"
     }
   ],
   "lang": "ru",
@@ -444,6 +446,46 @@
     {
       "by": "Nguyen Tony",
       "url": "https://unsplash.com/@tannguyen200196?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Brett Jordan",
+      "url": "https://unsplash.com/@brett_jordan?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Thibault Lam Tran",
+      "url": "https://unsplash.com/@tlamtran_11?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Maksym Pozniak-Haraburda",
+      "url": "https://unsplash.com/@maksymp?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Jakob Rosen",
+      "url": "https://unsplash.com/@jakobnoahrosen?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "KrayBoul",
+      "url": "https://unsplash.com/@krayboul?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Erik Mclean",
+      "url": "https://unsplash.com/@introspectivedsgn?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Кофейня с винилом: из конверта-фото выезжает настоящая пластинка и крутится на 33⅓, напитки — треклист стороны А, вечера — синглы, которые переворачиваются.",
+    "label": "Noto Sans Mono",
+    "skeleton": "sleeve-and-disc",
+    "signature": "vinyl-spin",
+    "sequence": [
+      "sleeve",
+      "disc",
+      "spin",
+      "title",
+      "now-playing"
+    ],
+    "ease": "0.3,0,0.1,1",
+    "surface": "record-sleeve",
+    "page": "full"
+  }
 }
