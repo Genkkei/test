@@ -14,23 +14,23 @@
     "features": []
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentda original krossovkalar va droplar",
+    "title": "«Sizning kompaniyangiz» — shahringizda original krossovkalar va droplar",
     "description": "Haqiqiyligi tekshirilgan original Nike, New Balance, adidas va Asics. Shanba kunlari 10:00 da droplar, Telegramda o‘yinlar, krossovkalarni tozalash va tiklash.",
     "keywords": [
-      "krossovka Toshkent",
+      "krossovka",
       "original krossovkalar",
-      "New Balance Toshkent",
-      "Nike Toshkent",
+      "New Balance",
+      "Nike",
       "krossovka tozalash",
       "stritvir"
     ],
-    "answer": "«Sizning kompaniyangiz» — Magic City dagi (Shahrisabz ko‘chasi, 5, Toshkent) original krossovkalar do‘koni, 10:00 dan 22:00 gacha ochiq. Har bir juftlik haqiqiylik tekshiruvidan o‘tadi, yangi relizlar shanba kunlari 10:00 da chiqadi, noyob juftliklarni Telegramda o‘ynaymiz. Narxlar — 990 000 so‘mdan, krossovka tozalash — 120 000 so‘m, O‘zbekiston bo‘ylab yetkazib berish."
+    "answer": "«Sizning kompaniyangiz» — shahringizdagi original krossovkalar do‘koni, 10:00 dan 22:00 gacha ochiq. Har bir juftlik haqiqiylik tekshiruvidan o‘tadi, yangi relizlar shanba kunlari 10:00 da chiqadi, noyob juftliklarni Telegramda o‘ynaymiz. Narxlar — 990 000 so‘mdan, krossovka tozalash — 120 000 so‘m, O‘zbekiston bo‘ylab yetkazib berish."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Shahrisabz ko‘chasi, 5, Magic City",
-    "city": "Toshkent",
-    "region": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
     "areaServed": "O‘zbekiston",
     "socials": [
       {
@@ -49,7 +49,7 @@
       "id": "hero",
       "type": "hero",
       "title": "Keyingi drop",
-      "eyebrow": "New Balance 1906R · Silver Metallic",
+      "eyebrow": "Nike Air Max 1 · Solar Orange",
       "subtitle": "Har shanba soat 10:00 da — yangi reliz. Faqat haqiqiyligi tekshirilgan originallar, noyob juftliklar — chayqovchilar bo‘lmasligi uchun Telegramdagi o‘yin orqali.",
       "words": [],
       "cta": {
@@ -135,9 +135,9 @@
     {
       "id": "about",
       "type": "about",
-      "label": "Do‘kon",
+      "label": "Biz haqimizda",
       "title": "Qalbakisiz va chayqovchisiz",
-      "text": "2019-yilda bitta javon va Instagramdan boshlaganmiz, bugun — Magic City dagi do‘kon va devorda yuzlab juftliklar. Har bir juftlikni chok, yorliq va kod bo‘yicha tekshiramiz, noyob relizlarni o‘yin orqali sotamiz — bir kishiga bir juftlik. Eski krossovkalarni qayta jonlantirmoqchimisiz — o‘z tozalash ustaxonamiz bor.",
+      "text": "Devorda yuzlab juftliklar — har biri haqiqiylik tekshiruvidan o‘tgan. Har bir juftlikni chok, yorliq va kod bo‘yicha tekshiramiz, noyob relizlarni o‘yin orqali sotamiz — bir kishiga bir juftlik. Eski krossovkalarni qayta jonlantirmoqchimisiz — o‘z tozalash ustaxonamiz bor.",
       "image": ""
     },
     {
@@ -229,14 +229,14 @@
       "id": "gallery",
       "type": "gallery",
       "label": "Lukbuk",
-      "title": "Toshkent ko‘chalaridan",
+      "title": "Shahar ko‘chalaridan",
       "items": [
         {
-          "caption": "Brodveyda Samba",
+          "caption": "Sayrdagi Samba",
           "image": ""
         },
         {
-          "caption": "1906R, Magic City",
+          "caption": "Ko‘chadagi yorqin juftlik",
           "image": ""
         },
         {
@@ -248,11 +248,11 @@
           "image": ""
         },
         {
-          "caption": "Air Max Day",
+          "caption": "Kolleksionerlar uchrashuvi",
           "image": ""
         },
         {
-          "caption": "Dropga navbat",
+          "caption": "Yangi juftliklar devori",
           "image": ""
         }
       ]
@@ -265,18 +265,18 @@
       "items": [
         {
           "quote": "Birinchi urinishda o‘yinda 1906R yutib oldim — chayqovchilarga ortiqcha to‘lovsiz.",
-          "author": "Behruz",
-          "role": "42 o‘lcham"
+          "author": "Xaridor",
+          "role": "42-o‘lcham"
         },
         {
           "quote": "Eski zamsh Gazelleni bo‘yashga berdim — qutidan chiqqandek qaytdi.",
-          "author": "Sabina",
-          "role": "ustaxona mijozi"
+          "author": "Ustaxona mijozi",
+          "role": ""
         },
         {
           "quote": "Salomonni buyurtma bo‘yicha to‘qqiz kunda olib kelishdi, chek va qutisi bilan.",
-          "author": "Ildar",
-          "role": "Samarqand"
+          "author": "Viloyatdan xaridor",
+          "role": ""
         }
       ]
     },
@@ -307,9 +307,9 @@
     {
       "id": "contact",
       "type": "contact",
-      "label": "Do‘kon",
+      "label": "Aloqa",
       "title": "Jonli kiyib ko‘ring",
-      "text": "Magic City, ikkinchi qavat, favvora yonida. Shanba dropini o‘tkazib yubormaslik uchun Telegramga obuna bo‘ling.",
+      "text": "Sizning manzilingiz, sizning shahringiz. Shanba dropini o‘tkazib yubormaslik uchun Telegramga obuna bo‘ling.",
       "cta": {
         "label": "Droplar Telegrami",
         "href": "https://t.me/yourcompany"

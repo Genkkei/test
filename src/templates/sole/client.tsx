@@ -48,7 +48,7 @@ export function Tilt({ children }: { children: React.ReactNode }) {
     const loop = () => {
       cx += (x - cx) * 0.08
       cy += (y - cy) * 0.08
-      el.style.transform = `translate3d(${cx * 18}px, ${cy * 12}px, 0) rotate(${-8 + cx * 6}deg)`
+      el.style.transform = `translate3d(${cx * 18}px, ${cy * 12}px, 0) rotate(${-3 + cx * 5}deg)`
       raf = requestAnimationFrame(loop)
     }
     const move = (e: PointerEvent) => {

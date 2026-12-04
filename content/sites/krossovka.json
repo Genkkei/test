@@ -16,25 +16,22 @@
     "line": "#cfcfcb",
     "display": "Sofia Sans Semi Condensed",
     "body": "Onest",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "ShoeStore",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-85",
-    "email": "info@company.uz",
-    "street": "ул. Шахрисабз, 5, Magic City",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "Ваш город",
     "country": "UZ",
-    "postalCode": "100031",
-    "lat": "41.3045",
-    "lng": "69.2468",
     "hours": [
       "Mo-Su 10:00-22:00"
     ],
     "priceRange": "$$$",
-    "founded": "2019",
     "areaServed": "Узбекистан",
     "socials": [
       {
@@ -52,17 +49,17 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — оригинальные кроссовки и дропы в Ташкенте",
+    "title": "«Ваша компания» — оригинальные кроссовки и дропы в вашем городе",
     "description": "Оригинальные Nike, New Balance, adidas и Asics с проверкой подлинности. Дропы по субботам в 10:00, розыгрыши в Telegram, чистка и реставрация кроссовок.",
     "keywords": [
-      "кроссовки Ташкент",
+      "кроссовки",
       "оригинальные кроссовки",
-      "New Balance Ташкент",
-      "Nike Ташкент",
+      "New Balance",
+      "Nike",
       "чистка кроссовок",
       "стритвир"
     ],
-    "answer": "«Ваша компания» — магазин оригинальных кроссовок в Magic City (ул. Шахрисабз, 5, Ташкент), открыт с 10:00 до 22:00. Каждая пара проходит проверку подлинности, новые релизы выходят по субботам в 10:00, редкие пары разыгрываем в Telegram. Цены — от 990 000 сум, чистка кроссовок — 120 000 сум, доставка по Узбекистану."
+    "answer": "«Ваша компания» — магазин оригинальных кроссовок в вашем городе, открыт с 10:00 до 22:00. Каждая пара проходит проверку подлинности, новые релизы выходят по субботам в 10:00, редкие пары разыгрываем в Telegram. Цены — от 990 000 сум, чистка кроссовок — 120 000 сум, доставка по Узбекистану."
   },
   "nav": {
     "cta": {
@@ -81,7 +78,7 @@
       "id": "hero",
       "type": "hero",
       "title": "Следующий дроп",
-      "eyebrow": "New Balance 1906R · Silver Metallic",
+      "eyebrow": "Nike Air Max 1 · Solar Orange",
       "subtitle": "Каждую субботу в 10:00 — новый релиз. Только оригиналы с проверкой подлинности, редкие пары — через розыгрыш в Telegram, чтобы не было перекупов.",
       "words": [],
       "cta": {
@@ -92,7 +89,7 @@
         "label": "Релизы",
         "href": "#works"
       },
-      "image": "https://images.unsplash.com/photo-1680214181393-ad6e1d41b62a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTB8fHNuZWFrZXIlMjBzb2xlJTIwbWFjcm98ZW58MXwwfHx8MTc5NTUwNjkxMHww&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop",
+      "image": "/media/krossovka-9faed992c0d28a0e5a73.webp",
       "enabled": true,
       "anchor": "",
       "label": ""
@@ -218,7 +215,7 @@
           "category": "New Balance",
           "year": "СБ 10:00",
           "text": "Размеры 40–45, розыгрыш · 2 190 000 сум",
-          "image": "",
+          "image": "/media/krossovka-3826ab5aabae59f763cf.webp",
           "href": ""
         },
         {
@@ -226,7 +223,7 @@
           "category": "Nike",
           "year": "В наличии",
           "text": "Размеры 39–46 · 2 290 000 сум",
-          "image": "",
+          "image": "/media/krossovka-c1394afd0504bf3b68c2.webp",
           "href": ""
         },
         {
@@ -234,7 +231,7 @@
           "category": "adidas",
           "year": "В наличии",
           "text": "Белые и чёрные, 36–45 · 1 490 000 сум",
-          "image": "",
+          "image": "/media/krossovka-2f6095b0cbdd8ebd6a36.webp",
           "href": ""
         },
         {
@@ -242,7 +239,7 @@
           "category": "Asics",
           "year": "В наличии",
           "text": "Размеры 37–44 · 1 390 000 сум",
-          "image": "",
+          "image": "/media/krossovka-7339b9e28cee572c57b5.webp",
           "href": ""
         },
         {
@@ -250,7 +247,7 @@
           "category": "Salomon",
           "year": "Предзаказ",
           "text": "Привезём за 10 дней · 2 590 000 сум",
-          "image": "",
+          "image": "/media/krossovka-edc3db7629dbe4e25a1f.webp",
           "href": ""
         },
         {
@@ -258,7 +255,7 @@
           "category": "Converse",
           "year": "В наличии",
           "text": "Классика, 36–46 · 990 000 сум",
-          "image": "",
+          "image": "/media/krossovka-a3829f8101adfbb0b24f.webp",
           "href": ""
         }
       ],
@@ -268,9 +265,9 @@
       "id": "about",
       "type": "about",
       "anchor": "about",
-      "label": "Магазин",
+      "label": "О нас",
       "title": "Без подделок и без перекупов",
-      "text": "Мы начинали в 2019 году с одной полки и Instagram, сегодня — магазин в Magic City и сотни пар на стене. Каждую пару проверяем по швам, этикеткам и коду, редкие релизы продаём через розыгрыш — одна пара в одни руки. Хотите вернуть старым кроссовкам вид — у нас своя мастерская чистки.",
+      "text": "Сотни пар на стене — и каждая с проверкой подлинности. Каждую пару проверяем по швам, этикеткам и коду, редкие релизы продаём через розыгрыш — одна пара в одни руки. Хотите вернуть старым кроссовкам вид — у нас своя мастерская чистки.",
       "image": "https://images.unsplash.com/photo-1678266622924-c7c38ddc25e1?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8c25lYWtlciUyMHN0b3JlJTIwd2FsbHxlbnwxfDB8fHwxNzk1NTA2OTM0fDA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop",
       "enabled": true
     },
@@ -370,15 +367,15 @@
       "type": "gallery",
       "anchor": "gallery",
       "label": "Лукбук",
-      "title": "С улиц Ташкента",
+      "title": "С городских улиц",
       "items": [
         {
-          "caption": "Samba на Бродвее",
-          "image": ""
+          "caption": "Samba на прогулке",
+          "image": "/media/krossovka-bf16176c6e872b60010f.webp"
         },
         {
-          "caption": "1906R, Magic City",
-          "image": ""
+          "caption": "Яркая пара на улице",
+          "image": "/media/krossovka-42222b5ff61d0cbc1a43.webp"
         },
         {
           "caption": "Стена магазина",
@@ -389,12 +386,12 @@
           "image": "https://images.unsplash.com/photo-1577467013205-d8f193c25a98?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8c25lYWtlciUyMGNsZWFuaW5nJTIwa2l0JTIwYnJ1c2h8ZW58MXwyfHx8MTc5NTUwNjkyMXww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
-          "caption": "Air Max Day",
-          "image": ""
+          "caption": "Встреча коллекционеров",
+          "image": "/media/krossovka-3376e2af95229e3ebd0c.webp"
         },
         {
-          "caption": "Очередь на дроп",
-          "image": ""
+          "caption": "Стена новых пар",
+          "image": "/media/krossovka-46aa51446feff303605e.webp"
         }
       ],
       "enabled": true
@@ -407,18 +404,18 @@
       "items": [
         {
           "quote": "Выиграл 1906R в розыгрыше с первой попытки — без переплат перекупам.",
-          "author": "Бехруз",
+          "author": "Покупатель",
           "role": "42 размер"
         },
         {
           "quote": "Отдала старые замшевые Gazelle на покраску — вернулись как из коробки.",
-          "author": "Сабина",
-          "role": "клиент мастерской"
+          "author": "Клиентка мастерской",
+          "role": ""
         },
         {
           "quote": "Привезли Salomon под заказ за девять дней, всё с чеком и коробкой.",
-          "author": "Ильдар",
-          "role": "Самарканд"
+          "author": "Покупатель из региона",
+          "role": ""
         }
       ],
       "enabled": true,
@@ -454,9 +451,9 @@
       "id": "contact",
       "type": "contact",
       "anchor": "contact",
-      "label": "Магазин",
+      "label": "Контакты",
       "title": "Примерьте вживую",
-      "text": "Magic City, второй этаж, у фонтана. Подпишитесь на Telegram, чтобы не пропустить субботний дроп.",
+      "text": "Ваш адрес, Ваш город. Подпишитесь на Telegram, чтобы не пропустить субботний дроп.",
       "cta": {
         "label": "Telegram дропов",
         "href": "https://t.me/yourcompany"
@@ -514,6 +511,66 @@
     {
       "by": "Lina Verovaya",
       "url": "https://unsplash.com/@linaverovaya?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Luis Felipe Lins",
+      "url": "https://unsplash.com/@felipefxo?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Maksim Larin",
+      "url": "https://unsplash.com/@maksimcul8r?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Vlad Ciutacu",
+      "url": "https://unsplash.com/@vladieboi?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Cris",
+      "url": "https://unsplash.com/@cris_23?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Hipkicks",
+      "url": "https://unsplash.com/@hipkicks?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Nikita Pishchugin",
+      "url": "https://unsplash.com/@nikita_pishchugin?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "pure julia",
+      "url": "https://unsplash.com/@purejulia?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Malvestida",
+      "url": "https://unsplash.com/@malvestida?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "LOGAN WEAVER | @LGNWVR",
+      "url": "https://unsplash.com/@lgnwvr?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Kacper G",
+      "url": "https://unsplash.com/@aucoeurdumonstre?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Mick Haupt",
+      "url": "https://unsplash.com/@rocinante_11?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Субботний дроп: пара влетает с разворотом, буквы DROP разъезжаются; на релизах шлёпается штамп, крышка коробки открывает магазин, отзывы — чат, связь — билет розыгрыша.",
+    "label": "JetBrains Mono",
+    "skeleton": "drop-photo-timer-sizes",
+    "signature": "stamp-slap-raffle",
+    "sequence": [
+      "drop",
+      "title",
+      "shoe",
+      "timer",
+      "sizes"
+    ],
+    "ease": "0.2,0.9,0.2,1",
+    "surface": "raffle-ticket",
+    "page": "full"
+  }
 }
