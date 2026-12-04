@@ -49,7 +49,6 @@ export const FONT_CSS: Record<string, string> = {
   "Huninn": "/fonts/huninn.65944c49b3.css",
   "IBM Plex Mono": "/fonts/ibm-plex-mono.aa94f770bb.css",
   "IBM Plex Sans": "/fonts/ibm-plex-sans.8b5a253789.css",
-  "Iosevka Charon Mono": "/fonts/iosevka-charon-mono.a34fa2e61d.css",
   "Istok Web": "/fonts/istok-web.6694a34070.css",
   "Jura": "/fonts/jura.3fe09faaab.css",
   "Kelly Slab": "/fonts/kelly-slab.4f3e6bdede.css",
@@ -116,6 +115,7 @@ export const FONT_CSS: Record<string, string> = {
   "Spectral SC": "/fonts/spectral-sc.75594d7811.css",
   "Stalinist One": "/fonts/stalinist-one.bae9e4d91c.css",
   "Tektur": "/fonts/tektur.992b44faf8.css",
+  "Triodion": "/fonts/triodion.a195541760.css",
   "Ubuntu Condensed": "/fonts/ubuntu-condensed.fef351c09f.css",
   "Ubuntu Mono": "/fonts/ubuntu-mono.ce334645b7.css",
   "Ubuntu Sans": "/fonts/ubuntu-sans.8590419eb4.css",
@@ -128,7 +128,6 @@ export const FONT_CSS: Record<string, string> = {
   "Yanone Kaffeesatz": "/fonts/yanone-kaffeesatz.cbee86ed48.css",
   "Ysabeau": "/fonts/ysabeau.0055b5715e.css",
   "Ysabeau Infant": "/fonts/ysabeau-infant.a601105fae.css",
-  "Zen Antique": "/fonts/zen-antique.6ae66f837f.css",
   "Zen Maru Gothic": "/fonts/zen-maru-gothic.52dbc24a00.css",
   "Zen Old Mincho": "/fonts/zen-old-mincho.1e0fc52c9b.css"
 }
@@ -182,7 +181,6 @@ export const FONT_CATEGORY: Record<string, string> = {
   "Huninn": "sans-serif",
   "IBM Plex Mono": "monospace",
   "IBM Plex Sans": "sans-serif",
-  "Iosevka Charon Mono": "monospace",
   "Istok Web": "sans-serif",
   "Jura": "sans-serif",
   "Kelly Slab": "display",
@@ -249,6 +247,7 @@ export const FONT_CATEGORY: Record<string, string> = {
   "Spectral SC": "serif",
   "Stalinist One": "display",
   "Tektur": "display",
+  "Triodion": "display",
   "Ubuntu Condensed": "sans-serif",
   "Ubuntu Mono": "monospace",
   "Ubuntu Sans": "sans-serif",
@@ -261,7 +260,6 @@ export const FONT_CATEGORY: Record<string, string> = {
   "Yanone Kaffeesatz": "sans-serif",
   "Ysabeau": "sans-serif",
   "Ysabeau Infant": "sans-serif",
-  "Zen Antique": "serif",
   "Zen Maru Gothic": "sans-serif",
   "Zen Old Mincho": "serif"
 }

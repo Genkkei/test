@@ -10,7 +10,7 @@
   },
   "listing": {
     "price": "",
-    "description": "Temirchilik va badiiy zarb ustaxonasi uchun sayt. Birinchi ekrandagi panjara jingalakma-jingalak chiziladi, katalogdagi har bir mahsulotning o‘z belgisi bor, ishlar ravoqli ramkalarda.",
+    "description": "Temirchilik va badiiy zarb ustaxonasi uchun sayt. Birinchi ekranda zarb naqshi surati rapport to‘ri bo‘ylab plitkalardan yig‘iladi, mahsulotlar — foto plitkalarda, ishlar — ravoqli romlarda.",
     "features": []
   },
   "leads": {
@@ -18,32 +18,29 @@
     "thanks": ""
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentda badiiy temirchilik",
-    "description": "Eskizingiz bo‘yicha zarb qilingan panjaralar, zinapoyalar, balkonlar va darvozalar. Qo‘l mehnati, issiq zarb, kukunli bo‘yoq, Toshkent bo‘ylab kalit topshirish.",
+    "title": "«Sizning kompaniyangiz» — badiiy temirchilik",
+    "description": "Eskizingiz bo‘yicha zarb qilingan panjaralar, zinapoyalar, balkonlar va darvozalar. Qo‘l mehnati, issiq zarb, kukunli bo‘yoq va o‘rnatish.",
     "keywords": [
-      "badiiy temirchilik Toshkent",
+      "badiiy temirchilik",
       "zarb qilingan panjara",
       "temir zinapoya",
       "temir darvoza",
       "temir balkon"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi Chupon-ota ko‘chasi, 18 da joylashgan badiiy temirchilik ustaxonasi. Zarb qilingan panjaralar har metri 1 200 000 so‘mdan, balkonlar metri 1 500 000 so‘mdan, darvozalar 9 000 000 so‘mdan. O‘lchov va eskiz bepul, tayyorlash muddati 3 haftadan, payvand va bo‘yoqqa 5 yil kafolat."
+    "answer": "«Sizning kompaniyangiz» — shahringizdagi badiiy temirchilik ustaxonasi. Zarb qilingan panjaralar har metri 1 200 000 so‘mdan, balkonlar metri 1 500 000 so‘mdan, darvozalar 9 000 000 so‘mdan. O‘lchov va eskiz bepul, tayyorlash muddati 3 haftadan, payvand va bo‘yoqqa 5 yil kafolat."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Chupon-ota ko‘chasi, 18",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent va Toshkent viloyati",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "",
+    "areaServed": "Shahringiz va viloyat",
     "socials": [
       {
         "name": "Instagram"
       },
       {
         "name": "Telegram"
-      },
-      {
-        "name": "Yandex Xaritalar"
       }
     ]
   },
@@ -53,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Dantelga aylangan metall",
-      "eyebrow": "Badiiy temirchilik · Toshkent · 2012-yildan",
+      "eyebrow": "Badiiy temirchilik · Sizning shahringiz",
       "subtitle": "Panjaralar, zinapoyalar, balkonlar va darvozalar — eskizingiz bo‘yicha. Har bir jingalakni o‘choqda qo‘lda zarb qilamiz va joyida moslaymiz.",
       "cta": {
         "label": "O‘lchovchini chaqirish",
@@ -146,33 +143,33 @@
       "intro": "",
       "items": [
         {
-          "title": "Darxondagi uy zinapoyasi",
+          "title": "Vintli zinapoya",
           "category": "Zinapoya",
-          "year": "2025",
+          "year": "",
           "text": "Vintli, 14 pog‘ona, akant barglari bilan balyasinlar.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Qibraydagi hovli darvozasi",
+          "title": "Shahar tashqarisidagi uy darvozasi",
           "category": "Darvoza",
-          "year": "2025",
+          "year": "",
           "text": "Suriladigan, 6 metr, zarhal nayzalar bilan.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Mirobodda balkonlar",
+          "title": "Fransuz balkonlari",
           "category": "Balkonlar",
-          "year": "2024",
-          "text": "Fasadni ta’mirlash uchun sakkizta fransuz balkoni.",
+          "year": "",
+          "text": "Fasadni ta’mirlash uchun sakkizta balkon.",
           "image": "",
           "href": ""
         },
         {
           "title": "Restoran terassasi panjarasi",
           "category": "Panjara",
-          "year": "2024",
+          "year": "",
           "text": "Uzum novdasi naqshli 42 metr.",
           "image": "",
           "href": ""
@@ -180,7 +177,7 @@
         {
           "title": "Klinika kirishi ustidagi soyabon",
           "category": "Soyabon",
-          "year": "2023",
+          "year": "",
           "text": "Zarb qilingan karkas va toblangan shisha.",
           "image": "",
           "href": ""
@@ -188,7 +185,7 @@
         {
           "title": "Kamin to‘plami va to‘sig‘i",
           "category": "Bezak",
-          "year": "2023",
+          "year": "",
           "text": "«Eski bronza» patinasi.",
           "image": "",
           "href": ""
@@ -202,19 +199,19 @@
       "title": "",
       "items": [
         {
-          "value": "13",
-          "suffix": " yil",
-          "label": "o‘choq yonida"
-        },
-        {
-          "value": "640",
-          "suffix": "+",
-          "label": "mahsulot topshirilgan"
+          "value": "3",
+          "suffix": "",
+          "label": "tanlash uchun eskiz varianti"
         },
         {
           "value": "5",
           "suffix": " yil",
           "label": "payvand va bo‘yoqqa kafolat"
+        },
+        {
+          "value": "1",
+          "suffix": " kun",
+          "label": "joyida o‘rnatish uchun"
         },
         {
           "value": "0",
@@ -259,18 +256,18 @@
       "items": [
         {
           "quote": "Panjara eskizdagidek chiqdi. Usta suyanchiqni emandan qilishni o‘zi taklif qildi — endi bu uyning asosiy bezagi.",
-          "author": "Dilnoza",
-          "role": "xususiy uy, Yunusobod"
+          "author": "Xususiy uy",
+          "role": ""
         },
         {
           "quote": "40 metrli darvoza va panjara buyurtma qildik. Ikki kunda olib kelib o‘rnatishdi, hammasi tekis, payvand izlari yo‘q.",
-          "author": "Sherzod",
-          "role": "kottej, Qibray"
+          "author": "Shahar tashqarisidagi uy",
+          "role": ""
         },
         {
           "quote": "Eski uy balkonlarini fotosuratlar bo‘yicha tikladik. Naqsh jingalagigacha takrorlandi.",
-          "author": "Anna",
-          "role": "arxitektor"
+          "author": "Arxitektor",
+          "role": ""
         }
       ]
     },
@@ -286,7 +283,7 @@
         },
         {
           "q": "O‘lchov haqiqatan bepulmi?",
-          "a": "Ha, Toshkent bo‘ylab o‘lchov va eskiz bepul. Viloyatga — 150 000 so‘m, buyurtmadan chegiriladi."
+          "a": "Ha, shahar bo‘ylab o‘lchov va eskiz bepul. Shahar tashqarisiga — 150 000 so‘m, buyurtmadan chegiriladi."
         },
         {
           "q": "Tayyorlash qancha vaqt oladi?",

@@ -5,6 +5,7 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
+import { OrnamentMotion } from './motion'
 
 /*
  * ЗАВИТОК — художественная ковка в духе ар-нуво: всё держит одна линия. Решётка-перила
@@ -155,6 +156,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </header>
       <main id="top">{children}</main>
+      <OrnamentMotion />
       <footer className="scroll-footer">
         <Railing panels={12} className="scroll-footer__rail" />
         <div className="scroll-footer__grid">
@@ -208,24 +210,18 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+const COLS = 4
+const ROWS = 5
+
+/** Первый экран: снимок кованого узла режется на плитки раппорта и собирается по сетке. */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   return (
-    <section id={s.anchor || undefined} className="s s-hero scroll-hero">
-      <div className="scroll-hero__text">
-        {s.eyebrow ? (
-          <p className="scroll-hero__eyebrow" data-reveal="fade">
-            {s.eyebrow}
-          </p>
-        ) : null}
-        <h1 className="scroll-hero__title">
-          <span data-split="lines">{s.title || site.name}</span>
-        </h1>
-        {s.subtitle ? (
-          <p className="scroll-hero__sub" data-reveal="up" data-delay="0.35">
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="scroll-hero__ctas" data-reveal="up" data-delay="0.5">
+    <section id={s.anchor || undefined} className="s s-hero orn-hero" data-orn-hero>
+      <div className="orn-hero__text">
+        {s.eyebrow ? <p className="orn-hero__eyebrow">{s.eyebrow}</p> : null}
+        <h1 className="orn-hero__title">{s.title || site.name}</h1>
+        {s.subtitle ? <p className="orn-hero__sub">{s.subtitle}</p> : null}
+        <div className="orn-hero__ctas">
           {s.cta.label ? (
             <a className="scroll-btn" href={s.cta.href || '#'} data-magnetic>
               {s.cta.label}
@@ -237,15 +233,19 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
             </a>
           ) : null}
         </div>
-        {s.words.length ? (
-          <ul className="scroll-hero__words" data-reveal="fade" data-delay="0.7">
-            {s.words.map((w) => (
-              <li key={w}>{w}</li>
-            ))}
-          </ul>
-        ) : null}
       </div>
-      <Railing panels={5} className="scroll-hero__rail" />
+      {s.image ? (
+        <div className="orn-rapport" role="img" aria-label={s.title || site.name} style={{ ['--img' as string]: `url(${s.image})` }}>
+          {Array.from({ length: COLS * ROWS }, (_, k) => {
+            const c = k % COLS
+            const r = Math.floor(k / COLS)
+            return <span key={k} className="orn-tile" data-orn-tile style={{ ['--c' as string]: c, ['--r' as string]: r }} />
+          })}
+          <span className="orn-rapport__mark" aria-hidden="true">
+            {pick(site.lang, { ru: 'раппорт', uz: 'rapport', en: 'repeat' })} {COLS}×{ROWS}
+          </span>
+        </div>
+      ) : null}
     </section>
   )
 }
@@ -263,8 +263,14 @@ function Services({ section: s }: SectionProps<'services'>) {
       </Head>
       <ul className="scroll-cat">
         {s.items.map((it, i) => (
-          <li key={i} className="scroll-cat__item" data-reveal="up" data-delay={String((i % 3) * 0.08)}>
-            <Glyph n={i} />
+          <li key={i} className="scroll-cat__item" data-orn-svc>
+            {it.image ? (
+              <figure className="orn-svc__ph">
+                <img src={it.image} alt={it.title} loading="lazy" decoding="async" />
+              </figure>
+            ) : (
+              <Glyph n={i} />
+            )}
             <h3>{it.title}</h3>
             {it.text ? <p>{it.text}</p> : null}
             <div className="scroll-cat__foot">
@@ -287,7 +293,7 @@ function Works({ section: s, site }: SectionProps<'works'>) {
         {s.items.map((it, i) => {
           const body = (
             <>
-              <figure className="scroll-arch" data-reveal="clip">
+              <figure className="scroll-arch" data-orn-arch>
                 {it.image ? <img src={it.image} alt={it.title} loading="lazy" decoding="async" /> : <WorkArt n={i} />}
               </figure>
               <div className="scroll-works__cap">
@@ -321,7 +327,7 @@ function About({ section: s, site }: SectionProps<'about'>) {
         <p className="s-about__text" data-reveal="up">
           {s.text}
         </p>
-        <figure className="s-about__media scroll-about__arch" data-reveal="clip">
+        <figure className="s-about__media scroll-about__arch" data-orn-arch>
           {s.image ? <img src={s.image} alt={s.title || site.name} loading="lazy" decoding="async" /> : <WorkArt n={1} />}
         </figure>
       </div>
@@ -335,12 +341,12 @@ function Process({ section: s }: SectionProps<'process'>) {
     <Sec id={s.anchor} type="process" className="scroll-steps-sec">
       <Head label={s.label} title={s.title} center />
       <div className="scroll-steps">
-        <svg className="scroll-draw scroll-steps__vine" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true" data-reveal="fade">
+        <svg className="scroll-steps__vine orn-vine" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true" data-orn-vine>
           <path pathLength={1} d="M50 0 C 90 120 10 220 50 340 C 90 460 10 560 50 680 C 90 800 10 900 50 1000" />
         </svg>
         <ol className="scroll-steps__list">
         {s.items.map((it, i) => (
-          <li key={i} className="scroll-step" data-reveal={i % 2 ? 'left' : 'right'} data-delay="0.1">
+          <li key={i} className="scroll-step" data-orn-step>
             <span className="scroll-step__no">{['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'][i] ?? i + 1}</span>
             <h3>{it.title}</h3>
             <p>{it.text}</p>
@@ -352,8 +358,102 @@ function Process({ section: s }: SectionProps<'process'>) {
   )
 }
 
+/** Цифры — четыре кованые плитки; число набирается, плитка ложится на сетку. */
+function Stats({ section: s }: SectionProps<'stats'>) {
+  return (
+    <Sec id={s.anchor} type="stats" className="orn-stats">
+      {s.title ? <Head label={s.label} title={s.title} /> : null}
+      <ul className="orn-stats__grid">
+        {s.items.map((it, i) => (
+          <li key={i} className="orn-stat" data-orn-stat>
+            <b>
+              <span data-orn-count={it.value}>{it.value}</span>
+              {it.suffix}
+            </b>
+            <span>{it.label}</span>
+          </li>
+        ))}
+      </ul>
+    </Sec>
+  )
+}
+
+/** Отзывы — кованые таблички на петле: качнулись и повисли. */
+function Testimonials({ section: s }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="orn-plaques-sec">
+      <Head label={s.label} title={s.title} center />
+      <div className="orn-plaques">
+        {s.items.map((it, i) => (
+          <figure key={i} className="orn-plaque" data-orn-plaque>
+            <span className="orn-plaque__hook" aria-hidden="true" />
+            <blockquote>{it.quote}</blockquote>
+            <figcaption>
+              {it.author}
+              {it.role ? <span> · {it.role}</span> : null}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="orn-faq">
+      <Head label={s.label} title={s.title} />
+      <div className="orn-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="orn-faq__item" data-orn-faq>
+            <summary>
+              <span className="orn-faq__no">{['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'][i] ?? i + 1}</span>
+              <span>{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="orn-faq__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Контакты — заказ на эскиз: снимок-плитка слева, телефон крупно, часы и адрес. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  const b = site.business
+  return (
+    <section id={s.anchor || undefined} className="s s-contact orn-order-sec" data-orn-order>
+      <div className="orn-order">
+        <p className="s__label">{s.label}</p>
+        <h2 className="orn-order__title">{s.title}</h2>
+        {s.text ? <p className="orn-order__text">{s.text}</p> : null}
+        {b.phone ? (
+          <a className="orn-order__tel" href={tel(b.phone)}>
+            {b.phone}
+          </a>
+        ) : null}
+        <p className="orn-order__facts">
+          {[[b.street, b.city].filter(Boolean).join(', '), b.hours.map((h) => humanHours(h, site.lang)).join(' · ')].filter(Boolean).join(' — ')}
+        </p>
+        {s.cta.label ? (
+          <a className="scroll-btn" href={s.cta.href || '#'} data-magnetic>
+            {s.cta.label}
+          </a>
+        ) : null}
+        <span className="orn-order__rivet" aria-hidden="true" />
+        <span className="orn-order__rivet" aria-hidden="true" />
+        <span className="orn-order__rivet" aria-hidden="true" />
+        <span className="orn-order__rivet" aria-hidden="true" />
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, about: About, services: Services, works: Works, process: Process },
+  sections: { hero: Hero, about: About, services: Services, works: Works, process: Process, stats: Stats, testimonials: Testimonials, faq: Faq, contact: Contact },
 }
