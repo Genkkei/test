@@ -9,17 +9,17 @@
     }
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Kecha-kunduz veterinariya va gruming",
-    "description": "Kecha-kunduz ishlaydigan veterinariya klinikasi: emlash, UZI, sterilizatsiya, stomatologiya va mushuk-itlar uchun gruming. Onlayn va telefon orqali yozilish.",
+    "title": "«Sizning kompaniyangiz» — Toshkentda kecha-kunduz veterinariya va gruming",
+    "description": "Bobur ko‘chasidagi kecha-kunduz ishlaydigan veterinariya klinikasi: emlash, UZI, sterilizatsiya, stomatologiya va mushuk-itlar uchun gruming. Onlayn va telefon orqali yozilish.",
     "keywords": [
-      "veterinariya klinikasi",
+      "veterinariya klinikasi Toshkent",
       "kecha-kunduz veterinariya klinikasi",
       "mushukni sterilizatsiya qilish narxi",
       "itni emlash",
-      "gruming",
+      "gruming Toshkent",
       "hayvonlar uchun UZI"
     ],
-    "answer": "«Sizning kompaniyangiz» — kecha-kunduz ishlaydigan veterinariya klinikasi. Mushuk, it, quyon va sassiqko‘zanlarni davolaymiz: terapevt qabuli — 150 000 so‘m, kompleks emlash — 220 000 so‘mdan, mushukni sterilizatsiya qilish — 650 000 so‘m. Shoshilinch yordam — 24/7, yozilishsiz."
+    "answer": "«Sizning kompaniyangiz» — Toshkentdagi kecha-kunduz ishlaydigan veterinariya klinikasi, Bobur ko‘chasi, 17. Mushuk, it, quyon va sassiqko‘zanlarni davolaymiz: terapevt qabuli — 150 000 so‘m, kompleks emlash — 220 000 so‘mdan, mushukni sterilizatsiya qilish — 650 000 so‘m. Shoshilinch yordam — 24/7, yozilishsiz."
   },
   "listing": {
     "price": "",
@@ -28,10 +28,10 @@
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Sizning manzilingiz",
-    "city": "Sizning shahringiz",
-    "region": "Sizning shahringiz",
-    "areaServed": "Sizning shahringiz"
+    "street": "Bobur ko‘chasi, 17",
+    "city": "Toshkent",
+    "region": "Toshkent",
+    "areaServed": "Toshkent"
   },
   "sections": [
     {
@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "Borishga qo‘rqinchli bo‘lmagan veterinariya klinikasi",
-      "eyebrow": "Kecha-kunduz · Sizning manzilingiz",
+      "eyebrow": "Kecha-kunduz · Bobur ko‘chasi, 17",
       "subtitle": "Terapiya, jarrohlik, UZI, stomatologiya va gruming bir tom ostida. Mushuk va itlar uchun alohida kirish va kutish zallari — hech kim hech kimga vishillamasligi uchun.",
       "words": [
         "mushuklar",
@@ -156,7 +156,12 @@
         {
           "value": "24",
           "suffix": "/7",
-          "label": "dam olishsiz ochiq"
+          "label": "dam olishsiz ochiqmiz"
+        },
+        {
+          "value": "11",
+          "suffix": "",
+          "label": "shifokor va assistentlar"
         },
         {
           "value": "30",
@@ -164,14 +169,9 @@
           "label": "o‘z laboratoriyamizda qon tahlili"
         },
         {
-          "value": "15",
-          "suffix": " daq",
-          "label": "emlash uchun"
-        },
-        {
-          "value": "2",
-          "suffix": "",
-          "label": "alohida kirish: mushuk va itlar uchun"
+          "value": "18000",
+          "suffix": "+",
+          "label": "bazamizdagi dumlar"
         }
       ]
     },
@@ -182,23 +182,23 @@
       "title": "Panjalar ishonadiganlar",
       "items": [
         {
-          "name": "Bosh shifokor",
-          "role": "terapevt",
+          "name": "Shahnoza Karimova",
+          "role": "bosh shifokor, terapevt",
           "image": ""
         },
         {
-          "name": "Jarroh",
-          "role": "ortoped",
+          "name": "Rustam Aliyev",
+          "role": "jarroh, ortoped",
           "image": ""
         },
         {
-          "name": "UZI shifokori",
-          "role": "kardiologiya",
+          "name": "Yelena Pak",
+          "role": "UZI va kardiologiya",
           "image": ""
         },
         {
-          "name": "Grumer",
-          "role": "sedatsiyasiz",
+          "name": "Dinara Usmonova",
+          "role": "gruming ustasi",
           "image": ""
         }
       ]
@@ -255,18 +255,18 @@
       "items": [
         {
           "quote": "Bobikni kechasi zaharlanish bilan olib keldik, besh daqiqada qabul qilishdi. Ertalab statsionardan video yuborishdi — allaqachon dumini likillatayotgan edi.",
-          "author": "Bigl egasi",
-          "role": ""
+          "author": "Akmal",
+          "role": "bigl Bobikning egasi"
         },
         {
           "quote": "Musyamiz tashuvchini ham, shifokorlarni ham yomon ko‘radi. Bu u asabiylashmay chiqqan birinchi klinika. Mushuklar uchun alohida kirish — ajoyib g‘oya.",
-          "author": "Britaniya mushugi egasi",
-          "role": ""
+          "author": "Natalya",
+          "role": "britaniyalik Musyaning egasi"
         },
         {
           "quote": "Grumer shpitsimizni shunday qirqdiki, qo‘shnilar qayerda qirqtirayotganimizni so‘rashadi. Uyqu dorisisiz!",
-          "author": "Shpits egasi",
-          "role": ""
+          "author": "Gulnora",
+          "role": "shpits Richining egasi"
         }
       ]
     },
@@ -290,7 +290,7 @@
         },
         {
           "q": "Uyga chiqasizmi?",
-          "a": "Ha, Shahar bo‘ylab 9:00 dan 21:00 gacha. Chiqish — 200 000 so‘m va xizmatlar narxi. Emlash va keksa hayvonlar uchun qulay."
+          "a": "Ha, Toshkent bo‘ylab 9:00 dan 21:00 gacha. Chiqish — 200 000 so‘m va xizmatlar narxi. Emlash va keksa hayvonlar uchun qulay."
         },
         {
           "q": "Gruming sedatsiyasiz qilinadimi?",
@@ -310,7 +310,7 @@
       "text": "Rejali qabul — yozilish orqali, shoshilinch yordam — kecha-kunduz yozilishsiz. Kirish oldida avtoturargoh.",
       "cta": {
         "label": "Klinikaga qo‘ng‘iroq qilish",
-        "href": "tel:+998000000000"
+        "href": "tel:+998712000053"
       }
     }
   ]
