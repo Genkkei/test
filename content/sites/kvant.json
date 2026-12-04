@@ -17,26 +17,23 @@
     "line": "#1f2336",
     "display": "Sansation",
     "body": "Inter Tight",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "SoftwareCompany",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-02",
-    "email": "info@company.uz",
-    "street": "IT Park, ул. Мирзо Улугбека, 49",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "Ваш город",
     "country": "UZ",
-    "postalCode": "100125",
-    "lat": "41.3375",
-    "lng": "69.3346",
     "hours": [
       "Mo-Fr 09:30-18:30"
     ],
     "priceRange": "$$$",
-    "founded": "2018",
-    "areaServed": "Узбекистан, Казахстан, Европа",
+    "areaServed": "Узбекистан и другие страны",
     "socials": [
       {
         "name": "LinkedIn",
@@ -53,18 +50,17 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — разработка ИИ-продуктов, SaaS и приложений в Ташкенте",
-    "description": "Проектируем и разрабатываем ИИ-ассистентов, SaaS-платформы и мобильные приложения. Резидент IT Park: команда 40 инженеров, MVP за 10–12 недель.",
+    "title": "«Ваша компания» — разработка ИИ-продуктов, SaaS и приложений",
+    "description": "Проектируем и разрабатываем ИИ-ассистентов, SaaS-платформы и мобильные приложения. MVP за 10–12 недель.",
     "keywords": [
-      "разработка ИИ Ташкент",
+      "разработка ИИ",
       "SaaS разработка",
       "мобильные приложения",
       "LLM интеграция",
-      "IT Park",
       "аутсорс разработки"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — IT-компания из Ташкента, резидент IT Park. Разрабатываем ИИ-ассистентов на LLM, SaaS-платформы и мобильные приложения на iOS и Android. MVP запускаем за 10–12 недель, стоимость — от 25 000 $; выделенная команда — от 9 000 $ в месяц.",
+    "answer": "«Ваша компания» — IT-компания. Разрабатываем ИИ-ассистентов на LLM, SaaS-платформы и мобильные приложения на iOS и Android. MVP запускаем за 10–12 недель, стоимость — от 25 000 $; выделенная команда — от 9 000 $ в месяц.",
     "index": true
   },
   "nav": {
@@ -99,7 +95,7 @@
         "label": "Кейсы",
         "href": "#works"
       },
-      "image": "https://images.unsplash.com/photo-1545431613-51ec097943c6?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8YWJzdHJhY3QlMjBwcmlzbSUyMGxpZ2h0JTIwcmVmcmFjdGlvbnxlbnwxfDB8fHwxNzk1NTExMDE0fDA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/kvant-8b249ba1bf9b6ed55972.webp"
     },
     {
       "id": "mq",
@@ -127,8 +123,8 @@
       "anchor": "about",
       "label": "Компания",
       "title": "Мы — инженерная команда, которая отвечает не за часы, а за результат продукта.",
-      "text": "40 инженеров, дизайнеров и аналитиков в Ташкенте. Работаем короткими итерациями по две недели, каждую пятницу показываем рабочую сборку. Код, инфраструктура и данные принадлежат вам с первого дня: репозиторий в вашем аккаунте, документация — в процессе, а не после.",
-      "image": "https://images.unsplash.com/photo-1676276374803-36e48196d5ac?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8c29mdHdhcmUlMjB0ZWFtJTIwd2hpdGVib2FyZCUyMHBsYW5uaW5nfGVufDF8MHx8fDE3OTU1MTEwMTh8MA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "text": "Инженеры, дизайнеры и аналитики в одной команде. Работаем короткими итерациями по две недели, каждую пятницу показываем рабочую сборку. Код, инфраструктура и данные принадлежат вам с первого дня: репозиторий в вашем аккаунте, документация — в процессе, а не после.",
+      "image": "/media/kvant-936897ac27817c7504b5.webp"
     },
     {
       "id": "services",
@@ -174,43 +170,43 @@
       "title": "Продукты в работе",
       "items": [
         {
-          "title": "Navo Assistant",
+          "title": "ИИ-оператор поддержки",
           "category": "LLM, поддержка",
-          "year": "2026",
-          "text": "ИИ-оператор колл-центра телеком-оператора: закрывает 62% обращений без человека.",
-          "image": "https://images.unsplash.com/photo-1691256676376-357c3aa66c89?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8bW9iaWxlJTIwYXBwJTIwaW50ZXJmYWNlJTIwaGFuZHxlbnwxfDJ8fHwxNzk1NTExMDIxfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Пример продукта: ассистент колл-центра отвечает на типовые вопросы и передаёт сложные человеку.",
+          "image": "/media/kvant-cff790f3bcbff08249ae.webp",
           "href": ""
         },
         {
-          "title": "Sklad OS",
+          "title": "Платформа для склада",
           "category": "SaaS, логистика",
-          "year": "2025",
-          "text": "Платформа управления складами для 120 дистрибьюторов региона.",
-          "image": "https://images.unsplash.com/photo-1691480263262-869d2cf4d318?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8N3x8bW9iaWxlJTIwYXBwJTIwaW50ZXJmYWNlJTIwaGFuZHxlbnwxfDJ8fHwxNzk1NTExMDIxfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Пример продукта: остатки, приёмка и отгрузка в одном окне для дистрибьютора.",
+          "image": "/media/kvant-3bedba4ae8203f45eab1.webp",
           "href": ""
         },
         {
-          "title": "Tez Pay",
+          "title": "Кошелёк с оплатой по QR",
           "category": "Mobile, финтех",
-          "year": "2025",
-          "text": "Кошелёк с P2P-переводами и оплатой по QR, 800 тысяч установок.",
-          "image": "https://images.unsplash.com/photo-1740591834802-9926770cd1c2?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fG1vYmlsZSUyMGFwcCUyMGludGVyZmFjZSUyMGhhbmR8ZW58MXwyfHx8MTc5NTUxMTAyMXww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Пример продукта: переводы между картами и оплата по QR в мобильном приложении.",
+          "image": "/media/kvant-3a4a4ba20197af640931.webp",
           "href": ""
         },
         {
-          "title": "MedScan",
+          "title": "Второе мнение по снимкам",
           "category": "Computer Vision",
-          "year": "2024",
-          "text": "Распознавание рентгеновских снимков как второе мнение для врачей.",
-          "image": "https://images.unsplash.com/photo-1529088148495-2d9f231db829?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTh8fG1vYmlsZSUyMGFwcCUyMGludGVyZmFjZSUyMGhhbmR8ZW58MXwyfHx8MTc5NTUxMTAyMXww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Пример продукта: модель отмечает на снимке участки, на которые врачу стоит посмотреть.",
+          "image": "/media/kvant-fdcdaccc6f59b4adc32e.webp",
           "href": ""
         },
         {
-          "title": "Bozor Data",
+          "title": "Прогноз спроса",
           "category": "Data, аналитика",
-          "year": "2024",
-          "text": "Прогноз спроса для розничной сети из 300 магазинов.",
-          "image": "https://images.unsplash.com/photo-1567473030733-7fe7286a70fd?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OHx8bW9iaWxlJTIwYXBwJTIwaW50ZXJmYWNlJTIwaGFuZHxlbnwxfDJ8fHwxNzk1NTExMDIxfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Пример продукта: прогноз продаж по магазинам, чтобы закупать без излишков.",
+          "image": "/media/kvant-d5c28448d39a5e36a6cb.webp",
           "href": ""
         }
       ]
@@ -224,24 +220,24 @@
       "title": "",
       "items": [
         {
-          "value": "40",
-          "suffix": "",
-          "label": "инженеров в штате"
+          "value": "2",
+          "suffix": " нед.",
+          "label": "Discovery: карта продукта и оценка"
         },
         {
-          "value": "65",
-          "suffix": "+",
-          "label": "запущенных продуктов"
+          "value": "3",
+          "suffix": " нед.",
+          "label": "до первого рабочего демо"
         },
         {
           "value": "12",
           "suffix": " нед.",
-          "label": "средний срок MVP"
+          "label": "срок MVP"
         },
         {
-          "value": "8",
-          "suffix": " лет",
-          "label": "на рынке"
+          "value": "1",
+          "suffix": " ч",
+          "label": "реакция на критичный инцидент"
         }
       ]
     },
@@ -281,13 +277,13 @@
       "items": [
         {
           "quote": "«Ваша компания» за три месяца собрали ассистента, который снял с операторов больше половины рутины. Важнее — они честно сказали, что ИИ делать не должен.",
-          "author": "Тимур Абдуллаев",
-          "role": "директор по клиентскому сервису, телеком"
+          "author": "Руководитель поддержки",
+          "role": "телеком"
         },
         {
           "quote": "Получили не подрядчика, а продуктовую команду: спорили с нами о метриках и оказались правы.",
-          "author": "Анна Ким",
-          "role": "CEO Sklad OS"
+          "author": "Основатель",
+          "role": "SaaS-продукт"
         }
       ]
     },
@@ -313,7 +309,7 @@
         },
         {
           "q": "Работаете ли вы с иностранными компаниями?",
-          "a": "Да, треть клиентов — из Казахстана и Европы. Как резидент IT Park мы работаем по экспортному договору в долларах или евро."
+          "a": "Да, работаем по экспортному договору в долларах или евро, созвоны — в удобном вам часовом поясе."
         },
         {
           "q": "Какие ИИ-модели вы используете?",
@@ -334,8 +330,8 @@
       "title": "Расскажите, что строим",
       "text": "Пришлите идею в двух абзацах — в течение суток вернёмся с вопросами и первой оценкой.",
       "cta": {
-        "label": "info@company.uz",
-        "href": "mailto:info@company.uz"
+        "label": "info@example.uz",
+        "href": "mailto:info@example.uz"
       }
     }
   ],
@@ -371,5 +367,21 @@
       "by": "erica steeves",
       "url": "https://unsplash.com/@ecees?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Свет в призме: стеклянная сфера в кольце, заголовки сходятся из красного и синего каналов в белую строку; цифры — полосы спектра, процесс — конвейер сборки, связь — луч сквозь призму.",
+    "label": "Fira Mono",
+    "skeleton": "glass-sphere-wall-frame",
+    "signature": "rgb-split-converge",
+    "sequence": [
+      "wall",
+      "sphere",
+      "spectrum",
+      "title",
+      "aside"
+    ],
+    "ease": "0.19,1,0.22,1",
+    "surface": "spectrum-band",
+    "page": "full"
+  }
 }
