@@ -9,17 +9,17 @@
     }
   },
   "seo": {
-    "title": "Your Company — language school in Tashkent: English, Korean",
+    "title": "Your Company — language school: English, Korean, German",
     "description": "English, Korean and German for children from 6 and adults. Groups of up to 8, IELTS and TOPIK preparation, and a free trial lesson.",
     "keywords": [
-      "English courses Tashkent",
+      "English courses",
       "Korean language courses",
       "IELTS preparation",
-      "TOPIK Tashkent",
+      "TOPIK",
       "English for kids",
       "German language courses"
     ],
-    "answer": "Your Company is a language school in Tashkent at 54 Nukus St. We teach English, Korean and German to children from age 6 and adults in groups of up to 8. A month of classes starts from 690,000 UZS (3 lessons a week); IELTS preparation takes 4 months. The first lesson and level test are free."
+    "answer": "Your Company is a language school in your city. We teach English, Korean and German to children from age 6 and adults in groups of up to 8. A month of classes starts from 690,000 UZS (3 lessons a week); IELTS preparation takes 4 months. The first lesson and level test are free."
   },
   "listing": {
     "price": "",
@@ -28,10 +28,10 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "54 Nukus St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent; online across Uzbekistan"
+    "street": "Your address",
+    "city": "Your city",
+    "region": "",
+    "areaServed": "Your city, online"
   },
   "sections": [
     {
@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "Speak a new language within a month",
-      "eyebrow": "👋 English · Korean · German",
+      "eyebrow": "English · Korean · German",
       "subtitle": "Groups of up to 8, real teachers and lessons where the students do the talking, not the teacher. The first lesson is free.",
       "words": [
         "Hello!",
@@ -55,7 +55,29 @@
         "label": "Programmes",
         "href": "#programs"
       },
-      "image": ""
+      "image": "",
+      "cards": [
+        {
+          "word": "apple",
+          "note": "apple · English",
+          "image": ""
+        },
+        {
+          "word": "커피",
+          "note": "coffee · Korean, “keopi”",
+          "image": ""
+        },
+        {
+          "word": "das Buch",
+          "note": "book · German",
+          "image": ""
+        },
+        {
+          "word": "안녕하세요",
+          "note": "hello · Korean",
+          "image": ""
+        }
+      ]
     },
     {
       "id": "langs",
@@ -77,7 +99,7 @@
       "type": "about",
       "label": "About us",
       "title": "We teach so the language becomes a habit",
-      "text": "Since 2018, more than three thousand students have been through our groups. Students talk for 70% of every lesson: discussing, debating, playing and solving problems. Between lessons there are 10-minute daily tasks in a Telegram bot, so the language doesn’t slip away over the weekend. Once a month there’s a speaking club with native speakers.",
+      "text": "Students talk for 70% of every lesson: discussing, debating, playing and solving problems. Between lessons there are 10-minute daily tasks in a Telegram bot, so the language doesn’t slip away over the weekend. Once a month there’s a speaking club with native speakers.",
       "image": ""
     },
     {
@@ -203,19 +225,19 @@
       "title": "",
       "items": [
         {
-          "value": "3200",
-          "suffix": "+",
-          "label": "students since 2018"
-        },
-        {
           "value": "8",
           "suffix": "",
-          "label": "people maximum per group"
+          "label": "people max in a group"
         },
         {
           "value": "70",
           "suffix": "%",
-          "label": "of each lesson students talk"
+          "label": "of the lesson students speak"
+        },
+        {
+          "value": "15",
+          "suffix": " min",
+          "label": "level test — free"
         },
         {
           "value": "4",
@@ -228,26 +250,26 @@
       "id": "team",
       "type": "team",
       "label": "Teachers",
-      "title": "Never a dull lesson",
+      "title": "Who teaches",
       "items": [
         {
-          "name": "Madina Yusupova",
-          "role": "English, IELTS · CELTA",
+          "name": "English and IELTS",
+          "role": "CELTA-certified teachers",
           "image": ""
         },
         {
-          "name": "Kim Soo-young",
-          "role": "Korean, native speaker",
+          "name": "Korean and TOPIK",
+          "role": "native speakers",
           "image": ""
         },
         {
-          "name": "Anna Schmidt",
-          "role": "German, Goethe examiner",
+          "name": "German",
+          "role": "Goethe-Zertifikat prep",
           "image": ""
         },
         {
-          "name": "Bobur Rakhimov",
-          "role": "English for kids",
+          "name": "English for kids",
+          "role": "groups from age 6, games and songs",
           "image": ""
         }
       ]
@@ -260,18 +282,18 @@
       "items": [
         {
           "quote": "In four months I went from 5.5 to 7.0 in IELTS. The most useful part was the mock tests every two weeks: by exam day it wasn’t scary anymore.",
-          "author": "Sevara",
-          "role": "IELTS 7.0, got into a master’s programme"
+          "author": "IELTS 7.0, master’s degree",
+          "role": ""
         },
         {
           "quote": "My son reminds me himself that it’s English day. He used to barely say a word — now he sings songs and argues with his teacher.",
-          "author": "Olga",
-          "role": "mother of a student, age 8"
+          "author": "Mum of a pupil, 8",
+          "role": ""
         },
         {
           "quote": "I started Korean from scratch before a job in Seoul. Six months later I can easily get by in shops and at work.",
-          "author": "Jasur",
-          "role": "TOPIK I, level 2"
+          "author": "TOPIK, work in Seoul",
+          "role": ""
         }
       ]
     },

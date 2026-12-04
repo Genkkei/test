@@ -9,17 +9,17 @@
     }
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentdagi til maktabi: ingliz, koreys tillari",
+    "title": "«Sizning kompaniyangiz» — til maktabi: ingliz, koreys, nemis tillari",
     "description": "6 yoshdan bolalar va kattalar uchun ingliz, koreys va nemis tillari. 8 kishigacha guruhlar, IELTS va TOPIK’ga tayyorlov, bepul sinov darsi.",
     "keywords": [
-      "ingliz tili kurslari Toshkent",
+      "ingliz tili kurslari",
       "koreys tili kurslari",
       "IELTS’ga tayyorlov",
-      "TOPIK Toshkent",
+      "TOPIK",
       "bolalar uchun ingliz tili",
       "nemis tili kurslari"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi til maktabi, Nukus ko‘chasi, 54. 6 yoshdan bolalar va kattalarga 8 kishigacha guruhlarda ingliz, koreys va nemis tillarini o‘rgatamiz. Bir oylik darslar — 690 000 so‘mdan (haftasiga 3 dars), IELTS’ga tayyorlov — 4 oy. Birinchi dars va daraja testi bepul."
+    "answer": "«Sizning kompaniyangiz» — shahringizdagi til maktabi. 6 yoshdan bolalar va kattalarga 8 kishigacha guruhlarda ingliz, koreys va nemis tillarini o‘rgatamiz. Bir oylik darslar — 690 000 so‘mdan (haftasiga 3 dars), IELTS’ga tayyorlov — 4 oy. Birinchi dars va daraja testi bepul."
   },
   "listing": {
     "price": "",
@@ -28,10 +28,10 @@
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Nukus ko‘chasi, 54",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent, O‘zbekiston bo‘ylab onlayn"
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "",
+    "areaServed": "Sizning shahringiz, onlayn"
   },
   "sections": [
     {
@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "Bir oyda yangi tilda gapira boshlang",
-      "eyebrow": "👋 Ingliz · Koreys · Nemis",
+      "eyebrow": "Ingliz · Koreys · Nemis",
       "subtitle": "8 kishigacha guruhlar, jonli o‘qituvchilar va o‘qituvchi emas, o‘quvchilar gapiradigan darslar. Birinchi dars — bepul.",
       "words": [
         "Hello!",
@@ -55,7 +55,29 @@
         "label": "Dasturlar",
         "href": "#programs"
       },
-      "image": ""
+      "image": "",
+      "cards": [
+        {
+          "word": "apple",
+          "note": "olma · ingliz tili",
+          "image": ""
+        },
+        {
+          "word": "커피",
+          "note": "qahva · koreys tili, «kxopi»",
+          "image": ""
+        },
+        {
+          "word": "das Buch",
+          "note": "kitob · nemis tili",
+          "image": ""
+        },
+        {
+          "word": "안녕하세요",
+          "note": "salom · koreys tili",
+          "image": ""
+        }
+      ]
     },
     {
       "id": "langs",
@@ -77,7 +99,7 @@
       "type": "about",
       "label": "Biz haqimizda",
       "title": "Til odatga aylanishi uchun o‘rgatamiz",
-      "text": "2018 yildan beri guruhlarimizdan uch mingdan ortiq o‘quvchi o‘tdi. Darsda vaqtning 70% ida talabalar gapiradi: muhokama qiladi, bahslashadi, o‘ynaydi va masalalar yechadi. Darslar orasida — Telegram-botda kuniga 10 daqiqalik qisqa topshiriqlar, til dam olish kunlarida unutilmasligi uchun. Oyiga bir marta — til egalari bilan so‘zlashuv klubi.",
+      "text": "Darsda vaqtning 70% ida talabalar gapiradi: muhokama qiladi, bahslashadi, o‘ynaydi va masalalar yechadi. Darslar orasida — Telegram-botda kuniga 10 daqiqalik qisqa topshiriqlar, til dam olish kunlarida unutilmasligi uchun. Oyiga bir marta — til egalari bilan so‘zlashuv klubi.",
       "image": ""
     },
     {
@@ -203,11 +225,6 @@
       "title": "",
       "items": [
         {
-          "value": "3200",
-          "suffix": "+",
-          "label": "2018 yildan beri o‘quvchilar"
-        },
-        {
           "value": "8",
           "suffix": "",
           "label": "guruhda ko‘pi bilan kishi"
@@ -216,6 +233,11 @@
           "value": "70",
           "suffix": "%",
           "label": "dars vaqtida o‘quvchilar gapiradi"
+        },
+        {
+          "value": "15",
+          "suffix": " daq",
+          "label": "daraja testi — bepul"
         },
         {
           "value": "4",
@@ -228,26 +250,26 @@
       "id": "team",
       "type": "team",
       "label": "O‘qituvchilar",
-      "title": "Zerikarli bo‘lmaydiganlar",
+      "title": "Guruhlarni kim olib boradi",
       "items": [
         {
-          "name": "Madina Yusupova",
-          "role": "ingliz tili, IELTS · CELTA",
+          "name": "Ingliz tili va IELTS",
+          "role": "CELTA sertifikatli o‘qituvchilar",
           "image": ""
         },
         {
-          "name": "Kim Su Yon",
-          "role": "koreys tili, til egasi",
+          "name": "Koreys tili va TOPIK",
+          "role": "til egalari",
           "image": ""
         },
         {
-          "name": "Anna Shmidt",
-          "role": "nemis tili, Goethe imtihonchisi",
+          "name": "Nemis tili",
+          "role": "Goethe-Zertifikat tayyorgarligi",
           "image": ""
         },
         {
-          "name": "Bobur Rahimov",
-          "role": "bolalar uchun ingliz tili",
+          "name": "Bolalar uchun ingliz tili",
+          "role": "6 yoshdan guruhlar, o‘yin va qo‘shiqlar",
           "image": ""
         }
       ]
@@ -260,18 +282,18 @@
       "items": [
         {
           "quote": "To‘rt oyda IELTS’da 5.5 dan 7.0 ga ko‘tarildim. Eng foydalisi — har ikki haftadagi sinov testlari: imtihonga borganda qo‘rqinch qolmagan edi.",
-          "author": "Sevara",
-          "role": "IELTS 7.0, magistraturaga kirdi"
+          "author": "IELTS 7.0, magistratura",
+          "role": ""
         },
         {
           "quote": "O‘g‘lim bugun ingliz tili ekanini o‘zi eslatadi. Oldin undan bir so‘z ham chiqarib bo‘lmasdi, endi qo‘shiq aytadi va o‘qituvchi bilan bahslashadi.",
-          "author": "Olga",
-          "role": "o‘quvchining onasi, 8 yosh"
+          "author": "O‘quvchi onasi, 8 yosh",
+          "role": ""
         },
         {
           "quote": "Seuldagi ishdan oldin koreys tilini noldan boshladim. Yarim yildan keyin do‘konda ham, ishda ham bemalol tushuntira olaman.",
-          "author": "Jasur",
-          "role": "TOPIK I, 2-daraja"
+          "author": "TOPIK, Seulda ish",
+          "role": ""
         }
       ]
     },

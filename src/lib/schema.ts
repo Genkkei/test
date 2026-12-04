@@ -42,6 +42,8 @@ export const sectionSchemas = {
     /** второй слой того же предмета — карандашный эскиз (шаблон «Эскиз» проявляет из него фото) */
     sketch: image,
     words: z.array(z.string()).default([]),
+    /** карточки слов первого экрана (шаблон «play»): слово, перевод/подсказка, фото предмета */
+    cards: z.array(z.object({ word: text, note: text, image })).default([]),
   }),
   marquee: z.object({ ...base, type: z.literal('marquee'), items: z.array(z.string()).default([]) }),
   about: z.object({ ...base, type: z.literal('about'), text, image: image, video }),
