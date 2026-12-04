@@ -18,24 +18,24 @@
     "thanks": ""
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentda buyurtma kupe shkaf va korpus mebel",
-    "description": "Kupe shkaflar, kiyim xonalari, oshxona va dahlizlar o‘lchamlaringiz bo‘yicha. Shkafni onlayn hisoblang, o‘lchov bepul, tayyorlash 14 kundan, Toshkentda o‘rnatish.",
+    "title": "«Sizning kompaniyangiz» — Buyurtma kupe shkaf va korpus mebel",
+    "description": "Kupe shkaflar, kiyim xonalari, oshxona va dahlizlar o‘lchamlaringiz bo‘yicha. Shkafni onlayn hisoblang, o‘lchov bepul, tayyorlash 14 kundan, o‘rnatish.",
     "keywords": [
-      "Toshkentda buyurtma kupe shkaf",
+      "Buyurtma kupe shkaf",
       "buyurtma korpus mebel",
       "buyurtma kiyim xonasi",
       "o‘rnatilgan shkaf",
       "Toshkentda buyurtma oshxona",
       "shkaf kalkulyatori"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentda buyurtma korpus mebel ishlab chiqaruvchi, sex va shou-rum Qatortol ko‘chasi, 28 da, du–sh 9:00 dan 19:00 gacha ishlaymiz. Ochiladigan eshikli shkaf — fasadning m² uchun 2 600 000 so‘mdan, kupe shkaf — m² uchun 3 100 000 so‘mdan; o‘lchov bepul, tayyorlash 14–21 kun, o‘rnatish narxga kiradi."
+    "answer": "«Sizning kompaniyangiz» — buyurtma korpus mebel ishlab chiqaruvchi, sex va shou-rum, du–sh 9:00 dan 19:00 gacha ishlaymiz. Ochiladigan eshikli shkaf — fasadning m² uchun 2 600 000 so‘mdan, kupe shkaf — m² uchun 3 100 000 so‘mdan; o‘lchov bepul, tayyorlash 14–21 kun, o‘rnatish narxga kiradi."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Qatortol ko‘chasi, 28",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent va Toshkent viloyati",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
+    "areaServed": "Shahringiz va viloyat",
     "socials": [
       {
         "name": "Instagram"
@@ -54,7 +54,7 @@
       "type": "hero",
       "label": "",
       "title": "Shkaf aynan tokchaga",
-      "eyebrow": "Buyurtma korpus mebel · Toshkent",
+      "eyebrow": "Buyurtma korpus mebel · Sizning shahringiz",
       "subtitle": "Loyihalaymiz, kesamiz va o‘zimiz yig‘amiz — dahlizdagi tokchadan butun devorli kiyim xonasigacha. Shkafingizni bir daqiqada onlayn hisoblang.",
       "cta": {
         "label": "Shkafni hisoblash",
@@ -229,32 +229,32 @@
       "items": [
         {
           "title": "Yotoqxonadagi kupe shkaf",
-          "category": "Yunusobod",
-          "year": "3200 × 2700",
+          "category": "Yotoqxona",
+          "year": "",
           "text": "To‘rt eshik, ikkitasi oynali, ichida yoritish.",
           "image": "",
           "href": ""
         },
         {
           "title": "Kiyim xonasi",
-          "category": "Toshkent Siti",
-          "year": "2400 × 1800",
+          "category": "Kiyim xonasi",
+          "year": "",
           "text": "P shaklidagi tizim, 14 tortma, soatlar uchun orolcha.",
           "image": "",
           "href": ""
         },
         {
           "title": "Orolli oshxona",
-          "category": "Mirzo Ulug‘bek",
-          "year": "4100 + 1800",
+          "category": "Oshxona",
+          "year": "",
           "text": "Shalfey rangidagi emal, kvars stol usti.",
           "image": "",
           "href": ""
         },
         {
           "title": "Tokchadagi dahliz",
-          "category": "Chilonzor",
-          "year": "1600 × 2600",
+          "category": "Dahliz",
+          "year": "",
           "text": "Shkaf, tortmali o‘tirg‘ich, bo‘ychan oyna.",
           "image": "",
           "href": ""
@@ -269,7 +269,7 @@
       "items": [
         {
           "title": "O‘lchov",
-          "text": "Qulay kuni kelamiz, Toshkent bo‘ylab bepul."
+          "text": "Qulay kuni kelamiz, shahar bo‘ylab bepul."
         },
         {
           "title": "Loyiha",
@@ -297,17 +297,17 @@
       "items": [
         {
           "quote": "Kalkulyator 14 million ko‘rsatdi, shartnomada 14,6 chiqdi — o‘zimiz so‘ragan yoritish sababli.",
-          "author": "Shahzod",
+          "author": "Buyurtmachi",
           "role": "kupe shkaf"
         },
         {
           "quote": "Quvurli tokcha — shkaf birorta tirqishsiz joylashdi.",
-          "author": "Lola",
+          "author": "Buyurtmachi",
           "role": "dahliz"
         },
         {
           "quote": "Kiyim xonasini bir kunda yig‘ishdi va hammasini yig‘ishtirib ketishdi.",
-          "author": "Rustam",
+          "author": "Buyurtmachi",
           "role": "kiyim xonasi"
         }
       ]
@@ -324,7 +324,7 @@
         },
         {
           "q": "O‘lchov haqiqatan bepulmi?",
-          "a": "Ha, Toshkent bo‘ylab bepul va majburiyatsiz. Viloyatga — 100 000 so‘m, buyurtmadan chegiriladi."
+          "a": "Ha, shahar bo‘ylab bepul va majburiyatsiz. Viloyatga — 100 000 so‘m, buyurtmadan chegiriladi."
         },
         {
           "q": "Qanday materiallardan yasaysiz?",
@@ -341,10 +341,10 @@
       "type": "contact",
       "label": "Kontaktlar",
       "title": "O‘lchovchini chaqiring",
-      "text": "Sex va shou-rum — Qatortol, 28. LDSP, fasad va furnitura namunalarini jonli ko‘rish mumkin.",
+      "text": "Sex va shou-rum — Sizning manzilingiz. LDSP, fasad va furnitura namunalarini jonli ko‘rish mumkin.",
       "cta": {
         "label": "Qo‘ng‘iroq qilish",
-        "href": "tel:+998712000113"
+        "href": "tel:+998000000000"
       }
     }
   ]

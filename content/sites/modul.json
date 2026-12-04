@@ -17,26 +17,23 @@
     "line": "#111111",
     "display": "Nata Sans",
     "body": "Onest",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "FurnitureStore",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-01-13",
-    "email": "info@company.uz",
-    "street": "ул. Катартал, 28",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "Ваш город",
     "country": "UZ",
-    "postalCode": "100097",
-    "lat": "41.2832",
-    "lng": "69.2049",
     "hours": [
       "Mo-Sa 09:00-19:00"
     ],
     "priceRange": "$$",
-    "founded": "",
-    "areaServed": "Ташкент и Ташкентская область",
+    "areaServed": "Ваш город и область",
     "socials": [
       {
         "name": "Instagram",
@@ -53,8 +50,8 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — шкафы-купе и корпусная мебель на заказ в Ташкенте",
-    "description": "Шкафы-купе, гардеробные, кухни и прихожие по вашим размерам. Рассчитайте шкаф онлайн, замер бесплатно, изготовление от 14 дней, монтаж в Ташкенте.",
+    "title": "«Ваша компания» — шкафы-купе и корпусная мебель на заказ",
+    "description": "Шкафы-купе, гардеробные, кухни и прихожие по вашим размерам. Рассчитайте шкаф онлайн, замер бесплатно, изготовление от 14 дней, монтаж.",
     "keywords": [
       "шкаф-купе на заказ Ташкент",
       "корпусная мебель на заказ",
@@ -64,7 +61,7 @@
       "калькулятор шкафа"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — производство корпусной мебели на заказ в Ташкенте, цех и шоурум на ул. Катартал, 28, работаем пн–сб с 9:00 до 19:00. Шкаф с распашными дверями — от 2 600 000 сум за м² фасада, шкаф-купе — от 3 100 000 сум за м²; замер бесплатно, изготовление 14–21 день, монтаж включён.",
+    "answer": "«Ваша компания» — производство корпусной мебели на заказ, цех и шоурум, работаем пн–сб с 9:00 до 19:00. Шкаф с распашными дверями — от 2 600 000 сум за м² фасада, шкаф-купе — от 3 100 000 сум за м²; замер бесплатно, изготовление 14–21 день, монтаж включён.",
     "index": true
   },
   "nav": {
@@ -93,7 +90,7 @@
       "anchor": "",
       "label": "",
       "title": "Шкаф точно в нишу",
-      "eyebrow": "Корпусная мебель на заказ · Ташкент",
+      "eyebrow": "Корпусная мебель на заказ · Ваш город",
       "subtitle": "Проектируем, режем и собираем сами — от ниши в прихожей до гардеробной на всю стену. Посчитайте свой шкаф онлайн за минуту.",
       "cta": {
         "label": "Рассчитать шкаф",
@@ -103,7 +100,7 @@
         "label": "Наши работы",
         "href": "#projects"
       },
-      "image": "https://images.unsplash.com/photo-1722349674028-a148f4364e43?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8YnVpbHQlMjBpbiUyMHdhcmRyb2JlJTIwbWluaW1hbHxlbnwxfDB8fHwxNzk1NTE1MTQxfDA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop",
+      "image": "/media/modul-fc31d6689707385895c9.webp",
       "words": [
         "замер",
         "проект",
@@ -218,37 +215,43 @@
           "title": "Шкафы-купе",
           "text": "От стены до стены и до потолка, с зеркалами или матовым стеклом.",
           "price": "от 3 100 000 сум/м²",
-          "tag": "14–21 день"
+          "tag": "14–21 день",
+          "image": "/media/modul-ab5d1f50c947ff4ec8fd.webp"
         },
         {
           "title": "Гардеробные",
           "text": "Системы хранения со штангами, ящиками и полками для обуви.",
           "price": "от 9 500 000 сум",
-          "tag": "18–24 дня"
+          "tag": "18–24 дня",
+          "image": "/media/modul-cf558bc7961f5f3593ee.webp"
         },
         {
           "title": "Кухни",
           "text": "Фасады МДФ в эмали или шпоне, столешницы из кварца.",
           "price": "от 2 900 000 сум/пог. м",
-          "tag": "21–30 дней"
+          "tag": "21–30 дней",
+          "image": "/media/modul-67938866437c96c2c212.webp"
         },
         {
           "title": "Прихожие",
           "text": "Шкаф, банкетка и зеркало в одной композиции.",
           "price": "от 6 200 000 сум",
-          "tag": "14–18 дней"
+          "tag": "14–18 дней",
+          "image": "/media/modul-8013b9f50b71edfcc851.webp"
         },
         {
           "title": "Детские",
           "text": "Стеллажи, кровать-чердак и стол, растущие вместе с ребёнком.",
           "price": "от 7 800 000 сум",
-          "tag": "18–24 дня"
+          "tag": "18–24 дня",
+          "image": "/media/modul-81f736f14939a247bb37.webp"
         },
         {
           "title": "ТВ-зоны и стеллажи",
           "text": "Тумбы, полки и скрытые кабель-каналы под технику.",
           "price": "от 4 300 000 сум",
-          "tag": "14–18 дней"
+          "tag": "14–18 дней",
+          "image": "/media/modul-4916ded8b63a20cf2794.webp"
         }
       ]
     },
@@ -278,34 +281,34 @@
       "items": [
         {
           "title": "Шкаф-купе в спальне",
-          "category": "Юнусабад",
-          "year": "3200 × 2700",
+          "category": "Спальня",
+          "year": "",
           "text": "Четыре двери, две зеркальные, подсветка внутри.",
-          "image": "https://images.unsplash.com/photo-1722764387679-998b2a0036ad?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTN8fGJ1aWx0JTIwaW4lMjB3YXJkcm9iZSUyMG1pbmltYWx8ZW58MXwwfHx8MTc5NTUxNTE0MXww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/modul-4d480cb9ba306fc54f2c.webp",
           "href": ""
         },
         {
           "title": "Гардеробная",
-          "category": "Ташкент-Сити",
-          "year": "2400 × 1800",
+          "category": "Гардеробная",
+          "year": "",
           "text": "П-образная система, 14 ящиков, остров для часов.",
-          "image": "https://images.unsplash.com/photo-1649361811423-a55616f7ab11?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8d2FsayUyMGluJTIwY2xvc2V0fGVufDF8MHx8fDE3OTU1MTUxNDN8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/modul-aad939a145839d832eb4.webp",
           "href": ""
         },
         {
           "title": "Кухня с островом",
-          "category": "Мирзо-Улугбек",
-          "year": "4100 + 1800",
+          "category": "Кухня",
+          "year": "",
           "text": "Эмаль цвета шалфея, кварцевая столешница.",
-          "image": "https://images.unsplash.com/photo-1771888703722-ee7ad9143a67?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTZ8fGtpdGNoZW4lMjBpc2xhbmQlMjB3b29kfGVufDF8MHx8fDE3OTU1MTUxNDZ8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/modul-f42bc56da1d517a8d605.webp",
           "href": ""
         },
         {
           "title": "Прихожая в нише",
-          "category": "Чиланзар",
-          "year": "1600 × 2600",
+          "category": "Прихожая",
+          "year": "",
           "text": "Шкаф, банкетка с ящиком, зеркало в рост.",
-          "image": "https://images.unsplash.com/photo-1783125126710-e37f9943a51e?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8ZW50cnl3YXklMjBidWlsdCUyMGluJTIwc3RvcmFnZXxlbnwxfDB8fHwxNzk1NTE1MTQ5fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/modul-7e42b0b2784af10cc678.webp",
           "href": ""
         }
       ]
@@ -320,7 +323,7 @@
       "items": [
         {
           "title": "Замер",
-          "text": "Приезжаем в удобный день, бесплатно по Ташкенту."
+          "text": "Приезжаем в удобный день, бесплатно по городу."
         },
         {
           "title": "Проект",
@@ -350,17 +353,17 @@
       "items": [
         {
           "quote": "Калькулятор показал 14 миллионов, в договоре вышло 14,6 — из-за подсветки, о которой мы попросили сами.",
-          "author": "Шахзод",
+          "author": "Заказчик",
           "role": "шкаф-купе"
         },
         {
           "quote": "Ниша с трубой — и шкаф встал без единой щели.",
-          "author": "Лола",
+          "author": "Заказчица",
           "role": "прихожая"
         },
         {
           "quote": "Собрали гардеробную за один день и всё за собой убрали.",
-          "author": "Рустам",
+          "author": "Заказчик",
           "role": "гардеробная"
         }
       ]
@@ -379,7 +382,7 @@
         },
         {
           "q": "Замер действительно бесплатный?",
-          "a": "Да, по Ташкенту бесплатно и без обязательств. В область — 100 000 сум, вычитаем из заказа."
+          "a": "Да, по городу бесплатно и без обязательств. В область — 100 000 сум, вычитаем из заказа."
         },
         {
           "q": "Из каких материалов делаете?",
@@ -398,10 +401,10 @@
       "anchor": "contact",
       "label": "Контакты",
       "title": "Вызовите замерщика",
-      "text": "Цех и шоурум — Катартал, 28. Образцы ЛДСП, фасадов и фурнитуры можно посмотреть вживую.",
+      "text": "Цех и шоурум — Ваш адрес. Образцы ЛДСП, фасадов и фурнитуры можно посмотреть вживую.",
       "cta": {
         "label": "Позвонить",
-        "href": "tel:+998712000113"
+        "href": "tel:+998000000000"
       }
     }
   ],
@@ -425,6 +428,42 @@
     {
       "by": "Salvo Media LLC",
       "url": "https://unsplash.com/@salvomedia?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Billy Jo Catbagan",
+      "url": "https://unsplash.com/@billy_sixteenstudio?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Lotus Design N Print",
+      "url": "https://unsplash.com/@lotusdnp?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Franco Debartolo",
+      "url": "https://unsplash.com/@francotheshooter?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "ASR Design Studio",
+      "url": "https://unsplash.com/@asrdesignstudio?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Lukáš Parničan",
+      "url": "https://unsplash.com/@lukasparnican?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Корпусная мебель: снимок шкафа собирается из шести модулей A–F, они защёлкиваются в сетку; карточки встают в ячейки, работы открываются створками, цифры — ярлыки фурнитуры, замер — рулетка.",
+    "label": "Victor Mono",
+    "skeleton": "photo-module-grid-snap",
+    "signature": "tile-snap-assembly",
+    "sequence": [
+      "mark",
+      "tiles",
+      "letters",
+      "dims",
+      "ctas"
+    ],
+    "ease": "0.34,1.7,0.64,1",
+    "surface": "instruction-sheet",
+    "page": "full"
+  }
 }

@@ -8,6 +8,7 @@ import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { Configurator } from './client'
 import { parseRates } from './rates'
+import { ModulMotion } from './motion'
 import { FurnitureObject, kindOf } from '../oak/objects'
 
 /* МОДУЛЬ — IKEA, USM Haller, Tylko: инструкция по сборке как язык сайта. Жёлтый на белом,
@@ -59,6 +60,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </header>
       <main id="top">{children}</main>
+      <ModulMotion />
       <footer className="module-footer">
         <div className="module-footer__top">
           <p className="module-footer__word">{site.name}</p>
@@ -98,11 +100,11 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   const [first, ...rest] = (s.title || site.name).split(' ')
   return (
-    <section id={s.anchor || undefined} className="s s-hero module-hero">
+    <section id={s.anchor || undefined} className="s s-hero module-hero md-hero" data-md-hero>
       <div className="module-hero__text">
         {s.eyebrow ? <p className="module-eyebrow">{s.eyebrow}</p> : null}
         <h1 className="module-hero__title">
-          <mark>{first}</mark> {rest.join(' ')}
+          <mark className="md-mark">{first}</mark> {rest.join(' ')}
         </h1>
         {s.subtitle ? <p className="module-hero__sub">{s.subtitle}</p> : null}
         <div className="module-hero__ctas">
@@ -127,17 +129,31 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
           </ul>
         ) : null}
       </div>
-      <div className="module-build" aria-hidden="true">
-        <div className="module-build__frame">
+      {s.image ? (
+        <div className="md-snap" role="img" aria-label={s.title || site.name}>
           {[0, 1, 2, 3, 4, 5].map((i) => (
-            <span key={i} className={`module-build__box module-build__box--${i}`} style={{ ['--module-i' as string]: i }}>
+            <span
+              key={i}
+              className="md-snap__cell"
+              style={{ ['--i' as string]: i, ['--c' as string]: i % 3, ['--r' as string]: Math.floor(i / 3), backgroundImage: `url(${s.image})` }}
+            >
               <em>{String.fromCharCode(65 + i)}</em>
             </span>
           ))}
+          <span className="module-build__dim module-build__dim--w md-dim">2400</span>
+          <span className="module-build__dim module-build__dim--h md-dim">2600</span>
         </div>
-        <span className="module-build__dim module-build__dim--w">2400</span>
-        <span className="module-build__dim module-build__dim--h">2600</span>
-      </div>
+      ) : (
+        <div className="module-build" aria-hidden="true">
+          <div className="module-build__frame">
+            {[0, 1, 2, 3, 4, 5].map((i) => (
+              <span key={i} className={`module-build__box module-build__box--${i}`} style={{ ['--module-i' as string]: i }}>
+                <em>{String.fromCharCode(65 + i)}</em>
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
     </section>
   )
 }
@@ -186,9 +202,15 @@ function Services({ section: s, site }: SectionProps<'services'>) {
       </Head>
       <ul className="module-parts__grid">
         {s.items.map((it, i) => (
-          <li key={i} className="module-part" data-reveal="up" data-delay={String((i % 3) * 0.07)}>
+          <li key={i} className="module-part" data-md-part>
             <span className="module-part__no">{String.fromCharCode(65 + (i % 26))}</span>
-            <FurnitureObject kind={kindOf(it.tag, it.title)} body={site.theme.accent} wood={site.theme.fg} line={site.theme.fg} className="module-part__obj" />
+            {it.image ? (
+              <figure className="md-part__photo">
+                <Media src={it.image} alt={it.title} seed={`${site.slug}-s${i}`} colors={['#e9e8e2', '#ffcc00', '#111111', '#c9c7bd', '#ffffff']} className="media" />
+              </figure>
+            ) : (
+              <FurnitureObject kind={kindOf(it.tag, it.title)} body={site.theme.accent} wood={site.theme.fg} line={site.theme.fg} className="module-part__obj" />
+            )}
             <h3>{it.title}</h3>
             <p>{it.text}</p>
             <div className="module-part__foot">
@@ -209,7 +231,7 @@ function Works({ section: s, site, art }: SectionProps<'works'>) {
       <Head label={s.label} title={s.title} />
       <ul className="module-projects__grid">
         {s.items.map((it, i) => (
-          <li key={i} data-reveal="up" data-delay={String((i % 2) * 0.08)}>
+          <li key={i} data-md-proj>
             <figure className="module-projects__media">
               <Media src={it.image} alt={it.title} seed={`${site.slug}-p${i}`} colors={['#e9e8e2', '#ffcc00', '#111111', '#c9c7bd', '#ffffff']} kind={art} className="media" />
               <figcaption>{String(i + 1).padStart(3, '0')}</figcaption>
@@ -231,7 +253,7 @@ function Process({ section: s }: SectionProps<'process'>) {
       <Head label={s.label} title={s.title} />
       <ol className="module-steps__list">
         {s.items.map((it, i) => (
-          <li key={i} data-reveal="up" data-delay={String(i * 0.07)}>
+          <li key={i} data-md-step>
             <span className="module-steps__no">{i + 1}</span>
             <h3>{it.title}</h3>
             <p>{it.text}</p>
@@ -242,8 +264,103 @@ function Process({ section: s }: SectionProps<'process'>) {
   )
 }
 
+const kT = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+
+/** Цифры — ярлыки, как на коробках с фурнитурой: жёлтый квадрат, число, подпись. */
+function Stats({ section: s }: SectionProps<'stats'>) {
+  return (
+    <section className="s s-stats md-labels">
+      <ul className="md-labels__list">
+        {s.items.map((it, i) => (
+          <li key={i} className="md-label" data-md-label>
+            <span className="md-label__tag">{String.fromCharCode(65 + i)}</span>
+            <b>
+              <span data-md-count={it.value}>{it.value}</span>
+              {it.suffix ? <small>{it.suffix}</small> : null}
+            </b>
+            <span className="md-label__text">{it.label}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+/** Отзывы — листы инструкции по сборке: модуль, номер шага, слова заказчика. */
+function Testimonials({ section: s, site }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="md-notes-sec">
+      <Head label={s.label} title={s.title} />
+      <ul className="md-notes">
+        {s.items.map((it, i) => (
+          <li key={i} className="md-note" data-md-note>
+            <p className="md-note__head">
+              <span>{kT(site.lang, 'Модуль', 'Modul', 'Module')} {String.fromCharCode(65 + i)}</span>
+              <span>{it.role}</span>
+            </p>
+            <blockquote>«{it.quote}»</blockquote>
+            <p className="md-note__who">{it.author}</p>
+          </li>
+        ))}
+      </ul>
+    </Sec>
+  )
+}
+
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="md-faq">
+      <Head label={s.label} title={s.title} />
+      <div className="md-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="md-faq__item" data-md-faq>
+            <summary>
+              <b>{String.fromCharCode(65 + i)}</b>
+              <span>{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="md-faq__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Связь — замер: рулетка вытягивается под заголовком, деления бегут до кнопки. */
+function Contact({ section: s }: SectionProps<'contact'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-contact md-tape-sec" data-md-tape>
+      <div className="md-tape-sec__in">
+        <p className="module-eyebrow">{s.label}</p>
+        <h2 className="md-tape-sec__title">{s.title}</h2>
+        <div className="md-tape" aria-hidden="true">
+          <span className="md-tape__case">
+            <i />
+          </span>
+          <span className="md-tape__blade">
+            {Array.from({ length: 25 }, (_, i) => (
+              <i key={i} data-n={i * 10}>
+                {i % 5 === 0 ? <em>{i * 10}</em> : null}
+              </i>
+            ))}
+          </span>
+        </div>
+        {s.text ? <p className="md-tape-sec__text">{s.text}</p> : null}
+        {s.cta.label ? (
+          <a className="btn btn--primary" href={s.cta.href || '#'} data-magnetic>
+            {s.cta.label}
+          </a>
+        ) : null}
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, pricing: Pricing, services: Services, works: Works, process: Process },
+  sections: { hero: Hero, pricing: Pricing, services: Services, works: Works, process: Process, stats: Stats, testimonials: Testimonials, faq: Faq, contact: Contact },
 }
