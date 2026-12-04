@@ -7,6 +7,7 @@ import { navLinks, palette, type SectionProps, type TemplateDef } from '../types
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
 import { Crosshair, ProjectIndex } from './client'
+import { NaqshMotion } from './motion'
 
 const tel = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`
 const pad = (n: number) => String(n).padStart(2, '0')
@@ -93,6 +94,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </header>
       <main id="top">{children}</main>
+      <NaqshMotion />
       <footer className="plx-footer">
         <div className="plx-footer__grid">
           <div>
@@ -121,7 +123,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
             <span>© {new Date().getFullYear()} {b.legalName || site.name}</span>
           </div>
         </div>
-        <p className="plx-footer__word" aria-hidden="true">
+        <p className="plx-footer__word" aria-hidden="true" style={{ ['--plx-len' as string]: site.name.length }}>
           {site.name}
         </p>
       </footer>
@@ -132,20 +134,42 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   const year = site.business.founded
   return (
-    <section id={s.anchor || undefined} className="s s-hero plx-hero">
+    <section id={s.anchor || undefined} className="s s-hero plx-hero nq-hero" data-nq-hero>
       <Crosshair unit={pick(site.lang, { ru: 'мм', uz: 'mm', en: 'mm' })} />
       <div className="plx-hero__top">
         {s.eyebrow ? (
-          <p className="plx-hero__eyebrow" data-reveal="fade">
+          <p className="plx-hero__eyebrow nq-in" style={{ ['--d' as string]: '.1s' }}>
             {s.eyebrow}
           </p>
         ) : null}
-        <h1 className="plx-hero__title" data-split="lines">
-          {s.title || site.name}
+        <h1 className="plx-hero__title nq-title" aria-label={s.title || site.name}>
+          {(s.title || site.name).split(' ').map((w, i) => (
+            <span key={i} className="nq-title__w" aria-hidden="true">
+              <span style={{ ['--i' as string]: i }}>{w}</span>
+            </span>
+          ))}
         </h1>
       </div>
-      <div className="plx-hero__draw" data-reveal="fade" data-delay="0.2">
-        <Axonometry />
+      <div className="plx-hero__draw">
+        {s.image ? (
+          <figure className="nq-elev" aria-hidden="true">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+            <svg viewBox="0 0 400 300" preserveAspectRatio="none">
+              {[60, 140, 220].map((y, i) => (
+                <line key={`h${i}`} className="nq-line" x1="-20" y1={y} x2="420" y2={y} pathLength={1} style={{ ['--i' as string]: i }} />
+              ))}
+              {[80, 200, 320].map((x, i) => (
+                <line key={`v${i}`} className="nq-line" x1={x} y1="-20" x2={x} y2="320" pathLength={1} style={{ ['--i' as string]: i + 3 }} />
+              ))}
+              <rect className="nq-frame" x="1" y="1" width="398" height="298" pathLength={1} />
+            </svg>
+            <span className="nq-dim nq-dim--w">12 000</span>
+            <span className="nq-dim nq-dim--h">±0.000</span>
+          </figure>
+        ) : (
+          <Axonometry />
+        )}
         {s.words.length ? (
           <ul className="plx-hero__legend">
             {s.words.map((w, i) => (
@@ -159,11 +183,11 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
       </div>
       <div className="plx-hero__bottom">
         {s.subtitle ? (
-          <p className="plx-hero__sub" data-reveal="up" data-delay="0.4">
+          <p className="plx-hero__sub nq-in" style={{ ['--d' as string]: '1.6s' }}>
             {s.subtitle}
           </p>
         ) : null}
-        <div className="plx-hero__ctas" data-reveal="up" data-delay="0.55">
+        <div className="plx-hero__ctas nq-in" style={{ ['--d' as string]: '1.75s' }}>
           {s.cta.label ? (
             <a className="plx-btn plx-btn--solid" href={s.cta.href || '#'} data-magnetic>
               {s.cta.label}
@@ -175,7 +199,7 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
             </a>
           ) : null}
         </div>
-        <dl className="plx-stamp" data-reveal="up" data-delay="0.7">
+        <dl className="plx-stamp nq-in" style={{ ['--d' as string]: '1.9s' }}>
           <div>
             <dt>{pick(site.lang, { ru: 'Объект', uz: 'Obyekt', en: 'Project' })}</dt>
             <dd>{site.name}</dd>
@@ -299,8 +323,139 @@ function Process({ section: s }: SectionProps<'process'>) {
   )
 }
 
+const kT = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+
+/** Бюро — снимок макета, вокруг прорисовывается рамка листа с размерами. */
+function About({ section: s, site, art }: SectionProps<'about'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-about nq-about" data-nq-about>
+      <div className="nq-about__in">
+        <figure className="nq-sheet">
+          <Media src={s.image} alt={s.title} seed={`${site.slug}-about`} colors={palette(site)} kind={art} className="media" />
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <rect x="0.5" y="0.5" width="99" height="99" pathLength={1} />
+          </svg>
+          <figcaption>{kT(site.lang, 'Макет · М 1:200', 'Maket · M 1:200', 'Model · 1:200')}</figcaption>
+        </figure>
+        <div>
+          {s.label ? <p className="s__label">{s.label}</p> : null}
+          <h2 className="s__title">{s.title}</h2>
+          <p className="nq-about__text">{s.text}</p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/** Цифры — отметки уровней на разрезе. */
+function Stats({ section: s }: SectionProps<'stats'>) {
+  return (
+    <section className="s s-stats nq-levels">
+      <ul className="nq-levels__list">
+        {s.items.map((it, i) => (
+          <li key={i} className="nq-level" data-nq-level>
+            <span className="nq-level__mark" aria-hidden="true" />
+            <b>
+              <span data-nq-count={it.value}>{it.value}</span>
+              {it.suffix ? <small>{it.suffix}</small> : null}
+            </b>
+            <span>{it.label}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+/** Материалы — образцы на планшете: каждый выдвигается, как образец из папки. */
+function Gallery({ section: s, site, art }: SectionProps<'gallery'>) {
+  return (
+    <Sec id={s.anchor} type="gallery" className="nq-board">
+      <Head label={s.label} title={s.title} />
+      <ul className="nq-swatches">
+        {s.items.map((it, i) => (
+          <li key={i} className="nq-swatch" data-nq-swatch>
+            <Media src={it.image} alt={it.caption} seed={`${site.slug}-g${i}`} colors={palette(site)} kind={art} className="media" />
+            <p>
+              <span>{String(i + 1).padStart(2, '0')}</span>
+              {it.caption}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </Sec>
+  )
+}
+
+function Testimonials({ section: s }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="nq-notes">
+      <Head label={s.label} title={s.title} />
+      <div className="nq-notes__list">
+        {s.items.map((it, i) => (
+          <figure key={i} className="nq-note" data-nq-note>
+            <blockquote>{it.quote}</blockquote>
+            <figcaption>— {it.author}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="nq-faq">
+      <Head label={s.label} title={s.title} />
+      <div className="nq-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="nq-faq__item" data-nq-faq>
+            <summary>
+              <span className="nq-faq__n">{String.fromCharCode(65 + i)}</span>
+              <span>{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="nq-faq__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Связь — генплан участка: контур прочерчивается, стрелка севера встаёт на место. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-contact nq-plot" data-nq-plot>
+      <div className="nq-plot__in">
+        <svg className="nq-plot__draw" viewBox="0 0 300 220" aria-hidden="true">
+          <path className="nq-plot__line" d="M30 40 L250 20 L280 170 L60 200 Z" pathLength={1} />
+          <path className="nq-plot__line nq-plot__house" d="M110 80 H190 V140 H110 Z" pathLength={1} />
+          <g className="nq-plot__north" transform="translate(262 60)">
+            <path d="M0 -18 L7 8 L0 3 L-7 8 Z" />
+            <text y="24" textAnchor="middle">N</text>
+          </g>
+        </svg>
+        <div>
+          {s.label ? <p className="s__label">{s.label}</p> : null}
+          <h2 className="nq-plot__title">{s.title}</h2>
+          {s.text ? <p className="nq-plot__text">{s.text}</p> : null}
+          {s.cta.label ? (
+            <a className="plx-btn plx-btn--solid" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
+          ) : null}
+          <p className="nq-plot__note">{kT(site.lang, 'Выезд на обмеры — по договорённости', 'O‘lchovga chiqish — kelishuv bo‘yicha', 'Site measuring visit by arrangement')}</p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, works: Works, services: Services, process: Process },
+  sections: { hero: Hero, works: Works, services: Services, process: Process, about: About, stats: Stats, gallery: Gallery, testimonials: Testimonials, faq: Faq, contact: Contact },
 }

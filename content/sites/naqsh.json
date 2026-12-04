@@ -17,27 +17,24 @@
     "line": "#a9a59d",
     "display": "Alegreya",
     "body": "JetBrains Mono",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "ProfessionalService",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 205-40-18",
-    "email": "info@company.uz",
-    "street": "ул. Шота Руставели, 41, 4 этаж",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "Ваш город",
     "country": "UZ",
-    "postalCode": "100070",
-    "lat": "41.2870",
-    "lng": "69.2560",
     "hours": [
       "Mo-Fr 09:30-19:00",
       "Sa 10:00-15:00"
     ],
     "priceRange": "$$$",
-    "founded": "2014",
-    "areaServed": "Ташкент, Ташкентская область, Самарканд, Фергана",
+    "areaServed": "Ваш город и другие регионы",
     "socials": [
       {
         "name": "Instagram",
@@ -54,18 +51,18 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — архитектурное бюро и дизайн интерьера в Ташкенте",
+    "title": "«Ваша компания» — архитектурное бюро и дизайн интерьера",
     "description": "Проекты частных домов, интерьеров квартир, ресторанов и офисов. Концепция, рабочая документация, визуализация и авторский надзор на стройке.",
     "keywords": [
-      "архитектурное бюро Ташкент",
-      "дизайн интерьера Ташкент",
+      "архитектурное бюро",
+      "дизайн интерьера",
       "проект дома",
       "дизайн квартиры",
       "авторский надзор",
-      "архитектор Ташкент"
+      "архитектор"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — архитектурное бюро в Ташкенте: проект частного дома от 120 000 сум за м², дизайн-проект интерьера от 180 000 сум за м², авторский надзор — от 4 000 000 сум в месяц. Концепция готова за 3–4 недели, полный комплект рабочих чертежей — за 2–3 месяца.",
+    "answer": "«Ваша компания» — архитектурное бюро: проект частного дома от 120 000 сум за м², дизайн-проект интерьера от 180 000 сум за м², авторский надзор — от 4 000 000 сум в месяц. Концепция готова за 3–4 недели, полный комплект рабочих чертежей — за 2–3 месяца.",
     "index": true
   },
   "nav": {
@@ -82,7 +79,7 @@
       "anchor": "",
       "label": "",
       "title": "Архитектура, которая держит форму",
-      "eyebrow": "Архитектурное бюро · Ташкент · с 2014",
+      "eyebrow": "Архитектурное бюро · Ваш город",
       "subtitle": "Проектируем частные дома, интерьеры и общественные пространства. Считаем свет, вентиляцию и бюджет так же внимательно, как пропорции фасада — и ведём объект до последней розетки.",
       "words": [
         "Частные дома",
@@ -98,7 +95,7 @@
         "label": "Смотреть проекты",
         "href": "#works"
       },
-      "image": "https://images.unsplash.com/photo-1554201791-f9fcfba504a0?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8YXJjaGl0ZWN0dXJlJTIwY29uY3JldGUlMjBzaGFkb3clMjBtaW5pbWFsfGVufDF8MHx8fDE3OTU1MTkzMDh8MA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/naqsh-6c8b8c42ba327b56ac4a.webp"
     },
     {
       "id": "mq",
@@ -122,9 +119,9 @@
       "enabled": true,
       "anchor": "about",
       "label": "Бюро",
-      "title": "Двенадцать лет, сорок объектов, ни одного типового",
-      "text": "«Ваша компания» — это команда из девяти архитекторов, конструктора и инженера. Мы начинаем с участка и людей, а не с картинки из интернета: как падает солнце в июле, где тень от соседнего дома, кто будет жить в комнатах через десять лет. Чертежи делаем в BIM — смета и спецификации считаются из той же модели, поэтому стройка не открывает сюрпризов. На каждом объекте наш архитектор раз в неделю приезжает на площадку.",
-      "image": "https://images.unsplash.com/photo-1631454965644-00510875561f?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8YXJjaGl0ZWN0dXJhbCUyMG1vZGVsJTIwc3R1ZGlvfGVufDF8MHx8fDE3OTU1MTkzMTJ8MA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "title": "Ни одного типового проекта",
+      "text": "В команде — архитекторы, конструктор и инженер. Мы начинаем с участка и людей, а не с картинки из интернета: как падает солнце в июле, где тень от соседнего дома, кто будет жить в комнатах через десять лет. Чертежи делаем в BIM — смета и спецификации считаются из той же модели, поэтому стройка не открывает сюрпризов. На каждом объекте наш архитектор раз в неделю приезжает на площадку.",
+      "image": "/media/naqsh-3878f1464b8313a88b12.webp"
     },
     {
       "id": "works",
@@ -137,41 +134,41 @@
         {
           "title": "Дом с двором",
           "category": "Частный дом",
-          "year": "2025",
-          "text": "Дом вокруг внутреннего двора с айваном и виноградником · Площадь: 420 м² · Участок: 12 соток · Место: Юнусабад",
-          "image": "https://images.unsplash.com/photo-1629967713805-7545077283be?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTV8fG1vZGVybiUyMGhvdXNlJTIwY291cnR5YXJkJTIwYXJjaGl0ZWN0dXJlfGVufDF8MHx8fDE3OTU1MTkzMTV8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Дом вокруг внутреннего двора с айваном и виноградником · Площадь: 420 м² · Участок: 12 соток",
+          "image": "/media/naqsh-b359f7042f49f8c3d424.webp",
           "href": ""
         },
         {
-          "title": "Квартира на Мирабаде",
+          "title": "Квартира в сталинке",
           "category": "Интерьер",
-          "year": "2025",
+          "year": "",
           "text": "Перепланировка сталинки: вернули высоту потолков и дубовый паркет · Площадь: 138 м² · Срок: 7 месяцев",
-          "image": "https://images.unsplash.com/photo-1714894691988-94e5dce84366?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OHx8bWluaW1hbCUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvciUyMGFyY2hpdGVjdHVyZXxlbnwxfDB8fHwxNzk1NTE5MzE4fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/naqsh-0e11b6ea9c0466af40f7.webp",
           "href": ""
         },
         {
-          "title": "Ресторан «Kamar»",
+          "title": "Ресторан под сводами",
           "category": "Ресторан",
-          "year": "2024",
-          "text": "Зал на 90 мест под сводами из жжёного кирпича · Площадь: 310 м² · Место: Ташкент Сити",
-          "image": "https://images.unsplash.com/photo-1770816307528-67e404552dcf?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8bWluaW1hbCUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvciUyMGFyY2hpdGVjdHVyZXxlbnwxfDB8fHwxNzk1NTE5MzE4fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Зал на 90 мест под сводами из жжёного кирпича · Площадь: 310 м²",
+          "image": "/media/naqsh-e6056ea26a32b48cd399.webp",
           "href": ""
         },
         {
           "title": "Офис IT-компании",
           "category": "Офис",
-          "year": "2024",
+          "year": "",
           "text": "Открытое пространство с переговорными-коробками из дерева · Площадь: 860 м² · Мест: 120",
-          "image": "https://images.unsplash.com/photo-1770816307817-2fa6131e3a9b?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8bWluaW1hbCUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvciUyMGFyY2hpdGVjdHVyZXxlbnwxfDB8fHwxNzk1NTE5MzE4fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/naqsh-f034736105e0ef3f91d1.webp",
           "href": ""
         },
         {
           "title": "Загородный дом",
           "category": "Частный дом",
-          "year": "2023",
-          "text": "Одноэтажный дом из камня и бетона у подножия гор · Площадь: 260 м² · Место: Бостанлык",
-          "image": "https://images.unsplash.com/photo-1675657144518-025804f1812c?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTZ8fG1vZGVybiUyMGhvdXNlJTIwY291cnR5YXJkJTIwYXJjaGl0ZWN0dXJlfGVufDF8MHx8fDE3OTU1MTkzMTV8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Одноэтажный дом из камня и бетона у подножия гор · Площадь: 260 м²",
+          "image": "/media/naqsh-919fe3abbd56e1c2c11b.webp",
           "href": ""
         }
       ]
@@ -185,24 +182,19 @@
       "title": "",
       "items": [
         {
-          "value": "40",
-          "suffix": "+",
-          "label": "реализованных объектов"
+          "value": "3",
+          "suffix": "",
+          "label": "этапа: концепция, рабочий проект, надзор"
         },
         {
-          "value": "12",
-          "suffix": "",
-          "label": "лет практики"
+          "value": "1",
+          "suffix": " раз в неделю",
+          "label": "архитектор на площадке"
         },
         {
-          "value": "58",
+          "value": "1",
           "suffix": "",
-          "label": "тысяч м² спроектировано"
-        },
-        {
-          "value": "11",
-          "suffix": "",
-          "label": "человек в команде"
+          "label": "модель BIM для чертежей и сметы"
         }
       ]
     },
@@ -287,27 +279,27 @@
       "items": [
         {
           "caption": "Жжёный кирпич ручной формовки",
-          "image": "https://images.unsplash.com/photo-1654556968651-ef3c4a4ca6b4?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8bWF0ZXJpYWwlMjBzYW1wbGVzJTIwYnJpY2slMjB0cmF2ZXJ0aW5lJTIwYnJhc3N8ZW58MXwyfHx8MTc5NTUxOTMyM3ww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/naqsh-bfd9f79a3bc9155d371a.webp"
         },
         {
           "caption": "Травертин",
-          "image": "https://images.unsplash.com/photo-1520529890308-f503006340b4?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8YXJjaGl0ZWN0dXJlJTIwY29uY3JldGUlMjBzaGFkb3clMjBtaW5pbWFsfGVufDF8MHx8fDE3OTU1MTkzMDh8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/naqsh-d84386bc43a24501d397.webp"
         },
         {
           "caption": "Дуб, масло",
-          "image": "https://images.unsplash.com/photo-1780499979047-a5223db9985d?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8YXJjaGl0ZWN0dXJlJTIwY29uY3JldGUlMjBzaGFkb3clMjBtaW5pbWFsfGVufDF8MHx8fDE3OTU1MTkzMDh8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/naqsh-714ebad76631fefa4b01.webp"
         },
         {
           "caption": "Ганч и резьба",
-          "image": "https://images.unsplash.com/photo-1786835567499-ac6eeb6b4004?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTN8fGFyY2hpdGVjdHVyYWwlMjBtb2RlbCUyMHN0dWRpb3xlbnwxfDB8fHwxNzk1NTE5MzEyfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/naqsh-dd35b87d5b5440b7de12.webp"
         },
         {
           "caption": "Архитектурный бетон",
-          "image": "https://images.unsplash.com/photo-1695809585447-f4d55ff0ec62?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8YXJjaGl0ZWN0dXJlJTIwY29uY3JldGUlMjBzaGFkb3clMjBtaW5pbWFsfGVufDF8MHx8fDE3OTU1MTkzMDh8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/naqsh-bbb6c0cc3474af1c58ec.webp"
         },
         {
           "caption": "Латунь",
-          "image": "https://images.unsplash.com/photo-1792420444798-fc50cc29b953?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTV8fGFyY2hpdGVjdHVyYWwlMjBtb2RlbCUyMHN0dWRpb3xlbnwxfDB8fHwxNzk1NTE5MzEyfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/naqsh-da973c96b6e21688d3de.webp"
         }
       ]
     },
@@ -321,13 +313,13 @@
       "items": [
         {
           "quote": "Нас поразило, что смета из проекта почти совпала с итоговыми расходами. Разница — три процента, и та из-за того, что мы сами поменяли плитку.",
-          "author": "Шахзод и Нигора",
-          "role": "частный дом, Юнусабад"
+          "author": "Заказчики частного дома",
+          "role": ""
         },
         {
           "quote": "Ресторан открылся в срок. Архитектор приезжал каждую неделю и решал вопросы с подрядчиками на месте, а не по телефону.",
-          "author": "Бобур А.",
-          "role": "владелец ресторана"
+          "author": "Владелец ресторана",
+          "role": ""
         }
       ]
     },
@@ -348,7 +340,7 @@
           "a": "Концепция — 3–4 недели, полный комплект рабочих чертежей дома — 2–3 месяца, дизайн-проект квартиры — 6–10 недель."
         },
         {
-          "q": "Работаете ли вы за пределами Ташкента?",
+          "q": "Работаете ли вы за пределами города?",
           "a": "Да, по Узбекистану. Выезды на площадку оплачиваются отдельно по фактическим расходам на дорогу."
         },
         {
@@ -435,5 +427,21 @@
       "by": "Brecht Corbeel",
       "url": "https://unsplash.com/@brechtcorbeel?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Архитектурное бюро: по первому экрану прочерчиваются строительные оси и рамка листа, затем снимок заполняет чертёж снизу; макет в рамке, отметки уровней, образцы материалов, генплан участка.",
+    "label": "Lilex",
+    "skeleton": "elevation-grid-photo-fill",
+    "signature": "axis-draw-then-fill",
+    "sequence": [
+      "title",
+      "axes",
+      "frame",
+      "fill",
+      "stamp"
+    ],
+    "ease": "0.45,0,0.55,1",
+    "surface": "drawing-sheet",
+    "page": "full"
+  }
 }
