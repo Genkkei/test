@@ -5,6 +5,7 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
+import { LaserMotion } from './motion'
 
 /*
  * СТАЛЬ — лазерная резка и металлодекор из кортена. Точная геометрия вместо орнамента-ковки:
@@ -153,6 +154,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </header>
       <main id="top">{children}</main>
+      <LaserMotion />
       <footer className="steel-footer">
         <div className="steel-footer__strip" aria-hidden="true">
           <Panel n={0} />
@@ -211,23 +213,30 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   return (
-    <section id={s.anchor || undefined} className="s s-hero steel-hero">
+    <section id={s.anchor || undefined} className="s s-hero steel-hero ls-hero" data-ls-hero>
+      {s.image ? (
+        <figure className="ls-hero__photo" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+        </figure>
+      ) : null}
       <div className="steel-hero__inner">
         <div className="steel-hero__text">
           {s.eyebrow ? (
-            <p className="steel-hero__eyebrow" data-reveal="fade">
+            <p className="steel-hero__eyebrow ls-in" style={{ ['--d' as string]: '.15s' }}>
               <i aria-hidden="true" /> {s.eyebrow}
             </p>
           ) : null}
-          <h1 className="steel-hero__title">
-            <span data-split="lines">{s.title || site.name}</span>
+          <h1 className="steel-hero__title ls-cut" aria-label={s.title || site.name}>
+            <span aria-hidden="true">{s.title || site.name}</span>
+            <i className="ls-cut__beam" aria-hidden="true" />
           </h1>
           {s.subtitle ? (
-            <p className="steel-hero__sub" data-reveal="up" data-delay="0.3">
+            <p className="steel-hero__sub ls-in" style={{ ['--d' as string]: '1.5s' }}>
               {s.subtitle}
             </p>
           ) : null}
-          <div className="steel-hero__ctas" data-reveal="up" data-delay="0.45">
+          <div className="steel-hero__ctas ls-in" style={{ ['--d' as string]: '1.65s' }}>
             {s.cta.label ? (
               <a className="steel-btn" href={s.cta.href || '#'} data-magnetic>
                 {s.cta.label}
@@ -240,14 +249,16 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
             ) : null}
           </div>
           {s.words.length ? (
-            <ul className="steel-hero__chips" data-reveal="fade" data-delay="0.6">
+            <ul className="steel-hero__chips ls-in" style={{ ['--d' as string]: '1.8s' }}>
               {s.words.map((w) => (
                 <li key={w}>{w}</li>
               ))}
             </ul>
           ) : null}
         </div>
-        <Laser />
+        <div className="ls-cam">
+          <Laser />
+        </div>
       </div>
     </section>
   )
@@ -259,7 +270,7 @@ function Services({ section: s, site }: SectionProps<'services'>) {
     <Sec id={s.anchor} type="services" className="steel-spec-sec">
       <Head label={s.label} title={s.title}>
         {s.intro ? (
-          <p className="s__intro" data-reveal="up">
+          <p className="s__intro">
             {s.intro}
           </p>
         ) : null}
@@ -272,7 +283,7 @@ function Services({ section: s, site }: SectionProps<'services'>) {
           <span role="columnheader">{pick(site.lang, { ru: 'Цена', uz: 'Narx', en: 'Price' })}</span>
         </div>
         {s.items.map((it, i) => (
-          <div key={i} className="steel-spec__row" role="row" data-reveal="up" data-delay={String(i * 0.05)}>
+          <div key={i} className="steel-spec__row" role="row" data-ls-row>
             <span className="steel-spec__no" role="cell">
               {String(i + 1).padStart(2, '0')}
             </span>
@@ -302,7 +313,7 @@ function Works({ section: s, site }: SectionProps<'works'>) {
         {s.items.map((it, i) => {
           const body = (
             <>
-              <figure className="steel-works__media" data-reveal="clip">
+              <figure className="steel-works__media" data-ls-cut>
                 {it.image ? <img src={it.image} alt={it.title} loading="lazy" decoding="async" /> : <Panel n={i} />}
               </figure>
               <div className="steel-works__cap">
@@ -333,7 +344,7 @@ function Process({ section: s }: SectionProps<'process'>) {
   return (
     <Sec id={s.anchor} type="process" className="steel-ruler-sec">
       <Head label={s.label} title={s.title} />
-      <div className="steel-ruler" data-reveal="fade">
+      <div className="steel-ruler" data-ls-ruler>
         <div className="steel-ruler__scale" aria-hidden="true">
           {Array.from({ length: 61 }, (_, i) => (
             <i key={i} className={i % 10 === 0 ? 'is-cm' : i % 5 === 0 ? 'is-half' : ''} />
@@ -341,7 +352,7 @@ function Process({ section: s }: SectionProps<'process'>) {
         </div>
         <ol className="steel-ruler__steps" style={{ ['--n' as string]: s.items.length }}>
           {s.items.map((it, i) => (
-            <li key={i} data-reveal="up" data-delay={String(0.15 + i * 0.1)}>
+            <li key={i} data-ls-step>
               <span className="steel-ruler__mark">{String(i * 10).padStart(3, '0')}</span>
               <h3>{it.title}</h3>
               <p>{it.text}</p>
@@ -359,20 +370,131 @@ function About({ section: s, site }: SectionProps<'about'>) {
       <div className="steel-about">
         <div>
           <Head label={s.label} title={s.title} />
-          <p className="steel-about__text" data-reveal="up">
+          <p className="steel-about__text" data-ls-fade>
             {s.text}
           </p>
         </div>
-        <figure className="steel-about__media" data-reveal="clip">
+        <figure className="steel-about__media ls-path" data-ls-path>
           {s.image ? <img src={s.image} alt={s.title || site.name} loading="lazy" decoding="async" /> : <Panel n={3} />}
+          <svg className="ls-path__svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <rect x="1" y="1" width="98" height="98" pathLength={1} />
+          </svg>
         </figure>
       </div>
     </Sec>
   )
 }
 
+const kT = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+
+/** Оборудование — экран станка: координаты набираются, как на пульте ЧПУ. */
+function Stats({ section: s, site }: SectionProps<'stats'>) {
+  const axes = ['X', 'Y', 'Z', 'F', 'S', 'T']
+  return (
+    <section className="s s-stats ls-cnc">
+      <div className="ls-cnc__in">
+        <p className="ls-cnc__head">
+          <span>{s.label || kT(site.lang, 'Оборудование', 'Uskunalar', 'Equipment')}</span>
+          <span className="ls-cnc__led">● READY</span>
+        </p>
+        <dl className="ls-cnc__grid">
+          {s.items.map((it, i) => (
+            <div key={i} className="ls-cnc__cell" data-ls-cell>
+              <dt>
+                <b>{axes[i % axes.length]}</b> {it.label}
+              </dt>
+              <dd>
+                <span data-ls-count={it.value}>{it.value}</span>
+                {it.suffix ? <small>{it.suffix}</small> : null}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </section>
+  )
+}
+
+/** Отзывы — основная надпись чертежа: отзыв, заказчик, лист. */
+function Testimonials({ section: s, site }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="ls-stamps-sec">
+      <Head label={s.label} title={s.title} />
+      <div className="ls-stamps">
+        {s.items.map((it, i) => (
+          <figure key={i} className="ls-stamp" data-ls-stamp>
+            <blockquote>«{it.quote}»</blockquote>
+            <figcaption>
+              <span>
+                <small>{kT(site.lang, 'Заказчик', 'Buyurtmachi', 'Client')}</small>
+                {it.author}
+              </span>
+              <span>
+                <small>{kT(site.lang, 'Лист', 'Varaq', 'Sheet')}</small>
+                {i + 1}/{s.items.length}
+              </span>
+              <span>
+                <small>{kT(site.lang, 'Масштаб', 'Masshtab', 'Scale')}</small>1:1
+              </span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="ls-faq">
+      <Head label={s.label} title={s.title} />
+      <div className="ls-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="ls-faq__item" data-ls-faq>
+            <summary>
+              <span className="ls-faq__n">{String(i + 1).padStart(2, '0')}</span>
+              <span>{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="ls-faq__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Связь — лист чертежа: рамка прочерчивается, в поле — место под файл. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-contact ls-sheet-sec" data-ls-sheet>
+      <div className="ls-sheet">
+        <svg className="ls-sheet__frame" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <rect x=".6" y=".6" width="98.8" height="98.8" pathLength={1} />
+        </svg>
+        <div className="ls-sheet__body">
+          {s.label ? <p className="s__label">{s.label}</p> : null}
+          <h2 className="ls-sheet__title">{s.title}</h2>
+          {s.text ? <p className="ls-sheet__text">{s.text}</p> : null}
+          {s.cta.label ? (
+            <a className="steel-btn" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
+          ) : null}
+        </div>
+        <div className="ls-sheet__drop" aria-hidden="true">
+          <span>DXF · DWG · PDF · SVG</span>
+          <b>{kT(site.lang, 'чертёж.dxf', 'chizma.dxf', 'drawing.dxf')}</b>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, about: About, services: Services, works: Works, process: Process },
+  sections: { hero: Hero, about: About, services: Services, works: Works, process: Process, stats: Stats, testimonials: Testimonials, faq: Faq, contact: Contact },
 }
