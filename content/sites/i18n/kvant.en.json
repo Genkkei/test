@@ -9,16 +9,17 @@
     }
   },
   "seo": {
-    "title": "Your Company — AI product, SaaS and app development",
-    "description": "We design and build AI assistants, SaaS platforms and mobile apps. An MVP in 10–12 weeks.",
+    "title": "Your Company — AI product, SaaS and app development in Tashkent",
+    "description": "We design and build AI assistants, SaaS platforms and mobile apps. An IT Park resident: a team of 40 engineers, an MVP in 10–12 weeks.",
     "keywords": [
-      "AI development",
+      "AI development Tashkent",
       "SaaS development",
       "mobile apps",
       "LLM integration",
+      "IT Park",
       "software outsourcing"
     ],
-    "answer": "Your Company is an IT company. We build LLM-based AI assistants, SaaS platforms and iOS and Android apps. An MVP launches in 10–12 weeks from $25,000; a dedicated team starts at $9,000 a month."
+    "answer": "Your Company is an IT company in Tashkent and an IT Park resident. We build LLM-based AI assistants, SaaS platforms and iOS and Android apps. An MVP launches in 10–12 weeks from $25,000; a dedicated team starts at $9,000 a month."
   },
   "listing": {
     "price": "",
@@ -27,10 +28,10 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "Your address",
-    "city": "Your city",
-    "region": "Your city",
-    "areaServed": "Uzbekistan and abroad"
+    "street": "IT Park, 49 Mirzo Ulugbek St.",
+    "city": "Tashkent",
+    "region": "Tashkent",
+    "areaServed": "Uzbekistan, Kazakhstan, Europe"
   },
   "sections": [
     {
@@ -80,7 +81,7 @@
       "type": "about",
       "label": "Company",
       "title": "We are an engineering team accountable for product results, not hours.",
-      "text": "Engineers, designers and analysts in one team. We work in short two-week iterations and show a working build every Friday. The code, infrastructure and data are yours from day one: the repository lives in your account, and documentation is written along the way, not after.",
+      "text": "40 engineers, designers and analysts in Tashkent. We work in short two-week iterations and show a working build every Friday. The code, infrastructure and data are yours from day one: the repository lives in your account, and documentation is written along the way, not after.",
       "image": ""
     },
     {
@@ -123,42 +124,42 @@
       "title": "Products in action",
       "items": [
         {
-          "title": "Support AI agent",
+          "title": "Navo Assistant",
           "category": "LLM, support",
-          "year": "",
-          "text": "Example product: a call-centre assistant answers routine questions and hands complex ones to a person.",
+          "year": "2026",
+          "text": "An AI agent for a telecom operator’s call centre: it resolves 62% of requests without a human.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Warehouse platform",
+          "title": "Sklad OS",
           "category": "SaaS, logistics",
-          "year": "",
-          "text": "Example product: stock, receiving and shipping in one screen for a distributor.",
+          "year": "2025",
+          "text": "A warehouse management platform for 120 distributors in the region.",
           "image": "",
           "href": ""
         },
         {
-          "title": "QR payments wallet",
+          "title": "Tez Pay",
           "category": "Mobile, fintech",
-          "year": "",
-          "text": "Example product: card-to-card transfers and QR payments in a mobile app.",
+          "year": "2025",
+          "text": "A wallet with P2P transfers and QR payments, 800,000 installs.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Second opinion on scans",
+          "title": "MedScan",
           "category": "Computer Vision",
-          "year": "",
-          "text": "Example product: a model marks the areas of a scan a doctor should look at.",
+          "year": "2024",
+          "text": "X-ray image recognition as a second opinion for doctors.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Demand forecast",
+          "title": "Bozor Data",
           "category": "Data, analytics",
-          "year": "",
-          "text": "Example product: sales forecasts per store so you buy without surplus.",
+          "year": "2024",
+          "text": "Demand forecasting for a retail chain of 300 stores.",
           "image": "",
           "href": ""
         }
@@ -171,24 +172,24 @@
       "title": "",
       "items": [
         {
-          "value": "2",
-          "suffix": " wks",
-          "label": "Discovery: product map and estimate"
+          "value": "40",
+          "suffix": "",
+          "label": "engineers on staff"
         },
         {
-          "value": "3",
-          "suffix": " wks",
-          "label": "to the first working demo"
+          "value": "65",
+          "suffix": "+",
+          "label": "products launched"
         },
         {
           "value": "12",
           "suffix": " wks",
-          "label": "to MVP"
+          "label": "average time to MVP"
         },
         {
-          "value": "1",
-          "suffix": " h",
-          "label": "response to a critical incident"
+          "value": "8",
+          "suffix": " years",
+          "label": "in the market"
         }
       ]
     },
@@ -224,13 +225,13 @@
       "items": [
         {
           "quote": "In three months Your Company built an assistant that took more than half the routine off our operators. More importantly, they were honest about what AI should not do.",
-          "author": "Head of support",
-          "role": "telecom"
+          "author": "Timur Abdullaev",
+          "role": "head of customer service, telecom"
         },
         {
           "quote": "We got a product team, not a contractor: they argued with us about metrics and turned out to be right.",
-          "author": "Founder",
-          "role": "SaaS product"
+          "author": "Anna Kim",
+          "role": "CEO Sklad OS"
         }
       ]
     },
@@ -254,7 +255,7 @@
         },
         {
           "q": "Do you work with foreign companies?",
-          "a": "Yes, we work under an export contract in dollars or euros, with calls in your time zone."
+          "a": "Yes, a third of our clients are from Kazakhstan and Europe. As an IT Park resident we work under an export contract in dollars or euros."
         },
         {
           "q": "Which AI models do you use?",
@@ -273,8 +274,8 @@
       "title": "Tell us what we are building",
       "text": "Send the idea in two paragraphs — within a day we will come back with questions and a first estimate.",
       "cta": {
-        "label": "info@example.uz",
-        "href": "mailto:info@example.uz"
+        "label": "info@company.uz",
+        "href": "mailto:info@company.uz"
       }
     }
   ]

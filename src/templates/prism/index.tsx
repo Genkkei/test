@@ -7,7 +7,6 @@ import { Head, Shell as Sec } from '@/components/sections'
 import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { Carousel, PrismCanvas, PrismHeader, Rail } from './client'
-import { KvantMotion } from './motion'
 
 /** Крестики по углам рамки — фирменная метка сетки. */
 function Crosses() {
@@ -52,7 +51,6 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
       </PrismHeader>
       <Rail links={links} label={pick(site.lang, { ru: 'Разделы страницы', uz: 'Sahifa bo‘limlari', en: 'Page sections' })} />
       <main id="top">{children}</main>
-      <KvantMotion />
       <footer className="prism-footer">
         <div className="prism-footer__grid">
           <Crosses />
@@ -95,13 +93,7 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
   const t = site.theme
   const words = s.words.length ? s.words : site.seo.keywords.slice(0, 4)
   return (
-    <section id={s.anchor || undefined} className="s s-hero prism-hero kv-hero" data-kv-hero>
-      {s.image ? (
-        <figure className="kv-hero__photo" aria-hidden="true">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={s.image} alt="" decoding="async" />
-        </figure>
-      ) : null}
+    <section id={s.anchor || undefined} className="s s-hero prism-hero">
       <div className="prism-wall" aria-hidden="true">
         {[0, 1, 2, 3].map((row) => (
           <div key={row} className={`prism-wall__row prism-wall__row--${row % 2 ? 'rev' : 'fwd'}`}>
@@ -122,16 +114,16 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
         <Crosses />
         <div className="prism-hero__top">
           {s.eyebrow ? (
-            <p className="prism-mono kv-in" style={{ ['--d' as string]: '.2s' }}>
+            <p className="prism-mono" data-reveal="fade">
               {s.eyebrow}
             </p>
           ) : null}
-          <p className="prism-mono prism-hero__scroll kv-in" style={{ ['--d' as string]: '.5s' }}>
+          <p className="prism-mono prism-hero__scroll" data-reveal="fade" data-delay="0.4">
             scroll to explore ↓
           </p>
         </div>
         <div className="prism-hero__bottom">
-          <h1 className="prism-hero__title kv-spectrum" data-text={s.title || site.name}>
+          <h1 className="prism-hero__title" data-split="lines">
             {s.title || site.name}
           </h1>
           <div className="prism-hero__aside">
@@ -165,16 +157,18 @@ function About({ section: s, site, art }: SectionProps<'about'>) {
     <section id={s.anchor || undefined} className="s s-about prism-light">
       <div className="s__inner">
         <div className="prism-light__head">
-          <p className="prism-mono">{s.label}</p>
-          <h2 className="prism-light__title" data-kv-words>
+          <p className="prism-mono" data-reveal="fade">
+            {s.label}
+          </p>
+          <h2 className="prism-light__title" data-split="words">
             {s.title}
           </h2>
         </div>
         <div className="prism-light__body">
-          <figure className="prism-light__media" data-kv-lens>
+          <figure className="prism-light__media" data-reveal="scale">
             <Media src={s.image} alt={s.title || site.name} seed={`${site.slug}-about`} colors={palette(site)} kind={art} className="media" />
           </figure>
-          <p className="prism-light__text" data-kv-fade>
+          <p className="prism-light__text" data-reveal="up">
             {s.text}
           </p>
         </div>
@@ -226,14 +220,14 @@ function Services({ section: s }: SectionProps<'services'>) {
     <Sec id={s.anchor} type="services" className="prism-services">
       <Head label={s.label} title={s.title}>
         {s.intro ? (
-          <p className="s__intro">
+          <p className="s__intro" data-reveal="up">
             {s.intro}
           </p>
         ) : null}
       </Head>
       <div className="prism-services__grid">
         {s.items.map((it, i) => (
-          <article key={i} className="prism-card" data-kv-card>
+          <article key={i} className="prism-card" data-reveal="up" data-delay={String(i * 0.07)}>
             <Crosses />
             <p className="prism-mono">
               [{String(i + 1).padStart(2, '0')}] {it.tag}
@@ -248,122 +242,8 @@ function Services({ section: s }: SectionProps<'services'>) {
   )
 }
 
-const kT = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
-
-/** Цифры — спектр: полоса каждого цвета дорастает до своего числа. */
-function Stats({ section: s }: SectionProps<'stats'>) {
-  return (
-    <section className="s s-stats kv-spectrum-sec">
-      <div className="s__inner">
-        {s.label ? <p className="prism-mono">{s.label}</p> : null}
-        <ul className="kv-bands">
-          {s.items.map((it, i) => (
-            <li key={i} className="kv-band" style={{ ['--h' as string]: 260 - i * 40 }} data-kv-band>
-              <b>
-                <span data-kv-count={it.value}>{it.value}</span>
-                {it.suffix ? <small>{it.suffix}</small> : null}
-              </b>
-              <i aria-hidden="true" />
-              <span className="kv-band__label">{it.label}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )
-}
-
-/** Процесс — конвейер сборки: стадии загораются по очереди, как в CI. */
-function Process({ section: s, site }: SectionProps<'process'>) {
-  return (
-    <Sec id={s.anchor} type="process" className="kv-pipe-sec">
-      <Head label={s.label} title={s.title} />
-      <ol className="kv-pipe" data-kv-pipe>
-        {s.items.map((it, i) => (
-          <li key={i} className="kv-stage" data-kv-stage>
-            <span className="kv-stage__dot" aria-hidden="true" />
-            <p className="prism-mono kv-stage__job">
-              stage {i + 1} · <em>{kT(site.lang, 'ждёт', 'kutmoqda', 'queued')}</em>
-              <em className="kv-ok">✓ passed</em>
-            </p>
-            <h3>{it.title}</h3>
-            <p>{it.text}</p>
-          </li>
-        ))}
-      </ol>
-    </Sec>
-  )
-}
-
-/** Отзывы — цитата проявляется, как свет, собранный обратно из спектра. */
-function Testimonials({ section: s }: SectionProps<'testimonials'>) {
-  return (
-    <Sec id={s.anchor} type="testimonials" className="kv-quotes">
-      <Head label={s.label} title={s.title} />
-      <div className="kv-quotes__list">
-        {s.items.map((it, i) => (
-          <figure key={i} className="kv-quote" data-kv-quote>
-            <blockquote className="kv-spectrum" data-text={it.quote}>
-              {it.quote}
-            </blockquote>
-            <figcaption>
-              <b>{it.author}</b>
-              {it.role ? <span> · {it.role}</span> : null}
-            </figcaption>
-          </figure>
-        ))}
-      </div>
-    </Sec>
-  )
-}
-
-function Faq({ section: s }: SectionProps<'faq'>) {
-  return (
-    <Sec id={s.anchor} type="faq" className="kv-faq">
-      <Head label={s.label} title={s.title} />
-      <div className="kv-faq__list">
-        {s.items.map((it, i) => (
-          <details key={i} className="kv-faq__item" data-kv-faq>
-            <summary>
-              <span className="prism-mono">[{String(i + 1).padStart(2, '0')}]</span>
-              <span>{it.q}</span>
-              <i aria-hidden="true" />
-            </summary>
-            <div className="kv-faq__a">
-              <p>{it.a}</p>
-            </div>
-          </details>
-        ))}
-      </div>
-    </Sec>
-  )
-}
-
-/** Связь — белый луч входит в призму и расходится спектром под адресом. */
-function Contact({ section: s }: SectionProps<'contact'>) {
-  return (
-    <section id={s.anchor || undefined} className="s s-contact kv-beam" data-kv-beam>
-      <div className="s__inner">
-        <p className="prism-mono">{s.label}</p>
-        <h2 className="kv-beam__title">{s.title}</h2>
-        {s.text ? <p className="kv-beam__text">{s.text}</p> : null}
-        <div className="kv-beam__ray" aria-hidden="true">
-          <i className="kv-beam__white" />
-          <i className="kv-beam__prism" />
-          <i className="kv-beam__fan" />
-        </div>
-        {s.cta.label ? (
-          <a className="kv-beam__cta" href={s.cta.href || '#'} data-magnetic>
-            {s.cta.label}
-          </a>
-        ) : null}
-      </div>
-    </section>
-  )
-}
-
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, about: About, works: Works, services: Services, stats: Stats, process: Process, testimonials: Testimonials, faq: Faq, contact: Contact },
+  sections: { hero: Hero, about: About, works: Works, services: Services },
 }
