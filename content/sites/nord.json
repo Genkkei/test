@@ -17,25 +17,22 @@
     "line": "#2c2b29",
     "display": "Ledger",
     "body": "Manrope",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "ProfessionalService",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-01",
-    "email": "info@company.uz",
-    "street": "ул. Шота Руставели, 12",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "Ваш город",
     "country": "UZ",
-    "postalCode": "100070",
-    "lat": "41.2995",
-    "lng": "69.2401",
     "hours": [
       "Mo-Fr 10:00-19:00"
     ],
     "priceRange": "$$$",
-    "founded": "2019",
     "areaServed": "Узбекистан, Казахстан, ОАЭ",
     "socials": [
       {
@@ -53,10 +50,10 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — брендинг и digital-агентство в Ташкенте",
+    "title": "«Ваша компания» — брендинг и digital-агентство",
     "description": "Создаём айдентику, сайты с WebGL-анимацией и рекламный продакшн для брендов Узбекистана и Центральной Азии. Стратегия, дизайн, разработка — одна команда.",
     "keywords": [
-      "брендинг Ташкент",
+      "брендинг",
       "разработка сайтов",
       "айдентика",
       "digital-агентство",
@@ -64,7 +61,7 @@
       "продакшн"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — креативное агентство из Ташкента: делаем стратегию бренда, айдентику, сайты с WebGL-анимацией и рекламные ролики. Проект брендинга занимает от 6 недель и стоит от 9 000 $, сайт — от 6 недель и от 7 000 $.",
+    "answer": "«Ваша компания» — креативное агентство: делаем стратегию бренда, айдентику, сайты с WebGL-анимацией и рекламные ролики. Проект брендинга занимает от 6 недель и стоит от 9 000 $, сайт — от 6 недель и от 7 000 $.",
     "index": true
   },
   "nav": {
@@ -81,7 +78,7 @@
       "anchor": "",
       "label": "",
       "title": "Делаем бренды",
-      "eyebrow": "Креативное агентство · Ташкент · с 2019",
+      "eyebrow": "Креативное агентство · Ваш город",
       "subtitle": "Стратегия, айдентика, сайты и продакшн для компаний, которым мало «просто красиво». Одна команда от первой идеи до запуска.",
       "words": [
         "живыми",
@@ -97,7 +94,7 @@
         "label": "Смотреть работы",
         "href": "#works"
       },
-      "image": "https://images.unsplash.com/photo-1705674337411-3b89e5afcc11?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8c2lsayUyMGZhYnJpYyUyMGZsb3dpbmclMjBtYWNyb3xlbnwxfDB8fHwxNzk1NTE5MzI5fDA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/nord-1fa21a11e8301bed2d0b.webp"
     },
     {
       "id": "mq",
@@ -122,8 +119,8 @@
       "anchor": "about",
       "label": "Студия",
       "title": "Мы соединяем стратегию, ремесло и технологии, чтобы бренд работал на бизнес — и чтобы его запоминали с первого касания.",
-      "text": "Двенадцать человек: стратеги, дизайнеры, моушн-художники и разработчики. Работаем небольшими командами на проект, без менеджеров-посредников — вы общаетесь с теми, кто делает. За шесть лет — больше 80 брендов в ритейле, девелопменте, HoReCa и технологиях.",
-      "image": "https://images.unsplash.com/photo-1759563874672-e7dfb1ca3f73?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OHx8YnJhbmQlMjBpZGVudGl0eSUyMGRlc2lnbiUyMG1vY2t1cHxlbnwxfDB8fHwxNzk1NTE5MzMyfDA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "text": "Стратеги, дизайнеры, моушн-художники и разработчики в одной команде. Работаем небольшими группами на проект, без менеджеров-посредников — вы общаетесь с теми, кто делает.",
+      "image": "/media/nord-8ae449e613c449e5afb3.webp"
     },
     {
       "id": "works",
@@ -134,43 +131,43 @@
       "title": "Избранные проекты",
       "items": [
         {
-          "title": "Saffron Hall",
+          "title": "Ресторанная группа",
           "category": "Айдентика, сайт",
-          "year": "2026",
-          "text": "Ребрендинг ресторанной группы: система знаков, меню, сайт с бронированием.",
-          "image": "https://images.unsplash.com/photo-1778567148288-233997494476?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8YnJhbmQlMjBpZGVudGl0eSUyMGRlc2lnbiUyMG1vY2t1cHxlbnwxfDB8fHwxNzk1NTE5MzMyfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Пример проекта: система знаков, меню и сайт с бронированием.",
+          "image": "/media/nord-f8ae9353e145eb10eb65.webp",
           "href": ""
         },
         {
-          "title": "Orbita Bank",
+          "title": "Мобильный банк",
           "category": "Digital-продукт",
-          "year": "2025",
-          "text": "Интерфейс мобильного банка и дизайн-система на 400 компонентов.",
-          "image": "https://images.unsplash.com/photo-1646060542275-de43f818878f?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fHNpbGslMjBmYWJyaWMlMjBmbG93aW5nJTIwbWFjcm98ZW58MXwwfHx8MTc5NTUxOTMyOXww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Пример проекта: интерфейс приложения и дизайн-система.",
+          "image": "/media/nord-cec6c0af0f40b0000e13.webp",
           "href": ""
         },
         {
-          "title": "Yalla Tea",
+          "title": "Линейка чая",
           "category": "Упаковка",
-          "year": "2025",
-          "text": "Линейка из 14 чаёв: упаковка, фотосъёмка, запуск в сетях.",
-          "image": "https://images.unsplash.com/photo-1582592641306-277abdcdbb7a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8c2lsayUyMGZhYnJpYyUyMGZsb3dpbmclMjBtYWNyb3xlbnwxfDB8fHwxNzk1NTE5MzI5fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Пример проекта: упаковка, фотосъёмка, запуск в соцсетях.",
+          "image": "/media/nord-de57d50c47859708cfd1.webp",
           "href": ""
         },
         {
-          "title": "Kamar Residence",
+          "title": "Жилой комплекс",
           "category": "Сайт, 3D",
-          "year": "2024",
-          "text": "Сайт жилого комплекса с интерактивным выбором квартиры.",
-          "image": "https://images.unsplash.com/photo-1611242133994-78696d90da8d?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTN8fHNpbGslMjBmYWJyaWMlMjBmbG93aW5nJTIwbWFjcm98ZW58MXwwfHx8MTc5NTUxOTMyOXww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Пример проекта: сайт с интерактивным выбором квартиры.",
+          "image": "/media/nord-c42800847ecd2b5e433f.webp",
           "href": ""
         },
         {
-          "title": "Fergana Silk",
+          "title": "Ремесленный бренд",
           "category": "Кампания",
-          "year": "2024",
-          "text": "Имиджевая кампания и короткометражный фильм о ремесле.",
-          "image": "https://images.unsplash.com/photo-1734216736145-7cd4b41e6f77?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OXx8c2lsayUyMGZhYnJpYyUyMGZsb3dpbmclMjBtYWNyb3xlbnwxfDB8fHwxNzk1NTE5MzI5fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Пример проекта: имиджевая кампания и короткий фильм о ремесле.",
+          "image": "/media/nord-5d44809c7b195530e3a1.webp",
           "href": ""
         }
       ]
@@ -219,24 +216,24 @@
       "title": "",
       "items": [
         {
-          "value": "80",
-          "suffix": "+",
-          "label": "брендов запущено"
-        },
-        {
-          "value": "14",
-          "suffix": "",
-          "label": "наград и шорт-листов"
-        },
-        {
           "value": "6",
-          "suffix": " лет",
-          "label": "на рынке"
+          "suffix": " нед.",
+          "label": "минимальный срок проекта брендинга"
         },
         {
-          "value": "4",
-          "suffix": " страны",
-          "label": "география клиентов"
+          "value": "1",
+          "suffix": "",
+          "label": "команда от идеи до запуска"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "менеджеров-посредников"
+        },
+        {
+          "value": "3",
+          "suffix": "",
+          "label": "направления: бренд, сайт, продакшн"
         }
       ]
     },
@@ -276,13 +273,13 @@
       "items": [
         {
           "quote": "«Ваша компания» собрали из разрозненных ресторанов одну узнаваемую семью. Гости стали узнавать нас по меню раньше, чем по вывеске.",
-          "author": "Азиз Каримов",
-          "role": "основатель Saffron Hall"
+          "author": "Основатель ресторанной группы",
+          "role": ""
         },
         {
           "quote": "Редкая студия, где дизайнеры понимают продукт. Сдали дизайн-систему, по которой наша команда работает уже второй год.",
-          "author": "Елена Ли",
-          "role": "CPO Orbita Bank"
+          "author": "Руководитель продукта",
+          "role": "финтех"
         }
       ]
     },
@@ -303,7 +300,7 @@
           "a": "Стратегия — 2–4 недели, айдентика — 6–10 недель, сайт — 6–12 недель. Сроки фиксируем в договоре."
         },
         {
-          "q": "Работаете с компаниями не из Ташкента?",
+          "q": "Работаете с компаниями из других городов?",
           "a": "Да. Треть клиентов — из Казахстана и ОАЭ. Встречи проводим онлайн, на ключевые этапы прилетаем."
         },
         {
@@ -325,8 +322,8 @@
       "title": "Давайте сделаем что-то громкое",
       "text": "Расскажите о задаче — ответим в течение рабочего дня.",
       "cta": {
-        "label": "info@company.uz",
-        "href": "mailto:info@company.uz"
+        "label": "info@example.uz",
+        "href": "mailto:info@example.uz"
       }
     }
   ],
@@ -366,5 +363,21 @@
       "by": "Pawel Czerwinski",
       "url": "https://unsplash.com/@pawel_czerwinski?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Креативное агентство: шёлк на WebGL поверх снимка драпировки, буквы заголовка выплывают; золотая нить натягивается по строкам услуг и тянется через процесс, кейсы — снимок за курсором.",
+    "label": "Anonymous Pro",
+    "skeleton": "silk-drape-giant-title",
+    "signature": "gold-thread-pull",
+    "sequence": [
+      "drape",
+      "silk",
+      "chars",
+      "rotator",
+      "foot"
+    ],
+    "ease": "0.19,1,0.22,1",
+    "surface": "silk-thread",
+    "page": "full"
+  }
 }
