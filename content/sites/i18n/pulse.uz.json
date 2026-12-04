@@ -9,17 +9,17 @@
     }
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentdagi fitnes-klub: trenajyor zal va boks",
+    "title": "«Sizning kompaniyangiz» — fitnes-klub: trenajyor zal va boks",
     "description": "1 800 m² trenajyor zal, funksional mashg‘ulotlar, boks va guruh dasturlari. 6:00 dan 23:00 gacha ochiq, abonement — oyiga 590 000 so‘mdan.",
     "keywords": [
-      "fitnes-klub Toshkent",
+      "fitnes-klub",
       "trenajyor zal",
       "shaxsiy murabbiy",
-      "boks Toshkent",
+      "boks",
       "funksional trening",
       "sport zalga abonement"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentda Amir Temur ko‘chasidagi fitnes-klub: 1 800 m² trenajyor zal, funksional trening zonasi, ring va guruh dasturlari. Har kuni 6:00 dan 23:00 gacha ishlaydi. Abonement — oyiga 590 000 so‘mdan, shaxsiy mashg‘ulot — 250 000 so‘m, murabbiy bilan birinchi mashg‘ulot bepul."
+    "answer": "«Sizning kompaniyangiz» — shahringizdagi fitnes-klub: 1 800 m² trenajyor zal, funksional trening zonasi, ring va guruh dasturlari. Har kuni 6:00 dan 23:00 gacha ishlaydi. Abonement — oyiga 590 000 so‘mdan, shaxsiy mashg‘ulot — 250 000 so‘m, murabbiy bilan birinchi mashg‘ulot bepul."
   },
   "listing": {
     "price": "",
@@ -28,10 +28,10 @@
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Amir Temur ko‘chasi, 107B",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent"
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "",
+    "areaServed": "Sizning shahringiz"
   },
   "sections": [
     {
@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "Tezroq. Kuchliroq. Uzoqroq.",
-      "eyebrow": "Fitnes-klub · Toshkent · 06:00–23:00",
+      "eyebrow": "Fitnes klub · Sizning shahringiz · 06:00–23:00",
       "subtitle": "1 800 m² temir, ring, funksional zona va yondashuvlaringizni emas, natijangizni hisoblaydigan murabbiylar.",
       "words": [
         "Birinchi mashg‘ulot bepul"
@@ -124,14 +124,14 @@
           "label": "har kuni ochiq"
         },
         {
-          "value": "24",
+          "value": "12",
           "suffix": "",
-          "label": "jamoadagi murabbiylar"
+          "label": "guruhda ko‘pi bilan kishi"
         },
         {
-          "value": "40",
-          "suffix": "+",
-          "label": "haftalik guruh mashg‘ulotlari"
+          "value": "1",
+          "suffix": "",
+          "label": "bepul birinchi mashg‘ulot"
         }
       ]
     },
@@ -182,26 +182,26 @@
       "id": "team",
       "type": "team",
       "label": "Murabbiylar",
-      "title": "Jamoa",
+      "title": "Kim murabbiylik qiladi",
       "items": [
         {
-          "name": "Rustam Xalilov",
-          "role": "Kuch treningi",
+          "name": "Kuch mashg‘ulotlari",
+          "role": "asosiy harakatlar texnikasi va progress",
           "image": ""
         },
         {
-          "name": "Diana Sergeyeva",
-          "role": "Funksional va harakatchanlik",
+          "name": "Funksional va harakatchanlik",
+          "role": "12 kishigacha guruhlar",
           "image": ""
         },
         {
-          "name": "Sherzod Ahmedov",
-          "role": "Boks",
+          "name": "Boks va kikboksing",
+          "role": "yangi boshlovchilar va sparring",
           "image": ""
         },
         {
-          "name": "Olga Pak",
-          "role": "Nutritsiologiya",
+          "name": "Ovqatlanish",
+          "role": "o‘lchovlar va oylik reja",
           "image": ""
         }
       ]
@@ -261,19 +261,19 @@
       "title": "A’zolar natijalari",
       "items": [
         {
-          "quote": "Rustam bilan yarim yilda jim 70 dan 110 kg gacha oshdi. Eng muhimi — jarohatsiz: texnika birinchi mashg‘ulotdan qo‘yiladi.",
-          "author": "Azamat",
-          "role": "2024 yildan beri klubda"
+          "quote": "Yarim yilda jimim 70 dan 110 kg gacha oshdi. Eng muhimi — jarohatsiz: texnika birinchi mashg‘ulotdan qo‘yiladi.",
+          "author": "Kuch mashg‘ulotlari",
+          "role": ""
         },
         {
           "quote": "Sinov funksional mashg‘ulotiga keldim va qoldim. Guruhlar kichik, murabbiy har birini ko‘radi.",
-          "author": "Kamila",
-          "role": "guruhlar ishtirokchisi"
+          "author": "Funksional guruhlar",
+          "role": ""
         },
         {
           "quote": "Ishdan oldin ertalab soat 6 da boraman — zal bo‘sh, hammasi toza, bardagi qahva tayyor.",
-          "author": "Dmitriy",
-          "role": "«Yil» abonementi"
+          "author": "«Yil» abonementi",
+          "role": ""
         }
       ]
     },
