@@ -9,17 +9,17 @@
     }
   },
   "seo": {
-    "title": "Your Company — branding and digital agency in Tashkent",
+    "title": "Your Company — branding and digital agency",
     "description": "Identity, WebGL-animated websites and ad production for brands in Uzbekistan and Central Asia. Strategy, design and development — one team.",
     "keywords": [
-      "branding Tashkent",
+      "branding",
       "website development",
       "brand identity",
       "digital agency",
       "WebGL websites",
       "production"
     ],
-    "answer": "Your Company is a creative agency in Tashkent: brand strategy, identity, WebGL-animated websites and commercials. A branding project takes from 6 weeks and starts at $9,000; a website takes from 6 weeks and starts at $7,000."
+    "answer": "Your Company is a creative agency: brand strategy, identity, WebGL-animated websites and commercials. A branding project takes from 6 weeks and starts at $9,000; a website takes from 6 weeks and starts at $7,000."
   },
   "listing": {
     "price": "",
@@ -28,9 +28,9 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "12 Shota Rustaveli St.",
-    "city": "Tashkent",
-    "region": "Tashkent",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
     "areaServed": "Uzbekistan, Kazakhstan, UAE"
   },
   "sections": [
@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "We make brands",
-      "eyebrow": "Creative agency · Tashkent · since 2019",
+      "eyebrow": "Creative agency · Your city",
       "subtitle": "Strategy, identity, websites and production for companies that need more than “just pretty”. One team from the first idea to launch.",
       "words": [
         "alive",
@@ -76,7 +76,7 @@
       "type": "about",
       "label": "Studio",
       "title": "We combine strategy, craft and technology so a brand works for the business — and is remembered from the first touch.",
-      "text": "Twelve people: strategists, designers, motion artists and developers. We work in small teams per project with no account managers in between — you talk to the people doing the work. In six years, more than 80 brands in retail, real estate, hospitality and tech.",
+      "text": "Strategists, designers, motion artists and developers in one team. We work in small groups per project with no account managers in between — you talk to the people doing the work.",
       "image": ""
     },
     {
@@ -86,42 +86,42 @@
       "title": "Selected projects",
       "items": [
         {
-          "title": "Saffron Hall",
+          "title": "Restaurant group",
           "category": "Identity, website",
-          "year": "2026",
-          "text": "Rebranding of a restaurant group: sign system, menus, a website with bookings.",
+          "year": "",
+          "text": "Example project: sign system, menus and a website with bookings.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Orbita Bank",
+          "title": "Mobile bank",
           "category": "Digital product",
-          "year": "2025",
-          "text": "A mobile banking interface and a 400-component design system.",
+          "year": "",
+          "text": "Example project: app interface and design system.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Yalla Tea",
+          "title": "Tea range",
           "category": "Packaging",
-          "year": "2025",
-          "text": "A range of 14 teas: packaging, photography, social launch.",
+          "year": "",
+          "text": "Example project: packaging, photography, social launch.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Kamar Residence",
+          "title": "Residential complex",
           "category": "Website, 3D",
-          "year": "2024",
-          "text": "A residential complex website with interactive apartment selection.",
+          "year": "",
+          "text": "Example project: website with interactive apartment selection.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Fergana Silk",
+          "title": "Craft brand",
           "category": "Campaign",
-          "year": "2024",
-          "text": "An image campaign and a short film about the craft.",
+          "year": "",
+          "text": "Example project: image campaign and a short film about the craft.",
           "image": "",
           "href": ""
         }
@@ -167,24 +167,24 @@
       "title": "",
       "items": [
         {
-          "value": "80",
-          "suffix": "+",
-          "label": "brands launched"
-        },
-        {
-          "value": "14",
-          "suffix": "",
-          "label": "awards and shortlists"
-        },
-        {
           "value": "6",
-          "suffix": " years",
-          "label": "in the market"
+          "suffix": " wks",
+          "label": "minimum branding project"
         },
         {
-          "value": "4",
-          "suffix": " countries",
-          "label": "client geography"
+          "value": "1",
+          "suffix": "",
+          "label": "team from idea to launch"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "account managers in between"
+        },
+        {
+          "value": "3",
+          "suffix": "",
+          "label": "areas: brand, web, production"
         }
       ]
     },
@@ -220,13 +220,13 @@
       "items": [
         {
           "quote": "Your Company turned scattered restaurants into one recognisable family. Guests now know us by the menu before they see the sign.",
-          "author": "Aziz Karimov",
-          "role": "founder of Saffron Hall"
+          "author": "Restaurant group founder",
+          "role": ""
         },
         {
           "quote": "A rare studio where designers understand the product. They delivered a design system our team has been working with for two years now.",
-          "author": "Elena Li",
-          "role": "CPO Orbita Bank"
+          "author": "Head of product",
+          "role": "fintech"
         }
       ]
     },
@@ -245,7 +245,7 @@
           "a": "Strategy takes 2–4 weeks, identity 6–10 weeks, a website 6–12 weeks. Timelines are fixed in the contract."
         },
         {
-          "q": "Do you work with companies outside Tashkent?",
+          "q": "Do you work with companies in other cities?",
           "a": "Yes. A third of our clients are from Kazakhstan and the UAE. Meetings are online, and we fly in for key stages."
         },
         {
@@ -265,8 +265,8 @@
       "title": "Let’s make something loud",
       "text": "Tell us about the task — we will reply within one working day.",
       "cta": {
-        "label": "info@company.uz",
-        "href": "mailto:info@company.uz"
+        "label": "info@example.uz",
+        "href": "mailto:info@example.uz"
       }
     }
   ]

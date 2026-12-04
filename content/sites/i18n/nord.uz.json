@@ -9,17 +9,17 @@
     }
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentdagi brending va digital-agentlik",
+    "title": "«Sizning kompaniyangiz» — brending va digital-agentlik",
     "description": "O‘zbekiston va Markaziy Osiyo brendlari uchun aydentika, WebGL animatsiyali saytlar va reklama prodakshni yaratamiz. Strategiya, dizayn, ishlab chiqish — bitta jamoa.",
     "keywords": [
-      "brending Toshkent",
+      "brending",
       "sayt yaratish",
       "aydentika",
       "digital-agentlik",
       "WebGL saytlar",
       "prodakshn"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi kreativ agentlik: brend strategiyasi, aydentika, WebGL animatsiyali saytlar va reklama roliklarini yaratamiz. Brending loyihasi 6 haftadan boshlanadi va narxi 9 000 $ dan, sayt — 6 haftadan va 7 000 $ dan."
+    "answer": "«Sizning kompaniyangiz» — kreativ agentlik: brend strategiyasi, aydentika, WebGL animatsiyali saytlar va reklama roliklarini yaratamiz. Brending loyihasi 6 haftadan boshlanadi va narxi 9 000 $ dan, sayt — 6 haftadan va 7 000 $ dan."
   },
   "listing": {
     "price": "",
@@ -28,9 +28,9 @@
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Shota Rustaveli ko‘chasi, 12",
-    "city": "Toshkent",
-    "region": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
     "areaServed": "O‘zbekiston, Qozog‘iston, BAA"
   },
   "sections": [
@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "Brendlarni",
-      "eyebrow": "Kreativ agentlik · Toshkent · 2019 yildan",
+      "eyebrow": "Kreativ agentlik · Sizning shahringiz",
       "subtitle": "«Shunchaki chiroyli» yetmaydigan kompaniyalar uchun strategiya, aydentika, saytlar va prodakshn. Birinchi g‘oyadan ishga tushirishgacha — bitta jamoa.",
       "words": [
         "jonli qilamiz",
@@ -76,7 +76,7 @@
       "type": "about",
       "label": "Studiya",
       "title": "Brend biznes uchun ishlashi va birinchi tegishdanoq esda qolishi uchun strategiya, hunar va texnologiyalarni birlashtiramiz.",
-      "text": "O‘n ikki kishi: strateglar, dizaynerlar, moushn-rassomlar va dasturchilar. Har bir loyihada kichik jamoa bilan, vositachi menejerlarsiz ishlaymiz — siz bevosita ishni bajaradiganlar bilan gaplashasiz. Olti yilda riteyl, developerlik, HoReCa va texnologiyalarda 80 dan ortiq brend.",
+      "text": "Strateglar, dizaynerlar, moushn-rassomlar va dasturchilar bitta jamoada. Har bir loyihada kichik guruh bilan, vositachi menejerlarsiz ishlaymiz — siz bevosita ishni bajaradiganlar bilan gaplashasiz.",
       "image": ""
     },
     {
@@ -86,42 +86,42 @@
       "title": "Tanlangan loyihalar",
       "items": [
         {
-          "title": "Saffron Hall",
+          "title": "Restoranlar guruhi",
           "category": "Aydentika, sayt",
-          "year": "2026",
-          "text": "Restoranlar guruhi rebrendingi: belgilar tizimi, menyu, bron qilish imkoniyatli sayt.",
+          "year": "",
+          "text": "Loyiha namunasi: belgilar tizimi, menyu va bron qilish imkoniyatli sayt.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Orbita Bank",
+          "title": "Mobil bank",
           "category": "Digital-mahsulot",
-          "year": "2025",
-          "text": "Mobil bank interfeysi va 400 komponentli dizayn-tizim.",
+          "year": "",
+          "text": "Loyiha namunasi: ilova interfeysi va dizayn-tizim.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Yalla Tea",
+          "title": "Choy liniyasi",
           "category": "Qadoq",
-          "year": "2025",
-          "text": "14 xil choy liniyasi: qadoq, fotosurat, ijtimoiy tarmoqlarda ishga tushirish.",
+          "year": "",
+          "text": "Loyiha namunasi: qadoq, fotosurat, ijtimoiy tarmoqlarda ishga tushirish.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Kamar Residence",
+          "title": "Turar-joy majmuasi",
           "category": "Sayt, 3D",
-          "year": "2024",
-          "text": "Kvartirani interaktiv tanlash imkoniyatli turar-joy majmuasi sayti.",
+          "year": "",
+          "text": "Loyiha namunasi: kvartirani interaktiv tanlash imkoniyatli sayt.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Fergana Silk",
+          "title": "Hunarmandchilik brendi",
           "category": "Kampaniya",
-          "year": "2024",
-          "text": "Imij kampaniyasi va hunarmandchilik haqida qisqa metrajli film.",
+          "year": "",
+          "text": "Loyiha namunasi: imij kampaniyasi va hunar haqida qisqa film.",
           "image": "",
           "href": ""
         }
@@ -167,24 +167,24 @@
       "title": "",
       "items": [
         {
-          "value": "80",
-          "suffix": "+",
-          "label": "ta brend ishga tushirildi"
-        },
-        {
-          "value": "14",
-          "suffix": "",
-          "label": "ta mukofot va qisqa ro‘yxat"
-        },
-        {
           "value": "6",
-          "suffix": " yil",
-          "label": "bozorda"
+          "suffix": " hafta",
+          "label": "brending loyihasining eng qisqa muddati"
         },
         {
-          "value": "4",
-          "suffix": " ta mamlakat",
-          "label": "mijozlar geografiyasi"
+          "value": "1",
+          "suffix": "",
+          "label": "g‘oyadan ishga tushirishgacha jamoa"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "vositachi menejer"
+        },
+        {
+          "value": "3",
+          "suffix": "",
+          "label": "yo‘nalish: brend, sayt, prodakshn"
         }
       ]
     },
@@ -220,13 +220,13 @@
       "items": [
         {
           "quote": "«Sizning kompaniyangiz» tarqoq restoranlardan bitta taniladigan oilani yig‘di. Mehmonlar bizni peshlavhadan oldin menyudan taniy boshladi.",
-          "author": "Aziz Karimov",
-          "role": "Saffron Hall asoschisi"
+          "author": "Restoranlar guruhi asoschisi",
+          "role": ""
         },
         {
           "quote": "Dizaynerlar mahsulotni tushunadigan noyob studiya. Jamoamiz ikkinchi yildan beri ishlayotgan dizayn-tizimni topshirishdi.",
-          "author": "Yelena Li",
-          "role": "CPO Orbita Bank"
+          "author": "Mahsulot rahbari",
+          "role": "fintex"
         }
       ]
     },
@@ -245,7 +245,7 @@
           "a": "Strategiya — 2–4 hafta, aydentika — 6–10 hafta, sayt — 6–12 hafta. Muddatlarni shartnomada belgilaymiz."
         },
         {
-          "q": "Toshkentdan tashqaridagi kompaniyalar bilan ishlaysizmi?",
+          "q": "Boshqa shaharlardagi kompaniyalar bilan ishlaysizmi?",
           "a": "Ha. Mijozlarning uchdan biri Qozog‘iston va BAAdan. Uchrashuvlarni onlayn o‘tkazamiz, asosiy bosqichlarga uchib boramiz."
         },
         {
@@ -265,8 +265,8 @@
       "title": "Keling, shov-shuvli narsa qilamiz",
       "text": "Vazifangiz haqida aytib bering — bir ish kuni ichida javob beramiz.",
       "cta": {
-        "label": "info@company.uz",
-        "href": "mailto:info@company.uz"
+        "label": "info@example.uz",
+        "href": "mailto:info@example.uz"
       }
     }
   ]
