@@ -161,3 +161,75 @@
 .tpl-kiosk .s-contact__facts { display: flex; flex-wrap: wrap; gap: 16px 44px; font-style: normal; }
 .tpl-kiosk .s-contact__facts > * { display: grid; gap: 2px; margin: 0; }
 .tpl-kiosk .s-contact__facts small { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .65; }
+
+/* ========== kofego: вся страница (REMAKE.md) ==========
+   Тон — энергия и тепло: молочный фон, сигнальный оранжевый, лайм; кофе навынос — быстро и бодро. */
+.kiosk-btn { transition: background .25s, color .25s, box-shadow .25s !important; }
+.kiosk-tile { transition: box-shadow .3s !important; }
+.kf-hero { --kf-out: cubic-bezier(.16, 1, .3, 1); }
+.kf-title__mask { display: inline-block; overflow: hidden; vertical-align: top; padding: .1em .06em .04em 0; margin: -.1em 0 -.04em; }
+.kf-title__mask:not(:last-child) { margin-right: .2em; }
+.kf-title__mask > span { display: inline-block; transform: translateY(115%) rotate(4deg); animation: kfWord .9s calc(.15s + var(--i) * .08s) var(--kf-out) forwards; }
+.kf-in { opacity: 0; transform: translateY(14px); animation: kfUp .8s .55s var(--kf-out) forwards; }
+.kf-in--2 { animation-delay: .7s; } .kf-in--3 { animation-delay: .85s; }
+.kf-visual { position: relative; min-width: 0; justify-self: center; width: min(100%, 520px); }
+.kf-photo { position: relative; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 32px; background: var(--accent); box-shadow: 0 40px 80px -40px rgba(120, 40, 0, .55); clip-path: inset(100% 0 0 0 round 32px); animation: kfRise 1.1s .25s var(--kf-out) forwards; }
+.kf-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; transform: scale(1.15); animation: kfZoom 1.8s .25s var(--kf-out) forwards; }
+.kf-sticker { position: absolute; left: -26px; bottom: 16%; width: min(250px, 62%); padding: 14px 16px 16px; border-radius: 6px; background: #fff; color: #1a1a1a; font-family: 'Cousine', ui-monospace, monospace; font-size: 12.5px; box-shadow: 0 18px 30px -14px rgba(0,0,0,.4), inset 0 0 0 1px rgba(0,0,0,.06); transform: rotate(-6deg) scale(1.6); opacity: 0; animation: kfSlap .45s 1.15s cubic-bezier(.3, 1.6, .5, 1) forwards; }
+.kf-sticker::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 6px; border-radius: 6px 6px 0 0; background: var(--accent); }
+.kf-sticker__head { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0 8px; border-bottom: 1px dashed rgba(0,0,0,.3); margin-bottom: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; font-size: 11px; }
+.kf-sticker__no { color: var(--accent); font-size: 14px; }
+.kf-sticker__line { line-height: 1.7; white-space: nowrap; overflow: hidden; width: 0; animation: kfType .5s steps(28) forwards; }
+.kf-l1 { animation-delay: 1.6s; } .kf-l2 { animation-delay: 2.05s; }
+.kf-sticker__ready { margin-top: 8px; display: inline-block; padding: 4px 10px; border-radius: 99px; background: #d8ff3a; font-weight: 700; opacity: 0; animation: kfFade .3s 2.6s forwards, kfBlink 1.6s 2.9s ease-in-out 3; }
+@keyframes kfWord { to { transform: none; } }
+@keyframes kfUp { to { opacity: 1; transform: none; } }
+@keyframes kfRise { to { clip-path: inset(0 0 0 0 round 32px); } }
+@keyframes kfZoom { to { transform: none; } }
+@keyframes kfSlap { to { opacity: 1; transform: rotate(-6deg) scale(1); } }
+@keyframes kfType { to { width: 100%; } }
+@keyframes kfFade { to { opacity: 1; } }
+@keyframes kfBlink { 50% { box-shadow: 0 0 0 6px rgba(216, 255, 58, .45); } }
+@media (max-width: 960px) { .kf-visual { width: min(100%, 420px); margin-top: 18px; } .kf-sticker { left: -8px; } }
+
+/* шаги — таймер */
+.kiosk-steps li { position: relative; }
+.kf-timer { position: absolute; right: 16px; top: 16px; width: 54px; height: 54px; transform: rotate(-90deg); }
+.kf-timer circle { fill: none; stroke: var(--accent); stroke-width: 3.5; stroke-dasharray: 1; stroke-dashoffset: 0; stroke-linecap: round; }
+
+/* вопросы */
+.kf-faq__list { display: grid; gap: 10px; max-width: 1000px; }
+.kf-faq__item { border-radius: 18px; background: #fff; box-shadow: inset 0 0 0 3px var(--fg); overflow: hidden; }
+.kf-faq__item summary { list-style: none; display: grid; grid-template-columns: 44px 1fr 28px; gap: 12px; align-items: center; padding: 18px 20px; cursor: pointer; }
+.kf-faq__item summary::-webkit-details-marker { display: none; }
+.kf-faq__no { font-family: var(--font-display); color: var(--accent); font-size: 22px; }
+.kf-faq__q { font-weight: 700; font-size: clamp(17px, 1.4vw, 21px); }
+.kf-faq__item summary i { width: 28px; height: 28px; border-radius: 50%; background: var(--accent); position: relative; }
+.kf-faq__item summary i::before, .kf-faq__item summary i::after { content: ''; position: absolute; left: 8px; right: 8px; top: 13px; height: 2px; background: #fff; transition: transform .3s; }
+.kf-faq__item summary i::after { transform: rotate(90deg); }
+.kf-faq__item[open] summary i::after { transform: rotate(0); }
+.kf-faq__a { overflow: hidden; }
+.kf-faq__a p { padding: 0 20px 20px 76px; font-size: 16px; line-height: 1.6; color: var(--muted); }
+@media (max-width: 600px) { .kf-faq__a p { padding-left: 20px; } }
+
+/* заказ — окошко */
+.tpl-kiosk .kf-window { background: var(--fg); color: #fff8ef; padding-block: clamp(80px, 11vw, 160px); }
+.kf-window__in { width: min(100% - 2 * var(--pad), 1320px); margin: 0 auto; display: grid; gap: clamp(30px, 5vw, 80px); align-items: center; }
+@media (min-width: 900px) { .kf-window__in { grid-template-columns: 1.1fr .9fr; } }
+.kf-window__label { display: inline-block; padding: 4px 10px; border-radius: 99px; background: #d8ff3a; color: #1a1a1a; font-size: 12px; font-weight: 700; text-transform: uppercase; }
+.kf-window__title { margin: 18px 0 14px; font-family: var(--font-display); font-weight: 400; text-transform: uppercase; font-size: clamp(46px, 7vw, 120px); line-height: .9; }
+.kf-window__text { max-width: 44ch; color: color-mix(in srgb, #fff8ef 72%, transparent); font-size: 17px; margin-bottom: 26px; }
+.kf-ghost-light { color: #fff8ef !important; box-shadow: inset 0 0 0 3px #fff8ef !important; }
+.kf-counter { position: relative; height: 240px; overflow: hidden; }
+.kf-counter__bar { position: absolute; left: 0; right: 0; bottom: 30px; height: 18px; border-radius: 9px; background: linear-gradient(#8a5a3c, #5c3a26); }
+.kf-counter__cup { position: absolute; right: 12%; bottom: 52px; display: grid; gap: 6px; padding: 14px 16px; border-radius: 6px; background: #fff; color: #1a1a1a; font-family: 'Cousine', monospace; font-size: 13px; transform-origin: 50% 100%; box-shadow: 0 18px 30px -14px rgba(0,0,0,.6); }
+.kf-counter__cup::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 6px; border-radius: 6px 6px 0 0; background: var(--accent); }
+.kf-counter__cup b { font-size: 22px; color: var(--accent); }
+.kf-counter__cup em { font-style: normal; padding: 3px 9px; border-radius: 99px; background: #d8ff3a; font-weight: 700; }
+
+/* подвал — слово по ширине */
+.kiosk-footer__word { font-size: min(clamp(56px, 17vw, 290px), 10.4vw); }
+
+@media (prefers-reduced-motion: reduce) {
+  .kf-title__mask > span, .kf-in, .kf-photo, .kf-photo img, .kf-sticker, .kf-sticker__line, .kf-sticker__ready { animation: none; opacity: 1; transform: none; clip-path: none; width: auto; }
+}
