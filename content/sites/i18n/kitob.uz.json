@@ -14,8 +14,8 @@
     "features": []
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentdagi Brodveydagi kitob do‘koni",
-    "description": "Rus, o‘zbek va ingliz tillarida kitoblar: nasr, nonfikshn, bolalar kitoblari. Payshanba kunlari kitob klubi, istalgan kitobni 7–14 kunda buyurtma qilish, sovg‘a kartalari va Toshkent bo‘ylab yetkazib berish.",
+    "title": "«Sizning kompaniyangiz» — mustaqil kitob do‘koni",
+    "description": "Rus, o‘zbek va ingliz tillarida kitoblar: nasr, nonfikshn, bolalar kitoblari. Payshanba kunlari kitob klubi, istalgan kitobni 7–14 kunda buyurtma qilish, sovg‘a kartalari va Shahar bo‘ylab yetkazib berish.",
     "keywords": [
       "kitob do‘koni Toshkent",
       "Toshkentda kitob sotib olish",
@@ -24,13 +24,13 @@
       "bolalar kitoblari Toshkent",
       "o‘zbek tilidagi kitoblar"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi Sayilgoh ko‘chasi, 9 (Brodvey) dagi mustaqil kitob do‘koni, har kuni 10:00 dan 21:00 gacha ochiq. Rus, o‘zbek va ingliz tillarida 12 000 ga yaqin kitob; javonda yo‘q kitobni 7–14 kunda buyurtma asosida olib kelamiz. Payshanba kunlari 19:00 da — kitob klubi, ishtirok choy bilan 50 000 so‘m. Toshkent bo‘ylab yetkazib berish — 25 000 so‘m, 300 000 so‘mdan bepul."
+    "answer": "«Sizning kompaniyangiz» — shahringizdagi mustaqil kitob do‘koni, har kuni 10:00 dan 21:00 gacha ochiq. Rus, o‘zbek va ingliz tillarida kitoblar; javonda yo‘q kitobni 7–14 kunda buyurtma asosida olib kelamiz. Payshanba kunlari 19:00 da — kitob klubi, ishtirok choy bilan 50 000 so‘m. Shahar bo‘ylab yetkazib berish — 25 000 so‘m, 300 000 so‘mdan bepul."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Sayilgoh ko‘chasi, 9",
-    "city": "Toshkent",
-    "region": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
     "areaServed": "Toshkent",
     "socials": [
       {
@@ -42,7 +42,8 @@
       {
         "name": "Goodreads"
       }
-    ]
+    ],
+    "phone": "+998 00 000-00-00"
   },
   "sections": [
     {
@@ -50,8 +51,8 @@
       "type": "hero",
       "label": "",
       "title": "Yaxshi kitob o‘quvchisini topadi",
-      "eyebrow": "Mustaqil kitob do‘koni · Brodvey, Sayilgoh, 9",
-      "subtitle": "Uch tilda o‘n ikki ming kitob, deraza yonida kreslo va reytingga emas, kayfiyatingizga qarab tanlashga yordam beradigan sotuvchilar.",
+      "eyebrow": "Mustaqil kitob do‘koni",
+      "subtitle": "Uch tilda kitoblar, deraza yonida kreslo va reytingga emas, kayfiyatingizga qarab tanlashga yordam beradigan sotuvchilar.",
       "cta": {
         "label": "Oyning yangiliklari",
         "href": "#new"
@@ -60,7 +61,7 @@
         "label": "Kitob klubi",
         "href": "#club"
       },
-      "image": "",
+      "image": "/media/kitob-c4434ea039be5bdff8e0.webp",
       "words": [
         "Nasr",
         "Nonfikshn",
@@ -92,7 +93,7 @@
       "type": "about",
       "label": "Do‘kon haqida",
       "title": "Uzoqroq qolish mumkin bo‘lgan do‘kon",
-      "text": "«Sizning kompaniyangiz» 2018 yilda Brodveydagi eski uyda ochilgan: shiftgacha yog‘och javonlar, narvon va sotib olmasdan o‘qish mumkin bo‘lgan katta stol. Javonlardagi har bir kitobni o‘zimiz tanlaymiz va ularga qo‘lda kartochkalar yozamiz. Kerakli kitob bo‘lmasa — buyurtma asosida olib kelamiz.",
+      "text": "«Sizning kompaniyangiz» — bu shiftgacha yog‘och javonlar, narvon va sotib olmasdan o‘qish mumkin bo‘lgan katta stol. Javonlardagi har bir kitobni o‘zimiz tanlaymiz va ularga qo‘lda kartochkalar yozamiz. Kerakli kitob bo‘lmasa — buyurtma asosida olib kelamiz.",
       "image": ""
     },
     {
@@ -190,24 +191,24 @@
       "title": "Javonlar haqida ozgina",
       "items": [
         {
-          "value": "12000",
-          "suffix": "",
-          "label": "javonlardagi kitob"
-        },
-        {
           "value": "3",
           "suffix": "",
-          "label": "til"
+          "label": "tilda kitoblar: rus, o‘zbek, ingliz"
         },
         {
-          "value": "14",
-          "suffix": "kun",
-          "label": "eng uzoq buyurtma"
+          "value": "7",
+          "suffix": "–14 kun",
+          "label": "javonda yo‘q kitobni buyurtma qilish"
         },
         {
-          "value": "40",
+          "value": "1",
           "suffix": "",
-          "label": "kitob klubidagi o‘rin"
+          "label": "haftada bitta kitob klubi"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "buyurtma uchun oldindan to‘lov"
         }
       ]
     },
@@ -243,13 +244,13 @@
       "items": [
         {
           "quote": "“Chexovga o‘xshash, lekin hozirgi zamon haqida biror narsa” deb so‘radim — ikki daqiqada uchta kitob topib berishdi. Uchalasini ham o‘qidim.",
-          "author": "Malika",
-          "role": "o‘quvchi"
+          "author": "Kitobxon",
+          "role": ""
         },
         {
           "quote": "Klubga ikkinchi yil qatnayman. Bu yana oyiga bitta kitob o‘qiydigan yagona joyim.",
-          "author": "Farhod",
-          "role": "kitob klubi"
+          "author": "Klub a’zosi",
+          "role": ""
         }
       ]
     },
@@ -269,7 +270,7 @@
         },
         {
           "q": "Kitob klubiga qanday kiraman?",
-          "a": "Joy band qilish uchun Telegramga yozing — 40 ta joy bor. Oy kitobini bizdan 10% chegirma bilan sotib olish mumkin."
+          "a": "Joy band qilish uchun Telegramga yozing. Oy kitobini bizdan 10% chegirma bilan sotib olish mumkin."
         },
         {
           "q": "Kitob sotib olasizmi?",
