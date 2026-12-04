@@ -14,27 +14,28 @@
     "muted": "#9a8f83",
     "surface": "#1c1a17",
     "line": "#2e2a25",
-    "display": "Iosevka Charon Mono",
-    "body": "Inter Tight",
-    "motion": 1
+    "display": "Spectral SC",
+    "body": "Spectral",
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "CafeOrCoffeeShop",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-01-03",
-    "email": "info@company.uz",
-    "street": "ул. Катартал, 28",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "",
     "country": "UZ",
-    "postalCode": "100097",
-    "lat": "41.2833",
-    "lng": "69.2042",
+    "postalCode": "",
+    "lat": "",
+    "lng": "",
     "hours": [
       "Tu-Sa 10:00-19:00"
     ],
     "priceRange": "$$",
-    "founded": "2019",
+    "founded": "",
     "areaServed": "Узбекистан",
     "socials": [
       {
@@ -48,17 +49,17 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — свежая обжарка кофе в Ташкенте",
-    "description": "Обжарочная в Чиланзаре: спешелти-зерно из Эфиопии, Колумбии, Кении и Бразилии, обжарка каждый вторник, подписка с доставкой по Узбекистану и оптом для кофеен.",
+    "title": "«Ваша компания» — свежая обжарка кофе в зёрнах",
+    "description": "Обжарочная: спешелти-зерно из Эфиопии, Колумбии, Кении и Бразилии, обжарка каждый вторник, подписка с доставкой и опт для кофеен.",
     "keywords": [
-      "кофе в зёрнах Ташкент",
+      "кофе в зёрнах",
       "обжарка кофе",
       "спешелти зерно",
       "подписка на кофе",
       "кофе оптом для кофеен",
       "свежая обжарка"
     ],
-    "answer": "«Ваша компания» — обжарочная на ул. Катартал, 28 в Ташкенте. Обжариваем каждый вторник, магазин открыт со вторника по субботу 10:00–19:00. Пачка 250 г — от 145 000 сум, подписка «Две пачки в месяц» — 270 000 сум с доставкой по Узбекистану. Для кофеен — опт от 5 кг."
+    "answer": "«Ваша компания» — обжарочная в вашем городе. Обжариваем каждый вторник, магазин открыт со вторника по субботу 10:00–19:00. Пачка 250 г — от 145 000 сум, подписка «Две пачки в месяц» — 270 000 сум с доставкой. Для кофеен — опт от 5 кг."
   },
   "nav": {
     "cta": {
@@ -83,7 +84,7 @@
       "id": "hero",
       "type": "hero",
       "title": "Свежая обжарка каждый вторник",
-      "eyebrow": "Обжарочная · Чиланзар · с доставкой",
+      "eyebrow": "Обжарочная · Ваш город · с доставкой",
       "subtitle": "Покупаем зелёное зерно у ферм напрямую, обжариваем небольшими партиями по 12 кг и отправляем в течение суток. На каждой пачке — ферма, высота, обработка и дата обжарки.",
       "words": [
         "Ethiopia Guji",
@@ -98,7 +99,7 @@
         "label": "Подписка",
         "href": "#subscription"
       },
-      "image": "https://images.unsplash.com/photo-1561986810-4f3ba2f46ceb?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8Y29mZmVlJTIwcm9hc3RpbmclMjBkcnVtJTIwYmVhbnN8ZW58MXwwfHx8MTc5NTUyMzQwN3ww&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop",
+      "image": "/media/origin-507a170d3d3278d2aae2.webp",
       "enabled": true,
       "anchor": "",
       "label": ""
@@ -117,7 +118,7 @@
           "text": "Карамель, красное яблоко, мягкая кислотность.",
           "price": 150000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1649372639640-6402377f3b28?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTJ8fHJvYXN0ZWQlMjBjb2ZmZWUlMjBiZWFucyUyMGNsb3NlJTIwdXB8ZW58MXwyfHx8MTc5NTUyMzQxMnww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/origin-396ce267986b84f3e1b7.webp",
           "category": "Зерно",
           "badge": "",
           "unit": "250 г"
@@ -127,7 +128,7 @@
           "text": "Шоколад и орех — для эспрессо и молока.",
           "price": 126000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1743356629215-abb470447e71?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MjB8fHJvYXN0ZWQlMjBjb2ZmZWUlMjBiZWFucyUyMGNsb3NlJTIwdXB8ZW58MXwyfHx8MTc5NTUyMzQxMnww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/origin-1bd0b016cc975797427d.webp",
           "category": "Зерно",
           "badge": "",
           "unit": "250 г"
@@ -137,7 +138,7 @@
           "text": "Плотная, сладкая, без горечи. Для кофемашины.",
           "price": 382000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1518081692809-d68867210ca9?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8Y29mZmVlJTIwcm9hc3RpbmclMjBkcnVtJTIwYmVhbnN8ZW58MXwwfHx8MTc5NTUyMzQwN3ww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/origin-1347364a5bd4a1ecc200.webp",
           "category": "Зерно",
           "badge": "Хит",
           "unit": "1 кг"
@@ -147,7 +148,7 @@
           "text": "Чёрная смородина, грейпфрут, сочное тело.",
           "price": 196000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1518164483967-d6d558aa44df?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8N3x8Y29mZmVlJTIwcm9hc3RpbmclMjBkcnVtJTIwYmVhbnN8ZW58MXwwfHx8MTc5NTUyMzQwN3ww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/origin-4c8d587076bd4130031f.webp",
           "category": "Зерно",
           "badge": "Новинка",
           "unit": "250 г"
@@ -157,7 +158,7 @@
           "text": "Какао, специи, долгое послевкусие.",
           "price": 159000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1776176623814-4fae43da6a2a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fHJvYXN0ZWQlMjBjb2ZmZWUlMjBiZWFucyUyMGNsb3NlJTIwdXB8ZW58MXwyfHx8MTc5NTUyMzQxMnww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/origin-d8e2c9641cbcad9d5559.webp",
           "category": "Зерно",
           "badge": "",
           "unit": "250 г"
@@ -167,7 +168,7 @@
           "text": "Без кофеина, но со вкусом: карамель и миндаль.",
           "price": 145000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1705937071313-63776f6a8d2d?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTN8fHJvYXN0ZWQlMjBjb2ZmZWUlMjBiZWFucyUyMGNsb3NlJTIwdXB8ZW58MXwyfHx8MTc5NTUyMzQxMnww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/origin-c4868f25baba60e8558c.webp",
           "category": "Зерно",
           "badge": "",
           "unit": "250 г"
@@ -177,7 +178,7 @@
           "text": "Десять чашек фильтра без воронки: залил и ждёшь три минуты.",
           "price": 86000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1561480337-6645d95535b9?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OHx8Y29mZmVlJTIwcm9hc3RpbmclMjBkcnVtJTIwYmVhbnN8ZW58MXwwfHx8MTc5NTUyMzQwN3ww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/origin-4eb527b84011528faa5d.webp",
           "category": "Дрип и капсулы",
           "badge": "Хит",
           "unit": "10 шт"
@@ -187,7 +188,7 @@
           "text": "Наш кофе в алюминиевых капсулах.",
           "price": 72000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1531711964235-a035b2c9e440?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTR8fGNvZmZlZSUyMHJvYXN0aW5nJTIwZHJ1bSUyMGJlYW5zfGVufDF8MHx8fDE3OTU1MjM0MDd8MA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/origin-66386bbdd63d25c71dfe.webp",
           "category": "Дрип и капсулы",
           "badge": "",
           "unit": "10 шт"
@@ -206,7 +207,7 @@
           "category": "натуральная · 2100 м",
           "year": "урожай текущего сезона",
           "text": "клубника, жасмин, тёмный шоколад",
-          "image": "https://images.unsplash.com/photo-1558618666-397fb0670f29?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTd8fGNvZmZlZSUyMHJvYXN0aW5nJTIwZHJ1bSUyMGJlYW5zfGVufDF8MHx8fDE3OTU1MjM0MDd8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/origin-f345eb3501baec7f21a2.webp",
           "href": ""
         },
         {
@@ -214,7 +215,7 @@
           "category": "мытая · 1750 м",
           "year": "урожай текущего сезона",
           "text": "карамель, красное яблоко, какао",
-          "image": "https://images.unsplash.com/photo-1668419431630-b823d3261d82?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NHx8cm9hc3RlZCUyMGNvZmZlZSUyMGJlYW5zJTIwY2xvc2UlMjB1cHxlbnwxfDJ8fHwxNzk1NTIzNDEyfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/origin-6bd43ed85bcbbc1ff193.webp",
           "href": ""
         },
         {
@@ -222,7 +223,7 @@
           "category": "мытая · 1800 м",
           "year": "урожай текущего сезона",
           "text": "чёрная смородина, грейпфрут, томат",
-          "image": "https://images.unsplash.com/photo-1776176623814-a570759b5190?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTB8fHJvYXN0ZWQlMjBjb2ZmZWUlMjBiZWFucyUyMGNsb3NlJTIwdXB8ZW58MXwyfHx8MTc5NTUyMzQxMnww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/origin-f6ef04adeed2e42e3583.webp",
           "href": ""
         },
         {
@@ -230,7 +231,7 @@
           "category": "пульпированная · 1100 м",
           "year": "для эспрессо",
           "text": "орех, молочный шоколад, мёд",
-          "image": "https://images.unsplash.com/photo-1621114487365-a4931f11964f?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTh8fGNvZmZlZSUyMHJvYXN0aW5nJTIwZHJ1bSUyMGJlYW5zfGVufDF8MHx8fDE3OTU1MjM0MDd8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/origin-d56b5abb71da532ba030.webp",
           "href": ""
         },
         {
@@ -238,7 +239,7 @@
           "category": "мытая · 1900 м",
           "year": "малый лот",
           "text": "бергамот, персик, чай с мёдом",
-          "image": "https://images.unsplash.com/photo-1631235816547-036c3690f687?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTZ8fHJvYXN0ZWQlMjBjb2ZmZWUlMjBiZWFucyUyMGNsb3NlJTIwdXB8ZW58MXwyfHx8MTc5NTUyMzQxMnww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/origin-6478cf4fe26573f218ae.webp",
           "href": ""
         }
       ],
@@ -265,7 +266,7 @@
         },
         {
           "title": "Доставка",
-          "text": "По Ташкенту на следующий день, по Узбекистану — за 2–4 дня."
+          "text": "По городу — на следующий день, в регионы — за 2–4 дня."
         }
       ],
       "enabled": true
@@ -283,7 +284,7 @@
           "period": "/ месяц",
           "features": [
             "250 г лота месяца",
-            "доставка по Ташкенту бесплатно",
+            "доставка по городу бесплатно",
             "помол под вашу воронку"
           ],
           "featured": false
@@ -294,7 +295,7 @@
           "period": "/ месяц",
           "features": [
             "два разных лота",
-            "доставка по Узбекистану бесплатно",
+            "доставка в регионы бесплатно",
             "карточка с рецептом заварки"
           ],
           "featured": true
@@ -335,9 +336,9 @@
           "label": "от обжарки до отправки"
         },
         {
-          "value": "40",
-          "suffix": "кофеен",
-          "label": "работают на нашем зерне"
+          "value": "30",
+          "suffix": "дней",
+          "label": "лучший вкус после обжарки"
         }
       ],
       "enabled": true,
@@ -351,18 +352,18 @@
       "items": [
         {
           "quote": "Перевели кофейню на их эспрессо-смесь — гости стали брать двойные порции.",
-          "author": "Жасур",
-          "role": "владелец кофейни"
+          "author": "Кофейня на эспрессо-смеси",
+          "role": ""
         },
         {
           "quote": "Подписка приходит в среду, дата обжарки — вторник. Свежее не купить.",
-          "author": "Ольга",
-          "role": "подписчица"
+          "author": "Подписка «Две пачки»",
+          "role": ""
         },
         {
           "quote": "Кения у них правда пахнет смородиной. Теперь беру только её.",
-          "author": "Бахтиёр",
-          "role": "домашний бариста"
+          "author": "Домашний бариста",
+          "role": ""
         }
       ],
       "enabled": true,
@@ -385,7 +386,7 @@
         },
         {
           "q": "Доставляете в регионы?",
-          "a": "По всему Узбекистану за 2–4 дня. Для подписки «Две пачки» — бесплатно."
+          "a": "В регионы — за 2–4 дня. Для подписки «Две пачки» — бесплатно."
         },
         {
           "q": "Можно приехать на каппинг?",
@@ -404,7 +405,7 @@
       "anchor": "contact",
       "label": "Контакты",
       "title": "Заберите сами или закажите доставку",
-      "text": "Катартал, 28, вход со двора. Во вторник пахнет обжаркой на весь квартал.",
+      "text": "Ваш адрес, вход со двора. Во вторник пахнет обжаркой на весь квартал.",
       "cta": {
         "label": "Заказать зерно",
         "href": "#order"
@@ -455,5 +456,21 @@
       "by": "Megan Lee",
       "url": "https://unsplash.com/@meganlee007?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Пакет кофе из крафта: этикетка с паспортом лота рвётся по перфорации и открывает зерно; лоты — колесо вкуса, подписка — пачки, которые надрываются при появлении.",
+    "label": "JetBrains Mono",
+    "skeleton": "kraft-label-over-beans",
+    "signature": "bag-tear",
+    "sequence": [
+      "beans",
+      "label",
+      "title",
+      "tear",
+      "lots"
+    ],
+    "ease": "0.65,0,0.2,1",
+    "surface": "kraft-coffee-bag",
+    "page": "full"
+  }
 }
