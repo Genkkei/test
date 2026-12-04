@@ -19,7 +19,7 @@
   },
   "seo": {
     "title": "Your Company — coffee to go in 2 minutes, 6 spots in Tashkent",
-    "description": "Cappuccino, latte, raf and iced coffee to go: six kiosks by the metro and in business centres of Tashkent, 7:30–22:00. Order ahead and skip the queue.",
+    "description": "Cappuccino, latte, raf and iced coffee to go: six kiosks by the metro and in business centres, 7:30–22:00. Order ahead and skip the queue.",
     "keywords": [
       "coffee to go Tashkent",
       "takeaway coffee",
@@ -28,13 +28,13 @@
       "iced latte",
       "coffee kiosk"
     ],
-    "answer": "Your Company is a chain of six coffee kiosks in Tashkent: by Oybek, Buyuk Ipak Yo‘li and Chilonzor metro stations, at IT Park and in two business centres. Open 7:30–22:00. A cappuccino costs 16,000, 20,000 or 24,000 UZS for 250, 350 or 450 ml and is ready in about two minutes."
+    "answer": "Your Company is a chain of six coffee kiosks in your city: by the metro, at a tech park and in business centres. Open 7:30–22:00. A cappuccino costs 16,000, 20,000 or 24,000 UZS for 250, 350 or 450 ml and is ready in about two minutes."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "60 Amir Temur St (by Oybek metro)",
-    "city": "Tashkent",
-    "region": "Tashkent",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
     "areaServed": "Tashkent",
     "socials": [
       {
@@ -62,7 +62,7 @@
         "label": "Find us",
         "href": "#spots"
       },
-      "image": ""
+      "image": "/media/kofego-9074d8f494eaf185fc0a.webp"
     },
     {
       "id": "mq",
@@ -136,41 +136,41 @@
       "type": "services",
       "label": "Spots",
       "title": "Six kiosks",
-      "intro": "All spots are open 7:30–22:00; the IT Park one closes at 20:00.",
+      "intro": "All spots are open 7:30–22:00; the tech-park one closes at 20:00.",
       "items": [
         {
-          "title": "Oybek metro",
-          "text": "60 Amir Temur, Oybek exit",
+          "title": "Kiosk by the metro",
+          "text": "Your address, metro exit",
           "price": "",
           "tag": "flagship"
         },
         {
-          "title": "Buyuk Ipak Yo‘li metro",
-          "text": "Exit towards Parkent bazaar",
+          "title": "Kiosk by the market",
+          "text": "Your address, by the entrance",
           "price": "",
           "tag": ""
         },
         {
-          "title": "Chilonzor metro",
-          "text": "Chilonzor, block 9",
+          "title": "Kiosk by the metro",
+          "text": "Your address, by the stop",
           "price": "",
           "tag": ""
         },
         {
-          "title": "IT Park",
-          "text": "2 Mirzo Ulugbek, ground floor",
+          "title": "Kiosk at the tech park",
+          "text": "Your address, ground floor",
           "price": "",
           "tag": "until 20:00"
         },
         {
-          "title": "Business centre on Shota Rustaveli",
+          "title": "Kiosk in a business centre",
           "text": "Lobby, by the lifts",
           "price": "",
           "tag": ""
         },
         {
-          "title": "Business centre in Yunusabad",
-          "text": "Yunusabad, block 4",
+          "title": "Kiosk in a business centre",
+          "text": "Your address, street entrance",
           "price": "",
           "tag": "new"
         }
@@ -232,18 +232,18 @@
       "items": [
         {
           "quote": "I order from the metro, step out and the cup is already there. Morning saved.",
-          "author": "Bekzod",
-          "role": "Oybek, every weekday"
+          "author": "Customer, every weekday",
+          "role": ""
         },
         {
           "quote": "A 450 ml iced latte is exactly what you need in July heat.",
-          "author": "Dilnoza",
-          "role": "IT Park"
+          "author": "Customer",
+          "role": ""
         },
         {
           "quote": "Fair prices, and the cappuccino is as good as at a sit-down café.",
-          "author": "Ruslan",
-          "role": "Chilonzor"
+          "author": "Customer",
+          "role": ""
         }
       ]
     },

@@ -35,7 +35,7 @@ export function SizeBoard({ groups, sizes, orderHref, orderLabel }: { groups: { 
           <h3 className="kiosk-board__name">{g.name}</h3>
           <ul className="kiosk-board__grid">
             {g.items.map((it, i) => (
-              <li key={i} className="kiosk-tile" data-reveal="up" data-delay={String((i % 4) * 0.06)}>
+              <li key={i} className="kiosk-tile" data-kf-tile>
                 <span className="kiosk-tile__num">{String(gi * 10 + i + 1).padStart(2, '0')}</span>
                 <h4>{it.name}</h4>
                 {it.text ? <p>{it.text}</p> : null}

@@ -5,7 +5,8 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { SizeBoard, Ticket, TiltCup } from './client'
+import { SizeBoard } from './client'
+import { KofeMotion } from './motion'
 
 /*
  * ОКОШКО — кофе навынос в духе Dutch Bros и Joe & the Juice: всё крупно и быстро. Огромный
@@ -15,19 +16,6 @@ import { SizeBoard, Ticket, TiltCup } from './client'
 
 const tel = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`
 
-function Cup({ className = '', label }: { className?: string; label: string }) {
-  return (
-    <svg className={`kiosk-cup ${className}`} viewBox="0 0 220 300" aria-hidden="true">
-      <path d="M38 62 h144 l-6 -22 a10 10 0 0 0 -10 -8 h-112 a10 10 0 0 0 -10 8 z" fill="#1a1a1a" />
-      <rect x="28" y="60" width="164" height="18" rx="9" fill="#1a1a1a" />
-      <path d="M44 78 h132 l-16 196 a14 14 0 0 1 -14 12 h-72 a14 14 0 0 1 -14 -12 z" fill="#fff" stroke="#1a1a1a" strokeWidth="6" />
-      <path d="M50 140 h120 l-6 74 h-108 z" fill="currentColor" />
-      <text x="110" y="188" textAnchor="middle" fill="#fff" fontSize="26" fontFamily="var(--font-display)">
-        {label}
-      </text>
-    </svg>
-  )
-}
 
 function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   const links = navLinks(site)
@@ -62,6 +50,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </header>
       <main id="top">{children}</main>
+      <KofeMotion />
       <footer className="kiosk-footer">
         <p className="kiosk-footer__word" aria-hidden="true">
           {site.name}
@@ -95,16 +84,28 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+const T = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+
+/*
+ * Первый экран — стакан с вашим заказом (отпечаток kofego): снимок стакана в руке выезжает снизу, на него
+ * «шлёпается» наклейка заказа — номер отсчитывается, строки печатаются, «готово» загорается. Вход — CSS.
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const menu = site.sections.find((x) => x.type === 'menu' && x.enabled)
+  const first = menu && menu.type === 'menu' ? menu.groups[0]?.items[0] : undefined
   return (
-    <section id={s.anchor || undefined} className="s s-hero kiosk-hero">
+    <section id={s.anchor || undefined} className="s s-hero kiosk-hero kf-hero" data-kf-hero>
       <div className="kiosk-hero__text">
-        {s.eyebrow ? <p className="kiosk-hero__eyebrow">{s.eyebrow}</p> : null}
-        <h1 className="kiosk-hero__title">
-          <span data-split="words">{s.title || site.name}</span>
+        {s.eyebrow ? <p className="kiosk-hero__eyebrow kf-in">{s.eyebrow}</p> : null}
+        <h1 className="kiosk-hero__title kf-title" aria-label={s.title || site.name}>
+          {(s.title || site.name).split(' ').map((w, i) => (
+            <span key={i} className="kf-title__mask" aria-hidden="true">
+              <span style={{ ['--i' as string]: i }}>{w}</span>
+            </span>
+          ))}
         </h1>
-        {s.subtitle ? <p className="kiosk-hero__sub kiosk-in">{s.subtitle}</p> : null}
-        <div className="kiosk-hero__ctas kiosk-in" style={{ ['--d' as string]: '.7s' }}>
+        {s.subtitle ? <p className="kiosk-hero__sub kf-in kf-in--2">{s.subtitle}</p> : null}
+        <div className="kiosk-hero__ctas kf-in kf-in--3">
           {s.cta.label ? (
             <a className="kiosk-btn" href={s.cta.href || '#'} data-magnetic>
               {s.cta.label} →
@@ -117,12 +118,22 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
           ) : null}
         </div>
       </div>
-      <div className="kiosk-hero__visual">
-        <span className="kiosk-blob" aria-hidden="true" />
-        <TiltCup>
-          <Cup label={site.name} />
-        </TiltCup>
-        <Ticket label={pick(site.lang, { ru: 'готовится', uz: 'tayyorlanmoqda', en: 'now brewing' })} />
+      <div className="kf-visual">
+        <figure className="kf-photo">
+          {s.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={s.image} alt={s.title || site.name} fetchPriority="high" decoding="async" />
+          ) : null}
+        </figure>
+        <div className="kf-sticker" aria-hidden="true">
+          <p className="kf-sticker__head">
+            <span>{site.name}</span>
+            <b className="kf-sticker__no">#052</b>
+          </p>
+          <p className="kf-sticker__line kf-l1">{first?.name || 'Капучино'} · M · 350 {T(site.lang, 'мл', 'ml', 'ml')}</p>
+          <p className="kf-sticker__line kf-l2">{T(site.lang, 'Для', 'Uchun', 'For')}: {T(site.lang, 'вас', 'siz', 'you')} ☺</p>
+          <p className="kf-sticker__ready kf-l3">● {T(site.lang, 'готово', 'tayyor', 'ready')} · 1:58</p>
+        </div>
       </div>
     </section>
   )
@@ -165,7 +176,7 @@ function Services({ section: s, site }: SectionProps<'services'>) {
         </div>
         <ol className="kiosk-spots__list">
           {s.items.map((it, i) => (
-            <li key={i} data-reveal="right" data-delay={String(i * 0.06)}>
+            <li key={i} data-kf-spot>
               <span className="kiosk-spots__n">{String(i + 1).padStart(2, '0')}</span>
               <div>
                 <h3>{it.title}</h3>
@@ -187,8 +198,11 @@ function Process({ section: s }: SectionProps<'process'>) {
       <Head label={s.label} title={s.title} />
       <ol className="kiosk-steps">
         {s.items.map((it, i) => (
-          <li key={i} data-reveal="up" data-delay={String(i * 0.1)}>
+          <li key={i} data-kf-step>
             <span className="kiosk-steps__big">{i + 1}</span>
+            <svg className="kf-timer" viewBox="0 0 40 40" aria-hidden="true">
+              <circle cx="20" cy="20" r="16" pathLength={1} />
+            </svg>
             <h3>{it.title}</h3>
             <p>{it.text}</p>
           </li>
@@ -203,9 +217,9 @@ function Stats({ section: s }: SectionProps<'stats'>) {
     <Sec id={s.anchor} type="stats" className="kiosk-stats-sec">
       <dl className="kiosk-stats">
         {s.items.map((it, i) => (
-          <div key={i} className="kiosk-stat" data-reveal="scale" data-delay={String(i * 0.08)}>
+          <div key={i} className="kiosk-stat" data-kf-stat>
             <dd>
-              <span data-count>{it.value}</span>
+              <span data-kf-count={it.value}>{it.value}</span>
               <small>{it.suffix}</small>
             </dd>
             <dt>{it.label}</dt>
@@ -222,7 +236,7 @@ function Testimonials({ section: s, site }: SectionProps<'testimonials'>) {
       <Head label={s.label} title={s.title} />
       <div className="kiosk-receipts">
         {s.items.map((it, i) => (
-          <figure key={i} className="kiosk-receipt" data-reveal="up" data-delay={String(i * 0.1)}>
+          <figure key={i} className="kiosk-receipt" data-kf-receipt>
             <p className="kiosk-receipt__head">
               <span>{site.name}</span>
               <span>#{String(1042 + i * 17)}</span>
@@ -230,7 +244,6 @@ function Testimonials({ section: s, site }: SectionProps<'testimonials'>) {
             <blockquote>{it.quote}</blockquote>
             <figcaption>
               — {it.author}
-              {it.role ? `, ${it.role}` : ''}
             </figcaption>
             <span className="kiosk-receipt__bars" aria-hidden="true" />
           </figure>
@@ -240,8 +253,66 @@ function Testimonials({ section: s, site }: SectionProps<'testimonials'>) {
   )
 }
 
+/** Вопросы — окошко выдачи: вопрос на чеке-кнопке, ответ выезжает по высоте. */
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="kf-faq">
+      <Head label={s.label} title={s.title} />
+      <div className="kf-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="kf-faq__item" data-kf-faq>
+            <summary>
+              <span className="kf-faq__no">{String(i + 1).padStart(2, '0')}</span>
+              <span className="kf-faq__q">{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="kf-faq__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Заказ — тёмное окошко островка: стакан с заказом едет по стойке к кнопке. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  const b = site.business
+  return (
+    <section id={s.anchor || undefined} className="s s-contact kf-window" data-kf-window>
+      <div className="kf-window__in">
+        <div>
+          <p className="kf-window__label">{s.label}</p>
+          <h2 className="kf-window__title">{s.title}</h2>
+          {s.text ? <p className="kf-window__text">{s.text}</p> : null}
+          <div className="kiosk-hero__ctas">
+            {s.cta.label ? (
+              <a className="kiosk-btn" href={s.cta.href || '#'} data-magnetic>
+                {s.cta.label} →
+              </a>
+            ) : null}
+            {b.phone ? (
+              <a className="kiosk-btn kiosk-btn--ghost kf-ghost-light" href={`tel:${b.phone.replace(/[^\d+]/g, '')}`}>
+                {b.phone}
+              </a>
+            ) : null}
+          </div>
+        </div>
+        <div className="kf-counter" aria-hidden="true">
+          <i className="kf-counter__bar" />
+          <span className="kf-counter__cup">
+            <b>#052</b>
+            <em>● {T(site.lang, 'готово', 'tayyor', 'ready')}</em>
+          </span>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, marquee: MarqueeSec, menu: Menu, services: Services, process: Process, stats: Stats, testimonials: Testimonials },
+  sections: { hero: Hero, marquee: MarqueeSec, menu: Menu, services: Services, process: Process, stats: Stats, testimonials: Testimonials, faq: Faq, contact: Contact },
 }
