@@ -18,24 +18,24 @@
     "thanks": ""
   },
   "seo": {
-    "title": "Your Company — loft-style furniture in Tashkent",
-    "description": "Made-to-order tables, chairs, shelving and bar counters in steel and solid oak. Our own workshop in Sergeli, made in 14 days or more, delivery and assembly across Tashkent.",
+    "title": "Your Company — loft-style furniture",
+    "description": "Made-to-order tables, chairs, shelving and bar counters in steel and solid oak. Our own workshop, made in 14 days or more, delivery and assembly across the city.",
     "keywords": [
-      "loft furniture Tashkent",
+      "loft furniture",
       "custom loft table",
       "café furniture",
       "bar stools",
       "metal and wood shelving",
       "metal and wood furniture"
     ],
-    "answer": "Your Company is a loft-style furniture workshop at 22 Yangi Sergeli St in Tashkent. We weld steel frames and make tops from solid oak and elm: a dining table from 6,900,000 UZS, a bar stool from 1,150,000 UZS, shelving from 3,400,000 UZS. Made in 14 days or more, 2-year warranty, delivery and assembly across Tashkent. Open Mon–Sat, 9:00–19:00."
+    "answer": "Your Company is a loft-style furniture workshop. We weld steel frames and make tops from solid oak and elm: a dining table from 6,900,000 UZS, a bar stool from 1,150,000 UZS, shelving from 3,400,000 UZS. Made in 14 days or more, 2-year warranty, delivery and assembly across the city. Open Mon–Sat, 9:00–19:00."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "22 Yangi Sergeli St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent and the region",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
+    "areaServed": "Your city and region",
     "socials": [
       {
         "name": "Instagram"
@@ -54,7 +54,7 @@
       "type": "hero",
       "label": "",
       "title": "Furniture of steel and wood",
-      "eyebrow": "Workshop · Tashkent · welding & solid wood",
+      "eyebrow": "Workshop · welding & solid wood",
       "subtitle": "Loft-style tables, chairs, shelving and bar counters for homes, cafés and offices. We weld the frames ourselves and make tops from solid oak and elm. Made in 14 days or more.",
       "cta": {
         "label": "Get a quote",
@@ -93,7 +93,7 @@
       "type": "about",
       "label": "The workshop",
       "title": "Here furniture is welded, not assembled from a box",
-      "text": "We run our own workshop in Sergeli: welding bays, a paint booth and a joinery section. The frame, made of 40×40 mm box section, is fully welded and powder-coated, and the top is 40 mm solid oak or elm finished with oil. That is why a table does not wobble a year later and a chair survives a café from morning to night.",
+      "text": "We run our own workshop: welding bays, a paint booth and a joinery section. The frame, made of 40×40 mm box section, is fully welded and powder-coated, and the top is 40 mm solid oak or elm finished with oil. That is why a table does not wobble a year later and a chair survives a café from morning to night.",
       "image": ""
     },
     {
@@ -154,33 +154,33 @@
       "title": "Cafés, offices, flats",
       "items": [
         {
-          "title": "Coffee shop on Shota Rustaveli",
+          "title": "Coffee shop",
           "category": "Café",
-          "year": "40 seats",
-          "text": "A bar counter, 12 tables and 40 chairs in five weeks.",
+          "year": "",
+          "text": "A bar counter, tables and chairs for the whole room.",
           "image": "",
           "href": ""
         },
         {
           "title": "IT company office",
           "category": "Office",
-          "year": "60 workstations",
+          "year": "",
           "text": "Desks with cable trays, shelving used as partitions, a meeting room.",
           "image": "",
           "href": ""
         },
         {
-          "title": "A flat in Tashkent City",
+          "title": "A flat",
           "category": "Home",
-          "year": "120 m²",
+          "year": "",
           "text": "Dining area, kitchen island and a wall-to-wall library.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Burger joint in Chilanzar",
+          "title": "Burger joint",
           "category": "Café",
-          "year": "28 seats",
+          "year": "",
           "text": "Wall benches, bar stools and a pick-up counter.",
           "image": "",
           "href": ""
@@ -222,23 +222,23 @@
       "title": "",
       "items": [
         {
-          "value": "1200",
-          "suffix": "+",
-          "label": "pieces made"
-        },
-        {
           "value": "14",
-          "suffix": "days",
-          "label": "typical lead time"
+          "suffix": " days",
+          "label": "average lead time"
         },
         {
-          "value": "35",
-          "suffix": "+",
-          "label": "cafés and offices furnished"
+          "value": "40",
+          "suffix": " mm",
+          "label": "solid wood top"
+        },
+        {
+          "value": "1",
+          "suffix": " day",
+          "label": "to quote your sizes"
         },
         {
           "value": "2",
-          "suffix": "years",
+          "suffix": " years",
           "label": "warranty on welds"
         }
       ]
@@ -251,18 +251,18 @@
       "items": [
         {
           "quote": "We ordered furniture for the whole coffee shop. Everything arrived on time, and the chairs have not loosened in a year, even though guests rock on them.",
-          "author": "Dilnoza",
-          "role": "coffee shop owner"
+          "author": "Coffee shop owner",
+          "role": ""
         },
         {
           "quote": "The elm table is the heart of our flat. They made it exactly to the size of our alcove.",
-          "author": "Timur",
-          "role": "Yunusabad"
+          "author": "Table client",
+          "role": ""
         },
         {
           "quote": "They redrew the sketch three times and never rushed us. The shelving works as partitions and holds our whole archive.",
-          "author": "Sardor",
-          "role": "office manager"
+          "author": "Office manager",
+          "role": ""
         }
       ]
     },
@@ -286,7 +286,7 @@
         },
         {
           "q": "Do you deliver and assemble?",
-          "a": "Yes: in Tashkent, delivery and assembly are included for orders over 5,000,000 UZS. Outside the city by arrangement."
+          "a": "Yes: in the city, delivery and assembly are included for orders over 5,000,000 UZS. Outside the city by arrangement."
         },
         {
           "q": "Do you work with cafés and offices by bank transfer?",
