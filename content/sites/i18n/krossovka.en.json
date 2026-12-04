@@ -14,23 +14,23 @@
     "features": []
   },
   "seo": {
-    "title": "Your Company — authentic sneakers and drops in Tashkent",
+    "title": "Your Company — authentic sneakers and drops in your city",
     "description": "Authentic Nike, New Balance, adidas and Asics with legit checks. Drops every Saturday at 10:00, raffles on Telegram, sneaker cleaning and restoration.",
     "keywords": [
-      "sneakers Tashkent",
+      "sneakers",
       "authentic sneakers",
-      "New Balance Tashkent",
-      "Nike Tashkent",
+      "New Balance",
+      "Nike",
       "sneaker cleaning",
       "streetwear"
     ],
-    "answer": "Your Company is an authentic sneaker store in Magic City (5 Shakhrisabz St, Tashkent), open from 10:00 to 22:00. Every pair is legit-checked, new releases drop on Saturdays at 10:00 and rare pairs are raffled on Telegram. Prices start at 990,000 UZS, a sneaker clean costs 120,000 UZS, and we deliver across Uzbekistan."
+    "answer": "Your Company is an authentic sneaker store in your city, open from 10:00 to 22:00. Every pair is legit-checked, new releases drop on Saturdays at 10:00 and rare pairs are raffled on Telegram. Prices start at 990,000 UZS, a sneaker clean costs 120,000 UZS, and we deliver across Uzbekistan."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "5 Shakhrisabz St, Magic City",
-    "city": "Tashkent",
-    "region": "Tashkent",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
     "areaServed": "Uzbekistan",
     "socials": [
       {
@@ -49,7 +49,7 @@
       "id": "hero",
       "type": "hero",
       "title": "Next drop",
-      "eyebrow": "New Balance 1906R · Silver Metallic",
+      "eyebrow": "Nike Air Max 1 · Solar Orange",
       "subtitle": "A new release every Saturday at 10:00. Authentic pairs only, legit-checked, and rare ones go through a Telegram raffle so resellers miss out.",
       "words": [],
       "cta": {
@@ -135,9 +135,9 @@
     {
       "id": "about",
       "type": "about",
-      "label": "The store",
+      "label": "About",
       "title": "No fakes, no resellers",
-      "text": "We started in 2019 with one shelf and an Instagram page; today it is a store in Magic City with hundreds of pairs on the wall. Every pair is checked by its stitching, labels and code, and rare releases sell by raffle, one pair per person. Want old sneakers looking fresh? We have our own cleaning workshop.",
+      "text": "Hundreds of pairs on the wall — every one legit-checked. Every pair is checked by its stitching, labels and code, and rare releases sell by raffle, one pair per person. Want old sneakers looking fresh? We have our own cleaning workshop.",
       "image": ""
     },
     {
@@ -229,14 +229,14 @@
       "id": "gallery",
       "type": "gallery",
       "label": "Lookbook",
-      "title": "Off the streets of Tashkent",
+      "title": "Off the city streets",
       "items": [
         {
-          "caption": "Samba on Broadway",
+          "caption": "Samba on a walk",
           "image": ""
         },
         {
-          "caption": "1906R, Magic City",
+          "caption": "A bright pair on the street",
           "image": ""
         },
         {
@@ -248,11 +248,11 @@
           "image": ""
         },
         {
-          "caption": "Air Max Day",
+          "caption": "Collectors meet-up",
           "image": ""
         },
         {
-          "caption": "Drop-day queue",
+          "caption": "A wall of new pairs",
           "image": ""
         }
       ]
@@ -265,18 +265,18 @@
       "items": [
         {
           "quote": "Won the 1906R raffle on my first try — no reseller mark-up.",
-          "author": "Behruz",
+          "author": "Customer",
           "role": "size 42"
         },
         {
           "quote": "Sent my old suede Gazelles for a re-dye and they came back looking boxfresh.",
-          "author": "Sabina",
-          "role": "workshop customer"
+          "author": "Workshop client",
+          "role": ""
         },
         {
           "quote": "They brought my Salomons to order in nine days, with the receipt and box.",
-          "author": "Ildar",
-          "role": "Samarkand"
+          "author": "Customer from the regions",
+          "role": ""
         }
       ]
     },
@@ -295,7 +295,7 @@
           "a": "Yes, within 14 days if the pair is unworn and you have the box."
         },
         {
-          "q": "Do you ship outside Tashkent?",
+          "q": "Do you ship outside your city?",
           "a": "Yes, across Uzbekistan in 1–3 days, pay on delivery or online."
         },
         {
@@ -307,9 +307,9 @@
     {
       "id": "contact",
       "type": "contact",
-      "label": "Store",
+      "label": "Contacts",
       "title": "Try them on in person",
-      "text": "Magic City, second floor, by the fountain. Follow us on Telegram so you never miss a Saturday drop.",
+      "text": "Your address, your city. Follow us on Telegram so you never miss a Saturday drop.",
       "cta": {
         "label": "Drops on Telegram",
         "href": "https://t.me/yourcompany"
