@@ -102,7 +102,7 @@ export const sectionSchemas = {
     type: z.literal('faq'),
     items: z.array(z.object({ q: text, a: text })).default([]),
   }),
-  contact: z.object({ ...base, type: z.literal('contact'), text, cta: link }),
+  contact: z.object({ ...base, type: z.literal('contact'), text, cta: link, image }),
   /** Интернет-магазин: товары с ценой в сумах, корзина и заказ в Telegram владельца. */
   shop: z.object({
     ...base,
