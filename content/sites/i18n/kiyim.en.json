@@ -1,10 +1,10 @@
 {
   "name": "Your Company",
-  "tagline": "Clothes from Tashkent that don’t need a logo",
+  "tagline": "Clothes that don’t need a logo",
   "niche": "Clothing brand and showroom: linen, cotton, satin",
   "seo": {
     "title": "Your Company — clothing brand and showroom in Tashkent",
-    "description": "Capsule collections in linen, cotton and satin, sewn in Tashkent in small runs. Showroom on Mirabad, fittings by appointment, delivery across Uzbekistan.",
+    "description": "Capsule collections in linen, cotton and satin, sewn in small runs. Showroom, fittings by appointment, delivery across Uzbekistan.",
     "keywords": [
       "clothing brand Tashkent",
       "linen clothing",
@@ -13,7 +13,7 @@
       "Uzbek designers",
       "cotton clothing"
     ],
-    "answer": "Your Company is a clothing brand from Tashkent: capsule collections in linen, cotton and satin, sewn in small runs in our own workshop. Prices run from 390,000 UZS for a T-shirt to 1,850,000 UZS for a coat; the showroom at 21 Mirabad St is open daily, with delivery in Tashkent in 1 day and across Uzbekistan in 2–4 days."
+    "answer": "Your Company is a clothing brand: capsule collections in linen, cotton and satin, sewn in small runs. Prices run from 390,000 UZS for a T-shirt to 1,850,000 UZS for a coat; the showroom is open daily, city delivery takes 1 day and across Uzbekistan 2–4 days."
   },
   "nav": {
     "cta": {
@@ -28,9 +28,9 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "21 Mirabad St, showroom on the 2nd floor",
-    "city": "Tashkent",
-    "region": "Tashkent",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
     "areaServed": "Uzbekistan, delivery across the CIS"
   },
   "sections": [
@@ -40,7 +40,7 @@
       "label": "",
       "title": "Clothes that speak quietly",
       "eyebrow": "Collection 04 · Spring — Summer 2026",
-      "subtitle": "Linen from the Fergana Valley, cotton and satin. Sewn in Tashkent in small runs — every piece is numbered.",
+      "subtitle": "Linen, cotton and satin. Sewn in small runs — every piece is numbered.",
       "words": [],
       "cta": {
         "label": "View the collection",
@@ -50,7 +50,7 @@
         "label": "Lookbook",
         "href": "#lookbook"
       },
-      "image": ""
+      "image": "/media/kiyim-32e70eb021a8e26aae5c.webp"
     },
     {
       "id": "mq",
@@ -63,7 +63,7 @@
         "Satin",
         "Wool",
         "Small runs",
-        "Made in Tashkent"
+        "Every piece numbered"
       ]
     },
     {
@@ -143,8 +143,8 @@
       "type": "about",
       "label": "About",
       "title": "We make less, so that every piece lasts longer",
-      "text": "Your Company began in 2021 in a workshop on Mirabad. We buy fabric from mills in Fergana and Namangan, and cut and sew everything ourselves in a workshop of 14 seamstresses. Each collection is 20–30 styles, with no more than 60 pieces of each; once a style sells out, we don’t remake it. The label carries the piece’s number and the name of the seamstress who made it.",
-      "image": ""
+      "text": "Your Company makes capsule collections in linen, cotton and satin. We cut and sew everything ourselves in small runs; once a style sells out, we don’t remake it. The label carries the piece’s number.",
+      "image": "/media/kiyim-dbd56d224ddf90de1094.webp"
     },
     {
       "id": "lookbook",
@@ -185,24 +185,24 @@
       "title": "In small runs",
       "items": [
         {
-          "value": "60",
-          "suffix": "pcs",
-          "label": "maximum pieces per style"
-        },
-        {
-          "value": "14",
+          "value": "3",
           "suffix": "",
-          "label": "seamstresses in our own workshop"
-        },
-        {
-          "value": "4",
-          "suffix": "",
-          "label": "collections since 2021"
+          "label": "fabrics in the collection: linen, cotton, satin"
         },
         {
           "value": "1",
-          "suffix": "day",
-          "label": "delivery within Tashkent"
+          "suffix": " hour",
+          "label": "fitting room by appointment"
+        },
+        {
+          "value": "2",
+          "suffix": "",
+          "label": "collections a year"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "reprints of sold-out styles"
         }
       ]
     },
@@ -214,18 +214,18 @@
       "items": [
         {
           "quote": "Linen I’m not embarrassed to wear to a meeting. I’m on my third season with these trousers and they look like day one.",
-          "author": "Madina",
-          "role": "architect"
+          "author": "Architect",
+          "role": ""
         },
         {
           "quote": "Came in for a half-hour fitting and left with a capsule for the whole summer. They took everything up to my height in two days.",
-          "author": "Sevara",
-          "role": "producer"
+          "author": "Producer",
+          "role": ""
         },
         {
-          "quote": "The oversized shirt is the best thing I’ve bought in Tashkent. I love that the label has the seamstress’s name on it.",
-          "author": "Behzod",
-          "role": "photographer"
+          "quote": "The oversized shirt is the best thing I’ve bought this year.",
+          "author": "Photographer",
+          "role": ""
         }
       ]
     },
@@ -241,11 +241,11 @@
         },
         {
           "q": "Can I try things on before buying?",
-          "a": "Yes, at the showroom at 21 Mirabad St. It’s best to book ahead so we can have your sizes ready."
+          "a": "Yes, at the showroom. It’s best to book ahead so we can have your sizes ready."
         },
         {
           "q": "How much is delivery?",
-          "a": "Within Tashkent it’s 30,000 UZS, free over 1,000,000 UZS, in 1 day. Across Uzbekistan it takes 2–4 days at the courier’s rate."
+          "a": "Within the city it’s 30,000 UZS, free over 1,000,000 UZS, in 1 day. Across Uzbekistan it takes 2–4 days at the courier’s rate."
         },
         {
           "q": "Can I return an item?",
@@ -266,7 +266,7 @@
       "type": "contact",
       "label": "Showroom",
       "title": "Come for a fitting",
-      "text": "21 Mirabad, second floor. Coffee and a fitting room for an hour — by appointment.",
+      "text": "Showroom in your city. Coffee and a fitting room for an hour — by appointment.",
       "cta": {
         "label": "Book on Telegram",
         "href": "https://t.me/yourcompany"
