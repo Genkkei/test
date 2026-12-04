@@ -123,3 +123,61 @@ export function Vitrine({ children, prev, next }: { children: React.ReactNode; p
     </div>
   )
 }
+
+/** Лупа ювелира: круг увеличивает снимок под курсором; на телефоне медленно плывёт сама. */
+export function Loupe({ src, alt }: { src: string; alt: string }) {
+  const ref = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const lens = el.querySelector<HTMLElement>('.ol-loupe__lens')
+    if (!lens) return
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const set = (x: number, y: number) => {
+      const r = el.getBoundingClientRect()
+      const px = Math.max(0, Math.min(1, x / r.width))
+      const py = Math.max(0, Math.min(1, y / r.height))
+      el.style.setProperty('--lx', `${px * 100}%`)
+      el.style.setProperty('--ly', `${py * 100}%`)
+    }
+    let raf = 0
+    let t0 = performance.now()
+    let manual = false
+    const drift = (now: number) => {
+      if (!manual) {
+        const t = (now - t0) / 1000
+        const r = el.getBoundingClientRect()
+        set(r.width * (0.5 + Math.sin(t * 0.5) * 0.12), r.height * (0.5 + Math.cos(t * 0.37) * 0.1))
+      }
+      raf = requestAnimationFrame(drift)
+    }
+    const move = (e: PointerEvent) => {
+      manual = true
+      const r = el.getBoundingClientRect()
+      set(e.clientX - r.left, e.clientY - r.top)
+    }
+    const leave = () => {
+      manual = false
+      t0 = performance.now()
+    }
+    if (!reduce) raf = requestAnimationFrame(drift)
+    else {
+      el.style.setProperty('--lx', '50%')
+      el.style.setProperty('--ly', '50%')
+    }
+    el.addEventListener('pointermove', move)
+    el.addEventListener('pointerleave', leave)
+    return () => {
+      cancelAnimationFrame(raf)
+      el.removeEventListener('pointermove', move)
+      el.removeEventListener('pointerleave', leave)
+    }
+  }, [])
+  return (
+    <div ref={ref} className="ol-loupe" style={{ ['--src' as string]: `url(${src})` }}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={src} alt={alt} fetchPriority="high" decoding="async" />
+      <span className="ol-loupe__lens" aria-hidden="true" />
+    </div>
+  )
+}

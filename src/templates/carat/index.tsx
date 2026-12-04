@@ -6,7 +6,8 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { Spotlight, Velvet, Vitrine } from './client'
+import { Loupe, Spotlight, Velvet, Vitrine } from './client'
+import { OltinMotion } from './motion'
 import { Jewel } from './jewel'
 
 const tel = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`
@@ -88,6 +89,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         <MobileMenu links={links} cta={site.nav.cta} lang={site.lang} />
       </header>
       <main id="top">{children}</main>
+      <OltinMotion />
       <footer className="crt-footer">
         <span className="crt-mono crt-mono--xl" aria-hidden="true">
           <b>{initials(site.name)}</b>
@@ -126,24 +128,34 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   const t = site.theme
   return (
-    <section id={s.anchor || undefined} className="s s-hero crt-hero">
+    <section id={s.anchor || undefined} className="s s-hero crt-hero ol-hero" data-ol-hero>
       <Velvet colors={[t.bg, t.surface, t.accent, t.fg]} />
-      <div className="crt-hero__inner">
-        <Ring />
+      <div className="crt-hero__inner ol-hero__inner">
+        {s.image ? (
+          <div className="ol-hero__stage">
+            <Loupe src={s.image} alt={s.title || site.name} />
+          </div>
+        ) : (
+          <Ring />
+        )}
         {s.eyebrow ? (
-          <p className="crt-hero__eyebrow" data-reveal="fade" data-delay="0.3">
+          <p className="crt-hero__eyebrow ol-in" style={{ ['--d' as string]: '.8s' }}>
             {s.eyebrow}
           </p>
         ) : null}
-        <h1 className="crt-hero__title" data-split="words" data-delay="0.2">
-          {s.title || site.name}
+        <h1 className="crt-hero__title ol-title" aria-label={s.title || site.name}>
+          {(s.title || site.name).split(' ').map((w, i) => (
+            <span key={i} className="ol-title__w" aria-hidden="true">
+              <span style={{ ['--i' as string]: i }}>{w}</span>
+            </span>
+          ))}
         </h1>
         {s.subtitle ? (
-          <p className="crt-hero__sub" data-reveal="up" data-delay="0.7">
+          <p className="crt-hero__sub ol-in" style={{ ['--d' as string]: '1.4s' }}>
             {s.subtitle}
           </p>
         ) : null}
-        <div className="crt-hero__ctas" data-reveal="up" data-delay="0.85">
+        <div className="crt-hero__ctas ol-in" style={{ ['--d' as string]: '1.55s' }}>
           {s.cta.label ? (
             <a className="crt-btn" href={s.cta.href || '#'} data-magnetic>
               {s.cta.label}
@@ -157,7 +169,7 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
         </div>
       </div>
       {s.words.length ? (
-        <ul className="crt-hero__words" data-reveal="fade" data-delay="1">
+        <ul className="crt-hero__words ol-in" style={{ ['--d' as string]: '1.7s' }}>
           {s.words.map((w) => (
             <li key={w}>{w}</li>
           ))}
@@ -250,8 +262,111 @@ function Gallery({ section: s, site, art }: SectionProps<'gallery'>) {
   )
 }
 
+const kT = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+
+/** Цифры — клейма пробы: оттиск появляется, как штамп на металле. */
+function Stats({ section: s }: SectionProps<'stats'>) {
+  return (
+    <section className="s s-stats ol-hallmarks">
+      <ul className="ol-hallmarks__list">
+        {s.items.map((it, i) => (
+          <li key={i} className="ol-hallmark" data-ol-mark>
+            <span className="ol-hallmark__stamp">
+              <b data-ol-count={it.value}>{it.value}</b>
+              {it.suffix ? <small>{it.suffix}</small> : null}
+            </span>
+            <span className="ol-hallmark__label">{it.label}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+/** На заказ — путь кольца: золотая линия огибает шаги, как ободок. */
+function Process({ section: s }: SectionProps<'process'>) {
+  return (
+    <Sec id={s.anchor} type="process" className="ol-path">
+      <Head label={s.label} title={s.title} center />
+      <ol className="ol-path__list" data-ol-path>
+        {s.items.map((it, i) => (
+          <li key={i} className="ol-path__step" data-ol-step>
+            <span className="ol-path__gem" aria-hidden="true" />
+            <span className="ol-path__no">{['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'][i] ?? i + 1}</span>
+            <h3>{it.title}</h3>
+            <p>{it.text}</p>
+          </li>
+        ))}
+      </ol>
+    </Sec>
+  )
+}
+
+function Testimonials({ section: s }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="ol-stories">
+      <Head label={s.label} title={s.title} center />
+      <div className="ol-stories__list">
+        {s.items.map((it, i) => (
+          <figure key={i} className="ol-story" data-ol-story>
+            <span className="ol-story__q" aria-hidden="true">“</span>
+            <blockquote>{it.quote}</blockquote>
+            <figcaption>
+              {it.author}
+              {it.role ? <span> · {it.role}</span> : null}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="ol-faq">
+      <Head label={s.label} title={s.title} center />
+      <div className="ol-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="ol-faq__item" data-ol-faq>
+            <summary>
+              <span>{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="ol-faq__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Бутик — футляр открывается: крышка поднимается, внутри приглашение на примерку. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-contact ol-case-sec" data-ol-case>
+      <div className="ol-case">
+        <span className="ol-case__lid" aria-hidden="true" />
+        <div className="ol-case__bed">
+          <p className="s__label">{s.label}</p>
+          <h2 className="ol-case__title">{s.title}</h2>
+          {s.text ? <p className="ol-case__text">{s.text}</p> : null}
+          {s.cta.label ? (
+            <a className="crt-btn" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
+          ) : null}
+          <p className="ol-case__note">{kT(site.lang, 'Примерка по записи', 'Yozilish bo‘yicha kiyib ko‘rish', 'Fittings by appointment')}</p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, about: About, works: Works, gallery: Gallery },
+  sections: { hero: Hero, about: About, works: Works, gallery: Gallery, stats: Stats, process: Process, testimonials: Testimonials, faq: Faq, contact: Contact },
 }

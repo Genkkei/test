@@ -17,27 +17,24 @@
     "line": "#2c2621",
     "display": "Cormorant Unicase",
     "body": "Manrope",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "JewelryStore",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 233-77-50",
-    "email": "info@company.uz",
-    "street": "пр. Амира Темура, 107Б, бутик на 1 этаже",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "Ваш город",
     "country": "UZ",
-    "postalCode": "100084",
-    "lat": "41.3385",
-    "lng": "69.2853",
     "hours": [
       "Mo-Sa 10:00-20:00",
       "Su 11:00-18:00"
     ],
     "priceRange": "$$$",
-    "founded": "2009",
-    "areaServed": "Ташкент, доставка по Узбекистану",
+    "areaServed": "Ваш город, доставка по Узбекистану",
     "socials": [
       {
         "name": "Instagram",
@@ -54,18 +51,18 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — ювелирный дом в Ташкенте: кольца и золото на заказ",
+    "title": "«Ваша компания» — ювелирный дом: кольца и золото на заказ",
     "description": "Помолвочные и обручальные кольца, серьги и колье из золота 585 и 750 пробы с бриллиантами. Своя мастерская: изделия на заказ, гравировка, ремонт.",
     "keywords": [
-      "ювелирный магазин Ташкент",
+      "ювелирный магазин",
       "помолвочное кольцо",
-      "обручальные кольца Ташкент",
+      "обручальные кольца",
       "золото 750",
       "ювелир на заказ",
-      "бриллианты Ташкент"
+      "бриллианты"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — ювелирный дом с собственной мастерской в Ташкенте: обручальные кольца из золота 585 пробы от 2 900 000 сум за пару, помолвочные кольца с бриллиантом от 9 500 000 сум, изделие по вашему эскизу — от 3 недель. Каждое изделие с бриллиантом продаётся с сертификатом камня.",
+    "answer": "«Ваша компания» — ювелирный дом с собственной мастерской: обручальные кольца из золота 585 пробы от 2 900 000 сум за пару, помолвочные кольца с бриллиантом от 9 500 000 сум, изделие по вашему эскизу — от 3 недель. Каждое изделие с бриллиантом продаётся с сертификатом камня.",
     "index": true
   },
   "nav": {
@@ -82,7 +79,7 @@
       "anchor": "",
       "label": "",
       "title": "Золото, которое помнит",
-      "eyebrow": "Ювелирный дом · Ташкент · с 2009",
+      "eyebrow": "Ювелирный дом · Ваш город",
       "subtitle": "Помолвочные кольца, коллекции и изделия по вашему эскизу. Каждую вещь собирают и полируют вручную в нашей мастерской за стеной бутика.",
       "words": [
         "Помолвка",
@@ -98,7 +95,7 @@
         "label": "Коллекции",
         "href": "#collections"
       },
-      "image": "https://images.unsplash.com/photo-1647104568641-bd427704384c?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8Z29sZCUyMGpld2VscnklMjBtYWNybyUyMGRhcmt8ZW58MXwwfHx8MTc5NTUxOTMzNHww&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/oltin-03215094ee48dd58ae02.webp"
     },
     {
       "id": "mq",
@@ -129,7 +126,7 @@
           "text": "Золото 585, 50 см.",
           "price": 7524000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1727646798983-9154aa42f6aa?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8Z29sZCUyMGNoYWluJTIwbWFjcm98ZW58MXwyfHx8MTc5NTUxOTMzOHww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-ec22d391e0936e43cc3b.webp",
           "category": "Колье и цепи",
           "badge": "",
           "unit": "шт"
@@ -139,7 +136,7 @@
           "text": "Гравировка бесплатно.",
           "price": 1881000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1635340245676-b097d28a2257?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8N3x8Z29sZCUyMGNoYWluJTIwbWFjcm98ZW58MXwyfHx8MTc5NTUxOTMzOHww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-d1d37c2dbd1d7fb45f17.webp",
           "category": "Колье и цепи",
           "badge": "Хит",
           "unit": "шт"
@@ -149,7 +146,7 @@
           "text": "Золото 585, 18 см.",
           "price": 2673000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1585567656454-a638dd42ad2d?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTN8fGdvbGQlMjBjaGFpbiUyMG1hY3JvfGVufDF8Mnx8fDE3OTU1MTkzMzh8MA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-1bb74ecf1530a92ccb81.webp",
           "category": "Колье и цепи",
           "badge": "",
           "unit": "шт"
@@ -159,7 +156,7 @@
           "text": "Бархат, зеркало.",
           "price": 446000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1784003822973-7c5a6abfb36a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTV8fGpld2VscnklMjBib3glMjB2ZWx2ZXR8ZW58MXwyfHx8MTc5NTUxOTM0Nnww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-238d9f4797f1ccaa89ae.webp",
           "category": "Подарки",
           "badge": "",
           "unit": "шт"
@@ -169,7 +166,7 @@
           "text": "Белое золото 585, сертификат.",
           "price": 14751000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1666372481005-a184009b4be2?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OHx8Z29sZCUyMGpld2VscnklMjBtYWNybyUyMGRhcmt8ZW58MXwwfHx8MTc5NTUxOTMzNHww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-e60e6b3c1f546b918456.webp",
           "category": "Кольца",
           "badge": "Хит",
           "unit": "шт"
@@ -179,7 +176,7 @@
           "text": "Жёлтое золото 585, комфорт-посадка.",
           "price": 9702000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1732869416295-0f308c6689e8?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8Z29sZCUyMGpld2VscnklMjBtYWNybyUyMGRhcmt8ZW58MXwwfHx8MTc5NTUxOTMzNHww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-f9496c373cefb17275a2.webp",
           "category": "Кольца",
           "badge": "",
           "unit": "набор"
@@ -189,7 +186,7 @@
           "text": "Золото 585, фианиты.",
           "price": 2376000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1769151591224-2eee6793b885?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8N3x8Z29sZCUyMGVhcnJpbmdzJTIwbWluaW1hbHxlbnwxfDJ8fHwxNzk1NTE5MzQzfDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-16ae86c8c9f38b60c969.webp",
           "category": "Серьги",
           "badge": "",
           "unit": "набор"
@@ -199,7 +196,7 @@
           "text": "Золото 585, 20 мм.",
           "price": 3069000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1680968921717-4abbbe793bb3?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8Z29sZCUyMGVhcnJpbmdzJTIwbWluaW1hbHxlbnwxfDJ8fHwxNzk1NTE5MzQzfDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-21624cc17ae2f7e58dec.webp",
           "category": "Серьги",
           "badge": "Новинка",
           "unit": "набор"
@@ -212,9 +209,9 @@
       "enabled": true,
       "anchor": "house",
       "label": "Дом",
-      "title": "Семейная мастерская, ставшая домом",
-      "text": "«Ваша компания» начался с одного верстака и двух братьев-ювелиров в старом городе. Сегодня у нас бутик на Амира Темура и мастерская на шесть рабочих мест, где изделие проходит путь от восковой модели до финальной полировки. Камни подбираем лично и показываем под лупой до покупки, а на каждое изделие даём пожизненную бесплатную чистку.",
-      "image": "https://images.unsplash.com/photo-1623365545467-d0f2c7ecd677?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OXx8amV3ZWxlciUyMHdvcmtiZW5jaCUyMHRvb2xzfGVufDF8MHx8fDE3OTU1MTkzNDl8MA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "title": "Мастерская за стеной бутика",
+      "text": "В нашей мастерской изделие проходит путь от восковой модели до финальной полировки. Камни подбираем лично и показываем под лупой до покупки, а на каждое изделие даём пожизненную бесплатную чистку.",
+      "image": "/media/oltin-1dc65019c369b28ebcd6.webp"
     },
     {
       "id": "works",
@@ -227,49 +224,49 @@
         {
           "title": "Samarqand",
           "category": "Кольца",
-          "year": "2026",
+          "year": "",
           "text": "Купола и изразцы старого города в жёлтом золоте 750, ручная гравировка.",
-          "image": "https://images.unsplash.com/photo-1775840909192-beb6649e643d?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8Z29sZCUyMGNoYWluJTIwbWFjcm98ZW58MXwyfHx8MTc5NTUxOTMzOHww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-1b7c0b2fe303fad36a43.webp",
           "href": ""
         },
         {
           "title": "Tong",
           "category": "Помолвка",
-          "year": "2025",
+          "year": "",
           "text": "Классический солитер с бриллиантом от 0,3 карата в шести лапках.",
-          "image": "https://images.unsplash.com/photo-1669579230922-c6dd03ffe3db?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTV8fGdvbGQlMjBjaGFpbiUyMG1hY3JvfGVufDF8Mnx8fDE3OTU1MTkzMzh8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-165e5512a3c7ba7ae5b9.webp",
           "href": ""
         },
         {
           "title": "Atlas",
           "category": "Серьги",
-          "year": "2025",
+          "year": "",
           "text": "Волна шёлка-атласа в розовом золоте, лёгкие на весь день.",
-          "image": "https://images.unsplash.com/photo-1640775967290-221a4545325a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8Z29sZCUyMGNoYWluJTIwbWFjcm98ZW58MXwyfHx8MTc5NTUxOTMzOHww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-cdcd61d57614452f196f.webp",
           "href": ""
         },
         {
           "title": "Lola",
           "category": "Колье",
-          "year": "2024",
+          "year": "",
           "text": "Тюльпан из белого золота с россыпью бриллиантов на тонкой цепи.",
-          "image": "https://images.unsplash.com/photo-1786830375925-cca0f21ec1bc?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fGdvbGQlMjBlYXJyaW5ncyUyMG1pbmltYWx8ZW58MXwyfHx8MTc5NTUxOTM0M3ww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-190f1351475bdba28811.webp",
           "href": ""
         },
         {
           "title": "Ikki",
           "category": "Обручальные",
-          "year": "2024",
+          "year": "",
           "text": "Парные кольца с матовой и полированной гранью и гравировкой внутри.",
-          "image": "https://images.unsplash.com/photo-1707379240697-8a412e2cce84?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTJ8fGdvbGQlMjBlYXJyaW5ncyUyMG1pbmltYWx8ZW58MXwyfHx8MTc5NTUxOTM0M3ww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-143d397e75f9e42941a2.webp",
           "href": ""
         },
         {
           "title": "Meros",
           "category": "Браслеты",
-          "year": "2023",
+          "year": "",
           "text": "Плетение по мотивам бабушкиных браслетов, переосмысленное в 585 пробе.",
-          "image": "https://images.unsplash.com/photo-1695803040167-c97ce89bd2b2?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OXx8Z29sZCUyMGNoYWluJTIwbWFjcm98ZW58MXwyfHx8MTc5NTUxOTMzOHww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/oltin-f18b811d6e052686a577.webp",
           "href": ""
         }
       ]
@@ -324,24 +321,24 @@
       "title": "",
       "items": [
         {
-          "value": "17",
-          "suffix": "",
-          "label": "лет мастерской"
-        },
-        {
-          "value": "6",
-          "suffix": "",
-          "label": "ювелиров за верстаком"
-        },
-        {
           "value": "3",
-          "suffix": " нед.",
+          "suffix": " недели",
           "label": "на изделие по эскизу"
         },
         {
-          "value": "750",
+          "value": "585",
           "suffix": "",
-          "label": "проба для коллекций"
+          "label": "и 750 — проба золота"
+        },
+        {
+          "value": "1",
+          "suffix": "",
+          "label": "мастерская прямо в бутике"
+        },
+        {
+          "value": "0",
+          "suffix": " сум",
+          "label": "чистка изделия — всегда"
         }
       ]
     },
@@ -355,27 +352,27 @@
       "items": [
         {
           "caption": "Эскиз",
-          "image": "https://images.unsplash.com/photo-1674065719169-5ba77e617e60?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8N3x8amV3ZWxlciUyMHdvcmtiZW5jaCUyMHRvb2xzfGVufDF8MHx8fDE3OTU1MTkzNDl8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/oltin-e6e5282f4e594ea7684b.webp"
         },
         {
           "caption": "Восковая модель",
-          "image": "https://images.unsplash.com/photo-1706955008775-c00874bb4d4b?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fGpld2VsZXIlMjB3b3JrYmVuY2glMjB0b29sc3xlbnwxfDB8fHwxNzk1NTE5MzQ5fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/oltin-9223ca861b6b03c4c8da.webp"
         },
         {
           "caption": "Литьё",
-          "image": "https://images.unsplash.com/photo-1782988112531-a189b256440e?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8Z29sZCUyMGpld2VscnklMjBtYWNybyUyMGRhcmt8ZW58MXwwfHx8MTc5NTUxOTMzNHww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/oltin-947bf00de57d853eca7d.webp"
         },
         {
           "caption": "Закрепка камня",
-          "image": "https://images.unsplash.com/photo-1622424751566-d9f68043d404?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTN8fGpld2VsZXIlMjB3b3JrYmVuY2glMjB0b29sc3xlbnwxfDB8fHwxNzk1NTE5MzQ5fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/oltin-58ad3f0551e3a2db31d6.webp"
         },
         {
           "caption": "Полировка",
-          "image": "https://images.unsplash.com/photo-1623304741393-54f6c11c0da6?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTJ8fGpld2VsZXIlMjB3b3JrYmVuY2glMjB0b29sc3xlbnwxfDB8fHwxNzk1NTE5MzQ5fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/oltin-1e4c9c0c18e6838fab4b.webp"
         },
         {
           "caption": "Футляр",
-          "image": "https://images.unsplash.com/photo-1680994330269-993e90deeca3?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8amV3ZWxyeSUyMGJveCUyMHZlbHZldHxlbnwxfDJ8fHwxNzk1NTE5MzQ2fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/oltin-2ebec2f2399ef406a952.webp"
         }
       ]
     },
@@ -415,12 +412,12 @@
       "items": [
         {
           "quote": "Мы принесли старое бабушкино кольцо, и из его золота сделали два обручальных. Внутри выгравировали её почерк — я до сих пор не могу без слёз.",
-          "author": "Дильноза",
+          "author": "Заказчица",
           "role": "обручальные кольца на заказ"
         },
         {
           "quote": "Мне показали четыре бриллианта под лупой и честно сказали, за что я переплачиваю. Кольцо сделали за три недели, ровно к помолвке.",
-          "author": "Тимур",
+          "author": "Заказчик",
           "role": "помолвочное кольцо"
         }
       ]
@@ -548,6 +545,26 @@
     {
       "by": "Florinel ZONE",
       "url": "https://unsplash.com/@florinelzone?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "One91creative",
+      "url": "https://unsplash.com/@one91creative?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Ювелирный дом: настоящее кольцо на тёмном камне, над ним лупа ювелира — увеличивает снимок под курсором; витрина со светом фонаря, ателье, проба золота, примерка по записи.",
+    "label": "Cormorant Garamond",
+    "skeleton": "loupe-over-ring-photo",
+    "signature": "jeweller-loupe-zoom",
+    "sequence": [
+      "velvet",
+      "photo",
+      "loupe",
+      "title",
+      "ctas"
+    ],
+    "ease": "0.22,1,0.36,1",
+    "surface": "velvet-tray",
+    "page": "full"
+  }
 }
