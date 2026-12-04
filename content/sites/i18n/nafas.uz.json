@@ -5,7 +5,7 @@
   "nav": {
     "cta": {
       "label": "Yozilish",
-      "href": "tel:+998712000042"
+      "href": "tel:+998000000000"
     }
   },
   "listing": {
@@ -14,24 +14,24 @@
     "features": []
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkent markazidagi yoga studiyasi va spa",
-    "description": "Xatxa, vinyasa va yoga-nidra, nafas amaliyotlari va spa-marosimlar Nukus ko‘chasida. Birinchi mashg‘ulot — 90 000 so‘m, abonementlar oyiga 600 000 so‘mdan.",
+    "title": "«Sizning kompaniyangiz» — yoga studiyasi va spa",
+    "description": "Xatxa, vinyasa va yoga-nidra, nafas amaliyotlari va spa-marosimlar. Birinchi mashg‘ulot — 90 000 so‘m, abonementlar oyiga 600 000 so‘mdan.",
     "keywords": [
-      "yoga Toshkent",
+      "yoga",
       "yoga studiyasi",
-      "spa Toshkent",
+      "spa",
       "nafas amaliyotlari",
       "boshlovchilar uchun yoga",
-      "massaj Toshkent"
+      "massaj"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentda Nukus ko‘chasi, 54 dagi yoga studiyasi va spa. Bir martalik mashg‘ulot 130 000 so‘m, birinchisi — 90 000 so‘m, 8 mashg‘ulotlik abonement — 600 000 so‘m, cheksiz — oyiga 1 100 000 so‘m. Spa-marosimlar 350 000 so‘mdan. Ish kunlari 7:00 dan 22:00 gacha, dam olish kunlari 8:00 dan 20:00 gacha ochiq."
+    "answer": "«Sizning kompaniyangiz» — yoga studiyasi va spa. Bir martalik mashg‘ulot 130 000 so‘m, birinchisi — 90 000 so‘m, 8 mashg‘ulotlik abonement — 600 000 so‘m, cheksiz — oyiga 1 100 000 so‘m. Spa-marosimlar 350 000 so‘mdan. Ish kunlari 7:00 dan 22:00 gacha, dam olish kunlari 8:00 dan 20:00 gacha ochiq."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Nukus ko‘chasi, 54",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent"
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
+    "areaServed": "Sizning shahringiz"
   },
   "sections": [
     {
@@ -44,7 +44,7 @@
       "words": [],
       "cta": {
         "label": "Birinchi mashg‘ulot — 90 000 so‘m",
-        "href": "tel:+998712000042"
+        "href": "tel:+998000000000"
       },
       "ctaSecondary": {
         "label": "Jadval",
@@ -71,7 +71,7 @@
       "type": "about",
       "label": "Studiya",
       "title": "Biz pozalarni emas, ularda qanday nafas olishni o‘rgatamiz",
-      "text": "Studiya Nukusdagi eski uyning bir qavatini egallaydi: panoramali derazali ikki zal, hammomli spa-xona va choyxona. Yangi boshlovchilarga ehtiyotkorlik bilan yo‘l ko‘rsatamiz, tana holatini kuzatamiz va jarohatlarda muqobil variantlar beramiz. Gilamchalar, pledlar va bolsterlar — studiyaniki, sochiq ham beramiz.",
+      "text": "Studiyada panoramali derazali ikki zal, hammomli spa-xona va choyxona. Yangi boshlovchilarga ehtiyotkorlik bilan yo‘l ko‘rsatamiz, tana holatini kuzatamiz va jarohatlarda muqobil variantlar beramiz. Gilamchalar, pledlar va bolsterlar — studiyaniki, sochiq ham beramiz.",
       "image": ""
     },
     {
@@ -85,17 +85,17 @@
           "items": [
             {
               "name": "07:30 · Ertalabki xatxa",
-              "text": "kunning yumshoq boshlanishi · barcha darajalar · Malika",
+              "text": "kunning yumshoq boshlanishi · barcha darajalar · xatxa ustozi",
               "price": "130 000 so‘m"
             },
             {
               "name": "12:30 · Tushlikdagi yoga",
-              "text": "45 daqiqa · barcha darajalar · Aleksey",
+              "text": "45 daqiqa · barcha darajalar · vinyasa ustozi",
               "price": "100 000 so‘m"
             },
             {
               "name": "19:30 · Vinyasa-flou",
-              "text": "dinamik · o‘rta daraja · Aleksey",
+              "text": "dinamik · o‘rta daraja · vinyasa ustozi",
               "price": "130 000 so‘m"
             }
           ]
@@ -105,17 +105,17 @@
           "items": [
             {
               "name": "08:00 · Pranayama va meditatsiya",
-              "text": "nafas amaliyotlari · barcha darajalar · Zarina",
+              "text": "nafas amaliyotlari · barcha darajalar · pranayama ustozi",
               "price": "120 000 so‘m"
             },
             {
               "name": "19:00 · Bel uchun yoga",
-              "text": "ehtiyotkor · boshlovchilar · Malika",
+              "text": "ehtiyotkor · boshlovchilar · xatxa ustozi",
               "price": "130 000 so‘m"
             },
             {
               "name": "20:30 · Yoga-nidra",
-              "text": "chuqur bo‘shashish · barcha darajalar · Zarina",
+              "text": "chuqur bo‘shashish · barcha darajalar · pranayama ustozi",
               "price": "120 000 so‘m"
             }
           ]
@@ -125,17 +125,17 @@
           "items": [
             {
               "name": "07:30 · Ertalabki xatxa",
-              "text": "barcha darajalar · Malika",
+              "text": "barcha darajalar · xatxa ustozi",
               "price": "130 000 so‘m"
             },
             {
               "name": "18:30 · Boshlovchilar uchun asoslar",
-              "text": "4 mashg‘ulotlik kurs · Aleksey",
+              "text": "4 mashg‘ulotlik kurs · vinyasa ustozi",
               "price": "130 000 so‘m"
             },
             {
               "name": "20:00 · In-yoga",
-              "text": "uzoq ushlab turish · barcha darajalar · Zarina",
+              "text": "uzoq ushlab turish · barcha darajalar · pranayama ustozi",
               "price": "130 000 so‘m"
             }
           ]
@@ -145,12 +145,12 @@
           "items": [
             {
               "name": "08:00 · Vinyasa-flou",
-              "text": "o‘rta daraja · Aleksey",
+              "text": "o‘rta daraja · vinyasa ustozi",
               "price": "130 000 so‘m"
             },
             {
               "name": "19:00 · Muvozanatga urg‘u berilgan xatxa",
-              "text": "barcha darajalar · Malika",
+              "text": "barcha darajalar · xatxa ustozi",
               "price": "130 000 so‘m"
             }
           ]
@@ -160,12 +160,12 @@
           "items": [
             {
               "name": "07:30 · Pranayama va meditatsiya",
-              "text": "barcha darajalar · Zarina",
+              "text": "barcha darajalar · pranayama ustozi",
               "price": "120 000 so‘m"
             },
             {
               "name": "19:30 · Sham yorug‘idagi yoga",
-              "text": "sekin oqim · barcha darajalar · Malika",
+              "text": "sekin oqim · barcha darajalar · xatxa ustozi",
               "price": "150 000 so‘m"
             }
           ]
@@ -175,12 +175,12 @@
           "items": [
             {
               "name": "10:00 · Uzoq amaliyot",
-              "text": "2 soat · o‘rta daraja · Aleksey",
+              "text": "2 soat · o‘rta daraja · vinyasa ustozi",
               "price": "180 000 so‘m"
             },
             {
               "name": "17:00 · Tovushli meditatsiya",
-              "text": "kuylovchi kosalar · barcha darajalar · Zarina",
+              "text": "kuylovchi kosalar · barcha darajalar · pranayama ustozi",
               "price": "150 000 so‘m"
             }
           ]
@@ -190,12 +190,12 @@
           "items": [
             {
               "name": "10:00 · Oilaviy yoga",
-              "text": "6 yoshdan bolalar ota-onasi bilan · Malika",
+              "text": "6 yoshdan bolalar ota-onasi bilan · xatxa ustozi",
               "price": "ikki kishi uchun 180 000 so‘m"
             },
             {
               "name": "18:00 · In-yoga va nidra",
-              "text": "barcha darajalar · Zarina",
+              "text": "barcha darajalar · pranayama ustozi",
               "price": "130 000 so‘m"
             }
           ]
@@ -284,18 +284,18 @@
       "title": "Amaliyotni kim olib boradi",
       "items": [
         {
-          "name": "Malika Azimova",
-          "role": "xatxa, bel uchun yoga · 8 yillik o‘qituvchilik",
+          "name": "Xatxa ustozi",
+          "role": "xatxa, bel uchun yoga",
           "image": ""
         },
         {
-          "name": "Aleksey Pak",
-          "role": "vinyasa, uzoq amaliyotlar · 6 yil",
+          "name": "Vinyasa ustozi",
+          "role": "vinyasa, uzoq amaliyotlar",
           "image": ""
         },
         {
-          "name": "Zarina Xasanova",
-          "role": "pranayama, nidra, in · 10 yil",
+          "name": "Pranayama ustozi",
+          "role": "pranayama, nidra, in",
           "image": ""
         }
       ]
@@ -308,13 +308,13 @@
       "items": [
         {
           "quote": "Beli og‘riydigan va eplay olmayman deb qo‘rqib kelgandim. Ikki oydan keyin vinyasaga qatnayapman va boshimda budilnik jiringlamasdan uxlayapman.",
-          "author": "Dilfuza",
-          "role": "2023-yildan beri shug‘ullanadi"
+          "author": "Shogird",
+          "role": ""
         },
         {
           "quote": "Seshanba kungi yoga-nidra — haftamda bo‘lgan eng yaxshi narsa. Bu telefon kerak bo‘lmaydigan yagona soat.",
-          "author": "Timur",
-          "role": "«Cheksiz» abonementi"
+          "author": "Shogird",
+          "role": "«Cheksiz» abonement"
         }
       ]
     },
@@ -338,7 +338,7 @@
         },
         {
           "q": "Oldindan yozilish kerakmi?",
-          "a": "Ha, guruhlar o‘n ikki kishigacha. +998 71 200-00-42 telefoni yoki Telegram orqali yoziling; 4 soat oldin bepul bekor qilish mumkin."
+          "a": "Ha, guruhlar o‘n ikki kishigacha. +998 00 000-00-00 telefoni yoki Telegram orqali yoziling; 4 soat oldin bepul bekor qilish mumkin."
         },
         {
           "q": "Mashg‘ulot qancha turadi?",
@@ -355,10 +355,10 @@
       "type": "contact",
       "label": "Kontaktlar",
       "title": "Nafas olgani keling",
-      "text": "Nukus, 54, ikkinchi qavat. Kirish hovli tomondan, yaqinida bepul avtoturargoh bor.",
+      "text": "Sizning manzilingiz. Kirish hovli tomondan, yaqinida bepul avtoturargoh bor.",
       "cta": {
         "label": "Mashg‘ulotga yozilish",
-        "href": "tel:+998712000042"
+        "href": "tel:+998000000000"
       }
     }
   ]

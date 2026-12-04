@@ -5,7 +5,7 @@
   "nav": {
     "cta": {
       "label": "Book a class",
-      "href": "tel:+998712000042"
+      "href": "tel:+998000000000"
     }
   },
   "listing": {
@@ -14,24 +14,24 @@
     "features": []
   },
   "seo": {
-    "title": "Your Company — yoga studio and spa in central Tashkent",
-    "description": "Hatha, vinyasa and yoga nidra, breathing practices and spa rituals on Nukus St. Your first class is 90,000 UZS, memberships from 600,000 UZS a month.",
+    "title": "Your Company — yoga studio and spa",
+    "description": "Hatha, vinyasa and yoga nidra, breathing practices and spa rituals. Your first class is 90,000 UZS, memberships from 600,000 UZS a month.",
     "keywords": [
-      "yoga Tashkent",
+      "yoga",
       "yoga studio",
-      "spa Tashkent",
+      "spa",
       "breathing practices",
       "yoga for beginners",
-      "massage Tashkent"
+      "massage"
     ],
-    "answer": "Your Company is a yoga studio and spa at 54 Nukus St in Tashkent. A drop-in class costs 130,000 UZS, the first class 90,000 UZS, an 8-class pass 600,000 UZS, unlimited 1,100,000 UZS a month. Spa rituals from 350,000 UZS. Open on weekdays 7:00–22:00, weekends 8:00–20:00."
+    "answer": "Your Company is a yoga studio and spa. A drop-in class costs 130,000 UZS, the first class 90,000 UZS, an 8-class pass 600,000 UZS, unlimited 1,100,000 UZS a month. Spa rituals from 350,000 UZS. Open on weekdays 7:00–22:00, weekends 8:00–20:00."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "54 Nukus St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent"
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
+    "areaServed": "Your city"
   },
   "sections": [
     {
@@ -44,7 +44,7 @@
       "words": [],
       "cta": {
         "label": "First class — 90,000 UZS",
-        "href": "tel:+998712000042"
+        "href": "tel:+998000000000"
       },
       "ctaSecondary": {
         "label": "Timetable",
@@ -71,7 +71,7 @@
       "type": "about",
       "label": "The studio",
       "title": "We don’t teach poses — we teach how to breathe in them",
-      "text": "The studio takes up a floor of an old house on Nukus St: two halls with panoramic windows, a spa room with a hammam and a tea room. We guide beginners with care, watch alignment and offer modifications for injuries. Mats, blankets and bolsters are provided, and we’ll give you a towel too.",
+      "text": "The studio has two halls with panoramic windows, a spa room with a hammam and a tea room. We guide beginners with care, watch alignment and offer modifications for injuries. Mats, blankets and bolsters are provided, and we’ll give you a towel too.",
       "image": ""
     },
     {
@@ -85,17 +85,17 @@
           "items": [
             {
               "name": "07:30 · Morning hatha",
-              "text": "a gentle start to the day · all levels · Malika",
+              "text": "a gentle start to the day · all levels · hatha teacher",
               "price": "130,000 UZS"
             },
             {
               "name": "12:30 · Lunchtime yoga",
-              "text": "45 minutes · all levels · Alexey",
+              "text": "45 minutes · all levels · vinyasa teacher",
               "price": "100,000 UZS"
             },
             {
               "name": "19:30 · Vinyasa flow",
-              "text": "dynamic · intermediate · Alexey",
+              "text": "dynamic · intermediate · vinyasa teacher",
               "price": "130,000 UZS"
             }
           ]
@@ -105,17 +105,17 @@
           "items": [
             {
               "name": "08:00 · Pranayama and meditation",
-              "text": "breathing practices · all levels · Zarina",
+              "text": "breathing practices · all levels · pranayama teacher",
               "price": "120,000 UZS"
             },
             {
               "name": "19:00 · Yoga for the back",
-              "text": "gentle · beginners · Malika",
+              "text": "gentle · beginners · hatha teacher",
               "price": "130,000 UZS"
             },
             {
               "name": "20:30 · Yoga nidra",
-              "text": "deep relaxation · all levels · Zarina",
+              "text": "deep relaxation · all levels · pranayama teacher",
               "price": "120,000 UZS"
             }
           ]
@@ -125,17 +125,17 @@
           "items": [
             {
               "name": "07:30 · Morning hatha",
-              "text": "all levels · Malika",
+              "text": "all levels · hatha teacher",
               "price": "130,000 UZS"
             },
             {
               "name": "18:30 · Foundations for beginners",
-              "text": "a 4-class course · Alexey",
+              "text": "a 4-class course · vinyasa teacher",
               "price": "130,000 UZS"
             },
             {
               "name": "20:00 · Yin yoga",
-              "text": "long holds · all levels · Zarina",
+              "text": "long holds · all levels · pranayama teacher",
               "price": "130,000 UZS"
             }
           ]
@@ -145,12 +145,12 @@
           "items": [
             {
               "name": "08:00 · Vinyasa flow",
-              "text": "intermediate · Alexey",
+              "text": "intermediate · vinyasa teacher",
               "price": "130,000 UZS"
             },
             {
               "name": "19:00 · Hatha with a focus on balance",
-              "text": "all levels · Malika",
+              "text": "all levels · hatha teacher",
               "price": "130,000 UZS"
             }
           ]
@@ -160,12 +160,12 @@
           "items": [
             {
               "name": "07:30 · Pranayama and meditation",
-              "text": "all levels · Zarina",
+              "text": "all levels · pranayama teacher",
               "price": "120,000 UZS"
             },
             {
               "name": "19:30 · Candlelight yoga",
-              "text": "slow flow · all levels · Malika",
+              "text": "slow flow · all levels · hatha teacher",
               "price": "150,000 UZS"
             }
           ]
@@ -175,12 +175,12 @@
           "items": [
             {
               "name": "10:00 · Long practice",
-              "text": "2 hours · intermediate · Alexey",
+              "text": "2 hours · intermediate · vinyasa teacher",
               "price": "180,000 UZS"
             },
             {
               "name": "17:00 · Sound meditation",
-              "text": "singing bowls · all levels · Zarina",
+              "text": "singing bowls · all levels · pranayama teacher",
               "price": "150,000 UZS"
             }
           ]
@@ -190,12 +190,12 @@
           "items": [
             {
               "name": "10:00 · Family yoga",
-              "text": "children from 6 with a parent · Malika",
+              "text": "children from 6 with a parent · hatha teacher",
               "price": "180,000 UZS for two"
             },
             {
               "name": "18:00 · Yin yoga and nidra",
-              "text": "all levels · Zarina",
+              "text": "all levels · pranayama teacher",
               "price": "130,000 UZS"
             }
           ]
@@ -284,18 +284,18 @@
       "title": "Who leads the practice",
       "items": [
         {
-          "name": "Malika Azimova",
-          "role": "hatha, yoga for the back · 8 years of teaching",
+          "name": "Hatha teacher",
+          "role": "hatha, yoga for the back",
           "image": ""
         },
         {
-          "name": "Alexey Pak",
-          "role": "vinyasa, long practices · 6 years",
+          "name": "Vinyasa teacher",
+          "role": "vinyasa, long practices",
           "image": ""
         },
         {
-          "name": "Zarina Khasanova",
-          "role": "pranayama, nidra, yin · 10 years",
+          "name": "Pranayama teacher",
+          "role": "pranayama, nidra, yin",
           "image": ""
         }
       ]
@@ -308,12 +308,12 @@
       "items": [
         {
           "quote": "I came with a bad lower back and a fear that I wouldn’t manage. Two months later I go to vinyasa and sleep without an alarm going off in my head.",
-          "author": "Dilfuza",
-          "role": "practising since 2023"
+          "author": "Student",
+          "role": ""
         },
         {
           "quote": "Yoga nidra on Tuesdays is the best thing that has happened to my week. It’s the only hour when I don’t need my phone.",
-          "author": "Timur",
+          "author": "Student",
           "role": "Unlimited membership"
         }
       ]
@@ -338,7 +338,7 @@
         },
         {
           "q": "Do I need to book in advance?",
-          "a": "Yes, groups are up to twelve people. Book by phone +998 71 200-00-42 or on Telegram; you can cancel free of charge up to 4 hours before."
+          "a": "Yes, groups are up to twelve people. Book by phone +998 00 000-00-00 or on Telegram; you can cancel free of charge up to 4 hours before."
         },
         {
           "q": "How much is a class?",
@@ -355,10 +355,10 @@
       "type": "contact",
       "label": "Contacts",
       "title": "Come and breathe",
-      "text": "54 Nukus St, second floor. Entrance from the courtyard, free parking nearby.",
+      "text": "Your address. Entrance from the courtyard, free parking nearby.",
       "cta": {
         "label": "Book a class",
-        "href": "tel:+998712000042"
+        "href": "tel:+998000000000"
       }
     }
   ]
