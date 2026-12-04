@@ -18,23 +18,23 @@
     "thanks": ""
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentda metallni lazer bilan kesish",
+    "title": "«Sizning kompaniyangiz» — metallni lazer bilan kesish",
     "description": "Chizmalaringiz bo‘yicha po‘lat, zanglamas po‘lat va kortenni lazer bilan kesish. Dekorativ panno, gultuvak, peshlavha va to‘siqlar. Hisob bir soatda, tayyorlash 1 kundan.",
     "keywords": [
-      "metallni lazer bilan kesish Toshkent",
+      "metallni lazer bilan kesish",
       "korten",
       "metall dekorativ panellar",
       "metall peshlavhalar",
       "korten gultuvaklar"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi Kichik Xalqa yo‘li, 7 da joylashgan lazer kesish sexi. DXF chizmalar bo‘yicha 20 mm gacha po‘lat, 10 mm gacha zanglamas po‘lat va kortenni kesamiz: kesish metri 8 000 so‘mdan, korten panno har m² 1 800 000 so‘mdan, gultuvaklar 650 000 so‘mdan. Hisobni bir soat ichida yuboramiz, oddiy detallar ertasi kuni tayyor."
+    "answer": "«Sizning kompaniyangiz» — lazer kesish sexi. DXF chizmalar bo‘yicha 20 mm gacha po‘lat, 10 mm gacha zanglamas po‘lat va kortenni kesamiz: kesish metri 8 000 so‘mdan, korten panno har m² 1 800 000 so‘mdan, gultuvaklar 650 000 so‘mdan. Hisobni bir soat ichida yuboramiz, oddiy detallar ertasi kuni tayyor."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Kichik Xalqa yo‘li, 7",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent va butun O‘zbekiston",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
+    "areaServed": "Shahringiz va butun O‘zbekiston",
     "socials": [
       {
         "name": "Instagram"
@@ -145,7 +145,7 @@
         {
           "title": "Restoran fasad ekrani",
           "category": "Korten",
-          "year": "2025",
+          "year": "",
           "text": "24 m² yoritilgan girih naqsh.",
           "image": "",
           "href": ""
@@ -153,7 +153,7 @@
         {
           "title": "Biznes-markaz uchun gultuvaklar",
           "category": "Gultuvak",
-          "year": "2025",
+          "year": "",
           "text": "Perimetri teshikli 36 ta gultuvak.",
           "image": "",
           "href": ""
@@ -161,7 +161,7 @@
         {
           "title": "Qahvaxonadagi to‘siq",
           "category": "Interyer",
-          "year": "2025",
+          "year": "",
           "text": "RAL 9005 kukunli bo‘yoqli rombchalar.",
           "image": "",
           "href": ""
@@ -169,7 +169,7 @@
         {
           "title": "Xususiy uy panjarasi",
           "category": "To‘siq",
-          "year": "2024",
+          "year": "",
           "text": "To‘lqinlar, har biri 2 metrlik 18 seksiya.",
           "image": "",
           "href": ""
@@ -177,7 +177,7 @@
         {
           "title": "Mehmonxona lobbisi uchun chiroqlar",
           "category": "Yorug‘lik",
-          "year": "2024",
+          "year": "",
           "text": "Asalari ini naqshli 12 abajur.",
           "image": "",
           "href": ""
@@ -185,7 +185,7 @@
         {
           "title": "Barbershop peshlavhasi",
           "category": "Peshlavha",
-          "year": "2024",
+          "year": "",
           "text": "Kontrajur yoritilgan hajmli harflar.",
           "image": "",
           "href": ""
@@ -256,18 +256,18 @@
       "items": [
         {
           "quote": "Juma kuni kechqurun fayl yubordik — shanba kuni 40 ta detalni oldik, barcha o‘lchamlar mos keldi.",
-          "author": "Baxtiyor",
-          "role": "mebel ustaxonasi"
+          "author": "Mebel ustaxonasi",
+          "role": ""
         },
         {
           "quote": "Panno qiyshaymasligi uchun naqshni korten qalinligiga moslashga yordam berishdi. Fasad narxidan qimmatroq ko‘rinadi.",
-          "author": "Madina",
-          "role": "arxitektor"
+          "author": "Arxitektor",
+          "role": ""
         },
         {
           "quote": "Terassa uchun gultuvak buyurtma qildik: choklar tekis, zang chiroyli va bo‘yamaydi.",
-          "author": "Oleg",
-          "role": "restoran egasi"
+          "author": "Restoran egasi",
+          "role": ""
         }
       ]
     },
@@ -295,7 +295,7 @@
         },
         {
           "q": "Boshqa shaharlarga yetkazasizmi?",
-          "a": "Ha, butun O‘zbekiston bo‘ylab transport kompaniyalari orqali yuboramiz; Toshkent bo‘ylab yetkazish 100 000 so‘mdan."
+          "a": "Ha, butun O‘zbekiston bo‘ylab transport kompaniyalari orqali yuboramiz; shahar bo‘ylab yetkazish 100 000 so‘mdan."
         }
       ]
     },

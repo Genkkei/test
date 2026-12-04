@@ -18,23 +18,23 @@
     "thanks": ""
   },
   "seo": {
-    "title": "Your Company — laser metal cutting in Tashkent",
+    "title": "Your Company — laser metal cutting",
     "description": "Laser cutting of steel, stainless and Corten to your drawings. Decorative panels, planters, signs and screens. A quote within an hour, production from one day.",
     "keywords": [
-      "laser cutting Tashkent",
+      "laser cutting",
       "Corten steel",
       "decorative metal panels",
       "metal signs",
       "Corten planters"
     ],
-    "answer": "Your Company is a laser-cutting shop at 7 Kichik Khalka Yuli Street, Tashkent. We cut steel up to 20 mm, stainless up to 10 mm and Corten from DXF drawings: cutting from 8,000 sum per metre, Corten panels from 1,800,000 sum per m², planters from 650,000 sum. Quotes arrive within an hour and simple parts are ready the next day."
+    "answer": "Your Company is a laser-cutting shop. We cut steel up to 20 mm, stainless up to 10 mm and Corten from DXF drawings: cutting from 8,000 sum per metre, Corten panels from 1,800,000 sum per m², planters from 650,000 sum. Quotes arrive within an hour and simple parts are ready the next day."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "7 Kichik Khalka Yuli St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent and all of Uzbekistan",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
+    "areaServed": "Your city and all of Uzbekistan",
     "socials": [
       {
         "name": "Instagram"
@@ -145,7 +145,7 @@
         {
           "title": "Restaurant façade screen",
           "category": "Corten",
-          "year": "2025",
+          "year": "",
           "text": "24 m² of backlit girih pattern.",
           "image": "",
           "href": ""
@@ -153,7 +153,7 @@
         {
           "title": "Planters for an office centre",
           "category": "Planters",
-          "year": "2025",
+          "year": "",
           "text": "36 planters perforated around the rim.",
           "image": "",
           "href": ""
@@ -161,7 +161,7 @@
         {
           "title": "Coffee shop partition",
           "category": "Interior",
-          "year": "2025",
+          "year": "",
           "text": "Diamonds in RAL 9005 powder coat.",
           "image": "",
           "href": ""
@@ -169,7 +169,7 @@
         {
           "title": "Private house fence",
           "category": "Fencing",
-          "year": "2024",
+          "year": "",
           "text": "Waves, 18 sections of 2 metres.",
           "image": "",
           "href": ""
@@ -177,7 +177,7 @@
         {
           "title": "Hotel lobby lamps",
           "category": "Lighting",
-          "year": "2024",
+          "year": "",
           "text": "Twelve shades with a honeycomb pattern.",
           "image": "",
           "href": ""
@@ -185,7 +185,7 @@
         {
           "title": "Barbershop sign",
           "category": "Signage",
-          "year": "2024",
+          "year": "",
           "text": "Halo-lit 3D letters.",
           "image": "",
           "href": ""
@@ -256,18 +256,18 @@
       "items": [
         {
           "quote": "We sent the file on Friday evening and collected 40 parts on Saturday, every dimension spot on.",
-          "author": "Bakhtiyor",
-          "role": "furniture workshop"
+          "author": "Furniture workshop",
+          "role": ""
         },
         {
           "quote": "They helped adapt the pattern to the Corten thickness so the panel would not warp. The façade looks pricier than it was.",
-          "author": "Madina",
-          "role": "architect"
+          "author": "Architect",
+          "role": ""
         },
         {
           "quote": "We ordered planters for the terrace: clean welds, a handsome rust that does not stain.",
-          "author": "Oleg",
-          "role": "restaurateur"
+          "author": "Restaurant owner",
+          "role": ""
         }
       ]
     },
@@ -295,7 +295,7 @@
         },
         {
           "q": "Do you deliver to other cities?",
-          "a": "Yes, we ship across Uzbekistan by courier companies; delivery within Tashkent starts at 100,000 sum."
+          "a": "Yes, we ship across Uzbekistan by courier companies; delivery within the city starts at 100,000 sum."
         }
       ]
     },
