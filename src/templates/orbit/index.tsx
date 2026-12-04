@@ -2,10 +2,11 @@ import type { Site } from '@/lib/schema'
 import { Logo } from '@/components/brand/Logo'
 import { MobileMenu } from '@/motion/widgets'
 import { Head, Shell as Sec, humanHours } from '@/components/sections'
-import { navLinks, type SectionProps, type TemplateDef } from '../types'
+import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { Terminal } from './client'
+import { Media } from '@/motion/art'
+import { KodMotion } from './motion'
 
 /*
  * КОД — школа программирования в духе Stripe Press, Linear и freeCodeCamp: тёмное полотно в точку,
@@ -57,6 +58,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </header>
       <main id="top">{children}</main>
+      <KodMotion />
       <footer className="orbit-footer">
         <div className="orbit-footer__inner">
           <p className="orbit-footer__word" aria-hidden="true">
@@ -116,31 +118,54 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+const T = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+
+/*
+ * Первый экран — код компилируется в интерфейс (отпечаток kodakademiya): в редакторе строка за строкой
+ * печатается компонент, рядом из него собирается карточка урока с кнопкой. Печать — CSS steps() по ширине
+ * в символах с первой отрисовки, без скрипта; прокрутка — GSAP (motion.tsx).
+ */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const btn = s.cta.label || T(site.lang, 'Записаться', 'Yozilish', 'Sign up')
+  const card = T(site.lang, 'Первый урок', 'Birinchi dars', 'First lesson')
+  const code: [string, string][] = [
+    ['k', "import { Card, Button } from './ui'"],
+    ['', ''],
+    ['k', 'export function Lesson() {'],
+    ['', '  return ('],
+    ['t', `    <Card title="${card}">`],
+    ['t', `      <Button>${btn}</Button>`],
+    ['t', '    </Card>'],
+    ['', '  )'],
+    ['k', '}'],
+  ]
+  let delay = 0.5
   return (
-    <section id={s.anchor || undefined} className="s s-hero orbit-hero">
-      <div className="orbit-rings" aria-hidden="true">
-        <i />
-        <i />
-        <i />
-        <b />
-      </div>
+    <section id={s.anchor || undefined} className="s s-hero orbit-hero kd-hero" data-kd-hero>
+      {s.image ? (
+        <div className="kd-hero__bg" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+        </div>
+      ) : null}
       <div className="orbit-hero__inner">
         <div className="orbit-hero__copy">
           {s.eyebrow ? (
-            <p className="orbit-eyebrow" data-reveal="fade">
+            <p className="orbit-eyebrow kd-in">
               <span>//</span> {s.eyebrow}
             </p>
           ) : null}
-          <h1 className="orbit-hero__title" data-split="words">
-            {s.title || site.name}
+          <h1 className="orbit-hero__title kd-title" aria-label={s.title || site.name}>
+            {(s.title || site.name).split(' ').map((w, i, arr) => (
+              <span key={i} className="kd-title__mask" aria-hidden="true">
+                <span className={i === arr.length - 1 ? 'kd-title__last' : undefined} style={{ ['--i' as string]: i }}>
+                  {w}
+                </span>
+              </span>
+            ))}
           </h1>
-          {s.subtitle ? (
-            <p className="orbit-hero__sub" data-reveal="up" data-delay="0.45">
-              {s.subtitle}
-            </p>
-          ) : null}
-          <div className="orbit-hero__ctas" data-reveal="up" data-delay="0.6">
+          {s.subtitle ? <p className="orbit-hero__sub kd-in kd-in--2">{s.subtitle}</p> : null}
+          <div className="orbit-hero__ctas kd-in kd-in--3">
             {s.cta.label ? (
               <a className="orbit-btn" href={s.cta.href || '#'} data-magnetic>
                 {s.cta.label} <span aria-hidden="true">→</span>
@@ -153,19 +178,68 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
             ) : null}
           </div>
         </div>
-        {s.words.length ? (
-          <div className="orbit-term" data-reveal="scale" data-delay="0.3">
-            <div className="orbit-term__bar" aria-hidden="true">
+        <div className="kd-stage" aria-hidden="true">
+          <div className="orbit-term kd-editor">
+            <div className="orbit-term__bar">
               <i />
               <i />
               <i />
-              <span>zsh — {site.slug}</span>
+              <span>Lesson.tsx</span>
             </div>
-            <Terminal lines={s.words} done={pick(site.lang, { ru: 'готово', uz: 'tayyor', en: 'done' })} />
+            <pre className="kd-code">
+              {code.map(([kind, line], i) => {
+                const d = delay
+                delay += Math.max(0.08, line.length * 0.012) + 0.03
+                return (
+                  <span key={i} className="kd-line">
+                    <span className="ln">{i + 1}</span>
+                    <span className={`kd-type kd-type--${kind || 'p'}`} style={{ ['--n' as string]: line.length, ['--d' as string]: `${d.toFixed(2)}s`, ['--t' as string]: `${Math.max(0.08, line.length * 0.012).toFixed(2)}s` }}>
+                      {line || ' '}
+                    </span>
+                  </span>
+                )
+              })}
+            </pre>
           </div>
-        ) : null}
+          <div className="kd-preview" style={{ ['--d' as string]: `${(delay + 0.1).toFixed(2)}s` }}>
+            <p className="kd-preview__bar">localhost:3000</p>
+            <div className="kd-preview__card">
+              <p className="kd-preview__k">{T(site.lang, 'Курс', 'Kurs', 'Course')} · 01</p>
+              <p className="kd-preview__t">{card}</p>
+              <span className="kd-preview__btn">{btn}</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
+  )
+}
+
+/** О школе — pull request: снимок, описание, добавленные строки загораются за прокруткой. */
+function About({ section: s, site, art }: SectionProps<'about'>) {
+  const parts = s.text.split(/(?<=[.!?])\s+/).filter(Boolean)
+  return (
+    <Sec id={s.anchor} type="about" className="kd-about">
+      <Head label={s.label} title={s.title} />
+      <div className="kd-pr">
+        <figure className="kd-pr__media" data-kd-media>
+          <Media src={s.image} alt={s.title || site.name} seed={`${site.slug}-about`} colors={palette(site)} kind={art} className="media" />
+        </figure>
+        <div className="kd-pr__diff">
+          <p className="kd-pr__head">
+            <span className="kd-pr__badge">{T(site.lang, 'Открыт', 'Ochiq', 'Open')}</span>
+            README.md <span className="tk-c">+{parts.length} −0</span>
+          </p>
+          {parts.map((p, i) => (
+            <p key={i} className="kd-pr__add" data-kd-add>
+              <span className="ln">{i + 1}</span>
+              <span className="kd-pr__plus">+</span>
+              <span>{p}</span>
+            </p>
+          ))}
+        </div>
+      </div>
+    </Sec>
   )
 }
 
@@ -187,7 +261,7 @@ function Services({ section: s, site }: SectionProps<'services'>) {
       </Head>
       <div className="orbit-courses">
         {s.items.map((it, i) => (
-          <article key={i} className="orbit-course" data-reveal="up" data-delay={String((i % 2) * 0.08)}>
+          <article key={i} className="orbit-course" data-kd-course>
             <p className="orbit-course__file">
               <i aria-hidden="true" />
               course-{String(i + 1).padStart(2, '0')}.ts
@@ -241,9 +315,10 @@ function Process({ section: s }: SectionProps<'process'>) {
   return (
     <Sec id={s.anchor} type="process" className="orbit-log-sec">
       <Head label={s.label} title={s.title} />
-      <ol className="orbit-log">
+      <ol className="orbit-log" data-kd-log>
+        <i className="kd-branch" aria-hidden="true" />
         {s.items.map((it, i) => (
-          <li key={i} className="orbit-commit" data-reveal="left" data-delay={String(i * 0.12)}>
+          <li key={i} className="orbit-commit" data-kd-commit>
             <span className="orbit-commit__dot" aria-hidden="true" />
             <p className="orbit-commit__meta">
               <span className="tk-n">{hash(it.title + i)}</span> <span className="orbit-commit__branch">{i === s.items.length - 1 ? 'main' : `step-${i + 1}`}</span>
@@ -264,9 +339,9 @@ function Stats({ section: s }: SectionProps<'stats'>) {
       <Head label={s.label} title={s.title} />
       <dl className="orbit-stats">
         {s.items.map((it, i) => (
-          <div key={i} className="orbit-stat" data-reveal="up" data-delay={String(i * 0.08)}>
+          <div key={i} className="orbit-stat" data-kd-stat>
             <dd>
-              <span data-count>{it.value}</span>
+              <span data-kd-count={it.value}>{it.value}</span>
               {it.suffix ? <small>{it.suffix}</small> : null}
             </dd>
             <span className="orbit-stat__bar" aria-hidden="true" style={{ ['--w' as string]: `${30 + ((i * 23) % 60)}%` }} />
@@ -278,8 +353,155 @@ function Stats({ section: s }: SectionProps<'stats'>) {
   )
 }
 
+/** Оплата — пакеты: имя@версия, как в package.json; рекомендуемый подсвечен. */
+function Pricing({ section: s }: SectionProps<'pricing'>) {
+  return (
+    <Sec id={s.anchor} type="pricing" className="kd-pricing">
+      <Head label={s.label} title={s.title} />
+      <div className="kd-pkgs">
+        {s.items.map((it, i) => (
+          <article key={i} className={`kd-pkg${it.featured ? ' is-featured' : ''}`} data-kd-pkg>
+            <p className="kd-pkg__name">
+              <span className="tk-k">npm i</span> plan-{i + 1}
+              <span className="tk-c">@{it.featured ? 'latest' : `1.${i}.0`}</span>
+            </p>
+            <h3>{it.name}</h3>
+            <p className="kd-pkg__price">
+              {it.price}
+              {it.period ? <small>{it.period}</small> : null}
+            </p>
+            <ul>
+              {it.features.map((f, j) => (
+                <li key={j}>
+                  <span className="tk-s">✓</span> {f}
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Менторы — участники репозитория: идентикон из имени, роль, стек; карточки встают по очереди. */
+function Team({ section: s }: SectionProps<'team'>) {
+  return (
+    <Sec id={s.anchor} type="team" className="kd-team">
+      <Head label={s.label} title={s.title} />
+      <ul className="kd-contrib">
+        {s.items.map((it, i) => {
+          const h = parseInt(hash(it.name + i), 16)
+          return (
+            <li key={i} className="kd-contrib__item" data-kd-contrib>
+              <span className="kd-ident" aria-hidden="true" style={{ ['--h' as string]: h % 360 }}>
+                {Array.from({ length: 25 }, (_, k) => {
+                  const col = k % 5
+                  const row = Math.floor(k / 5)
+                  const c = col > 2 ? 4 - col : col
+                  const on = (h >> (row * 3 + c)) & 1
+                  return <i key={k} className={on ? 'on' : ''} />
+                })}
+              </span>
+              <h3>{it.name}</h3>
+              <p className="tk-c">{it.role}</p>
+            </li>
+          )
+        })}
+      </ul>
+    </Sec>
+  )
+}
+
+/** Отзывы — комментарии код-ревью: «Approved», цитата, автор. */
+function Testimonials({ section: s, site }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="kd-reviews">
+      <Head label={s.label} title={s.title} />
+      <div className="kd-review__list">
+        {s.items.map((it, i) => (
+          <figure key={i} className="kd-review" data-kd-review>
+            <p className="kd-review__head">
+              <span className="kd-review__ok">✓ {T(site.lang, 'Одобрено', 'Tasdiqlandi', 'Approved')}</span>
+              <span>{it.author}</span>
+              {it.role ? <span className="tk-c">· {it.role}</span> : null}
+            </p>
+            <blockquote>{it.quote}</blockquote>
+          </figure>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Вопросы — README: заголовки «##», ответ раскрывается по высоте. */
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="kd-faq">
+      <Head label={s.label} title={s.title} />
+      <div className="kd-readme">
+        <p className="kd-readme__file">FAQ.md</p>
+        {s.items.map((it, i) => (
+          <details key={i} className="kd-readme__item" data-kd-faq>
+            <summary>
+              <span className="tk-c">##</span>
+              <span>{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="kd-readme__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Пробный урок — терминал: команда набирается за прокруткой, вывод — приглашение и кнопка. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  const b = site.business
+  return (
+    <Sec id={s.anchor} type="contact" className="kd-contact">
+      <div className="kd-contact__grid">
+        <div>
+          <Head label={s.label} title={s.title} />
+          {s.text ? <p className="s__intro kd-contact__text">{s.text}</p> : null}
+        </div>
+        <div className="orbit-term kd-run" data-kd-run>
+          <div className="orbit-term__bar">
+            <i />
+            <i />
+            <i />
+            <span>zsh</span>
+          </div>
+          <div className="kd-run__body">
+            <p className="kd-run__cmd">
+              <span className="orbit-term__ps">~ $</span> <span className="kd-run__typed">npm run trial-lesson</span>
+            </p>
+            <p className="kd-run__out tk-c">&gt; {T(site.lang, 'ищем ближайший открытый урок…', 'eng yaqin ochiq dars qidirilmoqda…', 'finding the next open lesson…')}</p>
+            <p className="kd-run__out tk-s">✓ {T(site.lang, 'место свободно', 'joy bor', 'seat available')}</p>
+            <div className="kd-run__cta">
+              {s.cta.label ? (
+                <a className="orbit-btn" href={s.cta.href || (b.phone ? tel(b.phone) : '#')} data-magnetic>
+                  {s.cta.label} <span aria-hidden="true">→</span>
+                </a>
+              ) : null}
+              {b.phone ? (
+                <a className="orbit-btn orbit-btn--ghost" href={tel(b.phone)}>
+                  {b.phone}
+                </a>
+              ) : null}
+            </div>
+          </div>
+        </div>
+      </div>
+    </Sec>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, services: Services, process: Process, stats: Stats },
+  sections: { hero: Hero, about: About, services: Services, process: Process, stats: Stats, pricing: Pricing, team: Team, testimonials: Testimonials, faq: Faq, contact: Contact },
 }

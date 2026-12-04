@@ -15,7 +15,7 @@
   },
   "seo": {
     "title": "«Sizning kompaniyangiz» — IT kurslar va dasturlash maktabi",
-    "description": "Toshkentda veb-dasturlash, Python va mobil ilovalar kurslari: 14 kishigacha jonli guruhlar, portfolio uchun loyihalar, IT Park hamkorlarida amaliyot.",
+    "description": "Toshkentda veb-dasturlash, Python va mobil ilovalar kurslari: 14 kishigacha jonli guruhlar, portfolio uchun loyihalar, hamkorlarda amaliyot.",
     "keywords": [
       "IT kurslar Toshkent",
       "dasturlash kurslari Toshkent",
@@ -24,13 +24,13 @@
       "o‘smirlar uchun dasturlash",
       "Flutter kurslari"
     ],
-    "answer": "«Sizning kompaniyangiz» — IT Parkdagi dasturlash maktabi (Mirzo Ulug‘bek ko‘chasi, 2, Toshkent). Kurslar: frontend va backend dasturlash (9 oy), Python va ma’lumotlar tahlili (6 oy), Flutter’da mobil ilovalar (6 oy), 12–16 yoshli o‘smirlar uchun dasturlash. Guruhlar 14 kishigacha, darslar haftasiga uch marta kechqurun, narxi — oyiga 1 200 000 so‘mdan, birinchi dars bepul."
+    "answer": "«Sizning kompaniyangiz» — . Kurslar: frontend va backend dasturlash (9 oy), Python va ma’lumotlar tahlili (6 oy), Flutter’da mobil ilovalar (6 oy), 12–16 yoshli o‘smirlar uchun dasturlash. Guruhlar 14 kishigacha, darslar haftasiga uch marta kechqurun, narxi — oyiga 1 200 000 so‘mdan, birinchi dars bepul."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "IT Park, Mirzo Ulug‘bek ko‘chasi, 2",
-    "city": "Toshkent",
-    "region": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
     "areaServed": "Toshkent",
     "socials": [
       {
@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Bugun kodning birinchi qatorini yozing",
-      "eyebrow": "IT Parkdagi dasturlash maktabi",
+      "eyebrow": "Dasturlash maktabi",
       "subtitle": "Jonli guruhlar, har bir loyihada mentor va hamkorlarda amaliyot. Noldan boshlash mumkin — faqat noutbuk va haftasiga uch kech kerak.",
       "cta": {
         "label": "Sinov darsiga yozilish",
@@ -91,7 +91,7 @@
       "type": "about",
       "label": "Maktab haqida",
       "title": "Jamoalarda qanday ishlashsa, shunday o‘rgatamiz",
-      "text": "«Sizning kompaniyangiz» 2020 yilda IT Parkda ochilgan. Amaliyotchi dasturchilar dars beradi: kunduzi ular mahsulot kompaniyalarida kod yozadi, kechqurun guruhlarni olib boradi. Har bir modul kod-review bilan loyiha bilan yakunlanadi, kurs oxirida bitiruvchining GitHub’da 4–6 ishi va vazifalar bo‘yicha jamoaviy ishlash tajribasi bo‘ladi.",
+      "text": "Amaliyotchi dasturchilar dars beradi: kunduzi ular mahsulot kompaniyalarida kod yozadi, kechqurun guruhlarni olib boradi. Har bir modul kod-review bilan loyiha bilan yakunlanadi, kurs oxirida bitiruvchining GitHub’da 4–6 ishi va vazifalar bo‘yicha jamoaviy ishlash tajribasi bo‘ladi.",
       "image": ""
     },
     {
@@ -153,7 +153,7 @@
         },
         {
           "title": "Amaliyot",
-          "text": "Eng yaxshi bitiruvchilar IT Parkdagi hamkorlarga haq to‘lanadigan amaliyotga boradi."
+          "text": "Eng yaxshi bitiruvchilar maktab hamkorlariga haq to‘lanadigan amaliyotga boradi."
         }
       ]
     },
@@ -233,22 +233,22 @@
       "title": "Kim o‘rgatadi",
       "items": [
         {
-          "name": "Aziz",
+          "name": "Frontend mentori",
           "role": "frontend, React",
           "image": ""
         },
         {
-          "name": "Kamila",
+          "name": "Ma’lumotlar mentori",
           "role": "Python va ma’lumotlar",
           "image": ""
         },
         {
-          "name": "Sherzod",
+          "name": "Backend mentori",
           "role": "backend, Node.js",
           "image": ""
         },
         {
-          "name": "Lola",
+          "name": "Mobil ishlab chiqish mentori",
           "role": "Flutter",
           "image": ""
         }
@@ -262,12 +262,12 @@
       "items": [
         {
           "quote": "Buxgalteriyadan keldim, o‘n oydan keyin frontendga junior qilib olishdi. Asosiysi — GitHub’dagi loyihalar, suhbatda faqat ularni ko‘rishdi.",
-          "author": "Dilfuza",
+          "author": "Bitiruvchi",
           "role": "frontend dasturchi"
         },
         {
           "quote": "O‘g‘lim o‘smirlar kursiga ikkinchi yil qatnayapti. O‘zi o‘yin yaratib, butun maktabga ko‘rsatdi.",
-          "author": "Bahrom",
+          "author": "O‘quvchining ota-onasi",
           "role": "o‘quvchining otasi"
         }
       ]
