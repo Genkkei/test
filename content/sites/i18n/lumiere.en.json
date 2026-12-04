@@ -1,6 +1,6 @@
 {
   "name": "Your Company",
-  "tagline": "A French pâtisserie in the heart of Tashkent",
+  "tagline": "A French pâtisserie: custom cakes and fresh pastries every morning",
   "niche": "Pâtisserie: custom cakes, pastries, macarons, bakes and coffee",
   "nav": {
     "cta": {
@@ -10,16 +10,16 @@
   },
   "seo": {
     "title": "Your Company — French pâtisserie and custom cakes",
-    "description": "Custom cakes, macarons, croissants and pastries from French recipes in Tashkent. 82% butter, Belgian chocolate, same-day delivery across the city.",
+    "description": "Custom cakes, macarons, croissants and pastries from French recipes. 82% butter, Belgian chocolate, same-day delivery across the city.",
     "keywords": [
-      "custom cakes Tashkent",
+      "custom cakes",
       "French pâtisserie",
       "macarons",
       "croissants",
       "pastries",
       "pâtisserie in Mirabad"
     ],
-    "answer": "Your Company is a French pâtisserie at 18 Mirabad St., Tashkent. Custom cakes from 420,000 UZS per kilogram with 48 hours’ notice; macarons 18,000 UZS each, croissants 28,000 UZS. Open daily from 8:00, with delivery across Tashkent."
+    "answer": "Your Company is a French pâtisserie. Custom cakes from 420,000 UZS per kilogram with 48 hours’ notice; macarons 18,000 UZS each, croissants 28,000 UZS. Open daily from 8:00, with delivery across the city."
   },
   "listing": {
     "price": "",
@@ -28,10 +28,10 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "18 Mirabad St.",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent"
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
+    "areaServed": "Your city"
   },
   "sections": [
     {
@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "Sweetness, made slowly",
-      "eyebrow": "Pâtisserie · Tashkent · since 2021",
+      "eyebrow": "Pâtisserie · Your city",
       "subtitle": "Cakes, pastries and viennoiserie from classic French recipes. Every morning, with 82% butter, Madagascan vanilla and Belgian chocolate.",
       "words": [
         "Fig tart",
@@ -61,7 +61,7 @@
       "type": "about",
       "label": "The house",
       "title": "We don’t rush: croissant dough rests for three days, and tart cream cooks over a low flame.",
-      "text": "Your Company opened in 2021 on quiet Mirabad Street. Our head pastry chef trained in Paris and brought back the main rule: a dessert shouldn’t just be sweet — it needs character, texture and a finish.\nWe bake in small batches, so the counter empties by evening. Cakes are made to order only — for your occasion, your taste and your guest count. Seasonal berries come from farmers in Tashkent Region, nuts from suppliers in Samarkand.",
+      "text": "The main rule of our kitchen: a dessert shouldn’t just be sweet — it needs character, texture and a finish.\nWe bake in small batches, so the counter empties by evening. Cakes are made to order only — for your occasion, your taste and your guest count. Seasonal berries come from local farmers, nuts from trusted suppliers.",
       "image": ""
     },
     {
@@ -233,7 +233,7 @@
         },
         {
           "title": "Delivery or pickup",
-          "text": "We deliver across Tashkent in a chilled box or have it ready when you arrive."
+          "text": "We deliver across the city in a chilled box or have it ready when you arrive."
         }
       ]
     },
@@ -244,19 +244,19 @@
       "title": "What our guests say",
       "items": [
         {
-          "quote": "We ordered a wedding cake for 80 guests — delicate, not cloying, and eaten down to the last crumb.",
-          "author": "Madina",
-          "role": "May wedding"
+          "quote": "We ordered a wedding cake  — delicate, not cloying, and eaten down to the last crumb.",
+          "author": "Guest",
+          "role": "wedding cake"
         },
         {
-          "quote": "The croissant here is like in Paris: flaky and smelling of butter. I stop by every morning on the way to the office.",
-          "author": "Timur",
-          "role": "regular guest"
+          "quote": "The croissant here is like in France: flaky and smelling of butter. I stop by every morning on the way to the office.",
+          "author": "Regular guest",
+          "role": ""
         },
         {
           "quote": "A macaron box for my mum’s birthday — beautifully packed, and all twelve were different.",
-          "author": "Olga",
-          "role": "home delivery"
+          "author": "Home delivery",
+          "role": ""
         }
       ]
     },
@@ -276,7 +276,7 @@
         },
         {
           "q": "Do you deliver?",
-          "a": "Yes, across Tashkent daily from 10:00 to 20:00. Cakes travel in chilled boxes; delivery within the city starts at 35,000 UZS."
+          "a": "Yes, across the city daily from 10:00 to 20:00. Cakes travel in chilled boxes; delivery within the city starts at 35,000 UZS."
         },
         {
           "q": "Do you make sugar-free or gluten-free desserts?",
@@ -300,7 +300,7 @@
       "text": "We take orders by phone and on Telegram daily from 9:00 to 20:00.",
       "cta": {
         "label": "Call to order",
-        "href": "tel:+998712000011"
+        "href": "tel:+998000000000"
       }
     },
     {
