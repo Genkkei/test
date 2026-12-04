@@ -2,7 +2,7 @@
   "slug": "lumiere",
   "template": "atelier",
   "name": "Ваша компания",
-  "tagline": "Французская кондитерская в сердце Ташкента",
+  "tagline": "Французская кондитерская: торты на заказ и выпечка каждое утро",
   "niche": "Кондитерская: торты на заказ, пирожные, макарон, выпечка и кофе",
   "lang": "ru",
   "domains": [
@@ -17,27 +17,24 @@
     "line": "#d5c6b0",
     "display": "Bona Nova SC",
     "body": "Jost",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "Bakery",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-11",
-    "email": "info@company.uz",
-    "street": "ул. Мирабад, 18",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "Ваш город",
     "country": "UZ",
-    "postalCode": "100015",
-    "lat": "41.2963",
-    "lng": "69.2775",
     "hours": [
       "Mo-Fr 08:00-21:00",
       "Sa-Su 09:00-22:00"
     ],
     "priceRange": "$$",
-    "founded": "2021",
-    "areaServed": "Ташкент",
+    "areaServed": "Ваш город",
     "socials": [
       {
         "name": "Instagram",
@@ -51,9 +48,9 @@
   },
   "seo": {
     "title": "«Ваша компания» — французская кондитерская и торты на заказ",
-    "description": "Торты на заказ, макарон, круассаны и пирожные по французским рецептам в Ташкенте. Масло 82%, бельгийский шоколад, доставка по городу в день заказа.",
+    "description": "Торты на заказ, макарон, круассаны и пирожные по французским рецептам. Масло 82%, бельгийский шоколад, доставка по городу в день заказа.",
     "keywords": [
-      "торты на заказ Ташкент",
+      "торты на заказ",
       "французская кондитерская",
       "макарон",
       "круассаны",
@@ -61,7 +58,7 @@
       "кондитерская на Мирабаде"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — французская кондитерская на ул. Мирабад, 18 в Ташкенте. Торты на заказ — от 420 000 сум за килограмм, принимаем за 48 часов; макарон — 18 000 сум за штуку, круассан — 28 000 сум. Открыты ежедневно с 8:00, доставляем по Ташкенту.",
+    "answer": "«Ваша компания» — французская кондитерская. Торты на заказ — от 420 000 сум за килограмм, принимаем за 48 часов; макарон — 18 000 сум за штуку, круассан — 28 000 сум. Открыты ежедневно с 8:00, доставляем по городу.",
     "index": true
   },
   "nav": {
@@ -78,7 +75,7 @@
       "anchor": "",
       "label": "",
       "title": "Сладкое, сделанное медленно",
-      "eyebrow": "Pâtisserie · Ташкент · с 2021",
+      "eyebrow": "Pâtisserie · Ваш город",
       "subtitle": "Торты, пирожные и вьеннуазри по классическим французским рецептам. Каждое утро — из сливочного масла 82%, ванили с Мадагаскара и бельгийского шоколада.",
       "words": [
         "Тарт с инжиром",
@@ -93,7 +90,7 @@
         "label": "Смотреть меню",
         "href": "#menu"
       },
-      "image": "https://images.unsplash.com/photo-1752613904094-f120ecbe8f1d?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8cGFzdHJ5JTIwbWFjcm8lMjBjcm9pc3NhbnQlMjBsYXllcnN8ZW58MXwwfHx8MTc5NTUxNTEyMHww&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/lumiere-ff0cdcef07a691ea25ff.webp"
     },
     {
       "id": "shop",
@@ -109,7 +106,7 @@
           "text": "Французское масло, миндальный крем.",
           "price": 29000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1613992258436-7d744cb20893?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8ZnJlbmNoJTIwcGFzdHJ5JTIwZGVzc2VydCUyMG1pbmltYWx8ZW58MXwyfHx8MTc5NTUxNTEyMXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/lumiere-187a1a64e7788ad24149.webp",
           "category": "Пирожные",
           "badge": "",
           "unit": "шт"
@@ -119,7 +116,7 @@
           "text": "Песочное тесто, крем, свежие ягоды.",
           "price": 40000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1785769616216-631a53210b7d?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NHx8YmVycnklMjB0YXJ0fGVufDF8Mnx8fDE3OTU1MTUxMjZ8MA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/lumiere-19b0d18b610e57309944.webp",
           "category": "Пирожные",
           "badge": "",
           "unit": "шт"
@@ -129,7 +126,7 @@
           "text": "Маленький торт на двоих с вашей надписью.",
           "price": 135000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1763161693487-75f12054c452?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OXx8ZnJlbmNoJTIwcGFzdHJ5JTIwZGVzc2VydCUyMG1pbmltYWx8ZW58MXwyfHx8MTc5NTUxNTEyMXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/lumiere-1801e8dbf64838c93473.webp",
           "category": "Торты",
           "badge": "Хит",
           "unit": "шт"
@@ -139,7 +136,7 @@
           "text": "Как в детстве, с какао и ромом.",
           "price": 20000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1596983474615-1ec9a659a9c1?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTl8fGZyZW5jaCUyMHBhc3RyeSUyMGRlc3NlcnQlMjBtaW5pbWFsfGVufDF8Mnx8fDE3OTU1MTUxMjF8MA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/lumiere-3d8d4e69ee26da8bcff7.webp",
           "category": "Пирожные",
           "badge": "",
           "unit": "шт"
@@ -149,7 +146,7 @@
           "text": "Шесть пирожных на выбор кондитера.",
           "price": 122000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1668674267358-c00ae6ac211a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OHx8ZnJlbmNoJTIwcGFzdHJ5JTIwZGVzc2VydCUyMG1pbmltYWx8ZW58MXwyfHx8MTc5NTUxNTEyMXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/lumiere-d04818ed47f3bc6598e7.webp",
           "category": "Наборы",
           "badge": "",
           "unit": "набор"
@@ -159,7 +156,7 @@
           "text": "Восемь коржей, сметанный крем. 1,2 кг.",
           "price": 234000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1581693363882-3f6df5c2b3f6?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MjB8fGZyZW5jaCUyMHBhc3RyeSUyMGRlc3NlcnQlMjBtaW5pbWFsfGVufDF8Mnx8fDE3OTU1MTUxMjF8MA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/lumiere-2f5e0c8279c8257a4ce8.webp",
           "category": "Торты",
           "badge": "Хит",
           "unit": "шт"
@@ -169,7 +166,7 @@
           "text": "Слоёное тесто и заварной крем. 1 кг.",
           "price": 216000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1713807756960-a44976cdb272?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MjB8fHBhdGlzc2VyaWUlMjBkaXNwbGF5fGVufDF8Mnx8fDE3OTU1MTUxMzZ8MA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/lumiere-5a30682d6689633a9b36.webp",
           "category": "Торты",
           "badge": "",
           "unit": "шт"
@@ -179,7 +176,7 @@
           "text": "Сливочный сыр, песочная основа. 1 кг.",
           "price": 261000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1679434759462-d15a1de993c1?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8ZnJlbmNoJTIwcGFzdHJ5JTIwZGVzc2VydCUyMG1pbmltYWx8ZW58MXwyfHx8MTc5NTUxNTEyMXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/lumiere-3633a7a5545ed97ff341.webp",
           "category": "Торты",
           "badge": "",
           "unit": "шт"
@@ -193,8 +190,8 @@
       "anchor": "maison",
       "label": "Дом",
       "title": "Мы не спешим: тесто для круассанов отдыхает три дня, а крем для тарта варится на медленном огне.",
-      "text": "«Ваша компания» открылась в 2021 году на тихой улице Мирабад. Наш шеф-кондитер училась в Париже и привезла оттуда главное правило: десерт не должен быть просто сладким — у него должен быть характер, текстура и послевкусие.\nМы печём небольшими партиями, поэтому витрина к вечеру пустеет. Торты собираем только на заказ — под ваш праздник, вкус и число гостей. Сезонные ягоды берём у фермеров Ташкентской области, орехи — у самаркандских поставщиков.",
-      "image": "https://images.unsplash.com/photo-1649675602947-81a41c1ba4af?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTl8fHBhc3RyeSUyMGNoZWYlMjBkb3VnaCUyMGxhbWluYXRpb258ZW58MXwwfHx8MTc5NTUxNTEzMnww&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "text": "Главное правило нашей кухни: десерт не должен быть просто сладким — у него должен быть характер, текстура и послевкусие.\nМы печём небольшими партиями, поэтому витрина к вечеру пустеет. Торты собираем только на заказ — под ваш праздник, вкус и число гостей. Сезонные ягоды берём у местных фермеров, орехи — у проверенных поставщиков.",
+      "image": "/media/lumiere-5075ec738362f658fd17.webp"
     },
     {
       "id": "mq",
@@ -327,27 +324,27 @@
       "items": [
         {
           "caption": "Тарт с инжиром",
-          "image": "https://images.unsplash.com/photo-1728129370212-a29c8f046399?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8YmVycnklMjB0YXJ0fGVufDF8Mnx8fDE3OTU1MTUxMjZ8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/lumiere-1897c8a217d46591cf62.webp"
         },
         {
           "caption": "Макарон",
-          "image": "https://images.unsplash.com/photo-1582573097921-b97b06fc972c?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8ZnJlbmNoJTIwcGFzdHJ5JTIwZGVzc2VydCUyMG1pbmltYWx8ZW58MXwyfHx8MTc5NTUxNTEyMXww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/lumiere-0250d2e66d097e536fa6.webp"
         },
         {
           "caption": "Круассаны утром",
-          "image": "https://images.unsplash.com/photo-1790206392066-3d58376a74e5?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fHBhdGlzc2VyaWUlMjBkaXNwbGF5fGVufDF8Mnx8fDE3OTU1MTUxMzZ8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/lumiere-7c8c433b53ea0000d8ca.webp"
         },
         {
           "caption": "Торт «Люмьер»",
-          "image": "https://images.unsplash.com/photo-1602533438437-ce0c0b47faaa?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fGJlcnJ5JTIwdGFydHxlbnwxfDJ8fHwxNzk1NTE1MTI2fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/lumiere-1c8b42d0ede113cab78d.webp"
         },
         {
           "caption": "Париж–Брест",
-          "image": "https://images.unsplash.com/photo-1626079451152-bb93813bc373?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8ZnJlbmNoJTIwcGFzdHJ5JTIwZGVzc2VydCUyMG1pbmltYWx8ZW58MXwyfHx8MTc5NTUxNTEyMXww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/lumiere-e534408272f71358ed85.webp"
         },
         {
           "caption": "Мильфей",
-          "image": "https://images.unsplash.com/photo-1692519978007-8a8e037ffb32?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTh8fGJlcnJ5JTIwdGFydHxlbnwxfDJ8fHwxNzk1NTE1MTI2fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/lumiere-40ea470168068f7b07f0.webp"
         }
       ]
     },
@@ -373,7 +370,7 @@
         },
         {
           "title": "Доставка или самовывоз",
-          "text": "Привезём в коробке-холодильнике по Ташкенту или подготовим к вашему приходу."
+          "text": "Привезём в коробке-холодильнике по городу или подготовим к вашему приходу."
         }
       ]
     },
@@ -386,19 +383,19 @@
       "title": "О нас пишут гости",
       "items": [
         {
-          "quote": "Заказывали торт на свадьбу на 80 человек — нежный, не приторный, и его съели до последней крошки.",
-          "author": "Мадина",
-          "role": "свадьба в мае"
+          "quote": "Заказывали торт на свадьбу — нежный, не приторный, и его съели до последней крошки.",
+          "author": "Гостья",
+          "role": "свадебный торт"
         },
         {
-          "quote": "Круассан тут как в Париже: слоится и пахнет маслом. Захожу каждое утро по дороге в офис.",
-          "author": "Тимур",
-          "role": "постоянный гость"
+          "quote": "Круассан тут как во Франции: слоится и пахнет маслом. Захожу каждое утро по дороге в офис.",
+          "author": "Постоянный гость",
+          "role": ""
         },
         {
           "quote": "Набор макарон на день рождения мамы — красиво упакованы и все двенадцать разные.",
-          "author": "Ольга",
-          "role": "заказ на дом"
+          "author": "Заказ на дом",
+          "role": ""
         }
       ]
     },
@@ -420,7 +417,7 @@
         },
         {
           "q": "Есть ли доставка?",
-          "a": "Да, по Ташкенту ежедневно с 10:00 до 20:00. Торты возим в коробках-холодильниках; стоимость по городу — от 35 000 сум."
+          "a": "Да, по городу ежедневно с 10:00 до 20:00. Торты возим в коробках-холодильниках; стоимость по городу — от 35 000 сум."
         },
         {
           "q": "Делаете десерты без сахара или без глютена?",
@@ -446,7 +443,7 @@
       "text": "Принимаем заказы по телефону и в Telegram ежедневно с 9:00 до 20:00.",
       "cta": {
         "label": "Позвонить и заказать",
-        "href": "tel:+998712000011"
+        "href": "tel:+998000000000"
       }
     }
   ],
@@ -522,5 +519,21 @@
       "by": "Babs Gorniak",
       "url": "https://unsplash.com/@babs_gorniak?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Кондитерская: торт в арке, вокруг крем отсаживается каплями по контуру; карта вписывается строками, заказ торта — ярусы ставятся друг на друга, связь — коробка с лентой и бантом.",
+    "label": "Overpass Mono",
+    "skeleton": "arch-photo-piped-border",
+    "signature": "cream-bead-piping",
+    "sequence": [
+      "eyebrow",
+      "title",
+      "arch",
+      "beads",
+      "note"
+    ],
+    "ease": "0.33,1,0.68,1",
+    "surface": "cake-box",
+    "page": "full"
+  }
 }
