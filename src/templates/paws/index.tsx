@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import type { Site } from '@/lib/schema'
 import { Logo } from '@/components/brand/Logo'
 import { MobileMenu, Marquee } from '@/motion/widgets'
@@ -7,6 +8,7 @@ import { fontStack } from '@/lib/fonts'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { Cat, PawsHeader, PawTrail } from './client'
+import { MurgavMotion } from './motion'
 
 /* ЛАПЫ — Chewy, Wild One, Bark: тёплое молоко и рыжий, круглый Nunito, рукописные
    пометки Caveat, зверьки из простых форм, следы лап за курсором. Клиника, в которую
@@ -80,6 +82,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </PawsHeader>
       <main id="top">{children}</main>
+      <MurgavMotion />
       <footer className="pw-footer">
         <svg className="pw-footer__wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
           <path d="M0 60V30C120 0 240 0 360 30s240 30 360 0 240-30 360 0 240 30 360 0V60z" fill="currentColor" />
@@ -125,7 +128,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   return (
-    <section id={s.anchor || undefined} className="s s-hero pw-hero">
+    <section id={s.anchor || undefined} className="s s-hero pw-hero mg-hero" data-mg-hero>
       <PawTrail />
       <div className="pw-hero__inner">
         <div className="pw-hero__text">
@@ -134,8 +137,15 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
               <Paw className="pw-mini-paw" /> {s.eyebrow}
             </p>
           ) : null}
-          <h1 className="pw-hero__title" data-split="words">
-            {s.title || site.name}
+          <h1 className="pw-hero__title mg-title" aria-label={s.title || site.name}>
+            {(s.title || site.name).split(' ').map((w, i) => (
+              <Fragment key={i}>
+                {i ? ' ' : null}
+                <span aria-hidden="true" style={{ ['--i' as string]: i }}>
+                  {w}
+                </span>
+              </Fragment>
+            ))}
           </h1>
           {s.subtitle ? (
             <p className="pw-hero__sub pw-rise" style={{ ['--d' as string]: '.45s' }}>
@@ -162,22 +172,35 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
             </ul>
           ) : null}
         </div>
-        <div className="pw-hero__visual pw-rise" style={{ ['--d' as string]: '.2s' }}>
-          <span className="pw-blob" aria-hidden="true" />
-          <span className="pw-bone" aria-hidden="true" />
-          <span className="pw-heart" aria-hidden="true">
-            ♥
-          </span>
-          <Cat lang={site.lang} />
-          <p className="pw-note" aria-hidden="true">
-            {pick(site.lang, { ru: 'это Рыжик,', uz: 'bu Malla,', en: 'this is Ginger,' })}
-            <br />
-            {pick(site.lang, { ru: 'он тут главврач', uz: 'u bu yerda bosh shifokor', en: 'he’s the head vet' })}
-            <svg viewBox="0 0 80 50">
-              <path d="M4 6 C 30 4, 60 14, 70 42 M70 42 l -12 -4 M70 42 l 2 -12" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" />
-            </svg>
-          </p>
-        </div>
+        {s.image ? (
+          <div className="mg-card" aria-hidden="true">
+            <p className="mg-card__head">
+              <span>{pick(site.lang, { ru: 'Медкарта', uz: 'Tibbiy karta', en: 'Health record' })}</span>
+              <span>№ 0001</span>
+            </p>
+            <figure className="mg-card__photo">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+            </figure>
+            <ul className="mg-card__rows">
+              {[
+                pick(site.lang, { ru: 'Осмотр терапевта', uz: 'Terapevt ko‘rigi', en: 'GP check-up' }),
+                pick(site.lang, { ru: 'Прививка и чип', uz: 'Emlash va chip', en: 'Vaccine and chip' }),
+                pick(site.lang, { ru: 'Анализ крови', uz: 'Qon tahlili', en: 'Blood test' }),
+              ].map((t, i) => (
+                <li key={i} style={{ ['--i' as string]: i }}>
+                  <i />
+                  {t}
+                </li>
+              ))}
+            </ul>
+            <Paw className="mg-card__stamp" />
+          </div>
+        ) : (
+          <div className="pw-hero__visual">
+            <Cat lang={site.lang} />
+          </div>
+        )}
       </div>
     </section>
   )
@@ -188,14 +211,13 @@ function Services({ section: s }: SectionProps<'services'>) {
     <Sec id={s.anchor} type="services" className="pw-care">
       <Head label={s.label} title={s.title}>
         {s.intro ? (
-          <p className="s__intro" data-reveal="up">
-            {s.intro}
-          </p>
+          <p className="s__intro">{s.intro}</p>
         ) : null}
       </Head>
       <ul className="pw-care__grid">
         {s.items.map((it, i) => (
-          <li key={i} className="pw-card" data-reveal="up" data-delay={String((i % 3) * 0.08)}>
+          <li key={i} className="pw-card" data-mg-card>
+            <Paw className="mg-stamp" />
             <span className="pw-card__icon" aria-hidden="true">
               <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                 {ICONS[i % ICONS.length]}
@@ -220,8 +242,166 @@ function MarqueeSec({ section: s, site }: SectionProps<'marquee'>) {
   )
 }
 
+const kT = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+
+function About({ section: s, site }: SectionProps<'about'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-about mg-about" data-mg-about>
+      <div className="mg-about__in">
+        <figure className="mg-about__media">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          {s.image ? <img src={s.image} alt={s.title || site.name} loading="lazy" decoding="async" /> : null}
+        </figure>
+        <div>
+          {s.label ? <p className="s__label">{s.label}</p> : null}
+          <h2 className="s__title">{s.title}</h2>
+          <p className="mg-about__text">{s.text}</p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/** Приём — следы лап идут от шага к шагу. */
+function Process({ section: s }: SectionProps<'process'>) {
+  return (
+    <Sec id={s.anchor} type="process" className="mg-steps-sec">
+      <Head label={s.label} title={s.title} />
+      <ol className="mg-steps" data-mg-steps>
+        {s.items.map((it, i) => (
+          <li key={i} className="mg-step" data-mg-step>
+            <span className="mg-step__prints" aria-hidden="true">
+              <Paw className="mg-print" />
+              <Paw className="mg-print" />
+              <Paw className="mg-print" />
+            </span>
+            <span className="mg-step__no">{i + 1}</span>
+            <h3>{it.title}</h3>
+            <p>{it.text}</p>
+          </li>
+        ))}
+      </ol>
+    </Sec>
+  )
+}
+
+function Stats({ section: s }: SectionProps<'stats'>) {
+  return (
+    <section className="s s-stats mg-stats">
+      <ul className="mg-stats__list">
+        {s.items.map((it, i) => (
+          <li key={i} className="mg-bubble" data-mg-bubble>
+            <b>
+              <span data-mg-count={it.value}>{it.value}</span>
+              {it.suffix ? <small>{it.suffix}</small> : null}
+            </b>
+            <span>{it.label}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+/** Врачи — бейджи на ленте: покачиваются, когда появляются. */
+function Team({ section: s }: SectionProps<'team'>) {
+  return (
+    <Sec id={s.anchor} type="team" className="mg-team">
+      <Head label={s.label} title={s.title} />
+      <ul className="mg-badges">
+        {s.items.map((it, i) => (
+          <li key={i} className="mg-badge" data-mg-badge>
+            <span className="mg-badge__strap" aria-hidden="true" />
+            <div className="mg-badge__card">
+              <Paw className="mg-badge__paw" />
+              <b>{it.name}</b>
+              <span>{it.role}</span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </Sec>
+  )
+}
+
+function Testimonials({ section: s }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="mg-reviews">
+      <Head label={s.label} title={s.title} />
+      <div className="mg-reviews__list">
+        {s.items.map((it, i) => (
+          <figure key={i} className="mg-review" data-mg-review>
+            <blockquote>«{it.quote}»</blockquote>
+            <figcaption>
+              <Paw className="mg-mini" /> {it.author}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="mg-faq">
+      <Head label={s.label} title={s.title} />
+      <div className="mg-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="mg-faq__item" data-mg-faq>
+            <summary>
+              <span>{it.q}</span>
+              <Paw className="mg-faq__paw" />
+            </summary>
+            <div className="mg-faq__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Связь — часы 24/7 крутятся сутки за прокрутку, рядом — макро носа. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  const nose = site.slug === 'murgav' ? '/media/murgav-37b33f70bd044487c91b.webp' : ''
+  return (
+    <section id={s.anchor || undefined} className="s s-contact mg-night" data-mg-night>
+      {nose ? (
+        <figure className="mg-night__bg" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={nose} alt="" loading="lazy" decoding="async" />
+        </figure>
+      ) : null}
+      <div className="mg-night__in">
+        <div className="mg-clock" aria-hidden="true">
+          <span className="mg-clock__face">
+            {Array.from({ length: 24 }, (_, i) => (
+              <i key={i} style={{ ['--a' as string]: `${i * 15}deg` }} />
+            ))}
+          </span>
+          <span className="mg-clock__hand" />
+          <b>24/7</b>
+        </div>
+        <div>
+          {s.label ? <p className="s__label">{s.label}</p> : null}
+          <h2 className="mg-night__title">{s.title}</h2>
+          {s.text ? <p className="mg-night__text">{s.text}</p> : null}
+          {s.cta.label ? (
+            <a className="pw-btn" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
+          ) : null}
+        </div>
+      </div>
+      <span className="mg-night__note">{kT(site.lang, 'Ночью дежурят терапевт и хирург', 'Tunda terapevt va jarroh navbatchilik qiladi', 'A GP and a surgeon are on duty at night')}</span>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, services: Services, marquee: MarqueeSec },
+  sections: { hero: Hero, services: Services, marquee: MarqueeSec, about: About, process: Process, stats: Stats, team: Team, testimonials: Testimonials, faq: Faq, contact: Contact },
 }
