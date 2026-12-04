@@ -18,8 +18,8 @@
     "thanks": ""
   },
   "seo": {
-    "title": "Your Company — custom wardrobes and cabinetry in Tashkent",
-    "description": "Sliding wardrobes, walk-in closets, kitchens and hallways made to your measurements. Price a wardrobe online, free measuring, made in 14 days, installed in Tashkent.",
+    "title": "Your Company — custom wardrobes and cabinetry",
+    "description": "Sliding wardrobes, walk-in closets, kitchens and hallways made to your measurements. Price a wardrobe online, free measuring, made in 14 days, installed.",
     "keywords": [
       "custom sliding wardrobe Tashkent",
       "custom cabinetry",
@@ -28,14 +28,14 @@
       "custom kitchen Tashkent",
       "wardrobe price calculator"
     ],
-    "answer": "Your Company makes custom cabinetry in Tashkent, with a workshop and showroom at 28 Katartal St, open Mon–Sat 9:00–19:00. A hinged-door wardrobe starts at 2,600,000 UZS per m² of front, a sliding wardrobe at 3,100,000 UZS per m²; measuring is free, production takes 14–21 days, installation included."
+    "answer": "Your Company makes custom cabinetry, with a workshop and showroom, open Mon–Sat 9:00–19:00. A hinged-door wardrobe starts at 2,600,000 UZS per m² of front, a sliding wardrobe at 3,100,000 UZS per m²; measuring is free, production takes 14–21 days, installation included."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "28 Katartal St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent and Tashkent region",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
+    "areaServed": "Your city and region",
     "socials": [
       {
         "name": "Instagram"
@@ -54,7 +54,7 @@
       "type": "hero",
       "label": "",
       "title": "Wardrobes that fit",
-      "eyebrow": "Custom cabinetry · Tashkent",
+      "eyebrow": "Custom cabinetry · Your city",
       "subtitle": "We design, cut and assemble everything ourselves — from a hallway niche to a wall-to-wall closet. Price your wardrobe online in a minute.",
       "cta": {
         "label": "Price a wardrobe",
@@ -229,32 +229,32 @@
       "items": [
         {
           "title": "Bedroom sliding wardrobe",
-          "category": "Yunusabad",
-          "year": "3200 × 2700",
+          "category": "Bedroom",
+          "year": "",
           "text": "Four doors, two mirrored, lighting inside.",
           "image": "",
           "href": ""
         },
         {
           "title": "Walk-in closet",
-          "category": "Tashkent City",
-          "year": "2400 × 1800",
+          "category": "Walk-in closet",
+          "year": "",
           "text": "U-shaped system, 14 drawers, an island for watches.",
           "image": "",
           "href": ""
         },
         {
           "title": "Kitchen with an island",
-          "category": "Mirzo Ulugbek",
-          "year": "4100 + 1800",
+          "category": "Kitchen",
+          "year": "",
           "text": "Sage-coloured enamel, quartz worktop.",
           "image": "",
           "href": ""
         },
         {
           "title": "Hallway in a niche",
-          "category": "Chilanzar",
-          "year": "1600 × 2600",
+          "category": "Hallway",
+          "year": "",
           "text": "Wardrobe, bench with a drawer, full-length mirror.",
           "image": "",
           "href": ""
@@ -269,7 +269,7 @@
       "items": [
         {
           "title": "Measure",
-          "text": "We come on a day that suits you, free in Tashkent."
+          "text": "We come on a day that suits you, free in the city."
         },
         {
           "title": "Design",
@@ -297,17 +297,17 @@
       "items": [
         {
           "quote": "The calculator showed 14 million and the contract came to 14.6 — because of the lighting we asked for ourselves.",
-          "author": "Shahzod",
+          "author": "Client",
           "role": "sliding wardrobe"
         },
         {
           "quote": "A niche with a pipe in it, and the wardrobe went in without a single gap.",
-          "author": "Lola",
+          "author": "Client",
           "role": "hallway"
         },
         {
           "quote": "They assembled the closet in one day and cleaned up after themselves.",
-          "author": "Rustam",
+          "author": "Client",
           "role": "walk-in closet"
         }
       ]
@@ -324,7 +324,7 @@
         },
         {
           "q": "Is measuring really free?",
-          "a": "Yes, free and with no obligation in Tashkent. Outside the city it is 100,000 UZS, deducted from the order."
+          "a": "Yes, free and with no obligation in the city. Outside the city it is 100,000 UZS, deducted from the order."
         },
         {
           "q": "What materials do you use?",
@@ -341,10 +341,10 @@
       "type": "contact",
       "label": "Contact",
       "title": "Book a measurement",
-      "text": "Workshop and showroom at 28 Katartal. See board, front and hardware samples in person.",
+      "text": "Workshop and showroom at your address. See board, front and hardware samples in person.",
       "cta": {
         "label": "Call us",
-        "href": "tel:+998712000113"
+        "href": "tel:+998000000000"
       }
     }
   ]
