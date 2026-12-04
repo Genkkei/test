@@ -1,10 +1,10 @@
 {
   "name": "Sizning kompaniyangiz",
-  "tagline": "Logotipga muhtoj bo‘lmagan Toshkent kiyimi",
+  "tagline": "Logotipga muhtoj bo‘lmagan kiyim",
   "niche": "Kiyim brendi va shourum: zig‘ir, paxta, atlas",
   "seo": {
     "title": "«Sizning kompaniyangiz» — Toshkentdagi kiyim brendi va shourum",
-    "description": "Zig‘ir, paxta va atlasdan kapsula kolleksiyalar: Toshkentda kichik tirajlarda tikamiz. Mirobodda shourum, oldindan yozilib kiyib ko‘rish, O‘zbekiston bo‘ylab yetkazish.",
+    "description": "Zig‘ir, paxta va atlasdan kapsula kolleksiyalar: kichik tirajlarda tikamiz. Shourum, oldindan yozilib kiyib ko‘rish, O‘zbekiston bo‘ylab yetkazish.",
     "keywords": [
       "kiyim brendi Toshkent",
       "zig‘ir kiyim",
@@ -13,7 +13,7 @@
       "o‘zbek dizaynerlari",
       "paxta kiyim"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi kiyim brendi: zig‘ir, paxta va atlasdan kapsula kolleksiyalar, o‘z sexida kichik tirajlarda tikiladi. Narxlar — futbolka uchun 390 000 so‘mdan palto uchun 1 850 000 so‘mgacha; Mirobod ko‘chasi, 21 dagi shourum har kuni ochiq, Toshkent bo‘ylab yetkazish 1 kunda, O‘zbekiston bo‘ylab — 2–4 kunda."
+    "answer": "«Sizning kompaniyangiz» — kiyim brendi: zig‘ir, paxta va atlasdan kapsula kolleksiyalar, kichik tirajlarda tikiladi. Narxlar — futbolka uchun 390 000 so‘mdan palto uchun 1 850 000 so‘mgacha; shourum har kuni ochiq, shahar bo‘ylab yetkazish 1 kunda, O‘zbekiston bo‘ylab — 2–4 kunda."
   },
   "nav": {
     "cta": {
@@ -28,9 +28,9 @@
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Mirobod ko‘chasi, 21, shourum 2-qavatda",
-    "city": "Toshkent",
-    "region": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
     "areaServed": "O‘zbekiston, MDH bo‘ylab yetkazish"
   },
   "sections": [
@@ -40,7 +40,7 @@
       "label": "",
       "title": "Ohista gapiradigan kiyim",
       "eyebrow": "Kolleksiya 04 · Bahor — yoz 2026",
-      "subtitle": "Farg‘ona zig‘iri, paxta va atlas. Toshkentda kichik tirajlarda tikamiz — har bir buyum raqamlangan.",
+      "subtitle": "Zig‘ir, paxta va atlas. Kichik tirajlarda tikamiz — har bir buyum raqamlangan.",
       "words": [],
       "cta": {
         "label": "Kolleksiyani ko‘rish",
@@ -50,7 +50,7 @@
         "label": "Lukbuk",
         "href": "#lookbook"
       },
-      "image": ""
+      "image": "/media/kiyim-32e70eb021a8e26aae5c.webp"
     },
     {
       "id": "mq",
@@ -63,7 +63,7 @@
         "Atlas",
         "Jun",
         "Kichik tirajlar",
-        "Toshkentda tikilgan"
+        "Har bir buyum raqamli"
       ]
     },
     {
@@ -143,8 +143,8 @@
       "type": "about",
       "label": "Brend haqida",
       "title": "Har bir buyum uzoq yashashi uchun kamroq tikamiz",
-      "text": "«Sizning kompaniyangiz» 2021-yilda Mirobodagi ustaxonada paydo bo‘ldi. Matolarni Farg‘ona va Namangan fabrikalaridan olamiz, o‘zimiz bichamiz va tikamiz — 14 tikuvchili sexda. Har bir kolleksiya — 20–30 model, har biridan ko‘pi bilan 60 dona; sotilib ketganini qayta chiqarmaymiz. Yorliqda — buyum raqami va uni tikkan tikuvchining ismi.",
-      "image": ""
+      "text": "«Sizning kompaniyangiz» zig‘ir, paxta va atlasdan kapsula kolleksiyalar tikadi. O‘zimiz bichamiz va tikamiz, kichik tirajlarda; sotilib ketganini qayta chiqarmaymiz. Yorliqda — buyum raqami.",
+      "image": "/media/kiyim-dbd56d224ddf90de1094.webp"
     },
     {
       "id": "lookbook",
@@ -185,24 +185,24 @@
       "title": "Kichik tirajlarda",
       "items": [
         {
-          "value": "60",
-          "suffix": "dona",
-          "label": "bir modelning eng ko‘p nusxasi"
-        },
-        {
-          "value": "14",
+          "value": "3",
           "suffix": "",
-          "label": "o‘z sexidagi tikuvchilar"
-        },
-        {
-          "value": "4",
-          "suffix": "",
-          "label": "2021-yildan beri kolleksiya"
+          "label": "kolleksiyadagi mato: zig‘ir, paxta, atlas"
         },
         {
           "value": "1",
-          "suffix": "kun",
-          "label": "Toshkent bo‘ylab yetkazish"
+          "suffix": " soat",
+          "label": "oldindan yozilib kiyinish xonasi"
+        },
+        {
+          "value": "2",
+          "suffix": "",
+          "label": "yiliga kolleksiya"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "sotilganini qayta chiqarish"
         }
       ]
     },
@@ -214,18 +214,18 @@
       "items": [
         {
           "quote": "Uchrashuvga kiyib borishdan uyalmaydigan zig‘ir. Shimni uchinchi mavsum kiyaman, shakli birinchi kundagidek.",
-          "author": "Madina",
-          "role": "arxitektor"
+          "author": "Arxitektor",
+          "role": ""
         },
         {
           "quote": "Yarim soatga kiyib ko‘rishga keldim, butun yozga kapsula bilan chiqdim. Bo‘yimga moslab ikki kunda qisqartirib berishdi.",
-          "author": "Sevara",
-          "role": "prodyuser"
+          "author": "Prodyuser",
+          "role": ""
         },
         {
-          "quote": "Oversayz ko‘ylak — Toshkentda sotib olganlarimning eng yaxshisi. Yorliqda tikuvchining ismi borligi yoqadi.",
-          "author": "Behzod",
-          "role": "fotograf"
+          "quote": "Oversayz ko‘ylak — bu yil sotib olganlarimning eng yaxshisi.",
+          "author": "Fotograf",
+          "role": ""
         }
       ]
     },
@@ -241,11 +241,11 @@
         },
         {
           "q": "Xariddan oldin kiyib ko‘rsa bo‘ladimi?",
-          "a": "Ha, Mirobod ko‘chasi, 21 dagi shourumda. Oldindan yozilgan ma‘qul — kerakli o‘lchamlarni tayyorlab qo‘yamiz."
+          "a": "Ha, shourumda. Oldindan yozilgan ma‘qul — kerakli o‘lchamlarni tayyorlab qo‘yamiz."
         },
         {
           "q": "Yetkazish qancha turadi?",
-          "a": "Toshkent bo‘ylab — 30 000 so‘m, 1 000 000 so‘mdan bepul, muddat 1 kun. O‘zbekiston bo‘ylab — 2–4 kun, narxi yetkazish xizmati tarifiga ko‘ra."
+          "a": "Shahar bo‘ylab — 30 000 so‘m, 1 000 000 so‘mdan bepul, muddat 1 kun. O‘zbekiston bo‘ylab — 2–4 kun, narxi yetkazish xizmati tarifiga ko‘ra."
         },
         {
           "q": "Buyumni qaytarsa bo‘ladimi?",
@@ -266,7 +266,7 @@
       "type": "contact",
       "label": "Shourum",
       "title": "Kiyib ko‘rishga keling",
-      "text": "Mirobod, 21, ikkinchi qavat. Qahva va bir soatlik kiyinish xonasi — oldindan yozilib.",
+      "text": "Shahringizdagi shourum. Qahva va bir soatlik kiyinish xonasi — oldindan yozilib.",
       "cta": {
         "label": "Telegramda yozilish",
         "href": "https://t.me/yourcompany"
