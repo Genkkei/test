@@ -66,8 +66,8 @@
 
 /* карточки каталога */
 .inkwell-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 22px; }
-.inkwell-card { position: relative; padding: 22px 24px 46px; background: #fbf8f0 repeating-linear-gradient(transparent 0 27px, color-mix(in srgb, #4a7bb7 22%, transparent) 27px 28px) 0 64px / 100% 100% no-repeat; border: 1px solid var(--line); box-shadow: 0 14px 30px -24px rgb(0 0 0 / .5); rotate: var(--rot); transition: rotate .5s var(--ease), translate .5s var(--ease); }
-.inkwell-card:hover { rotate: 0deg; translate: 0 -4px; }
+.inkwell-card { position: relative; padding: 22px 24px 46px; background: #fbf8f0 repeating-linear-gradient(transparent 0 27px, color-mix(in srgb, #4a7bb7 22%, transparent) 27px 28px) 0 64px / 100% 100% no-repeat; border: 1px solid var(--line); box-shadow: 0 14px 30px -24px rgb(0 0 0 / .5); transform: rotate(var(--rot)); transition: translate .5s var(--ease); }
+.inkwell-card:hover { translate: 0 -6px; }
 .inkwell-card::before { content: ''; position: absolute; left: 0; right: 0; top: 54px; height: 1.5px; background: #c7473a; opacity: .7; }
 .inkwell-card__no { display: flex; justify-content: space-between; gap: 10px; font-family: var(--font-display); font-size: 13px; color: var(--muted); margin-bottom: 26px; }
 .inkwell-card__no span { font-style: italic; color: var(--accent); }
@@ -130,3 +130,137 @@
 @media (max-width: 760px) { .inkwell-footer__inner { grid-template-columns: 1fr; } }
 
 @media (prefers-reduced-motion: reduce) { .inkwell-spine { animation: none; } }
+
+/* ========== kitob: вся страница (REMAKE.md) ==========
+   Тон — тёплый книжный: бумага, сосновый зелёный, антиква Source Serif 4, Alegreya Sans, капитель Alegreya Sans SC.
+   Ведущий приём — страница, которая переворачивается от корешка. */
+.tpl-inkwell { --sc: 'Alegreya Sans SC', var(--font-body); --kb-ease: cubic-bezier(.65, 0, .35, 1); --kb-out: cubic-bezier(.16, 1, .3, 1); }
+.tpl-inkwell .s__label { font-family: var(--sc); font-style: normal; font-size: 16px; letter-spacing: .08em; text-transform: lowercase; }
+.tpl-inkwell .s__title { font-weight: 500; font-variation-settings: 'opsz' 60; letter-spacing: -.02em; }
+.inkwell-logo { font-weight: 600; font-variation-settings: 'opsz' 60; }
+.inkwell-nav { font-family: var(--sc); font-size: 15px; letter-spacing: .06em; text-transform: lowercase; }
+.inkwell-header { position: sticky; top: 0; }
+
+/* первый экран — книга открывается */
+.kb-hero { position: relative; min-height: calc(100svh - 110px); display: grid; place-items: center; padding: clamp(60px, 9vh, 120px) var(--pad); overflow: hidden; isolation: isolate; perspective: 1800px; }
+.kb-hero__photo { position: absolute; inset: 0; z-index: -3; overflow: hidden; }
+.kb-hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; animation: kbPhoto 2.6s .5s var(--kb-out) both; }
+.kb-hero__photo::after { content: ''; position: absolute; inset: 0; background: radial-gradient(70% 60% at 50% 38%, color-mix(in srgb, var(--bg) 88%, transparent) 0%, color-mix(in srgb, var(--bg) 62%, transparent) 55%, color-mix(in srgb, var(--bg) 10%, transparent) 100%); }
+.kb-boards { position: absolute; inset: 0; z-index: 5; display: flex; pointer-events: none; perspective: 1600px; }
+.kb-board { flex: 1; background:
+  radial-gradient(120% 80% at 50% 50%, transparent 60%, rgb(0 0 0 / .25)),
+  repeating-linear-gradient(45deg, rgb(255 255 255 / .025) 0 2px, transparent 2px 4px),
+  repeating-linear-gradient(-45deg, rgb(0 0 0 / .05) 0 2px, transparent 2px 4px),
+  var(--accent); backface-visibility: hidden; }
+.kb-board--l { transform-origin: 0 50%; animation: kbOpenL 1.6s .25s var(--kb-ease) forwards; box-shadow: inset -18px 0 30px -12px rgb(0 0 0 / .45); }
+.kb-board--r { transform-origin: 100% 50%; animation: kbOpenR 1.6s .25s var(--kb-ease) forwards; box-shadow: inset 18px 0 30px -12px rgb(0 0 0 / .45); }
+.kb-board--l::after { content: ''; position: absolute; } 
+.kb-ribbon { position: absolute; top: 0; right: clamp(24px, 12vw, 200px); z-index: 4; width: 16px; height: clamp(120px, 26vh, 260px); background: linear-gradient(90deg, #8f2f2a, #b5423a 50%, #8f2f2a); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 88%, 0 100%); transform-origin: top; transform: scaleY(0); animation: kbRibbon 1.2s 1.7s var(--kb-out) forwards; box-shadow: 0 6px 10px rgb(0 0 0 / .2); }
+.kb-title-page { position: relative; display: grid; justify-items: center; text-align: center; gap: 22px; max-width: 980px; }
+.kb-eyebrow { font-family: var(--sc); font-size: 17px; letter-spacing: .14em; text-transform: lowercase; color: var(--accent); }
+.kb-rule { width: 120px; height: 7px; border-block: 1px solid var(--fg); opacity: .7; }
+.kb-title { font-family: var(--font-display); font-weight: 500; font-variation-settings: 'opsz' 60; font-size: clamp(44px, 6.4vw, 108px); line-height: 1; letter-spacing: -.03em; text-wrap: balance; }
+.kb-title__mask { display: inline-block; overflow: hidden; padding: .16em .03em .06em; margin: -.16em 0 -.06em; vertical-align: top; }
+.kb-title__mask:not(:last-child) { margin-right: .22em; }
+.kb-title__word { display: inline-block; transform: translateY(135%); animation: kbWord 1.2s calc(1.15s + var(--i) * .07s) var(--kb-out) forwards; }
+.kb-title__mask:nth-child(2) .kb-title__word { font-style: italic; }
+.kb-sub { max-width: 52ch; font-size: clamp(16px, 1.25vw, 19px); line-height: 1.65; color: color-mix(in srgb, var(--fg) 82%, transparent); }
+.kb-ctas { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px; }
+.kb-in { opacity: 0; transform: translateY(14px); animation: kbUp 1s 1.35s var(--kb-out) forwards; }
+.kb-rule.kb-in { animation-delay: 1.2s; } .kb-sub.kb-in { animation-delay: 1.55s; } .kb-ctas.kb-in { animation-delay: 1.7s; }
+@media (max-width: 600px) { .kb-title { font-size: clamp(38px, 10.4vw, 50px); } .kb-ribbon { right: 22px; width: 12px; } }
+@keyframes kbPhoto { from { transform: scale(1.14); } to { transform: none; } }
+@keyframes kbOpenL { 0% { transform: rotateY(0); } 100% { transform: rotateY(-100deg); visibility: hidden; } }
+@keyframes kbOpenR { 0% { transform: rotateY(0); } 100% { transform: rotateY(100deg); visibility: hidden; } }
+@keyframes kbRibbon { to { transform: scaleY(1); } }
+@keyframes kbWord { to { transform: none; } }
+@keyframes kbUp { to { opacity: 1; transform: none; } }
+
+/* о магазине — разворот */
+.kb-spread { display: grid; gap: clamp(30px, 5vw, 90px); align-items: center; }
+@media (min-width: 861px) { .kb-spread { grid-template-columns: 1fr 1fr; } }
+.kb-leaf { aspect-ratio: 4 / 5; overflow: hidden; box-shadow: 18px 24px 50px -30px rgb(0 0 0 / .55); }
+.kb-leaf .media, .kb-page .media { width: 100%; height: 100%; }
+.kb-leaf img, .kb-page img { width: 100%; height: 100%; object-fit: cover; }
+.kb-about__text { display: grid; gap: 26px; }
+.kb-about__body { font-family: var(--font-display); font-size: clamp(19px, 1.6vw, 25px); line-height: 1.6; }
+.kb-about__body::first-letter { float: left; font-size: 4.2em; line-height: .8; margin: .06em .08em 0 0; color: var(--accent); font-weight: 600; }
+.kb-edges { height: 90px; overflow: hidden; }
+.kb-edges img { width: 100%; height: 100%; object-fit: cover; }
+
+/* новинки — полка */
+.kb-shelf { position: relative; overflow: hidden; padding-top: 20px; }
+.kb-shelf__track { display: flex; gap: clamp(20px, 2.4vw, 40px); padding: 0 4px 0; will-change: transform; }
+.kb-shelf__track li { flex: none; width: clamp(200px, 19vw, 280px); }
+.kb-book { position: relative; aspect-ratio: 2 / 3; background: var(--c); display: grid; grid-template-rows: 1fr auto auto; transform-origin: 50% 100%; box-shadow: 1px 1px 0 rgb(0 0 0 / .2), 14px 18px 30px -16px rgb(0 0 0 / .5); }
+.kb-book::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 8px; z-index: 2; background: linear-gradient(90deg, rgb(0 0 0 / .28), rgb(255 255 255 / .1) 60%, transparent); }
+.kb-book__img { overflow: hidden; }
+.kb-book__img img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.85) contrast(1.05); }
+.kb-book__band { background: #f6f0e2; color: #1d1b17; padding: 14px; text-align: center; display: grid; gap: 4px; border-block: 4px solid var(--c); }
+.kb-book__author { font-family: var(--font-display); font-style: italic; font-size: 14px; color: var(--c); }
+.kb-book__title { font-family: var(--font-display); font-weight: 600; font-size: clamp(18px, 1.4vw, 22px); line-height: 1.15; }
+.kb-book__series { padding: 8px 0 10px; text-align: center; font-family: var(--sc); font-size: 13px; letter-spacing: .14em; text-transform: lowercase; color: #f6f0e2; }
+.kb-book__cap { display: grid; gap: 6px; margin-top: 34px; font-size: 15px; color: var(--muted); }
+.kb-book__cap b { font-family: var(--font-display); font-weight: 600; font-size: 18px; color: var(--fg); }
+.kb-shelf__plank { display: none; }
+.kb-book::after { content: ''; position: absolute; left: -24px; right: -24px; bottom: -16px; height: 16px; z-index: -1; background: linear-gradient(#8a6a44, #6d5235); box-shadow: 0 12px 20px -8px rgb(0 0 0 / .35); }
+.kb-shelf__track { padding-bottom: 20px; }
+@media (max-width: 899px) { .kb-book::after { display: none; } .kb-shelf { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(var(--pad) * -1); padding-inline: 0; } .kb-shelf__track { padding-inline: var(--pad); width: max-content; } .kb-shelf__track li { scroll-snap-align: start; width: 64vw; } .kb-shelf__plank { display: none; } }
+
+/* штамп */
+.kb-stamp { position: absolute; right: 18px; top: 16px; padding: 4px 10px; border: 2px solid #b5423a; color: #b5423a; font-family: var(--sc); font-size: 14px; letter-spacing: .1em; text-transform: lowercase; transform: rotate(-9deg); opacity: .9; mix-blend-mode: multiply; border-radius: 3px; }
+.inkwell-card .kb-stamp { top: auto; bottom: 14px; right: 16px; }
+
+/* цифры — колонцифры */
+.kb-folios { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0; border-top: 1px solid var(--line); }
+.kb-folio { padding: 28px 24px 28px 0; border-bottom: 1px solid var(--line); display: grid; gap: 10px; }
+.kb-folio dt { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: clamp(64px, 7vw, 120px); line-height: .9; letter-spacing: -.04em; color: var(--accent); }
+.kb-folio dt small { font-size: .32em; letter-spacing: 0; margin-left: .12em; color: var(--fg); }
+.kb-folio dd { font-size: 16px; color: color-mix(in srgb, var(--fg) 78%, transparent); max-width: 26ch; }
+.kb-folio sup { color: var(--accent); }
+
+/* галерея — листы */
+.kb-pages { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.kb-page { display: grid; gap: 10px; }
+.kb-page .media { aspect-ratio: 3 / 4; overflow: hidden; box-shadow: 10px 14px 30px -22px rgb(0 0 0 / .55); }
+.kb-page figcaption { font-family: var(--font-display); font-style: italic; color: var(--muted); }
+.kb-page figcaption span { font-style: normal; font-family: var(--sc); color: var(--accent); margin-right: 6px; }
+@media (max-width: 760px) { .kb-pages { grid-template-columns: 1fr 1fr; } }
+
+/* отзывы */
+.inkwell-quote figcaption { font-family: var(--sc); font-size: 16px; letter-spacing: .1em; text-transform: lowercase; }
+
+/* оглавление */
+.kb-toc { max-width: 980px; border-top: var(--rule); }
+.kb-toc__item summary { list-style: none; display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 14px; padding: 20px 0; cursor: pointer; border-bottom: 1px solid var(--line); }
+.kb-toc__item summary::-webkit-details-marker { display: none; }
+.kb-toc__q { font-family: var(--font-display); font-size: clamp(19px, 1.7vw, 25px); max-width: 32ch; transition: color .3s; }
+.kb-toc__item summary:hover .kb-toc__q, .kb-toc__item[open] .kb-toc__q { color: var(--accent); }
+.kb-toc__dots { height: 2px; align-self: end; margin-bottom: .45em; background: radial-gradient(circle, var(--muted) 1px, transparent 1.4px) 0 0 / 8px 2px repeat-x; }
+.kb-toc__p { font-family: var(--font-display); font-style: italic; color: var(--muted); }
+.kb-toc__a { overflow: hidden; }
+.kb-toc__a p { padding: 16px 0 24px; max-width: 64ch; line-height: 1.7; color: color-mix(in srgb, var(--fg) 80%, transparent); border-bottom: 1px solid var(--line); }
+@media (max-width: 600px) { .kb-toc__item summary { grid-template-columns: 1fr auto; } .kb-toc__dots { display: none; } }
+
+/* связь — формуляр */
+.tpl-inkwell .kb-contact { background: var(--accent); color: #f6f0e2; }
+.kb-contact .s__head { border-top-color: #f6f0e2; }
+.kb-contact .s__label, .kb-contact .s__intro { color: #f6f0e2; }
+.kb-contact__grid { display: grid; gap: clamp(30px, 5vw, 80px); align-items: center; }
+@media (min-width: 861px) { .kb-contact__grid { grid-template-columns: 1fr .9fr; } }
+.kb-contact__copy { display: grid; gap: 30px; }
+.kb-btn-light { display: inline-flex; align-items: center; width: fit-content; min-height: 54px; padding: 0 28px; background: #f6f0e2; color: var(--accent); font-family: var(--font-display); font-size: 17px; transition: background .3s, color .3s; }
+.kb-btn-light:hover { background: var(--fg); color: #f6f0e2; }
+.kb-form { position: relative; padding: 30px 30px 60px; background: #fbf8f0 repeating-linear-gradient(transparent 0 35px, color-mix(in srgb, #4a7bb7 20%, transparent) 35px 36px) 0 70px / 100% 100% no-repeat; color: #1d1b17; box-shadow: 0 40px 70px -40px rgb(0 0 0 / .6); transform: rotate(1.2deg); }
+.kb-form::before { content: ''; position: absolute; left: 0; right: 0; top: 62px; height: 1.5px; background: #c7473a; opacity: .7; }
+.kb-form__h { font-family: var(--sc); font-size: 18px; letter-spacing: .1em; text-transform: lowercase; margin-bottom: 26px; }
+.kb-form__row { display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: baseline; min-height: 36px; }
+.kb-form__row small { font-family: var(--sc); font-size: 14px; color: #6b655a; text-transform: lowercase; letter-spacing: .06em; }
+.kb-form__row span { font-family: var(--font-display); font-style: italic; font-size: 18px; color: #22457a; }
+.kb-stamp--big { top: auto; right: 26px; bottom: 18px; font-size: 22px; padding: 6px 16px; border-width: 3px; }
+@media (max-width: 600px) { .kb-form__row { grid-template-columns: 1fr; gap: 0; } .kb-form { padding: 24px 20px 64px; background-size: 100% 100%; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .kb-hero__photo img, .kb-title__word, .kb-in, .kb-ribbon { animation: none; opacity: 1; transform: none; }
+  .kb-boards { display: none; }
+}

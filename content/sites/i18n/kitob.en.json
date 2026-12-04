@@ -14,7 +14,7 @@
     "features": []
   },
   "seo": {
-    "title": "Your Company — bookshop on Tashkent’s Broadway",
+    "title": "Your Company — independent bookshop",
     "description": "Books in Russian, Uzbek and English: fiction, non-fiction and children’s. Thursday book club, any book ordered in 7–14 days, gift cards and delivery across Tashkent.",
     "keywords": [
       "bookshop Tashkent",
@@ -24,13 +24,13 @@
       "children’s books Tashkent",
       "Uzbek books"
     ],
-    "answer": "Your Company is an independent bookshop at 9 Sayilgoh Street (Broadway) in Tashkent, open daily 10:00–21:00. About 12,000 books in Russian, Uzbek and English; anything not on the shelf can be ordered in 7–14 days. The book club meets Thursdays at 19:00 — 50,000 sum including tea. Delivery in Tashkent is 25,000 sum, free over 300,000 sum."
+    "answer": "Your Company is an independent bookshop in your city, open daily 10:00–21:00. Books in Russian, Uzbek and English; anything not on the shelf can be ordered in 7–14 days. The book club meets Thursdays at 19:00 — 50,000 sum including tea. Delivery in the city is 25,000 sum, free over 300,000 sum."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "9 Sayilgoh St",
-    "city": "Tashkent",
-    "region": "Tashkent",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
     "areaServed": "Tashkent",
     "socials": [
       {
@@ -42,7 +42,8 @@
       {
         "name": "Goodreads"
       }
-    ]
+    ],
+    "phone": "+998 00 000-00-00"
   },
   "sections": [
     {
@@ -50,8 +51,8 @@
       "type": "hero",
       "label": "",
       "title": "A good book finds its reader",
-      "eyebrow": "Independent bookshop · Broadway, 9 Sayilgoh",
-      "subtitle": "Twelve thousand books in three languages, an armchair by the window and booksellers who’ll help you choose — by your mood, not by ratings.",
+      "eyebrow": "Independent bookshop",
+      "subtitle": "Books in three languages, an armchair by the window and booksellers who’ll help you choose — by your mood, not by ratings.",
       "cta": {
         "label": "New this month",
         "href": "#new"
@@ -60,7 +61,7 @@
         "label": "Book club",
         "href": "#club"
       },
-      "image": "",
+      "image": "/media/kitob-c4434ea039be5bdff8e0.webp",
       "words": [
         "Fiction",
         "Non-fiction",
@@ -92,7 +93,7 @@
       "type": "about",
       "label": "About",
       "title": "A shop to linger in",
-      "text": "Your Company opened in 2018 in an old house on Broadway: wooden shelves up to the ceiling, a library ladder and a big table where you can read without buying. We choose every book on the shelves ourselves and write handwritten cards for them. If the book you want isn’t here, we’ll order it in.",
+      "text": "Your Company means wooden shelves up to the ceiling, a library ladder and a big table where you can read without buying. We choose every book on the shelves ourselves and write handwritten cards for them. If the book you want isn’t here, we’ll order it in.",
       "image": ""
     },
     {
@@ -190,24 +191,24 @@
       "title": "A little about the shelves",
       "items": [
         {
-          "value": "12000",
-          "suffix": "",
-          "label": "books on the shelves"
-        },
-        {
           "value": "3",
           "suffix": "",
-          "label": "languages"
+          "label": "languages on the shelves: Russian, Uzbek, English"
         },
         {
-          "value": "14",
-          "suffix": " days",
-          "label": "longest order time"
+          "value": "7",
+          "suffix": "–14 days",
+          "label": "to order a book we don’t stock"
         },
         {
-          "value": "40",
+          "value": "1",
           "suffix": "",
-          "label": "seats at the book club"
+          "label": "book club meeting a week"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "prepayment for orders"
         }
       ]
     },
@@ -243,13 +244,13 @@
       "items": [
         {
           "quote": "I asked for “something like Chekhov but about now” and in two minutes they found me three books. I read all three.",
-          "author": "Malika",
-          "role": "reader"
+          "author": "Reader",
+          "role": ""
         },
         {
           "quote": "I’ve been coming to the club for two years. It’s the only thing that gets me reading a book a month again.",
-          "author": "Farkhod",
-          "role": "book club"
+          "author": "Book club member",
+          "role": ""
         }
       ]
     },
@@ -269,7 +270,7 @@
         },
         {
           "q": "How do I join the book club?",
-          "a": "Message us on Telegram to book a seat — there are 40. The book of the month is 10% off in the shop."
+          "a": "Message us on Telegram to book a seat. The book of the month is 10% off in the shop."
         },
         {
           "q": "Do you buy books?",
