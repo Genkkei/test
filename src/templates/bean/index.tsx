@@ -5,7 +5,7 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { RoastClock } from './client'
+import { OriginMotion } from './motion'
 
 /*
  * ЗЕРНО — обжарочная в духе Onyx Coffee Lab, Square Mile и Sey: тёмный лист, моноширинные
@@ -124,6 +124,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </header>
       <main id="top">{children}</main>
+      <OriginMotion />
       <footer className="bean-footer">
         <p className="bean-footer__word" aria-hidden="true">
           {site.name}
@@ -169,50 +170,48 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   return (
-    <section id={s.anchor || undefined} className="s s-hero bean-hero">
-      <div className="bean-hero__inner">
-        <div className="bean-hero__text">
-          {s.eyebrow ? (
-            <p className="bean-hero__eyebrow bean-in" style={{ ['--d' as string]: '.1s' }}>
-              {s.eyebrow}
-            </p>
-          ) : null}
-          <h1 className="bean-hero__title">
-            <span data-split="lines">{s.title || site.name}</span>
-          </h1>
-          {s.subtitle ? (
-            <p className="bean-hero__sub bean-in" style={{ ['--d' as string]: '.6s' }}>
-              {s.subtitle}
-            </p>
-          ) : null}
-          <div className="bean-hero__ctas bean-in" style={{ ['--d' as string]: '.75s' }}>
-            {s.cta.label ? (
-              <a className="bean-btn" href={s.cta.href || '#'} data-magnetic>
-                {s.cta.label}
-              </a>
-            ) : null}
-            {s.ctaSecondary.label ? (
-              <a className="bean-link" href={s.ctaSecondary.href || '#'}>
-                {s.ctaSecondary.label} →
-              </a>
-            ) : null}
+    <section id={s.anchor || undefined} className="s s-hero bean-hero or-hero" data-or-hero>
+      {s.image ? (
+        <figure className="or-beans" aria-hidden="true">
+          <img src={s.image} alt="" />
+        </figure>
+      ) : null}
+      <div className="or-hero__inner">
+        <div className="or-bag">
+          <div className="or-bag__strip" aria-hidden="true">
+            <span>{pick(site.lang, { ru: 'надорвать здесь', uz: 'shu yerdan yirting', en: 'tear here' })}</span>
+            <span>✂ — — — — — — — — — — — — —</span>
           </div>
-        </div>
-        <div className="bean-panel bean-in" style={{ ['--d' as string]: '.3s' }}>
-          <div className="bean-panel__head">
-            <span>{pick(site.lang, { ru: 'Профиль обжарки', uz: 'Qovurish profili', en: 'Roast profile' })}</span>
-            <RoastClock />
+          <div className="or-bag__label">
+            {s.eyebrow ? <p className="or-bag__eyebrow">{s.eyebrow}</p> : null}
+            <h1 className="or-bag__title">{s.title || site.name}</h1>
+            {s.subtitle ? <p className="or-bag__sub">{s.subtitle}</p> : null}
+            {s.words.length ? (
+              <dl className="or-bag__lots">
+                {s.words.map((w, i) => (
+                  <div key={w}>
+                    <dt>LOT {String(i + 1).padStart(3, '0')}</dt>
+                    <dd>{w}</dd>
+                  </div>
+                ))}
+              </dl>
+            ) : null}
+            <div className="or-bag__ctas">
+              {s.cta.label ? (
+                <a className="bean-btn or-btn" href={s.cta.href || '#'} data-magnetic>
+                  {s.cta.label}
+                </a>
+              ) : null}
+              {s.ctaSecondary.label ? (
+                <a className="bean-link or-link" href={s.ctaSecondary.href || '#'}>
+                  {s.ctaSecondary.label} →
+                </a>
+              ) : null}
+            </div>
+            <p className="or-bag__stamp" aria-hidden="true">
+              {pick(site.lang, { ru: 'обжарено во вторник', uz: 'seshanba qovurilgan', en: 'roasted on tuesday' })}
+            </p>
           </div>
-          <RoastCurve site={site} />
-          {s.words.length ? (
-            <ul className="bean-panel__lots">
-              {s.words.map((w, i) => (
-                <li key={w}>
-                  <span>LOT {String(i + 1).padStart(3, '0')}</span> {w}
-                </li>
-              ))}
-            </ul>
-          ) : null}
         </div>
       </div>
     </section>
@@ -234,8 +233,13 @@ function Works({ section: s, site }: SectionProps<'works'>) {
       <Head label={s.label} title={s.title} />
       <ol className="bean-origins">
         {s.items.map((it, i) => (
-          <li key={i} className="bean-origin" data-reveal="up" data-delay={String((i % 3) * 0.06)}>
+          <li key={i} className={`bean-origin${it.image ? ' has-photo' : ''}`} data-or-lot>
             <span className="bean-origin__no">{String(i + 1).padStart(2, '0')}</span>
+            {it.image ? (
+              <figure className="or-lot__photo">
+                <img src={it.image} alt={it.title} loading="lazy" />
+              </figure>
+            ) : null}
             <div className="bean-origin__main">
               <h3 className="bean-origin__name">{it.title}</h3>
               <p className="bean-origin__meta">{[it.category, it.year].filter(Boolean).join(' · ')}</p>
@@ -262,7 +266,7 @@ function Pricing({ section: s, site }: SectionProps<'pricing'>) {
       <Head label={s.label} title={s.title} />
       <div className="bean-subs">
         {s.items.map((p, i) => (
-          <article key={i} className={`bean-bag${p.featured ? ' is-featured' : ''}`} data-reveal="up" data-delay={String(i * 0.08)}>
+          <article key={i} className={`bean-bag${p.featured ? ' is-featured' : ''}`} data-or-bag>
             <div className="bean-bag__top" aria-hidden="true">
               <span />
             </div>
@@ -288,18 +292,27 @@ function Pricing({ section: s, site }: SectionProps<'pricing'>) {
   )
 }
 
-/** Цифры — спецификация: строка, метка слева, значение справа, как в паспорте лота. */
-function Stats({ section: s }: SectionProps<'stats'>) {
+/** Цифры — паспорт обжарки: профиль температуры рисуется при прокрутке, рядом строки спецификации. */
+function Stats({ section: s, site }: SectionProps<'stats'>) {
   return (
     <Sec id={s.anchor} type="stats" className="bean-spec-sec">
       <div className="bean-spec">
-        <Head label={s.label} title={s.title} />
+        <div className="or-spec__left">
+          <Head label={s.label} title={s.title} />
+          <div className="bean-panel or-curve" data-or-curve>
+            <div className="bean-panel__head">
+              <span>{pick(site.lang, { ru: 'Профиль обжарки', uz: 'Qovurish profili', en: 'Roast profile' })}</span>
+              <span className="bean-clock">11:42</span>
+            </div>
+            <RoastCurve site={site} />
+          </div>
+        </div>
         <dl>
           {s.items.map((it, i) => (
-            <div key={i} className="bean-spec__row" data-reveal="fade" data-delay={String(i * 0.06)}>
+            <div key={i} className="bean-spec__row" data-or-row>
               <dt>{it.label}</dt>
               <dd>
-                <span data-count>{it.value}</span>
+                <span data-or-count={it.value}>{it.value}</span>
                 {it.suffix ? <small> {it.suffix}</small> : null}
               </dd>
             </div>
@@ -315,9 +328,9 @@ function Process({ section: s }: SectionProps<'process'>) {
   return (
     <Sec id={s.anchor} type="process" className="bean-path-sec">
       <Head label={s.label} title={s.title} />
-      <ol className="bean-path">
+      <ol className="bean-path" data-or-path>
         {s.items.map((it, i) => (
-          <li key={i} className="bean-path__step" data-reveal="up" data-delay={String(i * 0.08)}>
+          <li key={i} className="bean-path__step" data-or-step>
             <span className="bean-path__dot" aria-hidden="true" />
             <p className="bean-k">{String(i + 1).padStart(2, '0')}</p>
             <h3>{it.title}</h3>
@@ -329,8 +342,91 @@ function Process({ section: s }: SectionProps<'process'>) {
   )
 }
 
+/** Отзывы — каппинг-листы: билет с перфорацией слева, номер листа, оценка словами гостя. */
+function Testimonials({ section: s, site }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="or-tickets-sec">
+      <Head label={s.label} title={s.title} />
+      <div className="or-tickets">
+        {s.items.map((it, i) => (
+          <figure key={i} className="or-ticket" data-or-ticket>
+            <p className="bean-k">
+              {pick(site.lang, { ru: 'каппинг-лист', uz: 'kapping varag‘i', en: 'cupping sheet' })} № {String(i + 1).padStart(2, '0')}
+            </p>
+            <blockquote>{it.quote}</blockquote>
+            <figcaption>
+              {it.author}
+              {it.role ? <span> · {it.role}</span> : null}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="or-faq">
+      <Head label={s.label} title={s.title} />
+      <div className="or-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="or-faq__item" data-or-faq>
+            <summary>
+              <span className="or-faq__no">Q.{String(i + 1).padStart(2, '0')}</span>
+              <span>{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="or-faq__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Контакты — наклейка на пачку: адрес, часы и телефон строками паспорта, линия отрыва внизу. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  const b = site.business
+  return (
+    <section id={s.anchor || undefined} className="s s-contact or-sticker-sec" data-or-sticker>
+      <div className="or-sticker">
+        <p className="s__label">{s.label}</p>
+        <h2 className="or-sticker__title">{s.title}</h2>
+        {s.text ? <p className="or-sticker__text">{s.text}</p> : null}
+        <dl className="or-sticker__rows">
+          <div>
+            <dt>{ui(site.lang, 'address')}</dt>
+            <dd>{[b.street, b.city].filter(Boolean).join(', ')}</dd>
+          </div>
+          <div>
+            <dt>{ui(site.lang, 'hours')}</dt>
+            <dd>{b.hours.map((h) => humanHours(h, site.lang)).join(', ')}</dd>
+          </div>
+          {b.phone ? (
+            <div>
+              <dt>{pick(site.lang, { ru: 'Телефон', uz: 'Telefon', en: 'Phone' })}</dt>
+              <dd>
+                <a href={tel(b.phone)}>{b.phone}</a>
+              </dd>
+            </div>
+          ) : null}
+        </dl>
+        <span className="or-sticker__perf" aria-hidden="true" />
+        {s.cta.label ? (
+          <a className="bean-btn" href={s.cta.href || '#'} data-magnetic>
+            {s.cta.label}
+          </a>
+        ) : null}
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, works: Works, pricing: Pricing, stats: Stats, process: Process },
+  sections: { hero: Hero, works: Works, pricing: Pricing, stats: Stats, process: Process, testimonials: Testimonials, faq: Faq, contact: Contact },
 }

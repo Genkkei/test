@@ -14,23 +14,23 @@
     "features": []
   },
   "seo": {
-    "title": "Your Company — fresh-roasted coffee in Tashkent",
-    "description": "A roastery in Chilanzar: specialty beans from Ethiopia, Colombia, Kenya and Brazil, roasted every Tuesday, with a subscription delivered across Uzbekistan and wholesale for cafés.",
+    "title": "Your Company — fresh-roasted whole-bean coffee",
+    "description": "A roastery: specialty beans from Ethiopia, Colombia, Kenya and Brazil, roasted every Tuesday, with a delivered subscription and wholesale for cafés.",
     "keywords": [
-      "whole bean coffee Tashkent",
+      "whole bean coffee",
       "coffee roasting",
       "specialty beans",
       "coffee subscription",
       "wholesale coffee for cafés",
       "fresh roast"
     ],
-    "answer": "Your Company is a roastery at 28 Qatortol St in Tashkent. We roast every Tuesday and the shop is open Tuesday to Saturday, 10:00–19:00. A 250 g bag starts at 145,000 UZS and the Two Bags a Month subscription costs 270,000 UZS with delivery across Uzbekistan. Wholesale for cafés starts at 5 kg."
+    "answer": "Your Company is a roastery in your city. We roast every Tuesday and the shop is open Tuesday to Saturday, 10:00–19:00. A 250 g bag starts at 145,000 UZS and the Two Bags a Month subscription costs 270,000 UZS with delivery. Wholesale for cafés starts at 5 kg."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "28 Qatortol St",
-    "city": "Tashkent",
-    "region": "Tashkent",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "",
     "areaServed": "Uzbekistan",
     "socials": [
       {
@@ -46,7 +46,7 @@
       "id": "hero",
       "type": "hero",
       "title": "Fresh roast every Tuesday",
-      "eyebrow": "Roastery · Chilanzar · with delivery",
+      "eyebrow": "Roastery · Your city · with delivery",
       "subtitle": "We buy green coffee directly from farms, roast it in small 12 kg batches and ship within a day. Every bag carries the farm, altitude, process and roast date.",
       "words": [
         "Ethiopia Guji",
@@ -131,7 +131,7 @@
         },
         {
           "title": "Delivery",
-          "text": "Next day in Tashkent, 2–4 days across Uzbekistan."
+          "text": "Next day in the city, 2–4 days to the regions."
         }
       ]
     },
@@ -147,7 +147,7 @@
           "period": "/ month",
           "features": [
             "250 g of the lot of the month",
-            "free delivery in Tashkent",
+            "free delivery in the city",
             "ground for your brewer"
           ],
           "featured": false
@@ -158,7 +158,7 @@
           "period": "/ month",
           "features": [
             "two different lots",
-            "free delivery across Uzbekistan",
+            "free delivery to the regions",
             "a brew-recipe card"
           ],
           "featured": true
@@ -198,9 +198,9 @@
           "label": "from roast to dispatch"
         },
         {
-          "value": "40",
-          "suffix": "cafés",
-          "label": "brew our beans"
+          "value": "30",
+          "suffix": "days",
+          "label": "peak flavour after roasting"
         }
       ]
     },
@@ -212,18 +212,18 @@
       "items": [
         {
           "quote": "We switched our café to their espresso blend and guests started ordering doubles.",
-          "author": "Jasur",
-          "role": "café owner"
+          "author": "Café on the espresso blend",
+          "role": ""
         },
         {
           "quote": "The subscription arrives on Wednesday with a Tuesday roast date. You cannot buy fresher.",
-          "author": "Olga",
-          "role": "subscriber"
+          "author": "Two Bags subscription",
+          "role": ""
         },
         {
           "quote": "Their Kenya really does smell of blackcurrant. It is all I buy now.",
-          "author": "Bakhtiyor",
-          "role": "home barista"
+          "author": "Home barista",
+          "role": ""
         }
       ]
     },
@@ -243,7 +243,7 @@
         },
         {
           "q": "Do you deliver to the regions?",
-          "a": "Across Uzbekistan in 2–4 days, free on the Two Bags subscription."
+          "a": "To the regions in 2–4 days, free on the Two Bags subscription."
         },
         {
           "q": "Can I come to a cupping?",
@@ -260,7 +260,7 @@
       "type": "contact",
       "label": "Contact",
       "title": "Pick up or order delivery",
-      "text": "28 Qatortol, entrance from the courtyard. On Tuesdays the whole block smells of roasting.",
+      "text": "Your address, entrance from the courtyard. On Tuesdays the whole block smells of roasting.",
       "cta": {
         "label": "Order beans",
         "href": "#order"

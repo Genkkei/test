@@ -14,23 +14,23 @@
     "features": []
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentda yangi qovurilgan qahva",
-    "description": "Chilonzordagi qovurish sexi: Efiopiya, Kolumbiya, Keniya va Braziliyadan speshelti don, har seshanba qovurish, O‘zbekiston bo‘ylab yetkazib beriladigan obuna va qahvaxonalar uchun ulgurji.",
+    "title": "«Sizning kompaniyangiz» — yangi qovurilgan donali qahva",
+    "description": "Qovurish sexi: Efiopiya, Kolumbiya, Keniya va Braziliyadan speshelti don, har seshanba qovurish, yetkazib beriladigan obuna va qahvaxonalar uchun ulgurji.",
     "keywords": [
-      "donali qahva Toshkent",
+      "donali qahva",
       "qahva qovurish",
       "speshelti don",
       "qahva obunasi",
       "qahvaxonalar uchun ulgurji qahva",
       "yangi qovurish"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkent, Qatortol ko‘chasi, 28 dagi qovurish sexi. Har seshanba qovuramiz, do‘kon seshanbadan shanbagacha 10:00–19:00 ochiq. 250 g qadoq — 145 000 so‘mdan, «Oyiga ikki qadoq» obunasi — O‘zbekiston bo‘ylab yetkazish bilan 270 000 so‘m. Qahvaxonalar uchun — 5 kg dan ulgurji."
+    "answer": "«Sizning kompaniyangiz» — shahringizdagi qovurish sexi. Har seshanba qovuramiz, do‘kon seshanbadan shanbagacha 10:00–19:00 ochiq. 250 g qadoq — 145 000 so‘mdan, «Oyiga ikki qadoq» obunasi — yetkazish bilan 270 000 so‘m. Qahvaxonalar uchun — 5 kg dan ulgurji."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Qatortol ko‘chasi, 28",
-    "city": "Toshkent",
-    "region": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "",
     "areaServed": "O‘zbekiston",
     "socials": [
       {
@@ -46,7 +46,7 @@
       "id": "hero",
       "type": "hero",
       "title": "Har seshanba yangi qovurish",
-      "eyebrow": "Qovurish sexi · Chilonzor · yetkazish bilan",
+      "eyebrow": "Qovurish sexi · Sizning shahringiz · yetkazish bilan",
       "subtitle": "Yashil donni fermalardan to‘g‘ridan-to‘g‘ri sotib olamiz, 12 kg lik kichik partiyalarda qovuramiz va bir kun ichida jo‘natamiz. Har bir qadoqda — ferma, balandlik, ishlov va qovurilgan sana.",
       "words": [
         "Ethiopia Guji",
@@ -131,7 +131,7 @@
         },
         {
           "title": "Yetkazish",
-          "text": "Toshkent bo‘ylab ertasi kuni, O‘zbekiston bo‘ylab — 2–4 kunda."
+          "text": "Shahar bo‘ylab ertasi kuni, viloyatlarga — 2–4 kunda."
         }
       ]
     },
@@ -147,7 +147,7 @@
           "period": "/ oy",
           "features": [
             "oy lotidan 250 g",
-            "Toshkent bo‘ylab bepul yetkazish",
+            "shahar bo‘ylab bepul yetkazish",
             "voronkangizga mos maydalash"
           ],
           "featured": false
@@ -158,7 +158,7 @@
           "period": "/ oy",
           "features": [
             "ikki xil lot",
-            "O‘zbekiston bo‘ylab bepul yetkazish",
+            "viloyatlarga bepul yetkazish",
             "damlash retsepti kartasi"
           ],
           "featured": true
@@ -198,9 +198,9 @@
           "label": "qovurishdan jo‘natishgacha"
         },
         {
-          "value": "40",
-          "suffix": "qahvaxona",
-          "label": "donimizda ishlaydi"
+          "value": "30",
+          "suffix": "kun",
+          "label": "qovurishdan keyingi eng yaxshi ta’m"
         }
       ]
     },
@@ -212,18 +212,18 @@
       "items": [
         {
           "quote": "Qahvaxonani ularning espresso aralashmasiga o‘tkazdik — mehmonlar ikki baravar porsiya ola boshladi.",
-          "author": "Jasur",
-          "role": "qahvaxona egasi"
+          "author": "Espresso aralashmasidagi qahvaxona",
+          "role": ""
         },
         {
           "quote": "Obuna chorshanba keladi, qovurilgan sana — seshanba. Bundan yangisini topib bo‘lmaydi.",
-          "author": "Olga",
-          "role": "obunachi"
+          "author": "«Ikki qadoq» obunasi",
+          "role": ""
         },
         {
           "quote": "Ularning Keniyasi rostdan smorodina hidli. Endi faqat shuni olaman.",
-          "author": "Baxtiyor",
-          "role": "uy baristasi"
+          "author": "Uy baristasi",
+          "role": ""
         }
       ]
     },
@@ -243,7 +243,7 @@
         },
         {
           "q": "Viloyatlarga yetkazasizmi?",
-          "a": "Butun O‘zbekiston bo‘ylab 2–4 kunda. «Ikki qadoq» obunasi uchun — bepul."
+          "a": "Viloyatlarga 2–4 kunda. «Ikki qadoq» obunasi uchun — bepul."
         },
         {
           "q": "Kappingga kelsa bo‘ladimi?",
@@ -260,7 +260,7 @@
       "type": "contact",
       "label": "Aloqa",
       "title": "O‘zingiz olib keting yoki yetkazishga buyurtma bering",
-      "text": "Qatortol, 28, hovli tomonidan kirish. Seshanba kuni butun mahallaga qovurish hidi taraladi.",
+      "text": "Sizning manzilingiz, hovli tomonidan kirish. Seshanba kuni butun mahallaga qovurish hidi taraladi.",
       "cta": {
         "label": "Don buyurtma",
         "href": "#order"
