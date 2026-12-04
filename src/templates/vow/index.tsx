@@ -7,6 +7,7 @@ import { humanHours, pick, ui } from '@/lib/i18n'
 import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { DayLine, Petals } from './client'
+import { OqsaroyMotion } from './motion'
 
 const tel = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`
 
@@ -43,6 +44,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         <MobileMenu links={links} cta={site.nav.cta} lang={site.lang} />
       </header>
       <main id="top">{children}</main>
+      <OqsaroyMotion />
       <footer className="vw-footer">
         <svg className="vw-rings vw-rings--sm" viewBox="0 0 120 70" aria-hidden="true">
           <circle cx="44" cy="35" r="26" />
@@ -78,35 +80,24 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   const t = site.theme
   return (
-    <section id={s.anchor || undefined} className="s s-hero vw-hero">
-      <Petals colors={[t.accent, t.surface, '#e9c9c2', t.line]} />
-      <div className="vw-hero__top" data-reveal="fade">
-        <span>{s.eyebrow}</span>
-        <span>{pick(site.lang, { ru: 'Сезон', uz: 'Mavsum', en: 'Season' })} {new Date().getFullYear()}</span>
-      </div>
-      <svg className="vw-rings" viewBox="0 0 120 70" aria-hidden="true">
-        <circle cx="44" cy="35" r="26" pathLength={1} />
-        <circle cx="76" cy="35" r="26" pathLength={1} />
-      </svg>
-      <h1 className="vw-hero__title" data-split="chars">
-        {s.title || site.name}
-      </h1>
-      {s.words.length ? (
-        <ul className="vw-hero__lines">
-          {s.words.map((w, i) => (
-            <li key={w} data-reveal="up" data-delay={String(0.5 + i * 0.1)}>
-              <i>{String(i + 1).padStart(2, '0')}</i> {w}
-            </li>
-          ))}
-        </ul>
+    <section id={s.anchor || undefined} className="s s-hero vw-hero oq-hero" data-oq-hero>
+      {s.image ? (
+        <figure className="oq-hall" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+        </figure>
       ) : null}
-      <div className="vw-hero__foot">
-        {s.subtitle ? (
-          <p className="vw-hero__sub" data-reveal="up" data-delay="0.6">
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="vw-hero__ctas" data-reveal="up" data-delay="0.75">
+      <Petals colors={[t.accent, t.surface, '#e9c9c2', t.line]} />
+      <div className="oq-invite">
+        <span className="oq-invite__edge" aria-hidden="true" />
+        <p className="oq-invite__eyebrow">{s.eyebrow}</p>
+        <svg className="vw-rings oq-rings" viewBox="0 0 120 70" aria-hidden="true">
+          <circle cx="44" cy="35" r="26" pathLength={1} />
+          <circle cx="76" cy="35" r="26" pathLength={1} />
+        </svg>
+        <h1 className="vw-hero__title oq-foil">{s.title || site.name}</h1>
+        {s.subtitle ? <p className="oq-invite__sub">{s.subtitle}</p> : null}
+        <div className="oq-invite__ctas">
           {s.cta.label ? (
             <a className="btn btn--primary" href={s.cta.href || '#'} data-magnetic>
               {s.cta.label}
@@ -118,6 +109,13 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
             </a>
           ) : null}
         </div>
+        {s.words.length ? (
+          <ul className="oq-invite__lines">
+            {s.words.map((w) => (
+              <li key={w}>{w}</li>
+            ))}
+          </ul>
+        ) : null}
       </div>
     </section>
   )
@@ -218,8 +216,125 @@ function Pricing({ section: s, site }: SectionProps<'pricing'>) {
   )
 }
 
+const kT = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+
+/** Залы — карточки рассадки: сгиб, номер стола, название зала. */
+function Services({ section: s }: SectionProps<'services'>) {
+  return (
+    <Sec id={s.anchor} type="services" className="oq-halls">
+      <Head label={s.label} title={s.title} center />
+      <ul className="oq-halls__list">
+        {s.items.map((it, i) => (
+          <li key={i} className="oq-place" data-oq-place>
+            <span className="oq-place__fold" aria-hidden="true" />
+            <span className="oq-place__no">{String(i + 1).padStart(2, '0')}</span>
+            <h3>{it.title}</h3>
+            <p>{it.text}</p>
+            <b>{it.price || it.tag}</b>
+          </li>
+        ))}
+      </ul>
+    </Sec>
+  )
+}
+
+function Stats({ section: s }: SectionProps<'stats'>) {
+  return (
+    <section className="s s-stats oq-stats">
+      <ul className="oq-stats__list">
+        {s.items.map((it, i) => (
+          <li key={i} className="oq-stat" data-oq-stat>
+            <b>
+              <span data-oq-count={it.value}>{it.value}</span>
+              {it.suffix ? <small>{it.suffix}</small> : null}
+            </b>
+            <span>{it.label}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+/** Письма после свадьбы — конверт с сургучной печатью, печать ставится при появлении. */
+function Testimonials({ section: s }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="oq-letters">
+      <Head label={s.label} title={s.title} center />
+      <div className="oq-letters__list">
+        {s.items.map((it, i) => (
+          <figure key={i} className="oq-letter" data-oq-letter>
+            <span className="oq-seal" aria-hidden="true">
+              ❦
+            </span>
+            <blockquote>{it.quote}</blockquote>
+            <figcaption>
+              {it.author}
+              {it.role ? <span> · {it.role}</span> : null}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="oq-faq">
+      <Head label={s.label} title={s.title} center />
+      <div className="oq-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="oq-faq__item" data-oq-faq>
+            <summary>
+              <span>{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="oq-faq__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Встреча — карточка RSVP: поля «дата» и «гости» вписываются от руки. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-contact oq-rsvp-sec" data-oq-rsvp>
+      <div className="oq-rsvp">
+        <p className="oq-rsvp__head">R.S.V.P.</p>
+        <p className="s__label">{s.label}</p>
+        <h2 className="oq-rsvp__title">{s.title}</h2>
+        {s.text ? <p className="oq-rsvp__text">{s.text}</p> : null}
+        <dl className="oq-rsvp__fields" aria-hidden="true">
+          <div>
+            <dt>{kT(site.lang, 'Дата', 'Sana', 'Date')}</dt>
+            <dd>
+              <i />
+            </dd>
+          </div>
+          <div>
+            <dt>{kT(site.lang, 'Гостей', 'Mehmonlar', 'Guests')}</dt>
+            <dd>
+              <i />
+            </dd>
+          </div>
+        </dl>
+        {s.cta.label ? (
+          <a className="btn btn--primary" href={s.cta.href || '#'} data-magnetic>
+            {s.cta.label}
+          </a>
+        ) : null}
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, about: About, process: Process, gallery: Gallery, pricing: Pricing },
+  sections: { hero: Hero, about: About, process: Process, gallery: Gallery, pricing: Pricing, services: Services, stats: Stats, testimonials: Testimonials, faq: Faq, contact: Contact },
 }

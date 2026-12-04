@@ -1,7 +1,7 @@
 {
   "name": "Sizning kompaniyangiz",
   "tagline": "Har bir dasturxonda eslanadigan to‘y",
-  "niche": "Toshkentdagi to‘y va banket zali",
+  "niche": "to‘y va banket zali",
   "nav": {
     "cta": {
       "label": "Bo‘sh sanalarni bilish",
@@ -15,24 +15,24 @@
     "forSale": true
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentdagi to‘y va banket zali",
+    "title": "«Sizning kompaniyangiz» — to‘y va banket zali",
     "description": "80 dan 600 mehmongacha uchta zal, o‘z oshxonasi, bezak va to‘y koordinatori. Banket bir mehmon uchun 290 000 so‘mdan, menyu tatib ko‘rish bepul.",
     "keywords": [
-      "to‘yxona Toshkent",
-      "banket zali Toshkent",
+      "to‘yxona",
+      "banket zali",
       "to‘y uchun restoran",
       "500 kishilik zal",
-      "Toshkentda to‘y",
+      "to‘y",
       "to‘y zali narxi"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi uchta zalli to‘yxona: «Guliston» 80–150 mehmon, «Nur» 300 gacha va «Katta» 600 gacha. Banket bir mehmon uchun 290 000 so‘mdan, oshxona, dasturxon va ofitsiantlar bilan; bezak va koordinator «Klassika» paketidan boshlab kiradi. Sana 20% oldindan to‘lov bilan band qilinadi."
+    "answer": "«Sizning kompaniyangiz» — uchta zalli to‘yxona: «Guliston» 80–150 mehmon, «Nur» 300 gacha va «Katta» 600 gacha. Banket bir mehmon uchun 290 000 so‘mdan, oshxona, dasturxon va ofitsiantlar bilan; bezak va koordinator «Klassika» paketidan boshlab kiradi. Sana 20% oldindan to‘lov bilan band qilinadi."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Bobur ko‘chasi, 81",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent va Toshkent viloyati",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
+    "areaServed": "Shahringiz va viloyat",
     "socials": [
       {
         "name": "Instagram"
@@ -51,7 +51,7 @@
       "type": "hero",
       "label": "",
       "title": "«Sizning kompaniyangiz»",
-      "eyebrow": "To‘y uyi · Toshkent",
+      "eyebrow": "To‘y uyi · Sizning shahringiz",
       "subtitle": "Uchta zal, o‘z oshxonasi va kuningizni birinchi raqsdan oxirgi mehmongacha olib boradigan jamoa. Siz faqat quvonasiz.",
       "words": [
         "80, 300 va 600 mehmonlik zallar",
@@ -88,7 +88,7 @@
       "type": "about",
       "label": "Uy haqida",
       "title": "Siz bir-biringizning qo‘lingizni ushlab turishingiz uchun biz hammasini ushlab turamiz",
-      "text": "O‘zbekistonda to‘y — yuzlab mehmonlar, dasturxon va bir oqshomdagi o‘nlab qarorlar. 2018-yildan beri biz mingdan ortiq tantana o‘tkazdik va vaqt jadvali odatda qayerda buzilishini bilamiz. Shuning uchun har bir juftlikning bitta koordinatori bor: u siz bilan oldindan uchrashadi, boshlovchi, sozandalar, fotograf va oshxonani bitta rejaga keltiradi va butun oqshom sahna yonida turadi. Oshxona o‘zimizniki: osh, somsa va tortlar shu yerda tayyorlanadi, shuning uchun issiq taom issiq keladi.",
+      "text": "O‘zbekistonda to‘y — yuzlab mehmonlar, dasturxon va bir oqshomdagi o‘nlab qarorlar. To‘yda vaqt jadvali odatda qayerda buzilishini bilamiz. Shuning uchun har bir juftlikning bitta koordinatori bor: u siz bilan oldindan uchrashadi, boshlovchi, sozandalar, fotograf va oshxonani bitta rejaga keltiradi va butun oqshom sahna yonida turadi. Oshxona o‘zimizniki: osh, somsa va tortlar shu yerda tayyorlanadi, shuning uchun issiq taom issiq keladi.",
       "image": ""
     },
     {
@@ -125,24 +125,24 @@
       "title": "",
       "items": [
         {
-          "value": "1000",
-          "suffix": "+",
-          "label": "to‘y va tantanalar"
-        },
-        {
           "value": "3",
           "suffix": "",
-          "label": "zal"
+          "label": "turli hajmdagi bayram uchun zal"
         },
         {
           "value": "600",
           "suffix": "",
-          "label": "katta zalda mehmon"
+          "label": "mehmon sig‘adi katta zalga"
         },
         {
-          "value": "8",
-          "suffix": " yil",
-          "label": "to‘ylar o‘tkazamiz"
+          "value": "1",
+          "suffix": "",
+          "label": "butun oqshom uchun koordinator"
+        },
+        {
+          "value": "0",
+          "suffix": "",
+          "label": "olib kelingan taom — oshxona o‘zimizniki"
         }
       ]
     },
@@ -256,13 +256,13 @@
       "title": "To‘ydan keyingi maktublar",
       "items": [
         {
-          "quote": "Biz bir marta ham soatga qaramadik. Koordinator Nigora hamma narsani biz sezmasdan oldin hal qildi.",
-          "author": "Sevara va Jasur",
-          "role": "«Nur» zali, 280 mehmon"
+          "quote": "Biz bir marta ham soatga qaramadik. Koordinator hamma narsani biz sezmasdan oldin hal qildi.",
+          "author": "Juftlik",
+          "role": "«Nur» zali"
         },
         {
-          "quote": "Osh barcha 500 mehmonga issiq keldi — buvim hali ham bu haqda gapiradi.",
-          "author": "Karimovlar oilasi",
+          "quote": "Osh barcha mehmonlarga issiq keldi — buvim hali ham bu haqda gapiradi.",
+          "author": "Oila",
           "role": "Katta zal"
         }
       ]
