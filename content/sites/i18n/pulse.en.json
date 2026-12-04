@@ -9,17 +9,17 @@
     }
   },
   "seo": {
-    "title": "Your Company — fitness club in Tashkent: gym and boxing",
+    "title": "Your Company — fitness club: gym and boxing",
     "description": "An 1,800 m² gym, functional training, boxing and group programmes. Open 6:00 to 23:00, memberships from 590,000 UZS a month.",
     "keywords": [
-      "fitness club Tashkent",
+      "fitness club",
       "gym",
       "personal trainer",
-      "boxing Tashkent",
+      "boxing",
       "functional training",
       "gym membership"
     ],
-    "answer": "Your Company is a fitness club on Amir Temur in Tashkent: an 1,800 m² gym, a functional training zone, a ring and group programmes. Open daily from 6:00 to 23:00. Memberships from 590,000 UZS a month, a personal session is 250,000 UZS, and your first session with a coach is free."
+    "answer": "Your Company is a fitness club in your city: an 1,800 m² gym, a functional training zone, a ring and group programmes. Open daily from 6:00 to 23:00. Memberships from 590,000 UZS a month, a personal session is 250,000 UZS, and your first session with a coach is free."
   },
   "listing": {
     "price": "",
@@ -28,10 +28,10 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "107B Amir Temur St.",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent"
+    "street": "Your address",
+    "city": "Your city",
+    "region": "",
+    "areaServed": "Your city"
   },
   "sections": [
     {
@@ -39,7 +39,7 @@
       "type": "hero",
       "label": "",
       "title": "Faster. Stronger. Further.",
-      "eyebrow": "Fitness club · Tashkent · 06:00–23:00",
+      "eyebrow": "Fitness club · Your city · 06:00–23:00",
       "subtitle": "1,800 m² of iron, a ring, a functional zone and coaches who track your progress, not your sets.",
       "words": [
         "First session free"
@@ -116,7 +116,7 @@
         {
           "value": "1800",
           "suffix": " m²",
-          "label": "club floor area"
+          "label": "club area"
         },
         {
           "value": "17",
@@ -124,14 +124,14 @@
           "label": "open every day"
         },
         {
-          "value": "24",
+          "value": "12",
           "suffix": "",
-          "label": "coaches on the team"
+          "label": "people max in a group"
         },
         {
-          "value": "40",
-          "suffix": "+",
-          "label": "group classes a week"
+          "value": "1",
+          "suffix": "",
+          "label": "free first session"
         }
       ]
     },
@@ -182,26 +182,26 @@
       "id": "team",
       "type": "team",
       "label": "Coaches",
-      "title": "The team",
+      "title": "Who coaches",
       "items": [
         {
-          "name": "Rustam Khalilov",
-          "role": "Strength training",
+          "name": "Strength training",
+          "role": "technique of the main lifts and progression",
           "image": ""
         },
         {
-          "name": "Diana Sergeeva",
-          "role": "Functional and mobility",
+          "name": "Functional and mobility",
+          "role": "groups of up to 12",
           "image": ""
         },
         {
-          "name": "Sherzod Akhmedov",
-          "role": "Boxing",
+          "name": "Boxing and kickboxing",
+          "role": "beginners and sparring",
           "image": ""
         },
         {
-          "name": "Olga Pak",
-          "role": "Nutrition",
+          "name": "Nutrition",
+          "role": "measurements and a monthly plan",
           "image": ""
         }
       ]
@@ -261,19 +261,19 @@
       "title": "Member results",
       "items": [
         {
-          "quote": "In six months with Rustam my bench went from 70 to 110 kg. Most importantly, no injuries: technique is drilled from the first session.",
-          "author": "Azamat",
-          "role": "member since 2024"
+          "quote": "In six months my bench went from 70 to 110 kg. Most importantly, no injuries: technique is set from the first session.",
+          "author": "Strength training",
+          "role": ""
         },
         {
           "quote": "I came for a trial functional class and stayed. The groups are small and the coach sees everyone.",
-          "author": "Kamila",
-          "role": "group class member"
+          "author": "Functional groups",
+          "role": ""
         },
         {
           "quote": "I go at 6 a.m. before work — the gym is empty, everything is clean, and the coffee at the bar is ready.",
-          "author": "Dmitry",
-          "role": "Year membership"
+          "author": "“Year” membership",
+          "role": ""
         }
       ]
     },
