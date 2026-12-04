@@ -15,29 +15,30 @@
     "muted": "#6b6890",
     "surface": "#ffe9b8",
     "line": "#ece4d2",
-    "display": "Playpen Sans",
-    "body": "Rubik",
-    "motion": 1
+    "display": "Pangolin",
+    "body": "Andika",
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "EducationalOrganization",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-52",
-    "email": "info@company.uz",
-    "street": "ул. Нукус, 54",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "",
     "country": "UZ",
-    "postalCode": "100015",
-    "lat": "41.2919",
-    "lng": "69.2690",
+    "postalCode": "",
+    "lat": "",
+    "lng": "",
     "hours": [
       "Mo-Fr 09:00-21:00",
       "Sa 10:00-18:00"
     ],
     "priceRange": "$$",
-    "founded": "2018",
-    "areaServed": "Ташкент, онлайн по Узбекистану",
+    "founded": "",
+    "areaServed": "Ваш город, онлайн",
     "socials": [
       {
         "name": "Instagram",
@@ -46,26 +47,22 @@
       {
         "name": "Telegram",
         "url": "https://t.me/yourcompany"
-      },
-      {
-        "name": "YouTube",
-        "url": "https://youtube.com/@polyglotschooluz"
       }
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — языковая школа в Ташкенте: английский, корейский",
+    "title": "«Ваша компания» — языковая школа: английский, корейский, немецкий",
     "description": "Английский, корейский и немецкий для детей с 6 лет и взрослых. Группы до 8 человек, подготовка к IELTS и TOPIK, бесплатный пробный урок.",
     "keywords": [
-      "курсы английского Ташкент",
+      "курсы английского",
       "корейский язык курсы",
       "подготовка к IELTS",
-      "TOPIK Ташкент",
+      "TOPIK",
       "английский для детей",
       "немецкий язык курсы"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — языковая школа в Ташкенте на ул. Нукус, 54. Учим английскому, корейскому и немецкому детей с 6 лет и взрослых в группах до 8 человек. Месяц занятий — от 690 000 сум (3 урока в неделю), подготовка к IELTS — 4 месяца. Первый урок и тест уровня бесплатно.",
+    "answer": "«Ваша компания» — языковая школа в вашем городе. Учим английскому, корейскому и немецкому детей с 6 лет и взрослых в группах до 8 человек. Месяц занятий — от 690 000 сум (3 урока в неделю), подготовка к IELTS — 4 месяца. Первый урок и тест уровня бесплатно.",
     "index": true
   },
   "nav": {
@@ -82,7 +79,7 @@
       "anchor": "",
       "label": "",
       "title": "Заговорите на новом языке уже через месяц",
-      "eyebrow": "👋 Английский · Корейский · Немецкий",
+      "eyebrow": "Английский · Корейский · Немецкий",
       "subtitle": "Группы до 8 человек, живые преподаватели и уроки, на которых говорят ученики, а не учитель. Первый урок — бесплатно.",
       "words": [
         "Hello!",
@@ -98,7 +95,29 @@
         "label": "Программы",
         "href": "#programs"
       },
-      "image": "https://images.unsplash.com/photo-1597392582469-a697322d5c16?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8bm90ZWJvb2slMjBsYW5ndWFnZSUyMGxlYXJuaW5nJTIwd29yZHN8ZW58MXwwfHx8MTc5NTUyNzU5OHww&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/polyglot-c1724b6ffe34482316eb.webp",
+      "cards": [
+        {
+          "word": "apple",
+          "note": "яблоко · английский",
+          "image": "/media/polyglot-c5702bfbbcc38057a25b.webp"
+        },
+        {
+          "word": "커피",
+          "note": "кофе · корейский, «кхопи»",
+          "image": "/media/polyglot-12e0943a1c54efb48bcd.webp"
+        },
+        {
+          "word": "das Buch",
+          "note": "книга · немецкий",
+          "image": "/media/polyglot-2c83404a024d29e862d4.webp"
+        },
+        {
+          "word": "안녕하세요",
+          "note": "здравствуйте · корейский",
+          "image": "/media/polyglot-788a8625dfa0ce31473b.webp"
+        }
+      ]
     },
     {
       "id": "langs",
@@ -124,8 +143,8 @@
       "anchor": "about",
       "label": "Про нас",
       "title": "Учим так, чтобы язык стал привычкой",
-      "text": "С 2018 года через наши группы прошли больше трёх тысяч учеников. На уроке 70% времени говорят студенты: обсуждают, спорят, играют и решают задачи. Между уроками — короткие задания в Telegram-боте на 10 минут в день, чтобы язык не забывался за выходные. Раз в месяц — разговорный клуб с носителями.",
-      "image": "https://images.unsplash.com/photo-1763098844157-d0fffcc966a1?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OXx8Y2xhc3Nyb29tJTIwZW1wdHklMjBzdW5ueSUyMGRlc2tzfGVufDF8MHx8fDE3OTU1Mjc2MDF8MA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "text": "На уроке 70% времени говорят студенты: обсуждают, спорят, играют и решают задачи. Между уроками — короткие задания в Telegram-боте на 10 минут в день, чтобы язык не забывался за выходные. Раз в месяц — разговорный клуб с носителями языка.",
+      "image": "/media/polyglot-d971bcc878dc41aef55c.webp"
     },
     {
       "id": "programs",
@@ -258,11 +277,6 @@
       "title": "",
       "items": [
         {
-          "value": "3200",
-          "suffix": "+",
-          "label": "учеников с 2018 года"
-        },
-        {
           "value": "8",
           "suffix": "",
           "label": "человек максимум в группе"
@@ -271,6 +285,11 @@
           "value": "70",
           "suffix": "%",
           "label": "времени урока говорят ученики"
+        },
+        {
+          "value": "15",
+          "suffix": " мин",
+          "label": "тест уровня — бесплатно"
         },
         {
           "value": "4",
@@ -285,27 +304,27 @@
       "enabled": true,
       "anchor": "team",
       "label": "Преподаватели",
-      "title": "Те, с кем не скучно",
+      "title": "Кто ведёт группы",
       "items": [
         {
-          "name": "Мадина Юсупова",
-          "role": "английский, IELTS · CELTA",
-          "image": ""
+          "name": "Английский и IELTS",
+          "role": "преподаватели с сертификатом CELTA",
+          "image": "/media/polyglot-2c83404a024d29e862d4.webp"
         },
         {
-          "name": "Ким Су Ён",
-          "role": "корейский, носитель языка",
-          "image": ""
+          "name": "Корейский и TOPIK",
+          "role": "носители языка",
+          "image": "/media/polyglot-788a8625dfa0ce31473b.webp"
         },
         {
-          "name": "Анна Шмидт",
-          "role": "немецкий, Goethe-экзаменатор",
-          "image": ""
+          "name": "Немецкий",
+          "role": "подготовка к Goethe-Zertifikat",
+          "image": "/media/polyglot-3c39302dda76604d56fd.webp"
         },
         {
-          "name": "Бобур Рахимов",
-          "role": "английский для детей",
-          "image": ""
+          "name": "Английский для детей",
+          "role": "группы с 6 лет, игры и песни",
+          "image": "/media/polyglot-c5702bfbbcc38057a25b.webp"
         }
       ]
     },
@@ -319,18 +338,18 @@
       "items": [
         {
           "quote": "За четыре месяца поднялась с 5.5 до 7.0 на IELTS. Самое полезное — пробники каждые две недели: к экзамену уже не было страшно.",
-          "author": "Севара",
-          "role": "IELTS 7.0, поступила в магистратуру"
+          "author": "IELTS 7.0, магистратура",
+          "role": ""
         },
         {
           "quote": "Сын сам напоминает, что сегодня английский. Раньше из него слово было не вытянуть, теперь поёт песни и спорит с учителем.",
-          "author": "Ольга",
-          "role": "мама ученика, 8 лет"
+          "author": "Мама ученика, 8 лет",
+          "role": ""
         },
         {
           "quote": "Начинал корейский с нуля перед работой в Сеуле. Через полгода спокойно объясняюсь в магазине и на работе.",
-          "author": "Джасур",
-          "role": "TOPIK I, уровень 2"
+          "author": "TOPIK, работа в Сеуле",
+          "role": ""
         }
       ]
     },
@@ -379,7 +398,8 @@
       "cta": {
         "label": "Записаться на пробный",
         "href": "https://t.me/yourcompany"
-      }
+      },
+      "image": "/media/polyglot-d971bcc878dc41aef55c.webp"
     }
   ],
   "updatedAt": "",
@@ -397,6 +417,46 @@
     {
       "by": "Jun Ren",
       "url": "https://unsplash.com/@renjunn?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Vignesh Jayaprakash",
+      "url": "https://unsplash.com/@pixtagrammer?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "rajat sarki",
+      "url": "https://unsplash.com/@rajat_sarki?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Jonas Jacobsson",
+      "url": "https://unsplash.com/@jonasjacobsson?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Vitaly Gariev",
+      "url": "https://unsplash.com/@silverkblack?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Suzi Kim",
+      "url": "https://unsplash.com/@kimsuzi08?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Kelsy Gagnebin",
+      "url": "https://unsplash.com/@kelsymichael?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Языковая школа как колода карточек слов: снимок предмета с подписью на одном языке переворачивается — на обороте перевод; программы, путь и отзывы — карточки.",
+    "label": "Ubuntu Mono",
+    "skeleton": "flashcard-deck",
+    "signature": "card-flip",
+    "sequence": [
+      "deal",
+      "flip",
+      "title",
+      "ctas",
+      "greetings"
+    ],
+    "ease": "0.34,1.3,0.64,1",
+    "surface": "flashcard",
+    "page": "full"
+  }
 }
