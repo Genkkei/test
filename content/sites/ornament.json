@@ -15,28 +15,29 @@
     "muted": "#6f665b",
     "surface": "#e9e2d6",
     "line": "#d4c9b6",
-    "display": "Zen Antique",
-    "body": "Manrope",
-    "motion": 1
+    "display": "Triodion",
+    "body": "EB Garamond",
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "HomeAndConstructionBusiness",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-03-21",
-    "email": "info@company.uz",
-    "street": "ул. Чупон-ота, 18",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "",
     "country": "UZ",
-    "postalCode": "100109",
-    "lat": "41.2869",
-    "lng": "69.1872",
+    "postalCode": "",
+    "lat": "",
+    "lng": "",
     "hours": [
       "Mo-Sa 09:00-19:00"
     ],
     "priceRange": "$$$",
-    "founded": "2012",
-    "areaServed": "Ташкент и Ташкентская область",
+    "founded": "",
+    "areaServed": "Ваш город и область",
     "socials": [
       {
         "name": "Instagram",
@@ -45,25 +46,21 @@
       {
         "name": "Telegram",
         "url": "https://t.me/yourcompany"
-      },
-      {
-        "name": "Яндекс Карты",
-        "url": "https://yandex.uz/maps/-/ornament"
       }
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — художественная ковка в Ташкенте",
-    "description": "Кованые перила, лестницы, балконы и ворота по вашему эскизу. Ручная работа, горячая ковка, порошковая покраска, монтаж под ключ по Ташкенту.",
+    "title": "«Ваша компания» — художественная ковка",
+    "description": "Кованые перила, лестницы, балконы и ворота по вашему эскизу. Ручная работа, горячая ковка, порошковая покраска и монтаж.",
     "keywords": [
-      "художественная ковка Ташкент",
+      "художественная ковка",
       "кованые перила",
       "кованая лестница",
       "кованые ворота",
       "кованый балкон"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — мастерская художественной ковки на ул. Чупон-ота, 18 в Ташкенте. Делаем кованые перила от 1 200 000 сум за погонный метр, балконы от 1 500 000 сум за метр, ворота от 9 000 000 сум. Замер и эскиз бесплатно, срок изготовления от 3 недель, гарантия на сварку и покраску 5 лет.",
+    "answer": "«Ваша компания» — мастерская художественной ковки в вашем городе. Делаем кованые перила от 1 200 000 сум за погонный метр, балконы от 1 500 000 сум за метр, ворота от 9 000 000 сум. Замер и эскиз бесплатно, срок изготовления от 3 недель, гарантия на сварку и покраску 5 лет.",
     "index": true
   },
   "nav": {
@@ -74,7 +71,7 @@
   },
   "listing": {
     "price": "",
-    "description": "Сайт для кузницы и мастерской художественной ковки. Кованые перила первого экрана прорисовываются завиток за завитком, у каждого изделия в каталоге — свой кованый знак, работы — в арочных рамах.",
+    "description": "Сайт для кузницы и мастерской художественной ковки. Первый экран — снимок кованого орнамента собирается плитками раппорта, изделия — в плитках-фото, работы — в арочных рамах.",
     "features": [],
     "forSale": true
   },
@@ -92,7 +89,7 @@
       "anchor": "",
       "label": "",
       "title": "Металл, который стал кружевом",
-      "eyebrow": "Художественная ковка · Ташкент · с 2012 года",
+      "eyebrow": "Художественная ковка · Ваш город",
       "subtitle": "Перила, лестницы, балконы и ворота по вашему эскизу. Каждый завиток куём вручную на горне и подгоняем по месту.",
       "cta": {
         "label": "Вызвать замерщика",
@@ -102,7 +99,7 @@
         "label": "Смотреть работы",
         "href": "#works"
       },
-      "image": "https://images.unsplash.com/photo-1795031711428-c28ceb4814d9?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8d3JvdWdodCUyMGlyb24lMjBzY3JvbGwlMjBvcm5hbWVudCUyMG1hY3JvfGVufDF8MHx8fDE3OTU1MjM0MTZ8MA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop",
+      "image": "/media/ornament-40a1aef6a2080a03ede9.webp",
       "words": [
         "перила",
         "лестницы",
@@ -140,7 +137,7 @@
           "text": "На шесть бутылок.",
           "price": 468000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1651718414829-3538916ba6ad?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTZ8fHdyb3VnaHQlMjBpcm9uJTIwZGVjb3J8ZW58MXwyfHx8MTc5NTUyMzQxN3ww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-5dd2317fa89512b56db2.webp",
           "category": "Декор",
           "badge": "Новинка",
           "unit": "шт"
@@ -150,7 +147,7 @@
           "text": "Кованое кольцо и цепь.",
           "price": 302000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1696813086794-b0331dc207f2?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8N3x8d3JvdWdodCUyMGlyb24lMjBkZWNvcnxlbnwxfDJ8fHwxNzk1NTIzNDE3fDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-885621c7143f30895d3f.webp",
           "category": "Для сада",
           "badge": "",
           "unit": "шт"
@@ -160,7 +157,7 @@
           "text": "Лазерная резка, ваш номер.",
           "price": 364000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1793516980359-af6b59b73625?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fHdyb3VnaHQlMjBpcm9uJTIwZGVjb3J8ZW58MXwyfHx8MTc5NTUyMzQxN3ww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-c62a9867b7f970386d09.webp",
           "category": "Декор",
           "badge": "Хит",
           "unit": "шт"
@@ -170,7 +167,7 @@
           "text": "Кортен, 90×45 см.",
           "price": 1248000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1766228271509-da13a0d2b6b5?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NHx8d3JvdWdodCUyMGlyb24lMjBkZWNvcnxlbnwxfDJ8fHwxNzk1NTIzNDE3fDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-983f28b5184c43560d03.webp",
           "category": "Декор",
           "badge": "",
           "unit": "шт"
@@ -180,7 +177,7 @@
           "text": "Подарок, который не вянет.",
           "price": 166000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1715109065253-a9a1f6ca4c28?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTd8fHdyb3VnaHQlMjBpcm9uJTIwZGVjb3J8ZW58MXwyfHx8MTc5NTUyMzQxN3ww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-383b542b34c11acbb3f4.webp",
           "category": "Подарки",
           "badge": "Хит",
           "unit": "шт"
@@ -190,7 +187,7 @@
           "text": "Металл и сосна, 150 см.",
           "price": 2704000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1760078626283-ae761e2d9431?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTh8fHdyb3VnaHQlMjBpcm9uJTIwZ2F0ZXxlbnwxfDB8fHwxNzk1NTIzNDMwfDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-40a1aef6a2080a03ede9.webp",
           "category": "Для сада",
           "badge": "",
           "unit": "шт"
@@ -200,7 +197,7 @@
           "text": "Узор «Классика», монтаж отдельно.",
           "price": 1144000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1614881840774-f811c9c92d85?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTd8fHdyb3VnaHQlMjBpcm9uJTIwcmFpbGluZyUyMHN0YWlyY2FzZXxlbnwxfDB8fHwxNzk1NTIzNDI1fDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-7d04233213ab8fd86290.webp",
           "category": "Декор",
           "badge": "",
           "unit": "м"
@@ -210,7 +207,7 @@
           "text": "На три свечи, ручная ковка.",
           "price": 406000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1747378114766-569d13c15da9?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8d3JvdWdodCUyMGlyb24lMjBkZWNvcnxlbnwxfDJ8fHwxNzk1NTIzNDE3fDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-6df2b49f81b663a3a6d5.webp",
           "category": "Декор",
           "badge": "Хит",
           "unit": "шт"
@@ -225,7 +222,7 @@
       "label": "Мастерская",
       "title": "Кузница, а не цех",
       "text": "Мы не штампуем элементы из каталога. Каждый лист, волюту и пику куют наши кузнецы — из полосы и прутка, на горне и наковальне. Поэтому перила повторяют изгиб вашей лестницы, а ворота — рисунок фасада.",
-      "image": "https://images.unsplash.com/photo-1624382497213-0458e9207973?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8YmxhY2tzbWl0aCUyMGFudmlsJTIwaGFtbWVyfGVufDF8MHx8fDE3OTU1MjM0MjF8MA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "image": "/media/ornament-5d29591b6b82c82386a3.webp"
     },
     {
       "id": "services",
@@ -240,37 +237,43 @@
           "title": "Перила и ограждения",
           "text": "Для лестниц, террас и галерей: от строгих прутьев до плотного растительного орнамента.",
           "price": "от 1 200 000 сум / пог. м",
-          "tag": "3–4 недели"
+          "tag": "3–4 недели",
+          "image": "/media/ornament-7d04233213ab8fd86290.webp"
         },
         {
           "title": "Лестницы на металлокаркасе",
           "text": "Маршевые и винтовые, с деревянными ступенями и коваными балясинами.",
           "price": "от 18 000 000 сум",
-          "tag": "5–7 недель"
+          "tag": "5–7 недель",
+          "image": "/media/ornament-1166b09be8c2ba3461c0.webp"
         },
         {
           "title": "Балконы и французские окна",
           "text": "Выпуклые «корзинкой» и прямые, с цветами и монограммой.",
           "price": "от 1 500 000 сум / пог. м",
-          "tag": "3–4 недели"
+          "tag": "3–4 недели",
+          "image": "/media/ornament-8687e64c66da8a7cf327.webp"
         },
         {
           "title": "Ворота и калитки",
           "text": "Распашные и откатные, под автоматику, с глухим листом или ажурные.",
           "price": "от 9 000 000 сум",
-          "tag": "4–6 недель"
+          "tag": "4–6 недель",
+          "image": "/media/ornament-c62a9867b7f970386d09.webp"
         },
         {
           "title": "Козырьки и навесы",
           "text": "Над входом, крыльцом и террасой — с поликарбонатом или стеклом.",
           "price": "от 3 500 000 сум",
-          "tag": "2–3 недели"
+          "tag": "2–3 недели",
+          "image": "/media/ornament-9b66786676517280dcae.webp"
         },
         {
           "title": "Декор и мебель",
           "text": "Подсвечники, каминные наборы, столы и кровати с коваными спинками.",
           "price": "от 400 000 сум",
-          "tag": "1–3 недели"
+          "tag": "1–3 недели",
+          "image": "/media/ornament-10141d6ef3b2cf9654f2.webp"
         }
       ]
     },
@@ -284,51 +287,51 @@
       "intro": "",
       "items": [
         {
-          "title": "Лестница в доме на Дархане",
+          "title": "Винтовая лестница",
           "category": "Лестница",
-          "year": "2025",
+          "year": "",
           "text": "Винтовая, 14 ступеней, балясины с листьями аканта.",
-          "image": "https://images.unsplash.com/photo-1770573751119-00bac6e87f35?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8d3JvdWdodCUyMGlyb24lMjByYWlsaW5nJTIwc3RhaXJjYXNlfGVufDF8MHx8fDE3OTU1MjM0MjV8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-1166b09be8c2ba3461c0.webp",
           "href": ""
         },
         {
-          "title": "Ворота усадьбы в Кибрае",
+          "title": "Ворота загородного дома",
           "category": "Ворота",
-          "year": "2025",
+          "year": "",
           "text": "Откатные, 6 метров, с золочёными пиками.",
-          "image": "https://images.unsplash.com/photo-1580409036512-5aca0d1a99ce?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8d3JvdWdodCUyMGlyb24lMjBnYXRlfGVufDF8MHx8fDE3OTU1MjM0MzB8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-39f3e5000ee521cf1dec.webp",
           "href": ""
         },
         {
-          "title": "Балконы на Мирабаде",
+          "title": "Французские балконы",
           "category": "Балконы",
-          "year": "2024",
-          "text": "Восемь французских балконов для реставрации фасада.",
-          "image": "https://images.unsplash.com/photo-1695717242450-39458eb613d9?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTN8fHdyb3VnaHQlMjBpcm9uJTIwZGVjb3J8ZW58MXwyfHx8MTc5NTUyMzQxN3ww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Восемь балконов для реставрации фасада.",
+          "image": "/media/ornament-8687e64c66da8a7cf327.webp",
           "href": ""
         },
         {
           "title": "Перила террасы ресторана",
           "category": "Перила",
-          "year": "2024",
+          "year": "",
           "text": "42 погонных метра с виноградной лозой.",
-          "image": "https://images.unsplash.com/photo-1460648097028-5c3f78949728?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTV8fHdyb3VnaHQlMjBpcm9uJTIwcmFpbGluZyUyMHN0YWlyY2FzZXxlbnwxfDB8fHwxNzk1NTIzNDI1fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-320e9885bff6e8a41204.webp",
           "href": ""
         },
         {
-          "title": "Козырёк над входом в клинику",
+          "title": "Козырёк над входом",
           "category": "Козырёк",
-          "year": "2023",
+          "year": "",
           "text": "Кованый каркас и закалённое стекло.",
-          "image": "https://images.unsplash.com/photo-1779620504968-af0401942c6f?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTl8fHdyb3VnaHQlMjBpcm9uJTIwZGVjb3J8ZW58MXwyfHx8MTc5NTUyMzQxN3ww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-9b66786676517280dcae.webp",
           "href": ""
         },
         {
           "title": "Каминный набор и экран",
           "category": "Декор",
-          "year": "2023",
+          "year": "",
           "text": "Патина «старая бронза».",
-          "image": "https://images.unsplash.com/photo-1795254226545-2ace1edf0cef?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTR8fHdyb3VnaHQlMjBpcm9uJTIwZ2F0ZXxlbnwxfDB8fHwxNzk1NTIzNDMwfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/ornament-10141d6ef3b2cf9654f2.webp",
           "href": ""
         }
       ]
@@ -342,19 +345,19 @@
       "title": "",
       "items": [
         {
-          "value": "13",
-          "suffix": " лет",
-          "label": "у горна"
-        },
-        {
-          "value": "640",
-          "suffix": "+",
-          "label": "изделий сдано"
+          "value": "3",
+          "suffix": "",
+          "label": "варианта эскиза на выбор"
         },
         {
           "value": "5",
           "suffix": " лет",
           "label": "гарантии на сварку и краску"
+        },
+        {
+          "value": "1",
+          "suffix": " день",
+          "label": "на монтаж на месте"
         },
         {
           "value": "0",
@@ -403,18 +406,18 @@
       "items": [
         {
           "quote": "Перила получились точь-в-точь как на эскизе. Мастер сам предложил сделать поручень из дуба — теперь это главное украшение дома.",
-          "author": "Дилноза",
-          "role": "частный дом, Юнусабад"
+          "author": "Частный дом",
+          "role": ""
         },
         {
           "quote": "Заказывали ворота и забор на 40 метров. Привезли и поставили за два дня, всё ровно и без сварочных следов.",
-          "author": "Шерзод",
-          "role": "коттедж, Кибрай"
+          "author": "Загородный дом",
+          "role": ""
         },
         {
           "quote": "Восстанавливали балконы старого дома по фотографиям. Узор повторили до завитка.",
-          "author": "Анна",
-          "role": "архитектор"
+          "author": "Архитектор",
+          "role": ""
         }
       ]
     },
@@ -432,7 +435,7 @@
         },
         {
           "q": "Замер действительно бесплатный?",
-          "a": "Да, по Ташкенту замер и эскиз бесплатны. В область — 150 000 сум, которые вычитаем из заказа."
+          "a": "Да, по городу замер и эскиз бесплатны. За город — 150 000 сум, которые вычитаем из заказа."
         },
         {
           "q": "Сколько времени занимает изготовление?",
@@ -523,5 +526,21 @@
       "by": "Julia Taubitz",
       "url": "https://unsplash.com/@justmejuliee?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Кованый орнамент как раппорт: снимок узора собирается плитками по сетке, изделия — плитки-фото, работы — в арках, этапы вьются одной кованой линией.",
+    "label": "PT Mono",
+    "skeleton": "rapport-grid-mosaic",
+    "signature": "pattern-tile",
+    "sequence": [
+      "grid",
+      "tiles",
+      "title",
+      "ctas",
+      "rail"
+    ],
+    "ease": "0.7,0,0.3,1",
+    "surface": "forged-tile",
+    "page": "full"
+  }
 }

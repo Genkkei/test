@@ -10,7 +10,7 @@
   },
   "listing": {
     "price": "",
-    "description": "A website for a forge or art-forging workshop. The railing on the first screen draws itself scroll by scroll, every catalogue item has its own forged mark, and projects sit in arched frames.",
+    "description": "A site for a forge or art-metalwork studio. The first screen assembles a photo of a forged ornament tile by tile in a rapport grid; products sit in photo tiles and projects in arched frames.",
     "features": []
   },
   "leads": {
@@ -18,32 +18,29 @@
     "thanks": ""
   },
   "seo": {
-    "title": "Your Company — art forging and wrought iron in Tashkent",
-    "description": "Wrought iron railings, staircases, balconies and gates made to your sketch. Hand forging, powder coating and turnkey installation across Tashkent.",
+    "title": "Your Company — art forging and wrought iron",
+    "description": "Wrought iron railings, staircases, balconies and gates made to your sketch. Hand forging, powder coating and installation.",
     "keywords": [
-      "art forging Tashkent",
+      "art forging",
       "wrought iron railings",
       "wrought iron staircase",
       "wrought iron gates",
       "wrought iron balcony"
     ],
-    "answer": "Your Company is an art-forging workshop at 18 Chupon-ota Street, Tashkent. Wrought iron railings start at 1,200,000 sum per metre, balconies at 1,500,000 sum per metre and gates at 9,000,000 sum. Measuring and the sketch are free, production takes from 3 weeks, and welding and paint carry a 5-year guarantee."
+    "answer": "Your Company is an art-forging workshop in your city. Wrought iron railings start at 1,200,000 sum per metre, balconies at 1,500,000 sum per metre and gates at 9,000,000 sum. Measuring and the sketch are free, production takes from 3 weeks, and welding and paint carry a 5-year guarantee."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "18 Chupon-ota St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent and Tashkent region",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "",
+    "areaServed": "Your city and region",
     "socials": [
       {
         "name": "Instagram"
       },
       {
         "name": "Telegram"
-      },
-      {
-        "name": "Yandex Maps"
       }
     ]
   },
@@ -53,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Iron turned into lace",
-      "eyebrow": "Art forging · Tashkent · since 2012",
+      "eyebrow": "Art forging · Your city",
       "subtitle": "Railings, staircases, balconies and gates to your sketch. Every scroll is hand-forged at the fire and fitted on site.",
       "cta": {
         "label": "Book a measurement",
@@ -146,33 +143,33 @@
       "intro": "",
       "items": [
         {
-          "title": "Staircase in a Darkhan house",
+          "title": "Spiral staircase",
           "category": "Staircase",
-          "year": "2025",
+          "year": "",
           "text": "Spiral, 14 treads, balusters with acanthus leaves.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Estate gates in Kibray",
+          "title": "Country house gates",
           "category": "Gates",
-          "year": "2025",
+          "year": "",
           "text": "Sliding, 6 metres, with gilded spears.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Balconies in Mirabad",
+          "title": "Juliet balconies",
           "category": "Balconies",
-          "year": "2024",
-          "text": "Eight Juliet balconies for a façade restoration.",
+          "year": "",
+          "text": "Eight balconies for a façade restoration.",
           "image": "",
           "href": ""
         },
         {
           "title": "Restaurant terrace railing",
           "category": "Railing",
-          "year": "2024",
+          "year": "",
           "text": "42 metres with a grapevine motif.",
           "image": "",
           "href": ""
@@ -180,7 +177,7 @@
         {
           "title": "Clinic entrance canopy",
           "category": "Canopy",
-          "year": "2023",
+          "year": "",
           "text": "Forged frame and toughened glass.",
           "image": "",
           "href": ""
@@ -188,7 +185,7 @@
         {
           "title": "Fireplace set and screen",
           "category": "Décor",
-          "year": "2023",
+          "year": "",
           "text": "An “old bronze” patina.",
           "image": "",
           "href": ""
@@ -202,19 +199,19 @@
       "title": "",
       "items": [
         {
-          "value": "13",
-          "suffix": " years",
-          "label": "at the forge"
-        },
-        {
-          "value": "640",
-          "suffix": "+",
-          "label": "pieces delivered"
+          "value": "3",
+          "suffix": "",
+          "label": "sketch options to choose from"
         },
         {
           "value": "5",
           "suffix": " years",
           "label": "guarantee on welds and paint"
+        },
+        {
+          "value": "1",
+          "suffix": " day",
+          "label": "for on-site installation"
         },
         {
           "value": "0",
@@ -259,18 +256,18 @@
       "items": [
         {
           "quote": "The railing came out exactly as sketched. The master suggested an oak handrail himself, and now it is the highlight of the house.",
-          "author": "Dilnoza",
-          "role": "private house, Yunusabad"
+          "author": "Private house",
+          "role": ""
         },
         {
           "quote": "We ordered gates and 40 metres of fence. They delivered and installed in two days, all level and with no weld marks.",
-          "author": "Sherzod",
-          "role": "cottage, Kibray"
+          "author": "Country house",
+          "role": ""
         },
         {
           "quote": "They restored the balconies of an old building from photographs and matched the pattern down to the last scroll.",
-          "author": "Anna",
-          "role": "architect"
+          "author": "Architect",
+          "role": ""
         }
       ]
     },
@@ -286,7 +283,7 @@
         },
         {
           "q": "Is the measurement really free?",
-          "a": "Yes, measuring and the sketch are free within Tashkent. Outside the city it is 150,000 sum, deducted from the order."
+          "a": "Yes, measuring and the sketch are free within the city. Outside it is 150,000 sum, deducted from the order."
         },
         {
           "q": "How long does it take?",
