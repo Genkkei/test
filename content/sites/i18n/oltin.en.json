@@ -3,17 +3,17 @@
   "tagline": "Jewellery made to be handed down",
   "niche": "Jewellery house: engagement rings, gold collections and bespoke pieces",
   "seo": {
-    "title": "Your Company — jewellery house in Tashkent: rings and bespoke gold",
+    "title": "Your Company — jewellery house: rings and bespoke gold",
     "description": "Engagement and wedding rings, earrings and necklaces in 14k and 18k gold with diamonds. Our own workshop: bespoke pieces, engraving, repairs.",
     "keywords": [
-      "jewellery store Tashkent",
+      "jewellery store",
       "engagement ring",
-      "wedding rings Tashkent",
+      "wedding rings",
       "18k gold",
       "bespoke jeweller",
-      "diamonds Tashkent"
+      "diamonds"
     ],
-    "answer": "Your Company is a jewellery house with its own workshop in Tashkent: 14k gold wedding rings from 2,900,000 UZS a pair, diamond engagement rings from 9,500,000 UZS, a piece to your own sketch from 3 weeks. Every diamond piece comes with a stone certificate."
+    "answer": "Your Company is a jewellery house with its own workshop: 14k gold wedding rings from 2,900,000 UZS a pair, diamond engagement rings from 9,500,000 UZS, a piece to your own sketch from 3 weeks. Every diamond piece comes with a stone certificate."
   },
   "nav": {
     "cta": {
@@ -28,10 +28,10 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "107B Amir Temur Ave, ground-floor boutique",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent, delivery across Uzbekistan",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
+    "areaServed": "Your city, delivery across Uzbekistan",
     "socials": [
       {
         "name": "Instagram"
@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Gold that remembers",
-      "eyebrow": "Jewellery house · Tashkent · since 2009",
+      "eyebrow": "Jewellery house · Your city",
       "subtitle": "Engagement rings, collections and pieces made to your sketch. Every piece is assembled and polished by hand in our workshop behind the boutique wall.",
       "words": [
         "Engagement",
@@ -85,8 +85,8 @@
       "id": "about",
       "type": "about",
       "label": "The house",
-      "title": "A family workshop that became a house",
-      "text": "Your Company began with one workbench and two jeweller brothers in the old city. Today we have a boutique on Amir Temur and a six-bench workshop where every piece goes from wax model to final polish. We choose stones ourselves and show them under a loupe before you buy, and every piece gets free cleaning for life.",
+      "title": "A workshop behind the boutique wall",
+      "text": "In our workshop every piece goes from wax model to final polish. We choose stones ourselves and show them under a loupe before you buy, and every piece gets free cleaning for life.",
       "image": ""
     },
     {
@@ -98,7 +98,7 @@
         {
           "title": "Samarqand",
           "category": "Rings",
-          "year": "2026",
+          "year": "",
           "text": "Domes and tiles of the old city in 18k yellow gold, hand engraved.",
           "image": "",
           "href": ""
@@ -106,7 +106,7 @@
         {
           "title": "Tong",
           "category": "Engagement",
-          "year": "2025",
+          "year": "",
           "text": "A classic solitaire with a diamond from 0.3 carat in six prongs.",
           "image": "",
           "href": ""
@@ -114,7 +114,7 @@
         {
           "title": "Atlas",
           "category": "Earrings",
-          "year": "2025",
+          "year": "",
           "text": "A wave of atlas silk in rose gold, light enough to wear all day.",
           "image": "",
           "href": ""
@@ -122,7 +122,7 @@
         {
           "title": "Lola",
           "category": "Necklaces",
-          "year": "2024",
+          "year": "",
           "text": "A white-gold tulip scattered with diamonds on a fine chain.",
           "image": "",
           "href": ""
@@ -130,7 +130,7 @@
         {
           "title": "Ikki",
           "category": "Wedding",
-          "year": "2024",
+          "year": "",
           "text": "Matching rings with a matte and a polished facet and an engraving inside.",
           "image": "",
           "href": ""
@@ -138,7 +138,7 @@
         {
           "title": "Meros",
           "category": "Bracelets",
-          "year": "2023",
+          "year": "",
           "text": "A weave inspired by our grandmothers' bracelets, reimagined in 14k gold.",
           "image": "",
           "href": ""
@@ -191,24 +191,24 @@
       "title": "",
       "items": [
         {
-          "value": "17",
-          "suffix": "",
-          "label": "years of the workshop"
-        },
-        {
-          "value": "6",
-          "suffix": "",
-          "label": "jewellers at the bench"
-        },
-        {
           "value": "3",
-          "suffix": " wks",
+          "suffix": " weeks",
           "label": "for a piece to your sketch"
         },
         {
-          "value": "750",
+          "value": "585",
           "suffix": "",
-          "label": "gold fineness of collections"
+          "label": "and 750 — gold fineness"
+        },
+        {
+          "value": "1",
+          "suffix": "",
+          "label": "workshop right in the boutique"
+        },
+        {
+          "value": "0",
+          "suffix": " UZS",
+          "label": "cleaning, always"
         }
       ]
     },
@@ -276,12 +276,12 @@
       "items": [
         {
           "quote": "We brought my grandmother's old ring, and its gold became two wedding bands. Her handwriting is engraved inside — I still can't look at it without tears.",
-          "author": "Dilnoza",
+          "author": "Client",
           "role": "bespoke wedding rings"
         },
         {
           "quote": "They showed me four diamonds under a loupe and told me honestly what I'd be overpaying for. The ring was ready in three weeks, just in time for the engagement.",
-          "author": "Timur",
+          "author": "Client",
           "role": "engagement ring"
         }
       ]

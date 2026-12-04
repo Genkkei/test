@@ -3,17 +3,17 @@
   "tagline": "Avloddan avlodga o‘tadigan taqinchoqlar",
   "niche": "Zargarlik uyi: unashtiruv uzuklari, oltin kolleksiyalar va buyurtma asosidagi buyumlar",
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentdagi zargarlik uyi: uzuklar va buyurtma oltin",
+    "title": "«Sizning kompaniyangiz» — zargarlik uyi: uzuklar va buyurtma oltin",
     "description": "585 va 750 probali oltindan brilliantli unashtiruv va nikoh uzuklari, sirg‘alar va marjonlar. O‘z ustaxonamiz: buyurtma buyumlar, gravyura, ta’mirlash.",
     "keywords": [
-      "zargarlik do‘koni Toshkent",
+      "zargarlik do‘koni",
       "unashtiruv uzugi",
-      "nikoh uzuklari Toshkent",
+      "nikoh uzuklari",
       "750 probali oltin",
       "buyurtma zargar",
-      "brilliantlar Toshkent"
+      "brilliantlar"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi o‘z ustaxonasiga ega zargarlik uyi: 585 probali oltindan nikoh uzuklari jufti 2 900 000 so‘mdan, brilliantli unashtiruv uzuklari 9 500 000 so‘mdan, sizning eskizingiz bo‘yicha buyum — 3 haftadan. Brilliantli har bir buyum tosh sertifikati bilan sotiladi."
+    "answer": "«Sizning kompaniyangiz» — o‘z ustaxonasiga ega zargarlik uyi: 585 probali oltindan nikoh uzuklari jufti 2 900 000 so‘mdan, brilliantli unashtiruv uzuklari 9 500 000 so‘mdan, sizning eskizingiz bo‘yicha buyum — 3 haftadan. Brilliantli har bir buyum tosh sertifikati bilan sotiladi."
   },
   "nav": {
     "cta": {
@@ -28,10 +28,10 @@
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Amir Temur shoh ko‘chasi, 107B, 1-qavatdagi butik",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent, O‘zbekiston bo‘ylab yetkazib berish",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
+    "areaServed": "Shahringiz, O‘zbekiston bo‘ylab yetkazib berish",
     "socials": [
       {
         "name": "Instagram"
@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Xotirani saqlovchi oltin",
-      "eyebrow": "Zargarlik uyi · Toshkent · 2009-yildan",
+      "eyebrow": "Zargarlik uyi · Sizning shahringiz",
       "subtitle": "Unashtiruv uzuklari, kolleksiyalar va sizning eskizingiz bo‘yicha buyumlar. Har bir buyum butik devori ortidagi ustaxonamizda qo‘lda yig‘iladi va sayqallanadi.",
       "words": [
         "Unashtiruv",
@@ -85,8 +85,8 @@
       "id": "about",
       "type": "about",
       "label": "Uy",
-      "title": "Uyga aylangan oilaviy ustaxona",
-      "text": "«Sizning kompaniyangiz» eski shahardagi bitta dastgoh va ikki aka-uka zargardan boshlangan. Bugun Amir Temurda butikimiz va olti ish o‘rinli ustaxonamiz bor: u yerda buyum mum modeldan yakuniy sayqalgacha yo‘l bosadi. Toshlarni o‘zimiz tanlaymiz va xariddan oldin lupa ostida ko‘rsatamiz, har bir buyumga umrbod bepul tozalash beramiz.",
+      "title": "Butik devori ortidagi ustaxona",
+      "text": "Ustaxonamizda buyum mum modeldan yakuniy sayqalgacha yo‘l bosadi. Toshlarni o‘zimiz tanlaymiz va xariddan oldin lupa ostida ko‘rsatamiz, har bir buyumga umrbod bepul tozalash beramiz.",
       "image": ""
     },
     {
@@ -98,7 +98,7 @@
         {
           "title": "Samarqand",
           "category": "Uzuklar",
-          "year": "2026",
+          "year": "",
           "text": "Eski shahar gumbazlari va koshinlari 750 probali sariq oltinda, qo‘lda gravyura.",
           "image": "",
           "href": ""
@@ -106,7 +106,7 @@
         {
           "title": "Tong",
           "category": "Unashtiruv",
-          "year": "2025",
+          "year": "",
           "text": "Olti panjali, 0,3 karatdan brilliantli klassik soliter.",
           "image": "",
           "href": ""
@@ -114,7 +114,7 @@
         {
           "title": "Atlas",
           "category": "Sirg‘alar",
-          "year": "2025",
+          "year": "",
           "text": "Pushti oltindagi atlas to‘lqini, kun bo‘yi taqishga yengil.",
           "image": "",
           "href": ""
@@ -122,7 +122,7 @@
         {
           "title": "Lola",
           "category": "Marjonlar",
-          "year": "2024",
+          "year": "",
           "text": "Ingichka zanjirdagi brilliantlar sochilgan oq oltin lola.",
           "image": "",
           "href": ""
@@ -130,7 +130,7 @@
         {
           "title": "Ikki",
           "category": "Nikoh uzuklari",
-          "year": "2024",
+          "year": "",
           "text": "Xira va sayqallangan qirrali, ichida gravyurasi bor juft uzuklar.",
           "image": "",
           "href": ""
@@ -138,7 +138,7 @@
         {
           "title": "Meros",
           "category": "Bilaguzuklar",
-          "year": "2023",
+          "year": "",
           "text": "Buvilarimiz bilaguzuklari asosidagi to‘qima, 585 probada qayta talqin qilingan.",
           "image": "",
           "href": ""
@@ -191,24 +191,24 @@
       "title": "",
       "items": [
         {
-          "value": "17",
-          "suffix": "",
-          "label": "yillik ustaxona"
-        },
-        {
-          "value": "6",
-          "suffix": "",
-          "label": "zargar dastgoh ortida"
-        },
-        {
           "value": "3",
           "suffix": " hafta",
           "label": "eskiz bo‘yicha buyumga"
         },
         {
-          "value": "750",
+          "value": "585",
           "suffix": "",
-          "label": "kolleksiyalar probasi"
+          "label": "va 750 — oltin probasi"
+        },
+        {
+          "value": "1",
+          "suffix": "",
+          "label": "ustaxona butik ichida"
+        },
+        {
+          "value": "0",
+          "suffix": " so‘m",
+          "label": "tozalash — doim"
         }
       ]
     },
@@ -276,12 +276,12 @@
       "items": [
         {
           "quote": "Buvimizning eski uzugini olib keldik, uning oltinidan ikkita nikoh uzugi yasashdi. Ichiga buvimning dastxatini o‘yib yozishdi — hali ham ko‘zda yosh bilan qarayman.",
-          "author": "Dilnoza",
+          "author": "Buyurtmachi",
           "role": "buyurtma nikoh uzuklari"
         },
         {
           "quote": "Menga lupa ostida to‘rtta brilliant ko‘rsatib, nima uchun ortiqcha to‘layotganimni rostini aytishdi. Uzukni uch haftada, aynan unashtiruvga tayyorlashdi.",
-          "author": "Temur",
+          "author": "Buyurtmachi",
           "role": "unashtiruv uzugi"
         }
       ]
