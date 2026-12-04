@@ -4,7 +4,7 @@
   "niche": "Optician: eye tests, frames, lenses and sunglasses",
   "seo": {
     "title": "Your Company — optician in Tashkent: eye tests and glasses",
-    "description": "A 20-minute computerised eye test, 400 frames in store and lenses made in 1–3 days. 9 Shahrisabz St, Tashkent.",
+    "description": "A 20-minute computerised eye test, 400 frames in store and lenses made in 1–3 days.",
     "keywords": [
       "optician Tashkent",
       "eye test Tashkent",
@@ -13,7 +13,7 @@
       "contact lenses",
       "sunglasses"
     ],
-    "answer": "Your Company is an optician at 9 Shahrisabz St, Tashkent. An eye test costs 80,000 UZS and is free with any order of glasses; frames start at 290,000 UZS, complete glasses with lenses at 550,000 UZS, made in 1–3 days. Open Mon–Sat 9:00–20:00, Sun 10:00–17:00."
+    "answer": "Your Company is an optician. An eye test costs 80,000 UZS and is free with any order of glasses; frames start at 290,000 UZS, complete glasses with lenses at 550,000 UZS, made in 1–3 days. Open Mon–Sat 9:00–20:00, Sun 10:00–17:00."
   },
   "nav": {
     "cta": {
@@ -28,9 +28,9 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "9 Shahrisabz St",
-    "city": "Tashkent",
-    "region": "Tashkent",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
     "areaServed": "Tashkent",
     "socials": [
       {
@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "See clearly and still look like you",
-      "eyebrow": "Optician on Shahrisabz St · open every day",
+      "eyebrow": "Your neighbourhood optician · open every day",
       "subtitle": "We test your eyes in 20 minutes, help you choose from 400 frames and make your glasses in 1–3 days. If the lenses don’t suit you, we remake them for free.",
       "words": [
         "20-minute eye test",
@@ -240,22 +240,22 @@
       "title": "Who will test your eyes",
       "items": [
         {
-          "name": "Nigora Karimova",
+          "name": "Optometrist",
           "role": "optometrist",
           "image": ""
         },
         {
-          "name": "Jasur Yuldashev",
+          "name": "Optometrist",
           "role": "optometrist, contact lenses",
           "image": ""
         },
         {
-          "name": "Lola Rahimova",
+          "name": "Frame consultant",
           "role": "frame stylist",
           "image": ""
         },
         {
-          "name": "Farrukh Akhmedov",
+          "name": "Technician",
           "role": "lab technician",
           "image": ""
         }
@@ -269,18 +269,18 @@
       "items": [
         {
           "quote": "My eyes stopped aching by evening. It turned out my old prescription was off.",
-          "author": "Aziz",
-          "role": "developer"
+          "author": "Developer",
+          "role": ""
         },
         {
           "quote": "We spent half an hour choosing a frame for my son and nobody rushed us. We picked them up two days later.",
-          "author": "Gulnora",
-          "role": "mum"
+          "author": "Mum",
+          "role": ""
         },
         {
           "quote": "I was nervous about progressives, but I got used to them in a week, just as they said.",
-          "author": "Rustam",
-          "role": "driver"
+          "author": "Driver",
+          "role": ""
         }
       ]
     },

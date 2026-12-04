@@ -7,6 +7,7 @@ import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
 import { Frame, SHAPES } from './frames'
 import { TryOn } from './client'
+import { KozguMotion } from './motion'
 
 /*
  * ОПТИКА — салон очков в духе Warby Parker, Ace & Tate и Gentle Monster: примерочная оправ на
@@ -62,6 +63,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </header>
       <main id="top">{children}</main>
+      <KozguMotion />
       <footer className="optic-footer">
         <div className="optic-footer__top">
           <p className="optic-footer__lead">{site.tagline}</p>
@@ -128,24 +130,35 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
     { name: pick(site.lang, { ru: 'Золото', uz: 'Oltin', en: 'Gold' }), value: '#c79a3c' },
   ]
   return (
-    <section id={s.anchor || undefined} className="s s-hero optic-hero">
+    <section id={s.anchor || undefined} className="s s-hero optic-hero kz-hero" data-kz-hero>
+      {s.image ? (
+        <figure className="kz-photo" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+          <i className="kz-reticle" />
+        </figure>
+      ) : null}
       <div className="optic-hero__grid">
         <div className="optic-hero__copy">
           {s.eyebrow ? (
-            <p className="optic-hero__eyebrow" data-reveal="fade">
+            <p className="optic-hero__eyebrow kz-in">
               <i aria-hidden="true" />
               {s.eyebrow}
             </p>
           ) : null}
-          <h1 className="optic-hero__title">
-            <span data-split="lines">{s.title || site.name}</span>
+          <h1 className="optic-hero__title kz-title" aria-label={s.title || site.name}>
+            {(s.title || site.name).split(' ').map((w, i) => (
+              <span key={i} className="kz-title__mask" aria-hidden="true">
+                <span style={{ ['--i' as string]: i }}>{w}</span>
+              </span>
+            ))}
           </h1>
           {s.subtitle ? (
-            <p className="optic-hero__sub" data-reveal="up" data-delay="0.4">
+            <p className="optic-hero__sub kz-in kz-in--2">
               {s.subtitle}
             </p>
           ) : null}
-          <div className="optic-hero__ctas" data-reveal="up" data-delay="0.55">
+          <div className="optic-hero__ctas kz-in kz-in--3">
             {s.cta.label ? (
               <a className="optic-btn" href={s.cta.href || '#'} data-magnetic>
                 {s.cta.label}
@@ -158,14 +171,14 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
             ) : null}
           </div>
           {s.words.length ? (
-            <ul className="optic-hero__facts" data-reveal="up" data-delay="0.7">
+            <ul className="optic-hero__facts kz-in kz-in--3">
               {s.words.map((w, i) => (
                 <li key={i}>{w}</li>
               ))}
             </ul>
           ) : null}
         </div>
-        <div className="optic-hero__stage" data-reveal="scale" data-delay="0.2">
+        <div className="optic-hero__stage kz-stage">
           <p className="optic-hero__hint">{pick(site.lang, { ru: 'Примерьте оправу', uz: 'Gardishni sinab ko‘ring', en: 'Try a frame on' })}</p>
           <TryOn shapes={shapes} colors={colors} label={pick(site.lang, { ru: 'Форма оправы', uz: 'Gardish shakli', en: 'Frame shape' })} />
         </div>
@@ -196,7 +209,7 @@ function Services({ section: s, site }: SectionProps<'services'>) {
       </Head>
       <ul className="optic-cat">
         {s.items.map((it, i) => (
-          <li key={i} className="optic-item" data-reveal="up" data-delay={String((i % 3) * 0.08)}>
+          <li key={i} className="optic-item">
             <div className="optic-item__stage">
               <svg viewBox="-20 -10 440 180" aria-hidden="true">
                 <Frame shape={SHAPES[i % SHAPES.length]} className="optic-item__frame" />
@@ -232,7 +245,7 @@ function Process({ section: s, site }: SectionProps<'process'>) {
       <Head label={s.label} title={s.title} />
       <ol className="optic-chart">
         {s.items.map((it, i) => (
-          <li key={i} className="optic-row" data-reveal="up" data-delay={String(i * 0.07)} style={{ ['--optic-size' as string]: `${Math.max(18, 74 - i * 11)}px` }}>
+          <li key={i} className="optic-row" data-kz-row style={{ ['--optic-size' as string]: `${Math.max(18, 74 - i * 11)}px` }}>
             <span className="optic-row__letters" aria-hidden="true">
               {rows[i % rows.length]}
             </span>
@@ -252,7 +265,7 @@ function Process({ section: s, site }: SectionProps<'process'>) {
 function Stats({ section: s, site }: SectionProps<'stats'>) {
   return (
     <Sec id={s.anchor} type="stats" className="optic-rx-sec">
-      <div className="optic-rx" data-reveal="up">
+      <div className="optic-rx" data-kz-rx>
         <div className="optic-rx__head">
           <span>Rx</span>
           <span>{s.title || site.name}</span>
@@ -263,13 +276,16 @@ function Stats({ section: s, site }: SectionProps<'stats'>) {
             <div key={i} className="optic-rx__cell">
               <dt>{it.label}</dt>
               <dd>
-                <span data-count>{it.value}</span>
+                <span data-kz-count={it.value}>{it.value}</span>
                 {it.suffix ? <small>{it.suffix}</small> : null}
               </dd>
             </div>
           ))}
         </dl>
         <p className="optic-rx__sign" aria-hidden="true">
+          <svg className="kz-sign" viewBox="0 0 220 50">
+            <path d="M6 34 C 22 6, 34 44, 48 24 S 70 8, 78 30 C 84 44, 96 16, 112 22 S 140 40, 152 18 C 160 6, 170 36, 186 26 S 206 20, 214 30" pathLength={1} />
+          </svg>
           {pick(site.lang, { ru: 'подпись врача', uz: 'shifokor imzosi', en: 'optometrist’s signature' })}
         </p>
       </div>
@@ -277,8 +293,105 @@ function Stats({ section: s, site }: SectionProps<'stats'>) {
   )
 }
 
+const kT = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+
+/** Команда — у каждого своя форма оправы, рисуется линией при появлении. */
+function Team({ section: s }: SectionProps<'team'>) {
+  return (
+    <Sec id={s.anchor} type="team" className="kz-team">
+      <Head label={s.label} title={s.title} />
+      <ul className="kz-team__list">
+        {s.items.map((it, i) => (
+          <li key={i} className="kz-team__item" data-kz-team>
+            <svg className="kz-team__frame" viewBox="-20 -10 440 180" aria-hidden="true">
+              <Frame shape={SHAPES[i % SHAPES.length]} lens={false} />
+            </svg>
+            <h3>{it.name}</h3>
+            {it.role && it.role.toLowerCase() !== it.name.toLowerCase() ? <p>{it.role}</p> : null}
+          </li>
+        ))}
+      </ul>
+    </Sec>
+  )
+}
+
+/** Отзывы — строки проявляются из размытия в резкость, как буквы на таблице. */
+function Testimonials({ section: s }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="kz-reviews">
+      <Head label={s.label} title={s.title} />
+      <div className="kz-reviews__list">
+        {s.items.map((it, i) => (
+          <figure key={i} className="kz-review" data-kz-focus>
+            <blockquote>«{it.quote}»</blockquote>
+            <figcaption>{it.author}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Вопросы — ответ раскрывается по высоте. */
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="kz-faq">
+      <Head label={s.label} title={s.title} />
+      <div className="kz-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="kz-faq__item" data-kz-faq>
+            <summary>
+              <span>{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="kz-faq__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Запись — талон к оптометристу: время и номер кабинета, кнопка записи. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  const b = site.business
+  return (
+    <section id={s.anchor || undefined} className="s s-contact kz-book" data-kz-book>
+      <div className="kz-book__in">
+        <div>
+          <p className="kz-book__label">{s.label}</p>
+          <h2 className="kz-book__title">{s.title}</h2>
+          {s.text ? <p className="kz-book__text">{s.text}</p> : null}
+          {s.cta.label ? (
+            <a className="optic-btn kz-btn-light" href={s.cta.href || (b.phone ? `tel:${b.phone.replace(/[^\d+]/g, '')}` : '#')} data-magnetic>
+              {s.cta.label}
+            </a>
+          ) : null}
+        </div>
+        <div className="kz-ticket" aria-hidden="true">
+          <p className="kz-ticket__head">
+            <span>{site.name}</span>
+            <span>№ 014</span>
+          </p>
+          <p className="kz-ticket__big">{kT(site.lang, 'Проверка зрения', 'Ko‘rish tekshiruvi', 'Eye test')}</p>
+          <div className="kz-ticket__slots">
+            {['10:00', '11:20', '14:00', '16:40', '18:00'].map((t, i) => (
+              <span key={t} className={i === 2 ? 'is-on' : undefined} data-kz-slot>
+                {t}
+              </span>
+            ))}
+          </div>
+          <p className="kz-ticket__foot">{kT(site.lang, '20 минут · кабинет 1', '20 daqiqa · 1-xona', '20 minutes · room 1')}</p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, marquee: MarqueeSec, services: Services, process: Process, stats: Stats },
+  sections: { hero: Hero, marquee: MarqueeSec, services: Services, process: Process, stats: Stats, team: Team, testimonials: Testimonials, faq: Faq, contact: Contact },
 }
