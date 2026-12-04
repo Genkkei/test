@@ -3,17 +3,17 @@
   "tagline": "To‘rtta kort, ijaraga raketkalar va bir kechada o‘rganiladigan o‘yin",
   "niche": "Padel klubi: kort ijarasi, mashg‘ulotlar, turnirlar va liga",
   "seo": {
-    "title": "Toshkentda padel — «Sizning kompaniyangiz»: kortlar va mashg‘ulotlar",
+    "title": "«Sizning kompaniyangiz» padel klubi: kortlar va mashg‘ulotlar",
     "description": "To‘rtta yopiq padel korti, 1,5 soatlik ijara 280 000 so‘mdan, ijaraga raketkalar, yangi boshlovchilar uchun mashg‘ulotlar va havaskorlar ligasi. Bron Telegramda.",
     "keywords": [
-      "Toshkent padel",
+      "padel",
       "padel kort ijarasi",
       "padel tennis",
       "padel mashg‘ulotlari",
       "boshlovchilar uchun padel",
-      "Toshkent sport"
+      "padel klubi"
     ],
-    "answer": "«Sizning kompaniyangiz» — Muqimiy ko‘chasi, 166 dagi to‘rtta yopiq kort, har kuni 7:00 dan 23:30 gacha ochiq. Kortni 1,5 soatga ijaraga olish — to‘rt kishiga kunduzi 280 000 so‘m, kechqurun 380 000 so‘m, raketka ijarasi — 30 000 so‘m. Yangi boshlovchilar uchun sinov mashg‘uloti — kishi boshiga 120 000 so‘m. Bron — Telegramda."
+    "answer": "«Sizning kompaniyangiz» — shahringizdagi to‘rtta yopiq kort, har kuni 7:00 dan 23:30 gacha ochiq. Kortni 1,5 soatga ijaraga olish — kunduzi 280 000 so‘m, kechqurun to‘rt kishiga 380 000 so‘m, raketka ijarasi — 30 000 so‘m. Yangi boshlovchilar uchun sinov mashg‘uloti — bir kishiga 120 000 so‘m. Bron — Telegramda."
   },
   "nav": {
     "cta": {
@@ -28,19 +28,16 @@
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Muqimiy ko‘chasi, 166",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "",
+    "areaServed": "Sizning shahringiz",
     "socials": [
       {
         "name": "Instagram"
       },
       {
         "name": "Telegram"
-      },
-      {
-        "name": "Yandex Xaritalar"
       }
     ]
   },
@@ -50,7 +47,7 @@
       "type": "hero",
       "label": "",
       "title": "Padelni birinchi kechadanoq o‘ynash mumkin",
-      "eyebrow": "Padel klubi · Muqimiy, 166",
+      "eyebrow": "Padel klubi · Sizning shahringiz",
       "subtitle": "Padel — shisha qutidagi tennis: to‘p devorlardan qaytadi, ikkiga ikki o‘ynashadi, qoidalarni esa o‘n daqiqada tushuntirishadi. Do‘stlaringizni oling, raketkalarni beramiz.",
       "words": [
         "4 ta yopiq kort",
@@ -86,7 +83,7 @@
       "type": "about",
       "label": "Klub",
       "title": "O‘yindan keyin suhbatlashgani qoladigan sport",
-      "text": "Klubni Toshkentda yil bo‘yi padel o‘ynaydigan joy bo‘lmagani uchun ochdik. Panoramali shisha va sun’iy o‘tli to‘rtta yopiq kort, yozda konditsioner, qishda isitish, o‘yinga qaragan kafe. Mehmonlarning yarmi juftsiz keladi — administrator darajasiga mos raqiblarni topib beradi.",
+      "text": "Klubni shaharda yil bo‘yi padel o‘ynaydigan joy bo‘lmagani uchun ochdik. Panoramali shisha va sun’iy o‘tli to‘rtta yopiq kort, yozda konditsioner, qishda isitish, o‘yinga qaragan kafe. Mehmonlarning yarmi juftsiz keladi — administrator darajasiga mos raqiblarni topib beradi.",
       "image": ""
     },
     {
@@ -144,9 +141,9 @@
           "label": "qoidalarni o‘rganish uchun"
         },
         {
-          "value": "24",
+          "value": "4",
           "suffix": "",
-          "label": "chorshanba ligasidagi juft"
+          "label": "kortda o‘yinchi — ikkiga ikki"
         }
       ]
     },
@@ -223,18 +220,18 @@
       "items": [
         {
           "quote": "To‘rt kishi keldik, hech kim raketka ushlamagan edi. Bir soatdan keyin hisob haqida bahslashardik.",
-          "author": "Jahongir",
-          "role": "kort ijarasi"
+          "author": "Kort ijarasi",
+          "role": ""
         },
         {
           "quote": "Chorshanba ligasiga qatnayman — shaharda tanishishning eng yaxshi usuli.",
-          "author": "Madina",
-          "role": "liga"
+          "author": "Chorshanba ligasi",
+          "role": ""
         },
         {
           "quote": "Yozda zal salqin, qishda iliq — yil bo‘yi o‘ynaymiz.",
-          "author": "Oleg",
-          "role": "ertalabki o‘yinlar"
+          "author": "Ertalabki o‘yinlar",
+          "role": ""
         }
       ]
     },
@@ -245,11 +242,11 @@
       "title": "Shisha, o‘t va yorug‘lik",
       "items": [
         {
-          "caption": "Kort 1",
+          "caption": "1-kort",
           "image": ""
         },
         {
-          "caption": "Shisha yonidagi kafe",
+          "caption": "Tom ostidagi kort",
           "image": ""
         },
         {
@@ -257,7 +254,7 @@
           "image": ""
         },
         {
-          "caption": "Kiyinish xonalari",
+          "caption": "To‘r yonidagi to‘p",
           "image": ""
         }
       ]
@@ -286,7 +283,7 @@
         },
         {
           "q": "Avtoturargoh bormi?",
-          "a": "Ha, kirish yonida 40 ta mashinaga bepul avtoturargoh."
+          "a": "Ha, kirish yonida bepul avtoturargoh bor."
         }
       ]
     },

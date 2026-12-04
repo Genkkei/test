@@ -15,28 +15,29 @@
     "muted": "#5b6b5f",
     "surface": "#e6eadb",
     "line": "#d3d9c6",
-    "display": "Finlandica Headline",
-    "body": "Onest",
-    "motion": 1
+    "display": "Russo One",
+    "body": "Golos Text",
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "SportsActivityLocation",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-85",
-    "email": "info@company.uz",
-    "street": "ул. Мукими, 166",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "",
     "country": "UZ",
-    "postalCode": "100115",
-    "lat": "41.2793",
-    "lng": "69.2195",
+    "postalCode": "",
+    "lat": "",
+    "lng": "",
     "hours": [
       "Mo-Su 07:00-23:30"
     ],
     "priceRange": "$$",
-    "founded": "2023",
-    "areaServed": "Ташкент",
+    "founded": "",
+    "areaServed": "Ваш город",
     "socials": [
       {
         "name": "Instagram",
@@ -45,26 +46,22 @@
       {
         "name": "Telegram",
         "url": "https://t.me/yourcompany"
-      },
-      {
-        "name": "Яндекс Карты",
-        "url": "https://yandex.uz/maps/-/padel"
       }
     ]
   },
   "seo": {
-    "title": "Падел в Ташкенте — «Ваша компания»: корты и тренировки",
+    "title": "Падел-клуб «Ваша компания»: корты и тренировки",
     "description": "Четыре крытых корта для падела, аренда от 280 000 сум за 1,5 часа, ракетки напрокат, тренировки для новичков и любительская лига. Бронь в Telegram.",
     "keywords": [
-      "падел Ташкент",
+      "падел",
       "падел корт аренда",
       "падел теннис",
       "тренировки падел",
       "падел для начинающих",
-      "спорт Ташкент"
+      "падел-клуб"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — четыре крытых корта на ул. Мукими, 166, открыто каждый день с 7:00 до 23:30. Аренда корта на 1,5 часа — 280 000 сум днём и 380 000 сум вечером на четверых, ракетка напрокат — 30 000 сум. Пробная тренировка для новичков — 120 000 сум с человека. Бронирование — в Telegram.",
+    "answer": "«Ваша компания» — четыре крытых корта в вашем городе, открыто каждый день с 7:00 до 23:30. Аренда корта на 1,5 часа — 280 000 сум днём и 380 000 сум вечером на четверых, ракетка напрокат — 30 000 сум. Пробная тренировка для новичков — 120 000 сум с человека. Бронирование — в Telegram.",
     "index": true
   },
   "nav": {
@@ -87,7 +84,7 @@
       "anchor": "",
       "label": "",
       "title": "Играть в падел можно с первого вечера",
-      "eyebrow": "Падел-клуб · Мукими, 166",
+      "eyebrow": "Падел-клуб · Ваш город",
       "subtitle": "Падел — это теннис в стеклянной коробке: мяч отскакивает от стен, играют двое на двое, а правила объясняют за десять минут. Берите друзей, ракетки дадим.",
       "words": [
         "4 крытых корта",
@@ -102,7 +99,7 @@
         "label": "Пробная тренировка",
         "href": "#contact"
       },
-      "image": "https://images.unsplash.com/photo-1689942963385-f5bd03f3b270?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8cGFkZWwlMjBjb3VydCUyMGdsYXNzfGVufDF8MHx8fDE3OTU1MjM0MzR8MA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "/media/padel-c87b039530cd77923c44.webp"
     },
     {
       "id": "mq",
@@ -127,8 +124,8 @@
       "anchor": "about",
       "label": "Клуб",
       "title": "Спорт, после которого остаются поговорить",
-      "text": "Мы открыли клуб, потому что в Ташкенте негде было играть в падел круглый год. Четыре крытых корта с панорамным стеклом и искусственной травой, кондиционирование летом и отопление зимой, кафе с видом на игру. Половина гостей приходит без пары — администратор подберёт соперников по уровню.",
-      "image": "https://images.unsplash.com/photo-1617883861744-13b534e3b928?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8N3x8cGFkZWwlMjByYWNrZXQlMjBiYWxsfGVufDF8MHx8fDE3OTU1MjM0Mzh8MA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "text": "Мы открыли клуб, потому что в городе негде было играть в падел круглый год. Четыре крытых корта с панорамным стеклом и искусственной травой, кондиционирование летом и отопление зимой, кафе с видом на игру. Половина гостей приходит без пары — администратор подберёт соперников по уровню.",
+      "image": "/media/padel-097d9028dcae73856b4e.webp"
     },
     {
       "id": "courts",
@@ -189,9 +186,9 @@
           "label": "чтобы выучить правила"
         },
         {
-          "value": "24",
+          "value": "4",
           "suffix": "",
-          "label": "пары в лиге по средам"
+          "label": "игрока на корте — двое на двое"
         }
       ]
     },
@@ -274,18 +271,18 @@
       "items": [
         {
           "quote": "Пришли вчетвером, никто не держал ракетку. Через час уже спорили о счёте.",
-          "author": "Жахонгир",
-          "role": "аренда корта"
+          "author": "Аренда корта",
+          "role": ""
         },
         {
           "quote": "Хожу в лигу по средам — лучший способ знакомиться в городе.",
-          "author": "Мадина",
-          "role": "лига"
+          "author": "Лига по средам",
+          "role": ""
         },
         {
           "quote": "Летом в зале прохладно, зимой тепло — играем круглый год.",
-          "author": "Олег",
-          "role": "утренние игры"
+          "author": "Утренние игры",
+          "role": ""
         }
       ]
     },
@@ -299,19 +296,19 @@
       "items": [
         {
           "caption": "Корт 1",
-          "image": "https://images.unsplash.com/photo-1709587825152-d4ce1b2224a3?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTB8fHBhZGVsJTIwY291cnQlMjBnbGFzc3xlbnwxfDB8fHwxNzk1NTIzNDM0fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/padel-d8ca35b7dbcc5f2c51ae.webp"
         },
         {
-          "caption": "Кафе у стекла",
-          "image": "https://images.unsplash.com/photo-1774599466826-a75e739dd784?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fHBhZGVsJTIwY291cnQlMjBnbGFzc3xlbnwxfDB8fHwxNzk1NTIzNDM0fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "caption": "Корт под крышей",
+          "image": "/media/padel-d8d53254f9b0120a6c5f.webp"
         },
         {
           "caption": "Лига по средам",
-          "image": "https://images.unsplash.com/photo-1580153111806-5007b971dfe7?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTR8fHBhZGVsJTIwcmFja2V0JTIwYmFsbHxlbnwxfDB8fHwxNzk1NTIzNDM4fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "/media/padel-291e8351d65221e7f198.webp"
         },
         {
-          "caption": "Раздевалки",
-          "image": ""
+          "caption": "Мяч у сетки",
+          "image": "/media/padel-91e32816677440b54bae.webp"
         }
       ]
     },
@@ -341,7 +338,7 @@
         },
         {
           "q": "Есть ли парковка?",
-          "a": "Да, бесплатная парковка у входа на 40 машин."
+          "a": "Да, бесплатная парковка у входа."
         }
       ]
     },
@@ -379,6 +376,34 @@
     {
       "by": "Darko Nesic",
       "url": "https://unsplash.com/@daki91?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Cristina Anne Costello",
+      "url": "https://unsplash.com/@lightupphotos?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "erjola qerimi",
+      "url": "https://unsplash.com/@createwitherjola?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Andrew Jooste",
+      "url": "https://unsplash.com/@ajpicpro?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Падел-клуб: корт сверху во весь экран, жёлтый мяч разыгрывает розыгрыш между углами, счёт растёт на табло; бронь — табло кортов, цифры — табло счёта.",
+    "label": "Fira Mono",
+    "skeleton": "court-topdown-photo",
+    "signature": "ball-rally",
+    "sequence": [
+      "court",
+      "ball",
+      "title",
+      "score",
+      "ctas"
+    ],
+    "ease": "0.2,0.9,0.1,1",
+    "surface": "scoreboard-panel",
+    "page": "full"
+  }
 }

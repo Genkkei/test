@@ -6,6 +6,7 @@ import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
 import { Booking } from './client'
+import { PadelMotion } from './motion'
 
 /*
  * КОРТ — падел-клуб в духе Wimbledon, Padel Haus и Nike Tennis: корт сверху прорисовывается
@@ -19,22 +20,6 @@ function Ball({ className = '' }: { className?: string }) {
     <svg viewBox="0 0 40 40" className={`court-ball ${className}`} aria-hidden="true">
       <circle cx="20" cy="20" r="18" />
       <path d="M6 9 Q20 20 6 31 M34 9 Q20 20 34 31" />
-    </svg>
-  )
-}
-
-/** Корт падела сверху: стекло по периметру, сетка, линии подачи — 20 × 10 м. */
-function CourtPlan() {
-  return (
-    <svg viewBox="0 0 400 220" className="court-plan" aria-hidden="true">
-      <rect x="10" y="10" width="380" height="200" rx="4" className="court-plan__turf" />
-      <g className="court-plan__lines">
-        <rect x="10" y="10" width="380" height="200" rx="4" pathLength={1} />
-        <path d="M200 6 V214" pathLength={1} className="court-plan__net" />
-        <path d="M66 10 V210 M334 10 V210" pathLength={1} />
-        <path d="M66 110 H334" pathLength={1} />
-      </g>
-      <path d="M40 160 Q 200 -40 360 70" className="court-plan__arc" pathLength={1} />
     </svg>
   )
 }
@@ -72,6 +57,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </header>
       <main id="top">{children}</main>
+      <PadelMotion />
       <footer className="court-footer">
         <div className="court-footer__top">
           <p className="court-footer__lead">{site.tagline}</p>
@@ -128,53 +114,46 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/** Первый экран: снимок корта сверху во весь экран; мяч разыгрывает розыгрыш между углами, табло считает удары. */
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   return (
-    <section id={s.anchor || undefined} className="s s-hero court-hero">
-      <div className="court-hero__grid">
-        <div className="court-hero__copy">
-          {s.eyebrow ? (
-            <p className="court-hero__eyebrow" data-reveal="fade">
-              {s.eyebrow}
-            </p>
+    <section id={s.anchor || undefined} className="s s-hero pd-hero" data-pd-hero>
+      {s.image ? (
+        <figure className="pd-court" aria-hidden="true">
+          <img src={s.image} alt="" />
+        </figure>
+      ) : null}
+      <div className="pd-rally" aria-hidden="true">
+        <span className="pd-rally__shadow" data-pd-shadow />
+        <span className="pd-rally__ball" data-pd-ball />
+      </div>
+      <div className="pd-score" aria-hidden="true">
+        <span>{pick(site.lang, { ru: 'розыгрыш', uz: 'o‘yin', en: 'rally' })}</span>
+        <b data-pd-hits>00</b>
+      </div>
+      <div className="pd-hero__copy">
+        {s.eyebrow ? <p className="pd-hero__eyebrow">{s.eyebrow}</p> : null}
+        <h1 className="pd-hero__title">{s.title || site.name}</h1>
+        {s.subtitle ? <p className="pd-hero__sub">{s.subtitle}</p> : null}
+        <div className="pd-hero__ctas">
+          {s.cta.label ? (
+            <a className="court-btn" href={s.cta.href || '#'} data-magnetic>
+              {s.cta.label}
+            </a>
           ) : null}
-          <h1 className="court-hero__title">
-            <span data-split="words">{s.title || site.name}</span>
-          </h1>
-          {s.subtitle ? (
-            <p className="court-hero__sub" data-reveal="up" data-delay="0.4">
-              {s.subtitle}
-            </p>
-          ) : null}
-          <div className="court-hero__ctas" data-reveal="up" data-delay="0.55">
-            {s.cta.label ? (
-              <a className="court-btn" href={s.cta.href || '#'} data-magnetic>
-                {s.cta.label}
-              </a>
-            ) : null}
-            {s.ctaSecondary.label ? (
-              <a className="court-btn court-btn--ghost" href={s.ctaSecondary.href || '#'}>
-                {s.ctaSecondary.label}
-              </a>
-            ) : null}
-          </div>
-        </div>
-        <div className="court-hero__stage">
-          <div className="court-hero__tilt">
-            <CourtPlan />
-            <div className="court-hero__fly" aria-hidden="true">
-              <Ball className="court-ball--fly" />
-            </div>
-            <span className="court-hero__shadow" aria-hidden="true" />
-          </div>
-          {s.words.length ? (
-            <ul className="court-hero__chips" data-reveal="up" data-delay="0.7">
-              {s.words.map((w, i) => (
-                <li key={i}>{w}</li>
-              ))}
-            </ul>
+          {s.ctaSecondary.label ? (
+            <a className="court-btn court-btn--ghost pd-ghost" href={s.ctaSecondary.href || '#'}>
+              {s.ctaSecondary.label}
+            </a>
           ) : null}
         </div>
+        {s.words.length ? (
+          <ul className="pd-hero__chips">
+            {s.words.map((w, i) => (
+              <li key={i}>{w}</li>
+            ))}
+          </ul>
+        ) : null}
       </div>
     </section>
   )
@@ -205,7 +184,7 @@ function Services({ section: s, site }: SectionProps<'services'>) {
       <div className="court-courts">
         <ul className="court-list">
           {s.items.map((it, i) => (
-            <li key={i} className="court-list__row" data-reveal="up" data-delay={String(i * 0.06)}>
+            <li key={i} className="court-list__row" data-pd-row>
               <span className="court-list__no">{String(i + 1).padStart(2, '0')}</span>
               <div>
                 <h3>{it.title}</h3>
@@ -218,7 +197,7 @@ function Services({ section: s, site }: SectionProps<'services'>) {
             </li>
           ))}
         </ul>
-        <div data-reveal="up" data-delay="0.15">
+        <div data-pd-board>
           <Booking
             lang={site.lang}
             href={href}
@@ -242,7 +221,7 @@ function Services({ section: s, site }: SectionProps<'services'>) {
 function Stats({ section: s, site }: SectionProps<'stats'>) {
   return (
     <Sec id={s.anchor} type="stats" className="court-score-sec">
-      <div className="court-score" data-reveal="up">
+      <div className="court-score" data-pd-score>
         <div className="court-score__head">
           <span>{site.name}</span>
           <span>{s.title || pick(site.lang, { ru: 'Счёт', uz: 'Hisob', en: 'Score' })}</span>
@@ -252,7 +231,7 @@ function Stats({ section: s, site }: SectionProps<'stats'>) {
             <div key={i} className="court-score__row">
               <dt>{it.label}</dt>
               <dd>
-                <span data-count>{it.value}</span>
+                <span data-pd-count={it.value}>{it.value}</span>
                 {it.suffix ? <small>{it.suffix}</small> : null}
               </dd>
             </div>
@@ -268,9 +247,10 @@ function Process({ section: s }: SectionProps<'process'>) {
   return (
     <Sec id={s.anchor} type="process" className="court-steps-sec">
       <Head label={s.label} title={s.title} />
-      <ol className="court-steps" data-reveal="fade">
+      <ol className="court-steps pd-steps" data-pd-steps>
+        <span className="pd-steps__ball" aria-hidden="true" />
         {s.items.map((it, i) => (
-          <li key={i} className="court-step" style={{ ['--court-i' as string]: i }}>
+          <li key={i} className="court-step" data-pd-step style={{ ['--court-i' as string]: i }}>
             <span className="court-step__dot" aria-hidden="true" />
             <span className="court-step__no">{String(i + 1).padStart(2, '0')}</span>
             <h3>{it.title}</h3>
@@ -282,8 +262,150 @@ function Process({ section: s }: SectionProps<'process'>) {
   )
 }
 
+/** О клубе — снимок за стеклом корта: стекло отъезжает в сторону, как дверь на корт. */
+function About({ section: s, site }: SectionProps<'about'>) {
+  return (
+    <Sec id={s.anchor} type="about" className="pd-about">
+      <Head label={s.label} title={s.title} />
+      <div className="s-about__body">
+        <p className="s-about__text" data-pd-text>
+          {s.text}
+        </p>
+        {s.image ? (
+          <figure className="s-about__media pd-glass" data-pd-glass>
+            <img src={s.image} alt={s.title || site.name} loading="lazy" decoding="async" />
+            <span className="pd-glass__pane" aria-hidden="true" />
+          </figure>
+        ) : null}
+      </div>
+    </Sec>
+  )
+}
+
+/** Тренировки — карточки падают на корт и отскакивают, как мяч после подачи. */
+function Pricing({ section: s, site }: SectionProps<'pricing'>) {
+  const contact = site.sections.find((x) => x.type === 'contact')
+  const href = contact && contact.type === 'contact' && contact.cta.href ? contact.cta.href : site.nav.cta.href || '#'
+  return (
+    <Sec id={s.anchor} type="pricing" className="pd-plans-sec">
+      <Head label={s.label} title={s.title} />
+      <div className="s-pricing__grid">
+        {s.items.map((p, i) => (
+          <article key={i} className={`s-pricing__item${p.featured ? ' is-featured' : ''}`} data-pd-plan>
+            <h3 className="s-pricing__name">{p.name}</h3>
+            <p className="s-pricing__price">
+              {p.price}
+              {p.period ? <span>{p.period}</span> : null}
+            </p>
+            <ul className="s-pricing__features">
+              {p.features.map((f) => (
+                <li key={f}>{f}</li>
+              ))}
+            </ul>
+            <a className="court-btn court-btn--sm" href={href}>
+              {pick(site.lang, { ru: 'Записаться', uz: 'Yozilish', en: 'Sign up' })}
+            </a>
+          </article>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Отзывы — сообщения после игры: точки «печатает», потом текст. */
+function Testimonials({ section: s }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="pd-chat-sec">
+      <Head label={s.label} title={s.title} />
+      <div className="pd-chat">
+        {s.items.map((it, i) => (
+          <figure key={i} className={`pd-msg${i % 2 ? ' is-right' : ''}`} data-pd-msg>
+            <span className="pd-msg__typing" aria-hidden="true">
+              <i />
+              <i />
+              <i />
+            </span>
+            <blockquote>{it.quote}</blockquote>
+            <figcaption>
+              {it.author}
+              {it.role ? <span> · {it.role}</span> : null}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Клуб в снимках — лента едет вбок при прокрутке, как мяч вдоль стекла. */
+function Gallery({ section: s }: SectionProps<'gallery'>) {
+  const items = s.items.filter((it) => it.image)
+  if (!items.length) return null
+  return (
+    <Sec id={s.anchor} type="gallery" className="pd-strip-sec">
+      <Head label={s.label} title={s.title} />
+      <div className="pd-strip" data-pd-strip>
+        <div className="pd-strip__track">
+          {items.map((it, i) => (
+            <figure key={i} className="pd-strip__item">
+              <img src={it.image} alt={it.caption} loading="lazy" decoding="async" />
+              {it.caption ? <figcaption>{it.caption}</figcaption> : null}
+            </figure>
+          ))}
+        </div>
+      </div>
+    </Sec>
+  )
+}
+
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="pd-faq">
+      <Head label={s.label} title={s.title} />
+      <div className="s-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="s-faq__item" data-pd-faq>
+            <summary className="s-faq__q">
+              <span>{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="pd-faq__a">
+              <p className="s-faq__a">{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Связь — мяч падает и отскакивает к кнопке, под ним — адрес и часы. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  const b = site.business
+  return (
+    <section id={s.anchor || undefined} className="s s-contact pd-end" data-pd-end>
+      <div className="pd-end__inner">
+        <p className="s__label">{s.label}</p>
+        <h2 className="pd-end__title">{s.title}</h2>
+        {s.text ? <p className="pd-end__text">{s.text}</p> : null}
+        <div className="pd-end__cta">
+          <span className="pd-end__ball" aria-hidden="true" />
+          {s.cta.label ? (
+            <a className="court-btn" href={s.cta.href || '#'} target={s.cta.href?.startsWith('http') ? '_blank' : undefined} rel="noopener" data-magnetic>
+              {s.cta.label}
+            </a>
+          ) : null}
+        </div>
+        <p className="pd-end__facts">
+          {[[b.street, b.city].filter(Boolean).join(', '), b.hours.map((h) => humanHours(h, site.lang)).join(' · '), b.phone].filter(Boolean).join(' · ')}
+        </p>
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, marquee: MarqueeSec, services: Services, stats: Stats, process: Process },
+  sections: { hero: Hero, marquee: MarqueeSec, services: Services, stats: Stats, process: Process, about: About, pricing: Pricing, testimonials: Testimonials, gallery: Gallery, faq: Faq, contact: Contact },
 }

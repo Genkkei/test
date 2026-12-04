@@ -3,17 +3,17 @@
   "tagline": "Four courts, rackets to hire and a game you can learn in one evening",
   "niche": "Padel club: court hire, coaching, tournaments and a league",
   "seo": {
-    "title": "Padel in Tashkent — Your Company: courts and coaching",
+    "title": "Padel club Your Company: courts and coaching",
     "description": "Four indoor padel courts, hire from 280,000 UZS for 90 minutes, rackets to rent, beginner coaching and an amateur league. Book on Telegram.",
     "keywords": [
-      "padel Tashkent",
+      "padel",
       "padel court hire",
       "padel tennis",
       "padel coaching",
       "padel for beginners",
-      "sport Tashkent"
+      "padel club"
     ],
-    "answer": "Your Company has four indoor courts at 166 Muqimiy St, open daily 7:00–23:30. A 90-minute court costs 280,000 UZS by day and 380,000 UZS in the evening for four players; racket hire is 30,000 UZS. A beginner trial session is 120,000 UZS per person. Book on Telegram."
+    "answer": "Your Company has four indoor courts in your city, open daily 7:00–23:30. A 90-minute court costs 280,000 UZS by day and 380,000 UZS in the evening for four players; racket hire is 30,000 UZS. A beginner trial session is 120,000 UZS per person. Book on Telegram."
   },
   "nav": {
     "cta": {
@@ -28,19 +28,16 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "166 Muqimiy St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "",
+    "areaServed": "Your city",
     "socials": [
       {
         "name": "Instagram"
       },
       {
         "name": "Telegram"
-      },
-      {
-        "name": "Yandex Maps"
       }
     ]
   },
@@ -50,7 +47,7 @@
       "type": "hero",
       "label": "",
       "title": "You can play padel from your very first evening",
-      "eyebrow": "Padel club · 166 Muqimiy St",
+      "eyebrow": "Padel club · Your city",
       "subtitle": "Padel is tennis in a glass box: the ball bounces off the walls, it’s two against two and the rules take ten minutes to explain. Bring friends; we’ll lend the rackets.",
       "words": [
         "4 indoor courts",
@@ -86,7 +83,7 @@
       "type": "about",
       "label": "The club",
       "title": "A sport people stay around to talk after",
-      "text": "We opened the club because there was nowhere in Tashkent to play padel all year round. Four indoor courts with panoramic glass and artificial turf, air-conditioning in summer and heating in winter, and a café looking onto the courts. Half our guests come without a partner, and the front desk will find players at your level.",
+      "text": "We opened the club because there was nowhere in town to play padel all year round. Four indoor courts with panoramic glass and artificial turf, air-conditioning in summer and heating in winter, and a café looking onto the courts. Half our guests come without a partner, and the front desk will find players at your level.",
       "image": ""
     },
     {
@@ -144,9 +141,9 @@
           "label": "to learn the rules"
         },
         {
-          "value": "24",
+          "value": "4",
           "suffix": "",
-          "label": "pairs in the Wednesday league"
+          "label": "players on court — two against two"
         }
       ]
     },
@@ -223,18 +220,18 @@
       "items": [
         {
           "quote": "Four of us came and none of us had held a racket. An hour later we were arguing about the score.",
-          "author": "Jahongir",
-          "role": "court hire"
+          "author": "Court hire",
+          "role": ""
         },
         {
           "quote": "I play the Wednesday league. It’s the best way to meet people in town.",
-          "author": "Madina",
-          "role": "league"
+          "author": "Wednesday league",
+          "role": ""
         },
         {
           "quote": "Cool in summer, warm in winter. We play all year round.",
-          "author": "Oleg",
-          "role": "morning games"
+          "author": "Morning games",
+          "role": ""
         }
       ]
     },
@@ -249,7 +246,7 @@
           "image": ""
         },
         {
-          "caption": "Café by the glass",
+          "caption": "Covered court",
           "image": ""
         },
         {
@@ -257,7 +254,7 @@
           "image": ""
         },
         {
-          "caption": "Changing rooms",
+          "caption": "Ball at the net",
           "image": ""
         }
       ]
@@ -286,7 +283,7 @@
         },
         {
           "q": "Is there parking?",
-          "a": "Yes, free parking for 40 cars by the entrance."
+          "a": "Yes, free parking by the entrance."
         }
       ]
     },
