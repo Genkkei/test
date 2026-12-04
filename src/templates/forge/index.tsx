@@ -7,6 +7,7 @@ import { navLinks, palette, type SectionProps, type TemplateDef } from '../types
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
 import { Seam } from './client'
+import { KuzMotion } from './motion'
 
 /*
  * ГОРН — кузнечный цех металлоконструкций в духе индустриальных плакатов (Caterpillar,
@@ -63,6 +64,7 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
         </div>
       </header>
       <main id="top">{children}</main>
+      <KuzMotion />
       <footer className="forge-footer">
         <div className="forge-hazard" aria-hidden="true" />
         <div className="forge-footer__inner">
@@ -115,7 +117,18 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 
 function Hero({ section: s, site }: SectionProps<'hero'>) {
   return (
-    <section id={s.anchor || undefined} className="s s-hero forge-hero">
+    <section id={s.anchor || undefined} className="s s-hero forge-hero kz-forge" data-kz-hero>
+      {s.image ? (
+        <figure className="kf-photo" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={s.image} alt="" fetchPriority="high" decoding="async" />
+        </figure>
+      ) : null}
+      <div className="kf-sparks" aria-hidden="true">
+        {Array.from({ length: 18 }, (_, i) => (
+          <i key={i} style={{ ['--i' as string]: i, ['--x' as string]: `${(i * 37) % 100}%`, ['--dx' as string]: `${((i * 53) % 120) - 60}px` }} />
+        ))}
+      </div>
       <div className="forge-hero__grid" aria-hidden="true" />
       <Bolt className="forge-bolt--tl" />
       <Bolt className="forge-bolt--tr" />
@@ -125,8 +138,12 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
             {s.eyebrow}
           </p>
         ) : null}
-        <h1 className="forge-hero__title" data-split="words">
-          {s.title || site.name}
+        <h1 className="forge-hero__title kf-title" aria-label={s.title || site.name}>
+          {(s.title || site.name).split('').map((c, i) => (
+            <span key={i} aria-hidden="true" style={{ ['--i' as string]: i }}>
+              {c === ' ' ? '\u00a0' : c}
+            </span>
+          ))}
         </h1>
         {s.words.length ? (
           <ul className="forge-beams" aria-label={pick(site.lang, { ru: 'Что делаем', uz: 'Nima qilamiz', en: 'What we build' })}>
@@ -180,7 +197,7 @@ function Services({ section: s, site }: SectionProps<'services'>) {
     <Sec id={s.anchor} type="services" className="forge-spec-sec">
       <Head label={s.label} title={s.title}>
         {s.intro ? (
-          <p className="s__intro" data-reveal="up">
+          <p className="s__intro">
             {s.intro}
           </p>
         ) : null}
@@ -193,7 +210,7 @@ function Services({ section: s, site }: SectionProps<'services'>) {
           <span role="columnheader">{pick(site.lang, { ru: 'Цена', uz: 'Narx', en: 'Price' })}</span>
         </div>
         {s.items.map((it, i) => (
-          <div key={i} className="forge-spec__row" role="row" data-reveal="up" data-delay={String(i * 0.05)}>
+          <div key={i} className="forge-spec__row" role="row" data-kf-row>
             <span className="forge-spec__no" role="cell">
               {String(i + 1).padStart(2, '0')}
             </span>
@@ -221,7 +238,7 @@ function Works({ section: s, site, art }: SectionProps<'works'>) {
       <Head label={s.label} title={s.title} />
       <div className="forge-cards">
         {s.items.map((it, i) => (
-          <article key={i} className="forge-card" data-reveal="up" data-delay={String((i % 3) * 0.08)}>
+          <article key={i} className="forge-card" data-kf-card>
             <div className="forge-card__top">
               <span>{pick(site.lang, { ru: 'Техкарта', uz: 'Texkarta', en: 'Spec sheet' })}</span>
               <span>№ {String(i + 1).padStart(3, '0')}</span>
@@ -263,7 +280,7 @@ function Process({ section: s }: SectionProps<'process'>) {
         </span>
         <ol>
           {s.items.map((it, i) => (
-            <li key={i} data-reveal="up">
+            <li key={i} data-kf-step>
               <span className="forge-seam__no">{String(i + 1).padStart(2, '0')}</span>
               <div>
                 <h3>{it.title}</h3>
@@ -277,18 +294,22 @@ function Process({ section: s }: SectionProps<'process'>) {
   )
 }
 
+/** Цифры — термометры: шкала накаляется до числа. */
 function Stats({ section: s }: SectionProps<'stats'>) {
   return (
-    <section id={s.anchor || undefined} className="s s-stats forge-stats">
+    <section id={s.anchor || undefined} className="s s-stats forge-stats kf-stats">
       <div className="s__inner">
         {s.label ? <p className="forge-stats__label">{s.label}</p> : null}
-        <dl>
+        <dl className="kf-gauges">
           {s.items.map((it, i) => (
-            <div key={i} data-reveal="up" data-delay={String(i * 0.07)}>
+            <div key={i} className="kf-gauge" data-kf-gauge>
               <dd>
-                <span data-count>{it.value}</span>
+                <span data-kf-count={it.value}>{it.value}</span>
                 {it.suffix ? <small>{it.suffix}</small> : null}
               </dd>
+              <span className="kf-gauge__bar" aria-hidden="true">
+                <i />
+              </span>
               <dt>{it.label}</dt>
             </div>
           ))}
@@ -298,8 +319,96 @@ function Stats({ section: s }: SectionProps<'stats'>) {
   )
 }
 
+const kT = (lang: string, ru: string, uz: string, en: string) => pick(lang, { ru, uz, en })
+
+/** Цех — снимок остывает из каления, слова текста накаляются за прокруткой. */
+function About({ section: s, site }: SectionProps<'about'>) {
+  return (
+    <section id={s.anchor || undefined} className="s s-about kf-about" data-kf-about>
+      <div className="kf-about__in">
+        <figure className="kf-about__media">
+          {s.image ? <Media src={s.image} alt={s.title} seed={`${site.slug}-about`} colors={palette(site)} className="media" /> : null}
+          <figcaption>{kT(site.lang, '1200 °C → 20 °C', '1200 °C → 20 °C', '1200 °C → 20 °C')}</figcaption>
+        </figure>
+        <div>
+          {s.label ? <p className="s__label">{s.label}</p> : null}
+          <h2 className="s__title">{s.title}</h2>
+          <p className="kf-about__text" data-kf-heat>
+            {s.text}
+          </p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/** Отзывы — клёпаные таблички, каждая «вбивается» на место. */
+function Testimonials({ section: s }: SectionProps<'testimonials'>) {
+  return (
+    <Sec id={s.anchor} type="testimonials" className="kf-plates-sec">
+      <Head label={s.label} title={s.title} />
+      <div className="kf-plates">
+        {s.items.map((it, i) => (
+          <figure key={i} className="kf-plate" data-kf-plate>
+            <i className="kf-rivet kf-rivet--tl" aria-hidden="true" />
+            <i className="kf-rivet kf-rivet--tr" aria-hidden="true" />
+            <i className="kf-rivet kf-rivet--bl" aria-hidden="true" />
+            <i className="kf-rivet kf-rivet--br" aria-hidden="true" />
+            <blockquote>«{it.quote}»</blockquote>
+            <figcaption>{it.author}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+function Faq({ section: s }: SectionProps<'faq'>) {
+  return (
+    <Sec id={s.anchor} type="faq" className="kf-faq">
+      <Head label={s.label} title={s.title} />
+      <div className="kf-faq__list">
+        {s.items.map((it, i) => (
+          <details key={i} className="kf-faq__item" data-kf-faq>
+            <summary>
+              <span className="kf-faq__n">{String(i + 1).padStart(2, '0')}</span>
+              <span>{it.q}</span>
+              <i aria-hidden="true" />
+            </summary>
+            <div className="kf-faq__a">
+              <p>{it.a}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </Sec>
+  )
+}
+
+/** Связь — горн: снимок инструмента в отсвете огня, свет дышит. */
+function Contact({ section: s, site }: SectionProps<'contact'>) {
+  const img = '/media/kuznitsa-557a586c09462b12f9ee.webp'
+  return (
+    <section id={s.anchor || undefined} className="s s-contact kf-furnace" data-kf-furnace>
+      <figure className="kf-furnace__bg" aria-hidden="true">
+        {site.slug === 'kuznitsa' ? <Media src={img} alt="" seed={`${site.slug}-c`} colors={palette(site)} className="media" /> : null}
+      </figure>
+      <div className="kf-furnace__in">
+        {s.label ? <p className="s__label">{s.label}</p> : null}
+        <h2 className="kf-furnace__title">{s.title}</h2>
+        {s.text ? <p className="kf-furnace__text">{s.text}</p> : null}
+        {s.cta.label ? (
+          <a className="forge-btn" href={s.cta.href || '#'} data-magnetic>
+            {s.cta.label}
+          </a>
+        ) : null}
+      </div>
+    </section>
+  )
+}
+
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, marquee: MarqueeSec, services: Services, works: Works, process: Process, stats: Stats },
+  sections: { hero: Hero, marquee: MarqueeSec, services: Services, works: Works, process: Process, stats: Stats, about: About, testimonials: Testimonials, faq: Faq, contact: Contact },
 }

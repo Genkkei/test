@@ -18,24 +18,24 @@
     "thanks": ""
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — ayvonlar, zinalar va metall konstruksiyalar, Toshkent",
-    "description": "Sergelidagi temirchilik sexi: mashina va ayvon uchun soyabonlar, metall karkasli zinalar, kozirkalar, shiyponlar va mansardalar karkaslari. Yuk hisobi, o‘z bo‘yoqxonamiz, sex brigadasi o‘rnatadi.",
+    "title": "«Sizning kompaniyangiz» — ayvonlar, zinalar va metall konstruksiyalar",
+    "description": "Temirchilik sexi: mashina va ayvon uchun soyabonlar, metall karkasli zinalar, kozirkalar, shiyponlar va mansardalar karkaslari. Yuk hisobi, o‘z bo‘yoqxonamiz, sex brigadasi o‘rnatadi.",
     "keywords": [
-      "mashina uchun soyabon Toshkent",
-      "metall konstruksiyalar Toshkent",
+      "mashina uchun soyabon",
+      "metall konstruksiyalar",
       "metall karkasli zina",
       "kirish kozirkasi",
       "shiypon karkasi",
       "temirchilik sexi"
     ],
-    "answer": "«Sizning kompaniyangiz» — Sergelidagi temirchilik sexi (Yangi Sergeli ko‘chasi, 12), dush–shan 8:00 dan 18:00 gacha ishlaydi. Polikarbonatli soyabon — m² uchun 650 000 so‘mdan, kirish kozirkasi — 2 400 000 so‘mdan, metall karkasli zina — 14 000 000 so‘mdan. Tayyorlashdan oldin qor va shamol yukini hisoblaymiz, muddat — 10 ish kunidan, konstruksiyaga kafolat — 5 yil."
+    "answer": "«Sizning kompaniyangiz» — shahringizdagi temirchilik sexi, dush–shan 8:00 dan 18:00 gacha ishlaydi. Polikarbonatli soyabon — m² uchun 650 000 so‘mdan, kirish kozirkasi — 2 400 000 so‘mdan, metall karkasli zina — 14 000 000 so‘mdan. Tayyorlashdan oldin qor va shamol yukini hisoblaymiz, muddat — 10 ish kunidan, konstruksiyaga kafolat — 5 yil."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Sergeli tumani, Yangi Sergeli ko‘chasi, 12 (sanoat zonasi)",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent va Toshkent viloyati",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
+    "areaServed": "Shahar va viloyat",
     "socials": [
       {
         "name": "Instagram"
@@ -54,7 +54,7 @@
       "type": "hero",
       "label": "",
       "title": "«Sizning kompaniyangiz»",
-      "eyebrow": "Temirchilik sexi · Sergeli · 2012-yildan",
+      "eyebrow": "Temirchilik sexi · Sizning shahringiz",
       "subtitle": "Xususiy uylar uchun soyabonlar, zinalar va karkaslarni payvandlaymiz va o‘rnatamiz. Metallni kesishdan oldin yukni hisoblaymiz va konstruksiya uchun besh yil javob beramiz.",
       "cta": {
         "label": "Hisob-kitob buyurtma qilish",
@@ -91,7 +91,7 @@
       "type": "about",
       "label": "Sex",
       "title": "Avval hisob, keyin payvand",
-      "text": "Sergelidagi seximiz — 900 m², plazma kesish, egish stanogi va bo‘yash kamerasi. Biz «ombordagi narsadan uch kunda soyabon» sotmaymiz: har bir obyekt uchun muhandis qor va shamol yukini hisoblab, quvur kesimini tanlaydi. Shuning uchun soyabonlarimiz qishdan keyin egilmaydi, zinalarimiz esa qadam ostida guvillamaydi.",
+      "text": "Sexda — plazma kesish, egish stanogi va bo‘yash kamerasi. Biz «ombordagi narsadan uch kunda soyabon» sotmaymiz: har bir obyekt uchun muhandis qor va shamol yukini hisoblab, quvur kesimini tanlaydi. Shuning uchun soyabonlarimiz qishdan keyin egilmaydi, zinalarimiz esa qadam ostida guvillamaydi.",
       "image": ""
     },
     {
@@ -146,19 +146,14 @@
       "title": "",
       "items": [
         {
-          "value": "900",
-          "suffix": " m²",
-          "label": "sex maydoni"
+          "value": "1",
+          "suffix": " kun",
+          "label": "o‘lchovdan keyin yuk hisobi bilan smeta"
         },
         {
-          "value": "2100",
-          "suffix": "+",
-          "label": "obyekt topshirilgan"
-        },
-        {
-          "value": "14",
-          "suffix": "",
-          "label": "payvandchi va montajchi"
+          "value": "2",
+          "suffix": " kun",
+          "label": "oddiy soyabonni o‘rnatish"
         },
         {
           "value": "5",
@@ -175,24 +170,24 @@
       "items": [
         {
           "title": "3 mashinalik soyabon",
-          "category": "Xususiy uy, Qibray",
-          "year": "2026",
+          "category": "Xususiy uy",
+          "year": "",
           "text": "54 m², metall cherepitsa, yomg‘ir kanaliga suv oqizgich, 2 kunda o‘rnatildi.",
           "image": "",
           "href": ""
         },
         {
           "title": "Monokosourli zina",
-          "category": "Taunxaus, Yunusobod",
-          "year": "2026",
+          "category": "Taunxaus",
+          "year": "",
           "text": "Eman pog‘onalar, shisha to‘siq, birorta ham tebranishsiz.",
           "image": "",
           "href": ""
         },
         {
           "title": "Mangalli shiypon karkasi",
-          "category": "Dala hovli, Bo‘stonliq",
-          "year": "2025",
+          "category": "Dala hovli",
+          "year": "",
           "text": "6×4 m, cherepitsa uchun tom, qozon uchun alohida zona.",
           "image": "",
           "href": ""
@@ -235,18 +230,18 @@
       "items": [
         {
           "quote": "Quvur kesimlari bilan hisob yuborishdi — soyabonni «odatdagidek» emas, hisoblab qilishganini birinchi marta ko‘rdim.",
-          "author": "Ulug‘bek",
-          "role": "Qibray"
+          "author": "Soyabon buyurtmachisi",
+          "role": ""
         },
         {
           "quote": "Zina bir yildan beri turibdi, na g‘ijirlash, na guvillash bor. Montajchilar ortidan oxirgi qirindigacha tozalashdi.",
-          "author": "Madina",
-          "role": "Yunusobod"
+          "author": "Zina buyurtmachisi",
+          "role": ""
         },
         {
           "quote": "Shartnomada va’da qilganidek, shiyponni mavsum boshiga tayyorlashdi.",
-          "author": "Aziz",
-          "role": "Bo‘stonliq"
+          "author": "Shiypon buyurtmachisi",
+          "role": ""
         }
       ]
     },
@@ -270,7 +265,7 @@
         },
         {
           "q": "Shahar tashqarisida ishlaysizmi?",
-          "a": "Ha, butun Toshkent viloyati bo‘ylab. Shahar tashqarisiga chiqish alohida hisoblanadi va smetada oldindan ko‘rsatiladi."
+          "a": "Ha, shahar va viloyat bo‘ylab. Shahar tashqarisiga chiqish alohida hisoblanadi va smetada oldindan ko‘rsatiladi."
         }
       ]
     },

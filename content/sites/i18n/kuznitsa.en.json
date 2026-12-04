@@ -18,24 +18,24 @@
     "thanks": ""
   },
   "seo": {
-    "title": "Your Company — canopies, stairs and steelwork in Tashkent",
-    "description": "A blacksmith workshop in Sergeli: car and terrace canopies, steel-frame stairs, porch canopies, gazebo and attic frames. Load calculations, in-house painting and installation by our own crew.",
+    "title": "Your Company — canopies, stairs and steelwork",
+    "description": "A blacksmith workshop: car and terrace canopies, steel-frame stairs, porch canopies, gazebo and attic frames. Load calculations, in-house painting and installation by our own crew.",
     "keywords": [
-      "carport Tashkent",
-      "steel structures Tashkent",
+      "carport",
+      "steel structures",
       "steel-frame staircase",
       "porch canopy",
       "gazebo frame",
       "blacksmith workshop"
     ],
-    "answer": "Your Company is a blacksmith workshop in Sergeli (12 Yangi Sergeli St.), open Mon–Sat 8:00–18:00. A polycarbonate canopy starts at 650,000 UZS per m², a porch canopy at 2,400,000 UZS and a steel-frame staircase at 14,000,000 UZS. We calculate snow and wind loads before building; lead time is from 10 working days with a 5-year warranty on the structure."
+    "answer": "Your Company is a blacksmith workshop in your city, open Mon–Sat 8:00–18:00. A polycarbonate canopy starts at 650,000 UZS per m², a porch canopy at 2,400,000 UZS and a steel-frame staircase at 14,000,000 UZS. We calculate snow and wind loads before building; lead time is from 10 working days with a 5-year warranty on the structure."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "12 Yangi Sergeli St., Sergeli district (industrial zone)",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent and Tashkent region",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "Your city",
+    "areaServed": "Your city and region",
     "socials": [
       {
         "name": "Instagram"
@@ -54,7 +54,7 @@
       "type": "hero",
       "label": "",
       "title": "Your Company",
-      "eyebrow": "Blacksmith workshop · Sergeli · since 2012",
+      "eyebrow": "Blacksmith workshop · Your city",
       "subtitle": "We weld and install canopies, stairs and frames for private homes. We calculate the load before we cut any metal, and we stand behind the structure for five years.",
       "cta": {
         "label": "Get a quote",
@@ -91,7 +91,7 @@
       "type": "about",
       "label": "Workshop",
       "title": "Calculation first, welding second",
-      "text": "Our Sergeli workshop is 900 m² with plasma cutting, a bending machine and a paint booth. We don’t sell “a canopy in three days from whatever is in stock”: for every job an engineer calculates snow and wind loads and chooses the tube section. That is why our canopies don’t sag after winter and our stairs don’t hum underfoot.",
+      "text": "Our workshop has plasma cutting, a bending machine and a paint booth. We don’t sell “a canopy in three days from whatever is in stock”: for every job an engineer calculates snow and wind loads and chooses the tube section. That is why our canopies don’t sag after winter and our stairs don’t hum underfoot.",
       "image": ""
     },
     {
@@ -146,24 +146,19 @@
       "title": "",
       "items": [
         {
-          "value": "900",
-          "suffix": " m²",
-          "label": "workshop floor"
+          "value": "1",
+          "suffix": " day",
+          "label": "quote with load calculation after measuring"
         },
         {
-          "value": "2100",
-          "suffix": "+",
-          "label": "jobs handed over"
-        },
-        {
-          "value": "14",
-          "suffix": "",
-          "label": "welders and fitters"
+          "value": "2",
+          "suffix": " days",
+          "label": "to install a standard canopy"
         },
         {
           "value": "5",
           "suffix": " years",
-          "label": "structural warranty"
+          "label": "warranty on the structure"
         }
       ]
     },
@@ -175,24 +170,24 @@
       "items": [
         {
           "title": "Three-car carport",
-          "category": "Private house, Kibray",
-          "year": "2026",
+          "category": "Private house",
+          "year": "",
           "text": "54 m², metal roofing, gutters into the storm drain, installed in 2 days.",
           "image": "",
           "href": ""
         },
         {
           "title": "Mono-stringer staircase",
-          "category": "Townhouse, Yunusabad",
-          "year": "2026",
+          "category": "Townhouse",
+          "year": "",
           "text": "Oak treads and a glass balustrade, with no vibration at all.",
           "image": "",
           "href": ""
         },
         {
           "title": "Gazebo frame with a grill",
-          "category": "Dacha, Bostanlyk",
-          "year": "2025",
+          "category": "Dacha",
+          "year": "",
           "text": "6×4 m with a tiled roof and a separate kazan area.",
           "image": "",
           "href": ""
@@ -235,18 +230,18 @@
       "items": [
         {
           "quote": "They sent a calculation with tube sections — the first time I’ve seen a canopy calculated rather than built “the usual way”.",
-          "author": "Ulugbek",
-          "role": "Kibray"
+          "author": "Canopy client",
+          "role": ""
         },
         {
           "quote": "The staircase has stood for a year without a creak or a hum. The fitters cleaned up down to the last shaving.",
-          "author": "Madina",
-          "role": "Yunusabad"
+          "author": "Staircase client",
+          "role": ""
         },
         {
           "quote": "They finished the gazebo by the start of the season, exactly as the contract said.",
-          "author": "Aziz",
-          "role": "Bostanlyk"
+          "author": "Gazebo client",
+          "role": ""
         }
       ]
     },
@@ -270,7 +265,7 @@
         },
         {
           "q": "Do you work outside the city?",
-          "a": "Yes, across the whole Tashkent region. Travel outside the city is priced separately and shown in the quote in advance."
+          "a": "Yes, across the city and region. Travel outside the city is priced separately and shown in the quote in advance."
         }
       ]
     },

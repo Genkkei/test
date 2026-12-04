@@ -17,26 +17,23 @@
     "line": "#343434",
     "display": "Ruslan Display",
     "body": "Onest",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "HomeAndConstructionBusiness",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-93",
-    "email": "info@company.uz",
-    "street": "Сергелийский р-н, ул. Янги Сергели, 12 (промзона)",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "Ваш город",
     "country": "UZ",
-    "postalCode": "100164",
-    "lat": "41.2263",
-    "lng": "69.2195",
     "hours": [
       "Mo-Sa 08:00-18:00"
     ],
     "priceRange": "$$",
-    "founded": "2012",
-    "areaServed": "Ташкент и Ташкентская область",
+    "areaServed": "Ваш город и область",
     "socials": [
       {
         "name": "Instagram",
@@ -53,18 +50,18 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — навесы, лестницы и металлоконструкции, Ташкент",
-    "description": "Кузнечный цех в Сергели: навесы для машин и террас, лестницы на металлокаркасе, козырьки, каркасы беседок и мансард. Расчёт нагрузки, своя покраска, монтаж бригадой цеха.",
+    "title": "«Ваша компания» — навесы, лестницы и металлоконструкции",
+    "description": "Кузнечный цех: навесы для машин и террас, лестницы на металлокаркасе, козырьки, каркасы беседок и мансард. Расчёт нагрузки, своя покраска, монтаж бригадой цеха.",
     "keywords": [
-      "навес для машины Ташкент",
-      "металлоконструкции Ташкент",
+      "навес для машины",
+      "металлоконструкции",
       "лестница на металлокаркасе",
       "козырёк над входом",
       "каркас беседки",
       "кузнечный цех"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — кузнечный цех в Сергели (ул. Янги Сергели, 12), работает пн–сб с 8:00 до 18:00. Навес из поликарбоната — от 650 000 сум за м², козырёк над входом — от 2 400 000 сум, лестница на металлокаркасе — от 14 000 000 сум. Перед изготовлением считаем нагрузку на снег и ветер, срок — от 10 рабочих дней, гарантия на конструкцию — 5 лет.",
+    "answer": "«Ваша компания» — кузнечный цех в вашем городе, работает пн–сб с 8:00 до 18:00. Навес из поликарбоната — от 650 000 сум за м², козырёк над входом — от 2 400 000 сум, лестница на металлокаркасе — от 14 000 000 сум. Перед изготовлением считаем нагрузку на снег и ветер, срок — от 10 рабочих дней, гарантия на конструкцию — 5 лет.",
     "index": true
   },
   "nav": {
@@ -93,7 +90,7 @@
       "anchor": "",
       "label": "",
       "title": "Кузница №1",
-      "eyebrow": "Кузнечный цех · Сергели · с 2012 года",
+      "eyebrow": "Кузнечный цех · Ваш город",
       "subtitle": "Варим и ставим навесы, лестницы и каркасы для частных домов. Считаем нагрузку до того, как режем металл, и отвечаем за конструкцию пять лет.",
       "cta": {
         "label": "Заказать расчёт",
@@ -103,7 +100,7 @@
         "label": "Спецификация и цены",
         "href": "#spec"
       },
-      "image": "https://images.unsplash.com/photo-1561824515-ee1ce2f26766?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fGJsYWNrc21pdGglMjBmb3JnZSUyMHNwYXJrcyUyMGhvdCUyMG1ldGFsfGVufDF8MHx8fDE3OTU1MTEwMDF8MA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop",
+      "image": "/media/kuznitsa-cda0b73bb63a973dea7d.webp",
       "words": [
         "Навесы",
         "Лестницы",
@@ -134,8 +131,8 @@
       "anchor": "about",
       "label": "Цех",
       "title": "Сначала расчёт, потом сварка",
-      "text": "Наш цех в Сергели — 900 м², плазменная резка, гибочный станок и покрасочная камера. Мы не продаём «навес за три дня из того, что было на складе»: для каждого объекта инженер считает снеговую и ветровую нагрузку и подбирает сечение трубы. Поэтому наши навесы не провисают через зиму, а лестницы не гудят под шагами.",
-      "image": "https://images.unsplash.com/photo-1522322512347-a0e57fd1744c?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTB8fHdlbGRpbmclMjBzdGVlbCUyMHdvcmtzaG9wfGVufDF8MHx8fDE3OTU1MTEwMDV8MA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "text": "В цехе — плазменная резка, гибочный станок и покрасочная камера. Мы не продаём «навес за три дня из того, что было на складе»: для каждого объекта инженер считает снеговую и ветровую нагрузку и подбирает сечение трубы. Поэтому наши навесы не провисают через зиму, а лестницы не гудят под шагами.",
+      "image": "/media/kuznitsa-95084472ebce19bffe1b.webp"
     },
     {
       "id": "spec",
@@ -193,19 +190,14 @@
       "title": "",
       "items": [
         {
-          "value": "900",
-          "suffix": " м²",
-          "label": "площадь цеха"
+          "value": "1",
+          "suffix": " день",
+          "label": "смета с расчётом нагрузки после замера"
         },
         {
-          "value": "2100",
-          "suffix": "+",
-          "label": "объектов сдано"
-        },
-        {
-          "value": "14",
-          "suffix": "",
-          "label": "сварщиков и монтажников"
+          "value": "2",
+          "suffix": " дня",
+          "label": "монтаж типового навеса"
         },
         {
           "value": "5",
@@ -224,26 +216,26 @@
       "items": [
         {
           "title": "Навес на 3 машины",
-          "category": "Частный дом, Кибрай",
-          "year": "2026",
+          "category": "Частный дом",
+          "year": "",
           "text": "54 м², металлочерепица, водосток в ливнёвку, монтаж за 2 дня.",
-          "image": "https://images.unsplash.com/photo-1780369088486-74cda85c9abc?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8c3RlZWwlMjBzdGFpcmNhc2UlMjBtb2Rlcm58ZW58MXwwfHx8MTc5NTUxMTAwOHww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/kuznitsa-f3f00c7da976ad18d835.webp",
           "href": ""
         },
         {
           "title": "Лестница на монокосоуре",
-          "category": "Таунхаус, Юнусабад",
-          "year": "2026",
+          "category": "Таунхаус",
+          "year": "",
           "text": "Ступени из дуба, стеклянное ограждение, без единой вибрации.",
-          "image": "https://images.unsplash.com/photo-1526573059328-179b147e1b42?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8c3RlZWwlMjBzdGFpcmNhc2UlMjBtb2Rlcm58ZW58MXwwfHx8MTc5NTUxMTAwOHww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/kuznitsa-b243255078f40ad7bb59.webp",
           "href": ""
         },
         {
           "title": "Каркас беседки с мангалом",
-          "category": "Дача, Бостанлык",
-          "year": "2025",
+          "category": "Дача",
+          "year": "",
           "text": "6×4 м, крыша под черепицу, отдельная зона под казан.",
-          "image": "https://images.unsplash.com/photo-1628451035238-ca4c2ee37009?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8bWV0YWwlMjBnYXplYm8lMjBnYXJkZW58ZW58MXwwfHx8MTc5NTUxMTAxM3ww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/kuznitsa-b2dba3e7fb2681e67d35.webp",
           "href": ""
         }
       ]
@@ -288,18 +280,18 @@
       "items": [
         {
           "quote": "Прислали расчёт с сечениями труб — впервые видел, чтобы навес считали, а не делали «как обычно».",
-          "author": "Улугбек",
-          "role": "Кибрай"
+          "author": "Заказчик навеса",
+          "role": ""
         },
         {
           "quote": "Лестница стоит год, ни скрипа, ни гула. Монтажники убрали за собой до последней стружки.",
-          "author": "Мадина",
-          "role": "Юнусабад"
+          "author": "Заказчица лестницы",
+          "role": ""
         },
         {
           "quote": "Сделали беседку к началу сезона, как и обещали в договоре.",
-          "author": "Азиз",
-          "role": "Бостанлык"
+          "author": "Заказчик беседки",
+          "role": ""
         }
       ]
     },
@@ -325,7 +317,7 @@
         },
         {
           "q": "Работаете за городом?",
-          "a": "Да, по всей Ташкентской области. Выезд за город считается отдельно и указывается в смете заранее."
+          "a": "Да, по городу и области. Выезд за город считается отдельно и указывается в смете заранее."
         }
       ]
     },
@@ -363,6 +355,30 @@
     {
       "by": "Kaylee Stepkoski",
       "url": "https://unsplash.com/@kayleestepkoski?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Javier Balseiro",
+      "url": "https://unsplash.com/@javier_balseiro?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Fabian Kleiser",
+      "url": "https://unsplash.com/@fabiankleiser?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Горн: заголовок выходит из огня и остывает по цветам каления, искры летят вверх; строки сметы бьются молотом, снимки остывают из перегрева, цифры — термометры, отзывы — клёпаные таблички.",
+    "label": "Ubuntu Mono",
+    "skeleton": "forge-photo-temper-title",
+    "signature": "temper-cool-strike",
+    "sequence": [
+      "ignite",
+      "title",
+      "beams",
+      "sparks",
+      "foot"
+    ],
+    "ease": "0.2,0.9,0.2,1",
+    "surface": "riveted-plate",
+    "page": "full"
+  }
 }
