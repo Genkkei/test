@@ -15,26 +15,23 @@
     "line": "#3a3733",
     "display": "Gidole",
     "body": "Golos Text",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "FurnitureStore",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-91",
-    "email": "info@company.uz",
-    "street": "ул. Янги Сергели, 22",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@example.uz",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "Ваш город",
     "country": "UZ",
-    "postalCode": "100022",
-    "lat": "41.2271",
-    "lng": "69.2183",
     "hours": [
       "Mo-Sa 09:00-19:00"
     ],
     "priceRange": "$$",
-    "founded": "2017",
-    "areaServed": "Ташкент и область",
+    "areaServed": "Ваш город и область",
     "socials": [
       {
         "name": "Instagram",
@@ -66,10 +63,10 @@
     }
   },
   "seo": {
-    "title": "«Ваша компания» — мебель в стиле лофт в Ташкенте",
-    "description": "Столы, стулья, стеллажи и барные стойки из стали и массива дуба на заказ. Свой цех в Сергели, изготовление от 14 дней, доставка и сборка по Ташкенту.",
+    "title": "«Ваша компания» — мебель в стиле лофт",
+    "description": "Столы, стулья, стеллажи и барные стойки из стали и массива дуба на заказ. Свой цех, изготовление от 14 дней, доставка и сборка по городу.",
     "keywords": [
-      "мебель лофт Ташкент",
+      "мебель лофт",
       "стол лофт на заказ",
       "мебель для кафе",
       "барные стулья",
@@ -77,7 +74,7 @@
       "мебель из металла и дерева"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — цех мебели в стиле лофт на ул. Янги Сергели, 22 в Ташкенте. Варим стальные каркасы и делаем столешницы из массива дуба и карагача: обеденный стол — от 6 900 000 сум, барный стул — от 1 150 000 сум, стеллаж — от 3 400 000 сум. Изготовление от 14 дней, гарантия 2 года, доставка и сборка по Ташкенту. Работаем пн–сб с 9:00 до 19:00.",
+    "answer": "«Ваша компания» — цех мебели в стиле лофт. Варим стальные каркасы и делаем столешницы из массива дуба и карагача: обеденный стол — от 6 900 000 сум, барный стул — от 1 150 000 сум, стеллаж — от 3 400 000 сум. Изготовление от 14 дней, гарантия 2 года, доставка и сборка по городу. Работаем пн–сб с 9:00 до 19:00.",
     "index": true
   },
   "listing": {
@@ -94,7 +91,7 @@
       "anchor": "",
       "label": "",
       "title": "Мебель из стали и дерева",
-      "eyebrow": "Цех · Ташкент · сварка и массив",
+      "eyebrow": "Цех · сварка и массив",
       "subtitle": "Столы, стулья, стеллажи и барные стойки в стиле лофт для дома, кафе и офиса. Каркасы варим сами, столешницы делаем из массива дуба и карагача. Изготовление от 14 дней.",
       "cta": {
         "label": "Заказать расчёт",
@@ -104,7 +101,7 @@
         "label": "Каталог",
         "href": "#catalog"
       },
-      "image": "https://images.unsplash.com/photo-1706288529082-6c3bc1807e6d?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8aW5kdXN0cmlhbCUyMGxvZnQlMjBmdXJuaXR1cmUlMjBzdGVlbCUyMHdvb2R8ZW58MXwwfHx8MTc5NTUxMTA0Nnww&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop",
+      "image": "/media/loftmebel-516313d64dd6fad90462.webp",
       "words": [
         "Сталь 40×40 мм",
         "Массив дуба и карагача",
@@ -144,7 +141,7 @@
           "text": "Массив дуба, масло-воск.",
           "price": 5670000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1751076605132-b4172bb8c6a4?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTB8fGxvZnQlMjBtZXRhbCUyMHdvb2QlMjBmdXJuaXR1cmV8ZW58MXwyfHx8MTc5NTUxMTA1MXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/loftmebel-f467228fc5ce8bc36632.webp",
           "category": "Столы",
           "badge": "Хит",
           "unit": "шт"
@@ -154,7 +151,7 @@
           "text": "Бук, мягкое сиденье.",
           "price": 724000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1706288529091-b9c6a00a5352?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8N3x8aW5kdXN0cmlhbCUyMGxvZnQlMjBmdXJuaXR1cmUlMjBzdGVlbCUyMHdvb2R8ZW58MXwwfHx8MTc5NTUxMTA0Nnww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/loftmebel-14e44445d9e8081fa982.webp",
           "category": "Кресла и стулья",
           "badge": "",
           "unit": "шт"
@@ -164,7 +161,7 @@
           "text": "Шпон ореха, 80 см.",
           "price": 1995000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1631939889878-65c156255241?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fGluZHVzdHJpYWwlMjBsb2Z0JTIwZnVybml0dXJlJTIwc3RlZWwlMjB3b29kfGVufDF8MHx8fDE3OTU1MTEwNDZ8MA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/loftmebel-a39fbf75e9a9e2b88465.webp",
           "category": "Столы",
           "badge": "",
           "unit": "шт"
@@ -174,7 +171,7 @@
           "text": "Доводчики, ЛДСП + дуб.",
           "price": 2835000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1667892702933-ec900d024fac?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTJ8fGxvZnQlMjBtZXRhbCUyMHdvb2QlMjBmdXJuaXR1cmV8ZW58MXwyfHx8MTc5NTUxMTA1MXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/loftmebel-c08e619c4c1bb6d4cbe0.webp",
           "category": "Хранение",
           "badge": "",
           "unit": "шт"
@@ -184,7 +181,7 @@
           "text": "Пять полок, металл и дерево.",
           "price": 1680000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1653067537163-08f8a37c8c2a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTR8fGxvZnQlMjBtZXRhbCUyMHdvb2QlMjBmdXJuaXR1cmV8ZW58MXwyfHx8MTc5NTUxMTA1MXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/loftmebel-f433868434d4afbfc963.webp",
           "category": "Хранение",
           "badge": "Новинка",
           "unit": "шт"
@@ -194,7 +191,7 @@
           "text": "Массив сосны, ортопедическое основание.",
           "price": 5040000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1609740700001-a0eef106241b?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTZ8fGluZHVzdHJpYWwlMjBsb2Z0JTIwZnVybml0dXJlJTIwc3RlZWwlMjB3b29kfGVufDF8MHx8fDE3OTU1MTEwNDZ8MA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/loftmebel-a36c182e8c9177c48d23.webp",
           "category": "Кровати",
           "badge": "Хит",
           "unit": "шт"
@@ -204,7 +201,7 @@
           "text": "Ящик и ниша.",
           "price": 830000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1667892703018-cff173f4b820?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8bG9mdCUyMG1ldGFsJTIwd29vZCUyMGZ1cm5pdHVyZXxlbnwxfDJ8fHwxNzk1NTExMDUxfDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/loftmebel-7e7d8df7b53064a2eb3a.webp",
           "category": "Хранение",
           "badge": "",
           "unit": "шт"
@@ -214,7 +211,7 @@
           "text": "Фасады с рифлением, скрытый кабель-канал.",
           "price": 3255000,
           "oldPrice": 0,
-          "image": "https://images.unsplash.com/photo-1745635621480-6a258cc1b1a2?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8bG9mdCUyMG1ldGFsJTIwd29vZCUyMGZ1cm5pdHVyZXxlbnwxfDJ8fHwxNzk1NTExMDUxfDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
+          "image": "/media/loftmebel-fc6197f6b5152012bef8.webp",
           "category": "Хранение",
           "badge": "",
           "unit": "шт"
@@ -228,8 +225,8 @@
       "anchor": "about",
       "label": "О цехе",
       "title": "Мебель здесь варят, а не собирают из коробки",
-      "text": "У нас свой цех в Сергели: сварочные посты, покрасочная камера и столярный участок. Каркас из профильной трубы 40×40 мм проваривается целиком и покрывается порошковой краской, столешница — массив дуба или карагача толщиной 40 мм под маслом. Поэтому стол не шатается через год, а стул выдерживает кафе с утра до ночи.",
-      "image": "https://images.unsplash.com/photo-1608126841512-ed53266c1d62?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8bWV0YWwlMjB3b3Jrc2hvcCUyMHdlbGRpbmclMjBmdXJuaXR1cmV8ZW58MXwwfHx8MTc5NTUxMTA1NXww&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "text": "У нас свой цех: сварочные посты, покрасочная камера и столярный участок. Каркас из профильной трубы 40×40 мм проваривается целиком и покрывается порошковой краской, столешница — массив дуба или карагача толщиной 40 мм под маслом. Поэтому стол не шатается через год, а стул выдерживает кафе с утра до ночи.",
+      "image": "/media/loftmebel-a2258e94670258412b1a.webp"
     },
     {
       "id": "catalog",
@@ -244,43 +241,50 @@
           "title": "Обеденный стол «Индастриал»",
           "text": "1800 × 900 мм, дуб 40 мм, каркас с диагональными опорами. На 6–8 человек.",
           "price": "от 6 900 000 сум",
-          "tag": "14 дней"
+          "tag": "14 дней",
+          "image": "/media/loftmebel-91279a04576107d35181.webp"
         },
         {
           "title": "Барный стул «Рейка»",
           "text": "Высота сиденья 75 см, подножка, сиденье из дуба. Для стоек и островов.",
           "price": "от 1 150 000 сум",
-          "tag": "в наличии"
+          "tag": "в наличии",
+          "image": "/media/loftmebel-b856add90361adabcb05.webp"
         },
         {
           "title": "Стеллаж «Каркас»",
           "text": "2000 × 1000 × 350 мм, четыре полки из массива, крестовые связи. Держит книги и технику.",
           "price": "от 3 400 000 сум",
-          "tag": "10 дней"
+          "tag": "10 дней",
+          "image": "/media/loftmebel-0261ffa98ac936a72119.webp"
         },
         {
           "title": "Письменный стол «Мастерская»",
           "text": "1400 × 700 мм, тумба с полками, кабель-канал под столешницей.",
           "price": "от 4 200 000 сум",
-          "tag": "14 дней"
+          "tag": "14 дней",
+          "image": "/media/loftmebel-26c7785a9d38c2eb743f.webp"
         },
         {
           "title": "Скамья «Вокзал»",
           "text": "1600 мм, для прихожей, кафе и веранды. Покраска с защитой от влаги.",
           "price": "от 2 300 000 сум",
-          "tag": "10 дней"
+          "tag": "10 дней",
+          "image": "/media/loftmebel-a38b8be56694043d967b.webp"
         },
         {
           "title": "Барная стойка для кафе",
           "text": "По вашему плану: столешница из массива, полки под посуду, подсветка. Замер на месте.",
           "price": "от 9 800 000 сум",
-          "tag": "21 день"
+          "tag": "21 день",
+          "image": "/media/loftmebel-5dfd753057e0c95b0f89.webp"
         },
         {
           "title": "Консоль «Мост»",
           "text": "1200 × 350 мм, две полки, каркас с перекрёстными связями. Для прихожей или под телевизор.",
           "price": "от 2 900 000 сум",
-          "tag": "10 дней"
+          "tag": "10 дней",
+          "image": "/media/loftmebel-ea1445d44628590f5fc9.webp"
         }
       ]
     },
@@ -293,35 +297,35 @@
       "title": "Кафе, офисы, квартиры",
       "items": [
         {
-          "title": "Кофейня на Шота Руставели",
+          "title": "Кофейня",
           "category": "Кафе",
-          "year": "40 посадочных мест",
-          "text": "Барная стойка, 12 столов и 40 стульев за пять недель.",
-          "image": "https://images.unsplash.com/photo-1770991966683-472a770d0ebf?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8aW5kdXN0cmlhbCUyMGNhZmUlMjBpbnRlcmlvcnxlbnwxfDB8fHwxNzk1NTExMDU5fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "year": "",
+          "text": "Барная стойка, столы и стулья для всего зала.",
+          "image": "/media/loftmebel-4076825760fe9bff48c2.webp",
           "href": ""
         },
         {
           "title": "Офис IT-компании",
           "category": "Офис",
-          "year": "60 рабочих мест",
+          "year": "",
           "text": "Рабочие столы с кабель-каналами, стеллажи-перегородки, переговорная.",
-          "image": "https://images.unsplash.com/photo-1762754104761-0f78181da3d3?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTN8fGluZHVzdHJpYWwlMjBjYWZlJTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5NTUxMTA1OXww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/loftmebel-7b77ee8bfdc60b9e2acd.webp",
           "href": ""
         },
         {
-          "title": "Квартира в Ташкент Сити",
+          "title": "Квартира",
           "category": "Дом",
-          "year": "120 м²",
+          "year": "",
           "text": "Обеденная зона, кухонный остров и библиотека во всю стену.",
-          "image": "https://images.unsplash.com/photo-1740446569140-132d1bc0ebe5?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NHx8aW5kdXN0cmlhbCUyMGxvZnQlMjBmdXJuaXR1cmUlMjBzdGVlbCUyMHdvb2R8ZW58MXwwfHx8MTc5NTUxMTA0Nnww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/loftmebel-11530a4006fa3a80808a.webp",
           "href": ""
         },
         {
-          "title": "Бургерная в Чиланзаре",
+          "title": "Бургерная",
           "category": "Кафе",
-          "year": "28 посадочных мест",
+          "year": "",
           "text": "Скамьи вдоль стен, барные стулья и стойка выдачи заказов.",
-          "image": "https://images.unsplash.com/photo-1563891315366-4606cd73a33f?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8aW5kdXN0cmlhbCUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvcnxlbnwxfDB8fHwxNzk1NTExMDYzfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "/media/loftmebel-1a0704f58dffdaddbfa5.webp",
           "href": ""
         }
       ]
@@ -365,23 +369,23 @@
       "title": "",
       "items": [
         {
-          "value": "1200",
-          "suffix": "+",
-          "label": "изделий из цеха"
-        },
-        {
           "value": "14",
-          "suffix": "дней",
+          "suffix": " дней",
           "label": "средний срок изготовления"
         },
         {
-          "value": "35",
-          "suffix": "+",
-          "label": "кафе и офисов обставили"
+          "value": "40",
+          "suffix": " мм",
+          "label": "массив столешницы"
+        },
+        {
+          "value": "1",
+          "suffix": " день",
+          "label": "на расчёт по вашим размерам"
         },
         {
           "value": "2",
-          "suffix": "года",
+          "suffix": " года",
           "label": "гарантия на сварные швы"
         }
       ]
@@ -396,18 +400,18 @@
       "items": [
         {
           "quote": "Заказывали мебель на всю кофейню. Всё привезли в срок, стулья за год не расшатались, хотя гости на них качаются.",
-          "author": "Дилноза",
-          "role": "владелица кофейни"
+          "author": "Владелица кофейни",
+          "role": ""
         },
         {
           "quote": "Стол из карагача — центр квартиры. Сделали ровно под наш размер ниши.",
-          "author": "Тимур",
-          "role": "Юнусабад"
+          "author": "Заказчик стола",
+          "role": ""
         },
         {
           "quote": "Переделали эскиз три раза, никто не торопил. Стеллажи стоят как перегородки и держат весь архив.",
-          "author": "Сардор",
-          "role": "офис-менеджер"
+          "author": "Офис-менеджер",
+          "role": ""
         }
       ]
     },
@@ -433,7 +437,7 @@
         },
         {
           "q": "Доставляете и собираете?",
-          "a": "Да, по Ташкенту доставка и сборка входят в цену заказа от 5 000 000 сум. В область — по договорённости."
+          "a": "Да, по городу доставка и сборка входят в цену заказа от 5 000 000 сум. В область — по договорённости."
         },
         {
           "q": "Работаете с кафе и офисами по безналу?",
@@ -503,6 +507,54 @@
     {
       "by": "Lindsey LaMont",
       "url": "https://unsplash.com/@travelpen?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Clay Banks",
+      "url": "https://unsplash.com/@claybanks?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Mustafa Fatemi",
+      "url": "https://unsplash.com/@solaticace?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Angelica Teran",
+      "url": "https://unsplash.com/@angelicateranp?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Denys Striyeshyn",
+      "url": "https://unsplash.com/@denysstriyeshyn?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Linus Belanger",
+      "url": "https://unsplash.com/@linusbelanger?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "N1CE",
+      "url": "https://unsplash.com/@n1ce?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Sarah PASA",
+      "url": "https://unsplash.com/@pasadesign?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "shraga kopstein",
+      "url": "https://unsplash.com/@sfkopstein?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Цех лофт-мебели: снимок в стальной рамке, болты закручиваются по углам; заголовок по трафарету, карточки ставятся на полку, шов проваривается, связь — наряд на пластине.",
+    "label": "Anonymous Pro",
+    "skeleton": "steel-frame-photo-stencil",
+    "signature": "bolt-screw-in",
+    "sequence": [
+      "stencil",
+      "frame",
+      "bolts",
+      "specs",
+      "ctas"
+    ],
+    "ease": "0.3,1.4,0.5,1",
+    "surface": "bolted-plate",
+    "page": "full"
+  }
 }

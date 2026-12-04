@@ -18,24 +18,24 @@
     "thanks": ""
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentda loft uslubidagi mebel",
-    "description": "Po‘lat va eman massividan buyurtma asosida stollar, stullar, javonlar va bar peshtaxtalari. Sergelida o‘z sexi, tayyorlash 14 kundan, Toshkent bo‘ylab yetkazish va yig‘ish.",
+    "title": "«Sizning kompaniyangiz» — loft uslubidagi mebel",
+    "description": "Po‘lat va eman massividan buyurtma asosida stollar, stullar, javonlar va bar peshtaxtalari. O‘z sexi, tayyorlash 14 kundan, shahar bo‘ylab yetkazish va yig‘ish.",
     "keywords": [
-      "loft mebel Toshkent",
+      "loft mebel",
       "buyurtma loft stol",
       "kafe uchun mebel",
       "bar stullari",
       "metall va yog‘och javon",
       "metall va yog‘ochdan mebel"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi Yangi Sergeli ko‘chasi, 22 manzilidagi loft uslubidagi mebel sexi. Po‘lat karkaslarni payvandlaymiz, stol usti eman va qayrag‘och massividan: ovqat stoli — 6 900 000 so‘mdan, bar stuli — 1 150 000 so‘mdan, javon — 3 400 000 so‘mdan. Tayyorlash 14 kundan, kafolat 2 yil, Toshkent bo‘ylab yetkazish va yig‘ish. Du–sh 9:00 dan 19:00 gacha ishlaymiz."
+    "answer": "«Sizning kompaniyangiz» — loft uslubidagi mebel sexi. Po‘lat karkaslarni payvandlaymiz, stol usti eman va qayrag‘och massividan: ovqat stoli — 6 900 000 so‘mdan, bar stuli — 1 150 000 so‘mdan, javon — 3 400 000 so‘mdan. Tayyorlash 14 kundan, kafolat 2 yil, shahar bo‘ylab yetkazish va yig‘ish. Du–sh 9:00 dan 19:00 gacha ishlaymiz."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Yangi Sergeli ko‘chasi, 22",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent va viloyat",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "Sizning shahringiz",
+    "areaServed": "Shahringiz va viloyat",
     "socials": [
       {
         "name": "Instagram"
@@ -54,7 +54,7 @@
       "type": "hero",
       "label": "",
       "title": "Po‘lat va yog‘ochdan mebel",
-      "eyebrow": "Sex · Toshkent · payvand va massiv",
+      "eyebrow": "Sex · payvand va massiv",
       "subtitle": "Uy, kafe va ofis uchun loft uslubidagi stollar, stullar, javonlar va bar peshtaxtalari. Karkaslarni o‘zimiz payvandlaymiz, stol ustini eman va qayrag‘och massividan yasaymiz. Tayyorlash 14 kundan.",
       "cta": {
         "label": "Hisob-kitob so‘rash",
@@ -93,7 +93,7 @@
       "type": "about",
       "label": "Sex haqida",
       "title": "Bu yerda mebel qutidan yig‘ilmaydi, payvandlanadi",
-      "text": "Sergelida o‘z sexmiz bor: payvandlash postlari, bo‘yash kamerasi va duradgorlik bo‘limi. 40×40 mm profil quvurdan karkas to‘liq payvandlanadi va kukunli bo‘yoq bilan qoplanadi, stol usti — moy bilan ishlangan 40 mm qalinlikdagi eman yoki qayrag‘och massivi. Shuning uchun stol bir yildan keyin chayqalmaydi, stul esa kafeda ertalabdan kechgacha chidaydi.",
+      "text": "O‘z sexmiz bor: payvandlash postlari, bo‘yash kamerasi va duradgorlik bo‘limi. 40×40 mm profil quvurdan karkas to‘liq payvandlanadi va kukunli bo‘yoq bilan qoplanadi, stol usti — moy bilan ishlangan 40 mm qalinlikdagi eman yoki qayrag‘och massivi. Shuning uchun stol bir yildan keyin chayqalmaydi, stul esa kafeda ertalabdan kechgacha chidaydi.",
       "image": ""
     },
     {
@@ -154,33 +154,33 @@
       "title": "Kafelar, ofislar, kvartiralar",
       "items": [
         {
-          "title": "Shota Rustaveli ko‘chasidagi qahvaxona",
+          "title": "Qahvaxona",
           "category": "Kafe",
-          "year": "40 o‘rin",
-          "text": "Bar peshtaxtasi, 12 ta stol va 40 ta stul — besh haftada.",
+          "year": "",
+          "text": "Butun zal uchun bar peshtaxtasi, stollar va stullar.",
           "image": "",
           "href": ""
         },
         {
           "title": "IT kompaniya ofisi",
           "category": "Ofis",
-          "year": "60 ish o‘rni",
+          "year": "",
           "text": "Kabel kanalli ish stollari, to‘siq-javonlar, muzokara xonasi.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Tashkent Sitidagi kvartira",
+          "title": "Kvartira",
           "category": "Uy",
-          "year": "120 m²",
+          "year": "",
           "text": "Ovqatlanish zonasi, oshxona oroli va butun devor bo‘ylab kutubxona.",
           "image": "",
           "href": ""
         },
         {
-          "title": "Chilonzordagi burgerxona",
+          "title": "Burgerxona",
           "category": "Kafe",
-          "year": "28 o‘rin",
+          "year": "",
           "text": "Devor bo‘ylab skameykalar, bar stullari va buyurtma berish peshtaxtasi.",
           "image": "",
           "href": ""
@@ -222,23 +222,23 @@
       "title": "",
       "items": [
         {
-          "value": "1200",
-          "suffix": "+",
-          "label": "sexdan chiqqan buyum"
-        },
-        {
           "value": "14",
-          "suffix": "kun",
+          "suffix": " kun",
           "label": "o‘rtacha tayyorlash muddati"
         },
         {
-          "value": "35",
-          "suffix": "+",
-          "label": "kafe va ofis jihozlandi"
+          "value": "40",
+          "suffix": " mm",
+          "label": "massiv stol usti"
+        },
+        {
+          "value": "1",
+          "suffix": " kun",
+          "label": "o‘lchamingiz bo‘yicha hisob"
         },
         {
           "value": "2",
-          "suffix": "yil",
+          "suffix": " yil",
           "label": "payvand choklariga kafolat"
         }
       ]
@@ -251,18 +251,18 @@
       "items": [
         {
           "quote": "Butun qahvaxona uchun mebel buyurtma qildik. Hammasi o‘z vaqtida keldi, mehmonlar chayqalsa ham stullar bir yilda bo‘shab qolmadi.",
-          "author": "Dilnoza",
-          "role": "qahvaxona egasi"
+          "author": "Qahvaxona egasi",
+          "role": ""
         },
         {
           "quote": "Qayrag‘och stol — kvartiramizning markazi. Aynan bizning tokcha o‘lchamimizga yasashdi.",
-          "author": "Temur",
-          "role": "Yunusobod"
+          "author": "Stol buyurtmachisi",
+          "role": ""
         },
         {
           "quote": "Eskizni uch marta qayta chizishdi, hech kim shoshtirmadi. Javonlar to‘siq bo‘lib turibdi va butun arxivni ko‘taradi.",
-          "author": "Sardor",
-          "role": "ofis menejeri"
+          "author": "Ofis menejeri",
+          "role": ""
         }
       ]
     },
@@ -286,7 +286,7 @@
         },
         {
           "q": "Yetkazib berasizmi va yig‘asizmi?",
-          "a": "Ha, Toshkent bo‘ylab 5 000 000 so‘mdan ortiq buyurtmada yetkazish va yig‘ish narxga kiradi. Viloyatga — kelishuv asosida."
+          "a": "Ha, Shahar bo‘ylab 5 000 000 so‘mdan ortiq buyurtmada yetkazish va yig‘ish narxga kiradi. Viloyatga — kelishuv asosida."
         },
         {
           "q": "Kafe va ofislar bilan naqd pulsiz ishlaysizmi?",

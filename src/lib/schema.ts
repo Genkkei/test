@@ -49,7 +49,7 @@ export const sectionSchemas = {
     ...base,
     type: z.literal('services'),
     intro: text,
-    items: z.array(z.object({ title: text, text, price: text, tag: text })).default([]),
+    items: z.array(z.object({ title: text, text, price: text, tag: text, image })).default([]),
   }),
   works: z.object({
     ...base,
