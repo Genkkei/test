@@ -101,49 +101,76 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 }
 
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const title = s.title || site.name
+  const L = site.lang
+  // сегодняшняя афиша на стекле — из первого дня раздела «Афиша»
+  const sched = site.sections.find((x) => x.type === "menu" && x.enabled !== false) as unknown as { anchor?: string; groups?: { name: string; items: { name: string; text: string; price: string }[] }[] } | undefined
+  const today = sched?.groups?.[0]
   return (
-    <section id={s.anchor || undefined} className="s s-hero cinema-hero">
-      <div className="cinema-beam" aria-hidden="true" />
-      <div className="cinema-hero__inner">
-        <div className="cinema-screen cinema-in" style={{ ['--d' as string]: '.2s' }}>
-          <span className="cinema-screen__holes cinema-screen__holes--l" aria-hidden="true" />
-          <div className="cinema-screen__frame">
-            <span className="cinema-grain" aria-hidden="true" />
-            {s.words.length ? <Titles words={s.words} /> : null}
-            <span className="cinema-screen__count" aria-hidden="true" />
-          </div>
-          <span className="cinema-screen__holes cinema-screen__holes--r" aria-hidden="true" />
-        </div>
-        <div className="cinema-hero__copy">
-          {s.eyebrow ? (
-            <p className="cinema-hero__eyebrow cinema-in" style={{ ['--d' as string]: '.5s' }}>
-              {s.eyebrow}
-            </p>
-          ) : null}
-          <h1 className="cinema-hero__title">
-            <span data-split="chars">{s.title || site.name}</span>
-          </h1>
-          <div className="cinema-hero__foot">
-            {s.subtitle ? (
-              <p className="cinema-hero__sub cinema-in" style={{ ['--d' as string]: '.8s' }}>
-                {s.subtitle}
-              </p>
-            ) : null}
-            <div className="cinema-hero__ctas cinema-in" style={{ ['--d' as string]: '.95s' }}>
-              {s.cta.label ? (
-                <a className="cinema-btn" href={s.cta.href || '#'} data-magnetic>
-                  {s.cta.label}
-                </a>
-              ) : null}
-              {s.ctaSecondary.label ? (
-                <a className="cinema-btn cinema-btn--ghost" href={s.ctaSecondary.href || '#'}>
-                  {s.ctaSecondary.label}
-                </a>
-              ) : null}
-            </div>
-          </div>
-        </div>
+    <section id={s.anchor || undefined} className="s s-hero cinema-hero k-hero">
+      <div className="k-hero__photo" aria-hidden="true">
+        {s.image ? <img src={s.image} alt="" fetchPriority="high" decoding="async" /> : null}
       </div>
+      <div className="k-hero__beam" aria-hidden="true" />
+      <div className="k-hero__grain" aria-hidden="true" />
+      <div className="k-hero__shade" aria-hidden="true" />
+      <div className="k-hero__top">
+        {s.eyebrow ? <p className="k-hero__eyebrow">{s.eyebrow}</p> : null}
+        {s.words.length ? (
+          <div className="k-hero__titles">
+            <Titles words={s.words} />
+          </div>
+        ) : null}
+      </div>
+      <div className="k-hero__mid">
+        <div className="k-hero__copy">
+          {s.subtitle ? <p className="k-hero__sub">{s.subtitle}</p> : null}
+          <div className="k-hero__ctas">
+            {s.cta.label ? (
+              <a className="cinema-btn" href={s.cta.href || '#'} data-magnetic>
+                {s.cta.label}
+              </a>
+            ) : null}
+            {s.ctaSecondary.label ? (
+              <a className="cinema-btn cinema-btn--ghost" href={s.ctaSecondary.href || '#'}>
+                {s.ctaSecondary.label}
+              </a>
+            ) : null}
+          </div>
+        </div>
+        {today && today.items.length ? (
+          <aside className="k-tonight" aria-label={pick(L, { ru: 'Сегодня в зале', uz: 'Bugun zalda', en: 'Tonight' })}>
+            <p className="k-tonight__head">
+              <span>{pick(L, { ru: 'Сегодня в зале', uz: 'Bugun zalda', en: 'Tonight' })}</span>
+              <span>{today.name}</span>
+            </p>
+            <ol>
+              {today.items.slice(0, 4).map((it, i) => {
+                const [time, hall] = it.price.split(' · ')
+                return (
+                  <li key={i}>
+                    <b>{time}</b>
+                    <span className="k-tonight__film">
+                      {it.name}
+                      {hall ? <small>{hall}</small> : null}
+                    </span>
+                  </li>
+                )
+              })}
+            </ol>
+            <a className="k-tonight__all" href={`#${sched?.anchor || 'schedule'}`}>
+              {pick(L, { ru: 'Вся афиша недели', uz: 'Haftalik afisha', en: 'Full week' })} →
+            </a>
+          </aside>
+        ) : null}
+      </div>
+      <h1 className="k-hero__title" style={{ '--len': title.length } as React.CSSProperties} aria-label={title}>
+        {title.split(/\s+/).map((w, i) => (
+          <span key={i} className="k-word" aria-hidden="true">
+            <span style={{ '--i': i } as React.CSSProperties}>{w}</span>
+          </span>
+        ))}
+      </h1>
     </section>
   )
 }
@@ -198,6 +225,7 @@ function Works({ section: s }: SectionProps<'works'>) {
         {s.items.map((it, i) => (
           <li key={i} className="cinema-poster" data-reveal="up" data-delay={String(i * 0.08)} style={{ ['--pc' as string]: POSTER[i % POSTER.length] }}>
             <div className="cinema-poster__sheet">
+              {it.image ? <img className="cinema-poster__img" src={it.image} alt="" loading="lazy" decoding="async" /> : null}
               <span className="cinema-poster__cat">{it.category}</span>
               <h3 className="cinema-poster__title">{it.title}</h3>
               <span className="cinema-poster__date">{it.year}</span>

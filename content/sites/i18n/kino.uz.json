@@ -14,17 +14,17 @@
     "features": []
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentdagi mualliflik kinosi kinoteatri",
-    "description": "Toshkentda mualliflik kinosi afishasi: festival premyeralari, retrospektivalar, subtitrli namoyishlar va kinoklubda muhokamalar. Ikki zal, chiptalar 45 000 so‘mdan.",
+    "title": "«Sizning kompaniyangiz» — mualliflik kinosi kinoteatri",
+    "description": "Mualliflik kinosi afishasi: festival premyeralari, retrospektivalar, subtitrli namoyishlar va kinoklubda muhokamalar. Ikki zal, chiptalar 45 000 so‘mdan.",
     "keywords": [
-      "kinoteatr Toshkent",
+      "kinoteatr",
       "mualliflik kinosi",
-      "kino afishasi Toshkent",
+      "kino afishasi",
       "subtitrli kino",
       "kinoklub",
       "retrospektiva"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkent, Navoiy ko‘chasi, 30 dagi mualliflik kinosi kinoteatri: 120 va 48 o‘rinli ikki zal, seanslar har kuni 11:00 dan yarim tungacha. Chipta kunduzi 45 000 so‘m, kechqurun 65 000 so‘m, 10 seanslik abonement — 500 000 so‘m. Filmlar asl tilda subtitrlar bilan, payshanba kunlari muhokamali kinoklub."
+    "answer": "«Sizning kompaniyangiz» — shahringizdagi mualliflik kinosi kinoteatri: 120 va 48 o‘rinli ikki zal, seanslar har kuni 11:00 dan yarim tungacha. Chipta kunduzi 45 000 so‘m, kechqurun 65 000 so‘m, 10 seanslik abonement — 500 000 so‘m. Filmlar asl tilda subtitrlar bilan, payshanba kunlari muhokamali kinoklub."
   },
   "sections": [
     {
@@ -33,7 +33,7 @@
       "anchor": "",
       "label": "",
       "title": "«Sizning kompaniyangiz»",
-      "eyebrow": "Mualliflik kinosi kinoteatri · Toshkent",
+      "eyebrow": "Mualliflik kinosi kinoteatri · ikki zal",
       "subtitle": "Ikki zal, plyonkani yaxshi ko‘radigan proyektor va savdo markazlarida ko‘rsatilmaydigan filmlar. Asl tilda, subtitrlar bilan.",
       "words": [
         "Bugun",
@@ -222,7 +222,7 @@
       "anchor": "about",
       "label": "Kinoteatr haqida",
       "title": "Sukunat eshitiladigan zal",
-      "text": "Navoiydagi sobiq klubda ochildik: yog‘och kreslolarni qoldirdik, raqamli proyektor va maxsus namoyishlar uchun 35 millimetrlisini qo‘ydik. Filmdan oldin reklama — bir daqiqa, keyin chiroq o‘chadi. Zalga ovqat olib kirmaymiz, telefonlarni o‘chirishni so‘raymiz.",
+      "text": "Sobiq klubda ochildik: yog‘och kreslolarni qoldirdik, raqamli proyektor va maxsus namoyishlar uchun 35 millimetrlisini qo‘ydik. Filmdan oldin reklama — bir daqiqa, keyin chiroq o‘chadi. Zalga ovqat olib kirmaymiz, telefonlarni o‘chirishni so‘raymiz.",
       "image": ""
     },
     {
@@ -289,7 +289,7 @@
       "anchor": "contact",
       "label": "Qanday borish mumkin",
       "title": "Qorong‘ida ko‘rishguncha",
-      "text": "Navoiy ko‘chasi, 30, «Alisher Navoiy» metro bekati yonida. Kassa birinchi seansdan bir soat oldin ochiladi.",
+      "text": "Kassa birinchi seansdan bir soat oldin ochiladi. Chiptalarni Telegramda band qilib, kassada sotib olish mumkin.",
       "cta": {
         "label": "Telegramda bron",
         "href": "https://t.me/yourcompany"
@@ -298,10 +298,10 @@
   ],
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Navoiy ko‘chasi, 30",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent",
+    "street": "",
+    "city": "Sizning shahringiz",
+    "region": "",
+    "areaServed": "Sizning shahringiz",
     "socials": [
       {
         "name": "Telegram",
@@ -310,10 +310,6 @@
       {
         "name": "Instagram",
         "url": "https://instagram.com/yourcompany"
-      },
-      {
-        "name": "Letterboxd",
-        "url": "https://letterboxd.com/ekrankino"
       }
     ]
   }
