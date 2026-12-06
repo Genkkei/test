@@ -14,17 +14,17 @@
     "features": []
   },
   "seo": {
-    "title": "Your Company — theatre and concert hall in Tashkent",
-    "description": "What’s on at Your Company theatre in Tashkent: drama, chamber concerts and children’s matinees. A 320-seat hall, tickets from 80,000 sum, box office and online booking.",
+    "title": "Your Company — theatre and concert hall",
+    "description": "What’s on at Your Company theatre: drama, chamber concerts and children’s matinees. A 320-seat hall, tickets from 80,000 sum, box office and online booking.",
     "keywords": [
-      "theatre Tashkent",
+      "theatre",
       "theatre listings",
-      "play Tashkent",
+      "play",
       "chamber concert",
       "theatre tickets",
       "children’s play"
     ],
-    "answer": "Your Company is a theatre and concert venue at 12 Mustaqillik Street in Tashkent. A 320-seat hall with performances Tuesday to Sunday at 19:00 and weekend matinees at 11:00. Tickets run from 80,000 sum in the balcony to 250,000 sum in the stalls; the box office is open 11:00–21:00 and you can book by phone or Telegram."
+    "answer": "Your Company is a theatre and concert venue. A 320-seat hall with performances Tuesday to Sunday at 19:00 and weekend matinees at 11:00. Tickets run from 80,000 sum in the balcony to 250,000 sum in the stalls; the box office is open 11:00–21:00 and you can book by phone or Telegram."
   },
   "sections": [
     {
@@ -56,7 +56,7 @@
       "anchor": "about",
       "label": "About",
       "title": "A stage without a fourth wall",
-      "text": "We perform in a former House of Culture restored in 2016: a wooden hall, living acoustics and an orchestra pit for a chamber ensemble. The company has twenty actors, and on weekend mornings the stage belongs to children.",
+      "text": "We perform in a former House of Culture: a wooden hall, living acoustics and an orchestra pit for a chamber ensemble. The company has twenty actors, and on weekend mornings the stage belongs to children.",
       "image": ""
     },
     {
@@ -206,12 +206,12 @@
       "items": [
         {
           "quote": "We sat in the dress circle and heard every whisper. I have seen The Cherry Orchard twice now.",
-          "author": "Gulnora",
+          "author": "Theatregoer",
           "role": "audience member"
         },
         {
           "quote": "We took our son to The Little Prince and he drew the sheep in the box for a week afterwards.",
-          "author": "Anvar",
+          "author": "Guest",
           "role": "father"
         }
       ]
@@ -256,10 +256,10 @@
   ],
   "business": {
     "legalName": "Your Company LLC",
-    "street": "12 Mustaqillik St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "",
+    "areaServed": "Your city",
     "socials": [
       {
         "name": "Instagram",

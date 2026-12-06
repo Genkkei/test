@@ -14,17 +14,17 @@
     "features": []
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentdagi teatr va konsert zali: afisha",
-    "description": "Toshkentdagi «Sizning kompaniyangiz» teatri afishasi: drama spektakllari, kamer konsertlari, bolalar ertaliklari. 320 o‘rinli zal, chiptalar 80 000 so‘mdan, kassa va onlayn bron.",
+    "title": "«Sizning kompaniyangiz» — teatr va konsert zali: afisha",
+    "description": "«Sizning kompaniyangiz» teatri afishasi: drama spektakllari, kamer konsertlari, bolalar ertaliklari. 320 o‘rinli zal, chiptalar 80 000 so‘mdan, kassa va onlayn bron.",
     "keywords": [
-      "teatr Toshkent",
+      "teatr",
       "teatr afishasi",
-      "spektakl Toshkent",
+      "spektakl",
       "kamer konsert",
       "teatrga chiptalar",
       "bolalar spektakli"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkent, Mustaqillik ko‘chasi, 12 dagi teatr va konsert maydoni. 320 o‘rinli zal, spektakllar seshanbadan yakshanbagacha 19:00 da, dam olish kunlari 11:00 da ertaliklar. Chiptalar — balkonga 80 000 so‘mdan parterga 250 000 so‘mgacha, kassa 11:00 dan 21:00 gacha ishlaydi, bron — telefon yoki Telegram orqali."
+    "answer": "«Sizning kompaniyangiz» — teatr va konsert maydoni. 320 o‘rinli zal, spektakllar seshanbadan yakshanbagacha 19:00 da, dam olish kunlari 11:00 da ertaliklar. Chiptalar — balkonga 80 000 so‘mdan parterga 250 000 so‘mgacha, kassa 11:00 dan 21:00 gacha ishlaydi, bron — telefon yoki Telegram orqali."
   },
   "sections": [
     {
@@ -56,7 +56,7 @@
       "anchor": "about",
       "label": "Teatr haqida",
       "title": "To‘rtinchi devorsiz sahna",
-      "text": "2016-yilda tiklangan sobiq Madaniyat uyida o‘ynaymiz: yog‘och zal, jonli akustika, kamer ansambl uchun orkestr chuquri. Truppa — yigirma aktyor, dam olish kunlari ertalab esa sahna bolalarga beriladi.",
+      "text": "Sobiq Madaniyat uyida o‘ynaymiz: yog‘och zal, jonli akustika, kamer ansambl uchun orkestr chuquri. Truppa — yigirma aktyor, dam olish kunlari ertalab esa sahna bolalarga beriladi.",
       "image": ""
     },
     {
@@ -206,12 +206,12 @@
       "items": [
         {
           "quote": "Amfiteatrda o‘tirib, har bir shivirni eshitdik. «Olchazor»ni ikkinchi marta ko‘ryapman.",
-          "author": "Gulnora",
+          "author": "Tomoshabin",
           "role": "tomoshabin"
         },
         {
           "quote": "O‘g‘limizni «Kichkina shahzoda»ga olib bordik — keyin bir hafta qutidagi qo‘zichoqni chizdi.",
-          "author": "Anvar",
+          "author": "Mehmon",
           "role": "ota"
         }
       ]
@@ -256,10 +256,10 @@
   ],
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Mustaqillik ko‘chasi, 12",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "",
+    "areaServed": "Sizning shahringiz",
     "socials": [
       {
         "name": "Instagram",
