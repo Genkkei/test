@@ -18,7 +18,7 @@ export function Rotator({ words }: { words: string[] }) {
   )
 }
 
-type Group = { name: string; items: { name: string; text: string; price: string }[] }
+type Group = { name: string; items: { name: string; text: string; price: string; image?: string }[] }
 
 /** Меню-автомат: кнопки с блюдами; нажатие «печатает» билет с номером. Без JS — обычный список. */
 export function TicketMachine({ groups, labels }: { groups: Group[]; labels: { machine: string; ticket: string; hint: string; take: string } }) {
@@ -42,6 +42,11 @@ export function TicketMachine({ groups, labels }: { groups: Group[]; labels: { m
                       setTicket({ name: it.name, price: it.price, no: counter.current })
                     }}
                   >
+                    {it.image ? (
+                      <span className="neon-key__photo">
+                        <img src={it.image} alt="" loading="lazy" decoding="async" />
+                      </span>
+                    ) : null}
                     <span className="neon-key__name">{it.name}</span>
                     {it.text ? <span className="neon-key__text">{it.text}</span> : null}
                     <span className="neon-key__price">{it.price}</span>
@@ -72,5 +77,47 @@ export function TicketMachine({ groups, labels }: { groups: Group[]; labels: { m
         )}
       </aside>
     </div>
+  )
+}
+
+type Row = { name: string; options: string[]; start: number }
+
+/**
+ * Бланк вкуса, как в рамен-барах Фукуоки: гость отмечает бульон, лапшу, чеснок и остроту и отдаёт бланк вместе
+ * с билетом. Без JS — та же таблица с отмеченными вариантами по умолчанию.
+ */
+export function FlavorSheet({ title, rows, heat, note }: { title: string; rows: Row[]; heat: string; note: string }) {
+  const [pick, setPick] = useState(() => rows.map((r) => r.start))
+  const [spice, setSpice] = useState(1)
+  return (
+    <form className="r-sheet" onSubmit={(e) => e.preventDefault()} aria-label={title}>
+      <p className="r-sheet__head">
+        <span>{title}</span>
+        <span lang="ja">味の好み</span>
+      </p>
+      {rows.map((r, ri) => (
+        <fieldset key={ri} className="r-sheet__row">
+          <legend>{r.name}</legend>
+          <div className="r-sheet__opts">
+            {r.options.map((o, oi) => (
+              <button key={oi} type="button" className="r-sheet__opt" aria-pressed={pick[ri] === oi} onClick={() => setPick((p) => p.map((v, i) => (i === ri ? oi : v)))}>
+                {o}
+              </button>
+            ))}
+          </div>
+        </fieldset>
+      ))}
+      <fieldset className="r-sheet__row">
+        <legend>{heat}</legend>
+        <div className="r-sheet__heat">
+          {[0, 1, 2, 3, 4, 5].map((n) => (
+            <button key={n} type="button" className="r-sheet__chili" aria-pressed={n <= spice && n > 0} aria-label={`${heat}: ${n}`} onClick={() => setSpice(n)}>
+              {n === 0 ? '0' : <i />}
+            </button>
+          ))}
+        </div>
+      </fieldset>
+      <p className="r-sheet__note">{note}</p>
+    </form>
   )
 }
