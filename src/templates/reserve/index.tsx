@@ -6,7 +6,7 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { RoastCurve } from './client'
+import { LotCard, RoastCurve } from './client'
 
 /*
  * РЕЗЕРВ — кофейня-обжарочная в духе Starbucks Reserve Roastery и бутиков Nespresso: тёмная
@@ -118,23 +118,25 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 }
 
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const menu = site.sections.find((x) => x.type === 'menu') as unknown as { anchor?: string; groups?: { name: string; items: { name: string; text?: string; price: string; image?: string }[] }[] } | undefined
+  const lots = menu?.groups?.[0]?.items ?? []
+  const L = (ru: string, uz: string, en: string) => pick(site.lang, { ru, uz, en })
   return (
-    <section id={s.anchor || undefined} className="s s-hero reserve-hero">
-      <div className="reserve-beans" aria-hidden="true">
-        {Array.from({ length: 14 }, (_, i) => (
-          <span key={i} style={{ left: `${(i * 37) % 100}%`, ['--d' as string]: `${(i * 1.7) % 12}s`, ['--s' as string]: `${0.6 + ((i * 7) % 5) / 6}`, ['--t' as string]: `${12 + (i % 5) * 3}s` }} />
-        ))}
-      </div>
-      <Seal text={site.name} className="reserve-hero__seal" />
-      <div className="reserve-hero__text">
-        {s.eyebrow ? <p className="reserve-hero__eyebrow">{s.eyebrow}</p> : null}
-        <h1 className="reserve-hero__title">
-          <span data-split="lines">{s.title || site.name}</span>
+    <section id={s.anchor || undefined} className="s s-hero rs-hero">
+      <div className="rs-hero__glow" aria-hidden="true" />
+      <div className="rs-hero__text">
+        {s.eyebrow ? <p className="rs-hero__eyebrow">{s.eyebrow}</p> : null}
+        <h1 className="rs-hero__title" aria-label={s.title || site.name}>
+          {(s.title || site.name).split(' ').map((w, i) => (
+            <span key={i} className="rs-w" aria-hidden="true">
+              <span style={{ ['--i' as string]: String(i) }}>{w}</span>
+            </span>
+          )).flatMap((el, i) => (i ? [' ', el] : [el]))}
         </h1>
-        {s.subtitle ? <p className="reserve-hero__sub reserve-fade">{s.subtitle}</p> : null}
-        <div className="reserve-hero__ctas reserve-fade" style={{ ['--d' as string]: '1.1s' }}>
+        {s.subtitle ? <p className="rs-hero__sub">{s.subtitle}</p> : null}
+        <div className="rs-hero__ctas">
           {s.cta.label ? (
-            <a className="reserve-btn" href={s.cta.href || '#'} data-magnetic>
+            <a className="reserve-btn" href={s.cta.href || '#'}>
               {s.cta.label}
             </a>
           ) : null}
@@ -145,6 +147,21 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
           ) : null}
         </div>
       </div>
+      <div className="rs-glass" aria-hidden="true">
+        <div className="rs-glass__ring" />
+        <div className="rs-glass__drum">{s.image ? <img src={s.image} alt="" fetchPriority="high" /> : null}</div>
+        <div className="rs-glass__shine" />
+        <p className="rs-glass__temp">
+          <b />
+          <span>°C</span>
+        </p>
+        <ol className="rs-glass__marks">
+          <li>{L('сушка', 'quritish', 'drying')}</li>
+          <li>{L('Майяр', 'Mayyar', 'Maillard')}</li>
+          <li>{L('первый крэк', 'birinchi krek', 'first crack')}</li>
+        </ol>
+      </div>
+      {lots.length ? <LotCard lots={lots} lang={site.lang} href={`#${menu?.anchor || 'flights'}`} /> : null}
     </section>
   )
 }
