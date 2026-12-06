@@ -5,7 +5,7 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { Crosshair, ModeTicker, Online } from './client'
+import { SeatMap } from './client'
 
 /*
  * АРКАДА — компьютерный клуб в духе Riot Games, Valorant и Fnatic: HUD с уголками,
@@ -97,32 +97,59 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 }
 
 function Hero({ section: s, site }: SectionProps<'hero'>) {
-  const stat = site.sections.find((x) => x.type === 'stats')
-  const total = Number((stat && stat.type === 'stats' && stat.items[0]?.value) || 60) || 60
+  const svc = site.sections.find((x) => x.type === 'services') as unknown as { items?: { title: string; text: string; price?: string }[] } | undefined
+  const title = s.title || site.name
+  const L = (ru: string, uz: string, en: string) => pick(site.lang, { ru, uz, en })
   return (
-    <section id={s.anchor || undefined} className="s s-hero arcade-hero">
-      <div className="arcade-grid" aria-hidden="true" />
-      <Crosshair />
-      <div className="arcade-hero__inner">
-        <div className="arcade-hero__main">
-          <Corners />
+    <section id={s.anchor || undefined} className="s s-hero rp-hero">
+      <div className="rp-hero__photo">{s.image ? <img src={s.image} alt="" fetchPriority="high" /> : null}</div>
+      <div className="rp-hero__bands" aria-hidden="true">
+        {Array.from({ length: 8 }, (_, i) => (
+          <i key={i} style={{ ['--b' as string]: String(i) }} />
+        ))}
+      </div>
+      <div className="rp-hero__shade" aria-hidden="true" />
+      <div className="rp-count" aria-hidden="true">
+        <p>{L('возрождение через', 'qayta tug‘ilish', 'respawn in')}</p>
+        <b>
+          <span>3</span>
+          <span>2</span>
+          <span>1</span>
+        </b>
+      </div>
+      <div className="rp-hero__inner">
+        <div className="rp-hero__text">
           {s.eyebrow ? (
-            <p className="arcade-hero__eyebrow arcade-in" style={{ ['--d' as string]: '.1s' }}>
+            <p className="rp-hero__eyebrow">
               <span className="arcade-dot" aria-hidden="true" />
               {s.eyebrow}
             </p>
           ) : null}
-          <h1 className="arcade-hero__title arcade-glitch" data-text={s.title || site.name}>
-            <span data-split="chars">{s.title || site.name}</span>
+          <h1 className="rp-hero__title" aria-label={title}>
+            {title.split(' ').map((w, wi, all) => {
+              const start = all.slice(0, wi).join(' ').length + (wi ? 1 : 0)
+              return (
+                <span key={wi} className="rp-word" aria-hidden="true">
+                  {Array.from(w).map((c, i) => (
+                    <span key={i} style={{ ['--i' as string]: String(start + i) }}>
+                      {c}
+                    </span>
+                  ))}
+                </span>
+              )
+            }).flatMap((el, i) => (i ? [' ', el] : [el]))}
           </h1>
-          {s.subtitle ? (
-            <p className="arcade-hero__sub arcade-in" style={{ ['--d' as string]: '.6s' }}>
-              {s.subtitle}
+          {s.words.length ? (
+            <p className="rp-hero__games">
+              {s.words.map((w) => (
+                <span key={w}>{w}</span>
+              ))}
             </p>
           ) : null}
-          <div className="arcade-hero__ctas arcade-in" style={{ ['--d' as string]: '.75s' }}>
+          {s.subtitle ? <p className="rp-hero__sub">{s.subtitle}</p> : null}
+          <div className="rp-hero__ctas">
             {s.cta.label ? (
-              <a className="arcade-btn" href={s.cta.href || '#'} data-magnetic>
+              <a className="arcade-btn" href={s.cta.href || '#'}>
                 {s.cta.label}
               </a>
             ) : null}
@@ -133,17 +160,7 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
             ) : null}
           </div>
         </div>
-        <aside className="arcade-hud arcade-in" style={{ ['--d' as string]: '.4s' }}>
-          <Corners />
-          <p className="arcade-hud__label">{pick(site.lang, { ru: 'Сейчас в клубе', uz: 'Hozir klubda', en: 'Live in the club' })}</p>
-          <Online total={total} labels={{ busy: pick(site.lang, { ru: 'Играют', uz: 'O‘ynayapti', en: 'Playing' }), free: pick(site.lang, { ru: 'Свободно мест', uz: 'Bo‘sh joylar', en: 'Seats free' }) }} />
-          {s.words.length ? (
-            <div className="arcade-hud__mode">
-              <span>{pick(site.lang, { ru: 'Режим', uz: 'Rejim', en: 'Mode' })}</span>
-              <ModeTicker words={s.words} />
-            </div>
-          ) : null}
-        </aside>
+        {svc?.items?.length ? <SeatMap zones={svc.items} lang={site.lang} href={s.cta.href || '#contact'} /> : null}
       </div>
     </section>
   )
@@ -238,6 +255,7 @@ function Works({ section: s, site }: SectionProps<'works'>) {
         {s.items.map((it, i) => (
           <li key={i} className="arcade-cup" data-reveal="left" data-delay={String(i * 0.07)}>
             <span className="arcade-cup__no">#{String(i + 1).padStart(2, '0')}</span>
+            {it.image ? <img className="arcade-cup__img" src={it.image} alt="" loading="lazy" /> : null}
             <span className="arcade-cup__date">{it.year}</span>
             <div className="arcade-cup__body">
               <h3>{it.title}</h3>

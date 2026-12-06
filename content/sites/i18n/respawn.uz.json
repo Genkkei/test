@@ -14,17 +14,17 @@
     "features": []
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentda kompyuter klubi va kibersport",
-    "description": "Toshkentda kompyuter klubi: RTX va 240 Hz monitorli 60 ta o‘yin kompyuteri, besh kishilik butkemp, PlayStation 5 va VR. Kecha-kunduz, har dam olish kuni turnirlar.",
+    "title": "«Sizning kompaniyangiz» — kompyuter klubi va kibersport arenasi",
+    "description": "Kompyuter klubi: RTX va 240 Hz monitorli 60 ta o‘yin kompyuteri, besh kishilik butkemp, PlayStation 5 va VR. Kecha-kunduz, har dam olish kuni turnirlar.",
     "keywords": [
-      "kompyuter klubi Toshkent",
-      "kibersport Toshkent",
+      "kompyuter klubi",
+      "kibersport",
       "butkemp",
       "PS5 ijarasi",
       "VR klub",
       "CS2 turniri"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkent, Amir Temur ko‘chasi, 60 dagi kompyuter klubi, kecha-kunduz ochiq. Umumiy zalda bir soat — 15 000 so‘m, VIPda — 25 000 so‘m, besh kishilik butkemp — soatiga 120 000 so‘m, 22:00 dan 8:00 gacha tungi paket — 70 000 so‘m. RTX 4070 va 240 Hz monitorli 60 ta kompyuter, to‘rtta PlayStation 5 va VR zona. CS2 va Dota 2 turnirlari — har dam olish kuni."
+    "answer": "«Sizning kompaniyangiz» — kecha-kunduz ochiq kompyuter klubi: RTX va 240 Hz monitorli 60 ta kompyuter, besh kishilik butkemp, PlayStation 5 va VR, har hafta turnirlar. Joyni Telegram orqali bron qiling."
   },
   "sections": [
     {
@@ -33,7 +33,7 @@
       "anchor": "",
       "label": "",
       "title": "«Sizning kompaniyangiz»",
-      "eyebrow": "Kompyuter klubi · 24/7 · Toshkent",
+      "eyebrow": "Kompyuter klubi · 24/7 · kibersport arenasi",
       "subtitle": "240 Hz li 60 ta o‘yin kompyuteri, jamoa uchun butkemp, PlayStation 5 va VR. Darsdan keyin o‘ynagani yoki butun beshlik bilan turnirga tayyorlangani keling.",
       "words": [
         "CS2",
@@ -281,10 +281,10 @@
   ],
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Amir Temur ko‘chasi, 60, yerto‘la qavati",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "",
+    "areaServed": "Sizning shahringiz",
     "socials": [
       {
         "name": "Telegram",
