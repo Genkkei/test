@@ -16,26 +16,24 @@
     "line": "#2d2a22",
     "display": "Roboto Condensed",
     "body": "Onest",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "MovieTheater",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-83",
+    "phone": "+998 00 000-00-00",
     "email": "info@company.uz",
-    "street": "ул. Навои, 30",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "street": "",
+    "city": "Ваш город",
+    "region": "",
     "country": "UZ",
-    "postalCode": "100011",
-    "lat": "41.3197",
-    "lng": "69.2496",
+    "postalCode": "",
     "hours": [
       "Mo-Su 11:00-00:00"
     ],
     "priceRange": "$",
-    "founded": "2021",
-    "areaServed": "Ташкент",
+    "areaServed": "Ваш город",
     "socials": [
       {
         "name": "Telegram",
@@ -44,27 +42,23 @@
       {
         "name": "Instagram",
         "url": "https://instagram.com/yourcompany"
-      },
-      {
-        "name": "Letterboxd",
-        "url": "https://letterboxd.com/ekrankino"
       }
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — кинотеатр авторского кино в Ташкенте",
-    "description": "Афиша авторского кино в Ташкенте: премьеры фестивалей, ретроспективы, показы с субтитрами и обсуждения в киноклубе. Два зала, билеты от 45 000 сум.",
+    "title": "«Ваша компания» — кинотеатр авторского кино",
+    "description": "Афиша авторского кино: премьеры фестивалей, ретроспективы, сеансы с субтитрами и киноклуб с обсуждением. Два зала, билеты от 45 000 сум.",
     "keywords": [
-      "кинотеатр Ташкент",
+      "кинотеатр",
       "авторское кино",
-      "афиша кино Ташкент",
+      "афиша кино",
       "кино с субтитрами",
       "киноклуб",
       "ретроспектива"
     ],
     "ogImage": "",
     "index": true,
-    "answer": "«Ваша компания» — кинотеатр авторского кино на ул. Навои, 30 в Ташкенте: два зала на 120 и 48 мест, сеансы каждый день с 11:00 до полуночи. Билет — 45 000 сум днём и 65 000 сум вечером, абонемент на 10 сеансов — 500 000 сум. Фильмы идут на языке оригинала с субтитрами, по четвергам — киноклуб с обсуждением."
+    "answer": "«Ваша компания» — кинотеатр авторского кино в вашем городе: два зала на 120 и 48 мест, сеансы каждый день с 11:00 до полуночи. Билет — 45 000 сум днём и 65 000 сум вечером, абонемент на 10 сеансов — 500 000 сум. Фильмы идут на языке оригинала с субтитрами, по четвергам — киноклуб с обсуждением."
   },
   "nav": {
     "cta": {
@@ -86,7 +80,7 @@
       "anchor": "",
       "label": "",
       "title": "«Ваша компания»",
-      "eyebrow": "Кинотеатр авторского кино · Ташкент",
+      "eyebrow": "Кинотеатр авторского кино · два зала",
       "subtitle": "Два зала, проектор, который любит плёнку, и фильмы, которые не идут в торговых центрах. На языке оригинала, с субтитрами.",
       "words": [
         "Сегодня",
@@ -102,7 +96,7 @@
         "label": "Афиша",
         "href": "#schedule"
       },
-      "image": "https://images.unsplash.com/photo-1768381937064-0cff674a09ca?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8Y2luZW1hJTIwc2VhdHMlMjByZWQlMjBkYXJrfGVufDF8MHx8fDE3OTU1MDI2ODl8MA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "https://images.unsplash.com/photo-1708497351913-71254998ed1a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTZ8fGVtcHR5JTIwY2luZW1hJTIwc2VhdHN8ZW58MXx8fHwxNzk2NTU5ODM4fDA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
     },
     {
       "id": "mq",
@@ -203,7 +197,7 @@
           "category": "Ретроспектива",
           "year": "октябрь",
           "text": "Все полнометражные фильмы на большом экране, перед каждым — вступление киноведа.",
-          "image": "https://images.unsplash.com/photo-1779696304920-e93d122c01d7?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8ZmlsbSUyMHByb2plY3RvciUyMGxpZ2h0fGVufDF8Mnx8fDE3OTU1MDI2OTJ8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "https://images.unsplash.com/photo-1714732088205-3a57fbe1931c?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MjR8fGZvZ2d5JTIwZmllbGR8ZW58MXx8fHwxNzk2NTU5ODQ2fDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
           "href": ""
         },
         {
@@ -211,7 +205,7 @@
           "category": "Фестивальная программа",
           "year": "ноябрь",
           "text": "Фильмы из Кореи, Японии и Тайваня последних двух лет.",
-          "image": "https://images.unsplash.com/photo-1758881606455-26cc1c2c8de4?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8YXNpYW4lMjBzdHJlZXQlMjBuZW9uJTIwbmlnaHR8ZW58MXwyfHx8MTc5NTUwMjY5Nnww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "https://images.unsplash.com/photo-1502099530544-2b61cbaed85c?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8aG9uZyUyMGtvbmclMjBuaWdodHxlbnwxfHx8fDE3OTY1NTk4NTZ8MA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
           "href": ""
         },
         {
@@ -219,7 +213,7 @@
           "category": "Архив",
           "year": "декабрь",
           "text": "Восстановленные копии классики «Узбекфильма».",
-          "image": "https://images.unsplash.com/photo-1790147329622-2816d75e01d9?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8b2xkJTIwY2luZW1hJTIwZmFjYWRlfGVufDF8Mnx8fDE3OTU1MDI3MDJ8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "https://images.unsplash.com/photo-1677156811762-842312963ecd?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NHx8c2FtYXJrYW5kfGVufDF8fHx8MTc5NjU1OTg1OXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
           "href": ""
         },
         {
@@ -227,7 +221,7 @@
           "category": "Семейный показ",
           "year": "по воскресеньям",
           "text": "Анимация для детей от шести лет и их родителей.",
-          "image": "https://images.unsplash.com/photo-1740736167029-8d8de871385f?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTB8fGNpbmVtYSUyMHNjcmVlbiUyMGxpZ2h0JTIwYmVhbXxlbnwxfDJ8fHwxNzk1NTAyNzAyfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
+          "image": "https://images.unsplash.com/photo-1640127249305-793865c2efe1?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MjF8fHBvcGNvcm4lMjBjaW5lbWF8ZW58MXx8fHwxNzk2NTU5ODY1fDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop",
           "href": ""
         }
       ]
@@ -280,8 +274,8 @@
       "anchor": "about",
       "label": "О кинотеатре",
       "title": "Зал, где слышно тишину",
-      "text": "Мы открылись в бывшем клубе на Навои: оставили деревянные кресла, поставили цифровой проектор и 35-миллиметровый для особых показов. Реклама перед фильмом — одна минута, потом гаснет свет. Еду в зал не берём, телефоны просим выключить.",
-      "image": "https://images.unsplash.com/photo-1781788990982-7d635339675a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OXx8ZW1wdHklMjBjaW5lbWElMjBoYWxsfGVufDF8MHx8fDE3OTU1MDI3MDZ8MA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "text": "Мы открылись в бывшем клубе: оставили деревянные кресла, поставили цифровой проектор и 35-миллиметровый для особых показов. Реклама перед фильмом — одна минута, потом гаснет свет. Еду в зал не берём, телефоны просим выключить.",
+      "image": "https://images.unsplash.com/photo-1614014783958-369b9429da66?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTd8fGVtcHR5JTIwY2luZW1hJTIwc2VhdHN8ZW58MXx8fHwxNzk2NTU5ODM4fDA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
     },
     {
       "id": "stats",
@@ -350,7 +344,7 @@
       "anchor": "contact",
       "label": "Как добраться",
       "title": "До встречи в темноте",
-      "text": "Улица Навои, 30, рядом со станцией метро «Алишер Навои». Касса открывается за час до первого сеанса.",
+      "text": "Касса открывается за час до первого сеанса. Билеты можно забронировать в Telegram и выкупить на кассе.",
       "cta": {
         "label": "Бронь в Telegram",
         "href": "https://t.me/yourcompany"
@@ -360,24 +354,46 @@
   "lang": "ru",
   "credits": [
     {
-      "by": "Quentin Baret",
-      "url": "https://unsplash.com/@quentin_baret?utm_source=atlas&utm_medium=referral"
+      "by": "Krish Shah",
+      "url": "https://unsplash.com/@krishshah0201?utm_source=atlas&utm_medium=referral"
     },
     {
-      "by": "Declan Sun",
-      "url": "https://unsplash.com/@declansun?utm_source=atlas&utm_medium=referral"
+      "by": "Marc Fanelli-Isla",
+      "url": "https://unsplash.com/@marcfanelliisla?utm_source=atlas&utm_medium=referral"
     },
     {
-      "by": "Intrepid",
-      "url": "https://unsplash.com/@intrepidfilm?utm_source=atlas&utm_medium=referral"
+      "by": "Juho Luomala",
+      "url": "https://unsplash.com/@juho_aleksi_luomala?utm_source=atlas&utm_medium=referral"
     },
     {
-      "by": "Anthony Hammer Photography",
-      "url": "https://unsplash.com/@anthonyhammerphotography?utm_source=atlas&utm_medium=referral"
+      "by": "Nic Low",
+      "url": "https://unsplash.com/@niclow?utm_source=atlas&utm_medium=referral"
     },
     {
-      "by": "Oleg Agafonov",
-      "url": "https://unsplash.com/@modernart_oleg?utm_source=atlas&utm_medium=referral"
+      "by": "Sultonbek Ikromov",
+      "url": "https://unsplash.com/@sultanikromov?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Marius GIRE",
+      "url": "https://unsplash.com/@raimus?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Тёмный зал оживает от луча проектора из будки; название во всю ширину въезжает кадрами, как плёнка в фильмовом канале; афиша дня на стекле",
+    "label": "Overpass Mono",
+    "skeleton": "booth-beam-hall-title-across",
+    "signature": "projector-beam-gate",
+    "sequence": [
+      "beam",
+      "hall-lights",
+      "grain",
+      "eyebrow",
+      "title-gate",
+      "sub",
+      "ctas",
+      "tonight-card"
+    ],
+    "ease": "0.23,1,0.32,1",
+    "surface": "admit-ticket"
+  }
 }

@@ -14,17 +14,17 @@
     "features": []
   },
   "seo": {
-    "title": "Your Company — arthouse cinema in Tashkent",
-    "description": "Arthouse listings in Tashkent: festival premieres, retrospectives, subtitled screenings and film club discussions. Two screens, tickets from 45,000 sum.",
+    "title": "Your Company — arthouse cinema",
+    "description": "Arthouse listings: festival premieres, retrospectives, subtitled screenings and film club discussions. Two screens, tickets from 45,000 sum.",
     "keywords": [
-      "cinema Tashkent",
+      "cinema",
       "arthouse cinema",
-      "film listings Tashkent",
+      "film listings",
       "subtitled films",
       "film club",
       "retrospective"
     ],
-    "answer": "Your Company is an arthouse cinema at 30 Navoi Street in Tashkent with two screens of 120 and 48 seats and shows daily from 11:00 to midnight. Tickets are 45,000 sum in the daytime and 65,000 sum in the evening; a 10-film pass is 500,000 sum. Films play in the original language with subtitles, and the film club meets on Thursdays."
+    "answer": "Your Company is an arthouse cinema in your city with two screens of 120 and 48 seats and shows daily from 11:00 to midnight. Tickets are 45,000 sum in the daytime and 65,000 sum in the evening; a 10-film pass is 500,000 sum. Films play in the original language with subtitles, and the film club meets on Thursdays."
   },
   "sections": [
     {
@@ -33,7 +33,7 @@
       "anchor": "",
       "label": "",
       "title": "Your Company",
-      "eyebrow": "Arthouse cinema · Tashkent",
+      "eyebrow": "Arthouse cinema · two screens",
       "subtitle": "Two screens, a projector that loves celluloid and films you will not find at the mall. In the original language, with subtitles.",
       "words": [
         "Tonight",
@@ -222,7 +222,7 @@
       "anchor": "about",
       "label": "About",
       "title": "A hall where you can hear the silence",
-      "text": "We opened in a former club on Navoi Street: we kept the wooden seats and installed a digital projector plus a 35 mm one for special screenings. One minute of ads before the film, then the lights go down. No food in the hall, and we ask you to switch your phone off.",
+      "text": "We opened in a former club: we kept the wooden seats and installed a digital projector plus a 35 mm one for special screenings. One minute of ads before the film, then the lights go down. No food in the hall, and we ask you to switch your phone off.",
       "image": ""
     },
     {
@@ -289,7 +289,7 @@
       "anchor": "contact",
       "label": "Find us",
       "title": "See you in the dark",
-      "text": "30 Navoi Street, next to Alisher Navoi metro station. The box office opens an hour before the first show.",
+      "text": "The box office opens an hour before the first show. Book tickets on Telegram and pick them up at the box office.",
       "cta": {
         "label": "Book on Telegram",
         "href": "https://t.me/yourcompany"
@@ -298,10 +298,10 @@
   ],
   "business": {
     "legalName": "Your Company LLC",
-    "street": "30 Navoi St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent",
+    "street": "",
+    "city": "Your city",
+    "region": "",
+    "areaServed": "Your city",
     "socials": [
       {
         "name": "Telegram",
@@ -310,10 +310,6 @@
       {
         "name": "Instagram",
         "url": "https://instagram.com/yourcompany"
-      },
-      {
-        "name": "Letterboxd",
-        "url": "https://letterboxd.com/ekrankino"
       }
     ]
   }
