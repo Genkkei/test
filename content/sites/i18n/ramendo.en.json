@@ -14,24 +14,24 @@
     "features": []
   },
   "seo": {
-    "title": "Your Company — ramen bar in Tashkent open till 2 am",
-    "description": "Tonkotsu, shoyu and miso ramen on an eighteen-hour broth, gyoza and takoyaki. Order at the ticket machine, open till 2:00 on weekends. Delivery across Tashkent.",
+    "title": "Your Company — ramen bar open till 2 am",
+    "description": "Tonkotsu, shoyu and miso ramen on an eighteen-hour broth, gyoza and takoyaki. Order at the ticket machine, open till 2:00 on weekends. Delivery across the city.",
     "keywords": [
-      "ramen Tashkent",
-      "Japanese food Tashkent",
+      "ramen",
+      "Japanese food",
       "tonkotsu",
       "gyoza",
-      "late-night food Tashkent",
+      "late-night food",
       "ramen delivery"
     ],
-    "answer": "Your Company is a ramen bar at 59A Mustaqillik St in Tashkent, open from 12:00 to midnight and till 2:00 on Fridays and weekends. Tonkotsu ramen costs 79,000 UZS, shoyu 72,000 UZS, miso 74,000 UZS and gyoza 39,000 UZS. Order at the ticket machine by the door; delivery is available."
+    "answer": "Your Company is a ramen bar in your city, open from 12:00 to midnight and till 2:00 on Fridays and weekends. Tonkotsu ramen costs 79,000 UZS, shoyu 72,000 UZS, miso 74,000 UZS and gyoza 39,000 UZS. Order at the ticket machine by the door; delivery is available."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "59A Mustaqillik St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent",
+    "street": "",
+    "city": "Your city",
+    "region": "",
+    "areaServed": "Your city",
     "socials": [
       {
         "name": "Instagram"
@@ -49,7 +49,7 @@
       "id": "hero",
       "type": "hero",
       "title": "Your Company",
-      "eyebrow": "Ramen bar · Mustaqillik 59A · till 02:00",
+      "eyebrow": "Ramen bar · 18 seats at the counter · till 02:00",
       "subtitle": "The bone broth simmers for eighteen hours, noodles are pulled every morning and eggs marinate for a day. Grab a ticket at the machine and take a seat at the counter.",
       "words": [
         "tonkotsu",
@@ -84,7 +84,7 @@
       "type": "about",
       "label": "The bar",
       "title": "Eighteen counter seats and one stockpot",
-      "text": "Chef Timur trained under a master in Fukuoka and brought back one rule: a single broth taken all the way is better than ten average ones. The 120-litre pot sits right behind the counter — you can watch them skim it and pull the noodles. We talk loud and eat fast and hot.",
+      "text": "Our chef trained under a master in Fukuoka and brought back one rule: a single broth taken all the way is better than ten average ones. The 120-litre pot sits right behind the counter — you can watch them skim it and pull the noodles. We talk loud and eat fast and hot.",
       "image": ""
     },
     {
@@ -244,17 +244,17 @@
       "items": [
         {
           "quote": "The only place in town where at 1 am you get a proper hot broth instead of a shawarma.",
-          "author": "Kamila",
+          "author": "After-shift guest",
           "role": "bartender"
         },
         {
           "quote": "The ticket machine threw me at first — now it is the best part of the night.",
-          "author": "Jasur",
-          "role": "Friday regular"
+          "author": "Friday guest",
+          "role": "regular"
         },
         {
           "quote": "Four-chilli heat is honest. None of my friends has managed five yet.",
-          "author": "Li Min",
+          "author": "Counter guest",
           "role": "student"
         }
       ]

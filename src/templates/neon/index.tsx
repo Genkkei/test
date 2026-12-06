@@ -11,41 +11,15 @@ import { Rotator, TicketMachine } from './client'
 /*
  * НЕОН — рамен-бар в духе Ichiran и ночного Синдзюку: тёмная улица, вывеска, которая
  * мигает при включении, вертикальная катакана, пар над миской, меню как автомат с билетами.
+ * Первый экран (ramendo, 06.12): снимок миски поднимается полосами, как вытягивают лапшу, потом включается вывеска.
  */
 
 const tel = (p: string) => `tel:${p.replace(/[^\d+]/g, '')}`
 
-/** Миска с паром: пар — три размытых столба, поднимаются и тают (только transform/opacity). */
-function Bowl() {
-  return (
-    <div className="neon-bowl" aria-hidden="true">
-      <div className="neon-steam">
-        <i />
-        <i />
-        <i />
-      </div>
-      <svg viewBox="0 0 320 200">
-        <defs>
-          <linearGradient id="neon-broth" x1="0" x2="0" y1="0" y2="1">
-            <stop offset="0" stopColor="#f6c37a" />
-            <stop offset="1" stopColor="#c47a2e" />
-          </linearGradient>
-        </defs>
-        <ellipse cx="160" cy="62" rx="146" ry="34" fill="url(#neon-broth)" />
-        <path d="M60 52 C 100 40 130 70 170 56 S 240 44 270 60" fill="none" stroke="#fff3d6" strokeWidth="5" strokeLinecap="round" opacity=".85" />
-        <path d="M50 66 C 90 56 140 82 180 66 S 250 58 280 70" fill="none" stroke="#fff3d6" strokeWidth="5" strokeLinecap="round" opacity=".7" />
-        <circle cx="110" cy="58" r="18" fill="#fff" />
-        <circle cx="110" cy="58" r="9" fill="#ffae1a" />
-        <rect x="190" y="38" width="56" height="30" rx="6" fill="#b5543c" transform="rotate(-8 218 53)" />
-        <rect x="228" y="48" width="12" height="38" fill="#1e3b2a" transform="rotate(14 234 66)" />
-        <path d="M14 62 C 24 150 96 190 160 190 C 224 190 296 150 306 62" fill="currentColor" />
-        <path d="M40 120 h240" stroke="var(--bg)" strokeWidth="4" strokeDasharray="12 10" />
-        <line x1="250" y1="0" x2="200" y2="70" stroke="#e8d3a9" strokeWidth="6" strokeLinecap="round" />
-        <line x1="274" y1="6" x2="214" y2="72" stroke="#e8d3a9" strokeWidth="6" strokeLinecap="round" />
-      </svg>
-    </div>
-  )
-}
+/** Полосы-лапшинки: один снимок миски, нарезанный на вертикальные ленты; ленты поднимаются снизу вразнобой. */
+const STRIPS = 12
+// порядок подъёма — не слева направо, а как вытягивают лапшу: пучками
+const ORDER = [5, 2, 8, 0, 10, 6, 3, 11, 1, 7, 4, 9]
 
 function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   const links = navLinks(site)
@@ -128,28 +102,45 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 }
 
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const title = s.title || site.name
+  const words = title.split(/\s+/).filter(Boolean)
+  const len = Math.max(5, ...words.map((w) => w.length))
   return (
-    <section id={s.anchor || undefined} className="s s-hero neon-hero">
-      <div className="neon-hero__glow" aria-hidden="true" />
-      <p className="neon-hero__kana" aria-hidden="true" lang="ja">
-        ラーメン
+    <section id={s.anchor || undefined} className="s s-hero neon-hero r-hero">
+      <div className="r-hero__noodles" aria-hidden="true">
+        {s.image
+          ? Array.from({ length: STRIPS }, (_, i) => (
+              <span key={i} style={{ '--i': i, '--o': ORDER[i] } as React.CSSProperties}>
+                <img src={s.image} alt="" fetchPriority={i === 0 ? 'high' : 'auto'} decoding="async" />
+              </span>
+            ))
+          : null}
+      </div>
+      <div className="r-hero__shade" aria-hidden="true" />
+      <div className="neon-steam r-hero__steam" aria-hidden="true">
+        <i />
+        <i />
+        <i />
+      </div>
+      <p className="r-hero__sign" aria-hidden="true" lang="ja">
+        <span>ラーメン</span>
       </p>
-      <div className="neon-hero__inner">
-        {s.eyebrow ? <p className="neon-hero__eyebrow neon-in">{s.eyebrow}</p> : null}
-        <h1 className="neon-hero__title">
-          <span className="neon-sign">{s.title || site.name}</span>
+      <div className="neon-hero__inner r-hero__inner">
+        {s.eyebrow ? <p className="r-hero__eyebrow">{s.eyebrow}</p> : null}
+        <h1 className="neon-hero__title r-hero__title" style={{ '--len': len } as React.CSSProperties} aria-label={title}>
+          {words.map((w, i) => (
+            <span key={i} className="neon-sign r-word" aria-hidden="true">
+              {w}
+            </span>
+          ))}
         </h1>
         {s.words.length ? (
-          <p className="neon-hero__rot neon-in" style={{ ['--d' as string]: '1.2s' }}>
+          <p className="neon-hero__rot r-hero__rot">
             <span>{pick(site.lang, { ru: 'Сегодня в котле:', uz: 'Bugun qozonda:', en: 'In the pot tonight:' })}</span> <Rotator words={s.words} />
           </p>
         ) : null}
-        {s.subtitle ? (
-          <p className="neon-hero__sub neon-in" style={{ ['--d' as string]: '1.35s' }}>
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="neon-hero__ctas neon-in" style={{ ['--d' as string]: '1.5s' }}>
+        {s.subtitle ? <p className="neon-hero__sub r-hero__sub">{s.subtitle}</p> : null}
+        <div className="neon-hero__ctas r-hero__ctas">
           {s.cta.label ? (
             <a className="neon-btn" href={s.cta.href || '#'} data-magnetic>
               {s.cta.label}
@@ -162,7 +153,6 @@ function Hero({ section: s, site }: SectionProps<'hero'>) {
           ) : null}
         </div>
       </div>
-      <Bowl />
     </section>
   )
 }
