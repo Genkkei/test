@@ -1,6 +1,6 @@
 {
   "name": "Sizning kompaniyangiz",
-  "tagline": "Maxtumquli ko‘chasidagi qahvaxona-qovurish ustaxonasi: noyob lotlar, degustatsiyalar va ko‘z oldida qovurish",
+  "tagline": "Qahvaxona-qovurish ustaxonasi: noyob lotlar, degustatsiyalar va ko‘z oldingizda qovurish",
   "niche": "Premium qahvaxona-qovurish ustaxonasi",
   "nav": {
     "cta": {
@@ -18,24 +18,24 @@
     "thanks": ""
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentda qahva qovurish va degustatsiya",
-    "description": "Maxtumquli, 3 dagi o‘z rosteriga ega qahvaxona: Efiopiya, Panama va Kolumbiyadan noyob lotlar, degustatsiya to‘plamlari va damlash bo‘yicha master-klasslar. Har kuni 9:00 dan 23:00 gacha.",
+    "title": "«Sizning kompaniyangiz» — qahva qovurish va degustatsiya",
+    "description": "O‘z rosteriga ega qahvaxona: Efiopiya, Panama va Kolumbiyadan noyob lotlar, filtr degustatsiyalari, kapping va damlash bo‘yicha mahorat darslari. Uyga don.",
     "keywords": [
-      "Toshkent qahva qovurish",
-      "Toshkent speshelti qahva",
+      "qahva qovurish",
+      "speshelti qahva",
       "qahva degustatsiyasi",
-      "donli qahva",
-      "geysha",
-      "qahva master-klassi"
+      "kapping",
+      "damlash darsi",
+      "qahva doni"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkentdagi Maxtumquli ko‘chasi, 3 dagi qahvaxona-qovurish ustaxonasi, har kuni 9:00 dan 23:00 gacha ochiq. Don shu yerning o‘zida kichik partiyalarda qovuriladi. Uch lotdan iborat degustatsiya to‘plami 95 000 so‘m, muqobil damlash bo‘yicha master-klass — 290 000 so‘m, 8 kishigacha kompaniya uchun xususiy degustatsiya — 1 400 000 so‘m."
+    "answer": "«Sizning kompaniyangiz» — zal markazida mis rosteri bor qahvaxona, har kuni 9:00–23:00 ochiq. Filtr degustatsiya setlari, shanba kunlari kapping, damlash darslari va uyga don. Payshanba kunlari 10:00 dan qovuramiz."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Maxtumquli ko‘chasi, 3",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent",
+    "street": "Sizning manzilingiz",
+    "city": "Sizning shahringiz",
+    "region": "",
+    "areaServed": "Sizning shahringiz",
     "socials": [
       {
         "name": "Instagram"
@@ -51,7 +51,7 @@
       "type": "hero",
       "label": "",
       "title": "Ko‘z oldingizda qovuriladigan qahva",
-      "eyebrow": "Qovurish ustaxonasi · Maxtumquli 3 · 2023 yildan",
+      "eyebrow": "Qovurish ustaxonasi · zal markazida mis rosteri",
       "subtitle": "Zal markazidagi mis rosteri, mavsumda bir marta keladigan noyob lotlar va bu chashka nega yasmin hidi kelishini aytib beradigan barista.",
       "words": [],
       "cta": {
@@ -253,17 +253,17 @@
       "items": [
         {
           "quote": "Qahva hech qanday siropsiz shaftoli hidi kelishi mumkinligini birinchi marta tushundim.",
-          "author": "Kamila",
+          "author": "Mehmon",
           "role": "shanbadagi kapping"
         },
         {
           "quote": "Bu yerda kompaniya yilligini nishonladik — barista partiyani ko‘z oldimizda qovurdi.",
-          "author": "Farhod",
+          "author": "Mehmon",
           "role": "xususiy degustatsiya"
         },
         {
           "quote": "Master-klassdan keyin uyda avvalgi har qanday qahvaxonadagidan yaxshiroq chiqyapti.",
-          "author": "Anna",
+          "author": "Mehmon",
           "role": "damlash master-klassi"
         }
       ]
@@ -321,7 +321,7 @@
       "type": "contact",
       "label": "Aloqa",
       "title": "Degustatsiyaga keling",
-      "text": "Maxtumquli, 3 — «Hamid Olimjon» metrosidan besh daqiqada. Payshanba kunlari 10:00 dan qovuramiz.",
+      "text": "Payshanba kunlari 10:00 dan qovuramiz — don rangini qanday o‘zgartirishini ko‘rgani keling.",
       "cta": {
         "label": "Band qilish",
         "href": "#order"

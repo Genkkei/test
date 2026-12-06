@@ -1,6 +1,6 @@
 {
   "name": "Your Company",
-  "tagline": "A roastery café on Makhtumkuli: rare lots, tastings and roasting in front of you",
+  "tagline": "A roastery café: rare lots, tastings and roasting in front of you",
   "niche": "Premium roastery café",
   "nav": {
     "cta": {
@@ -18,24 +18,24 @@
     "thanks": ""
   },
   "seo": {
-    "title": "Your Company — roastery and coffee tastings in Tashkent",
-    "description": "A café with its own roaster at 3 Makhtumkuli St: rare lots from Ethiopia, Panama and Colombia, tasting flights and brewing workshops. Daily 9:00–23:00.",
+    "title": "Your Company — roastery and coffee tastings",
+    "description": "A café with its own roaster: rare lots from Ethiopia, Panama and Colombia, filter tastings, cupping and brewing classes. Beans to take home.",
     "keywords": [
-      "Tashkent roastery",
-      "specialty coffee Tashkent",
+      "coffee roastery",
+      "specialty coffee",
       "coffee tasting",
-      "coffee beans",
-      "geisha",
-      "coffee workshop"
+      "cupping",
+      "brewing class",
+      "coffee beans"
     ],
-    "answer": "Your Company is a roastery café at 3 Makhtumkuli St in Tashkent, open daily 9:00–23:00. Beans are roasted on site in small batches. A three-lot tasting flight costs 95,000 UZS, a pour-over workshop 290,000 UZS and a private tasting for up to 8 people 1,400,000 UZS."
+    "answer": "Your Company is a roastery café with a copper roaster in the middle of the room, open daily 9:00–23:00. Filter tasting flights, Saturday cupping, brewing classes and beans to take home. We roast on Thursdays from 10:00."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "3 Makhtumkuli St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent",
+    "street": "Your address",
+    "city": "Your city",
+    "region": "",
+    "areaServed": "Your city",
     "socials": [
       {
         "name": "Instagram"
@@ -51,7 +51,7 @@
       "type": "hero",
       "label": "",
       "title": "Coffee roasted in front of you",
-      "eyebrow": "Roastery · 3 Makhtumkuli · since 2023",
+      "eyebrow": "Roastery · a copper roaster in the middle of the room",
       "subtitle": "A copper roaster in the middle of the room, rare lots that arrive once a season and a barista who will tell you why this cup smells of jasmine.",
       "words": [],
       "cta": {
@@ -253,17 +253,17 @@
       "items": [
         {
           "quote": "For the first time I understood that coffee can smell of peach without any syrup.",
-          "author": "Kamila",
+          "author": "Guest",
           "role": "Saturday cupping"
         },
         {
           "quote": "We celebrated our company’s anniversary here — the barista roasted a batch right in front of us.",
-          "author": "Farhod",
+          "author": "Guest",
           "role": "private tasting"
         },
         {
           "quote": "Since the workshop my coffee at home beats what I used to get in any café.",
-          "author": "Anna",
+          "author": "Guest",
           "role": "brewing workshop"
         }
       ]
@@ -321,7 +321,7 @@
       "type": "contact",
       "label": "Contact",
       "title": "Come for a tasting",
-      "text": "3 Makhtumkuli — five minutes from Hamid Olimjon metro. We roast on Thursdays from 10:00.",
+      "text": "We roast on Thursdays from 10:00 — come and watch the beans change colour.",
       "cta": {
         "label": "Book",
         "href": "#order"

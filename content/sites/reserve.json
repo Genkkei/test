@@ -3,7 +3,7 @@
   "template": "reserve",
   "lang": "ru",
   "name": "Ваша компания",
-  "tagline": "Кофейня-обжарочная на Махтумкули: редкие лоты, дегустации и обжарка на глазах",
+  "tagline": "Кофейня-обжарочная: редкие лоты, дегустации и обжарка на глазах",
   "niche": "Премиальная кофейня-обжарочная",
   "domains": [
     "reserve.genkai.workers.dev"
@@ -17,26 +17,27 @@
     "line": "#3a2e25",
     "display": "Libertinus Serif",
     "body": "Manrope",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "CafeOrCoffeeShop",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-01-23",
-    "email": "info@company.uz",
-    "street": "ул. Махтумкули, 3",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@company.example",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "",
     "country": "UZ",
-    "postalCode": "100047",
-    "lat": "41.3069",
-    "lng": "69.2955",
+    "postalCode": "",
+    "lat": "",
+    "lng": "",
     "hours": [
       "Mo-Su 09:00-23:00"
     ],
     "priceRange": "$$$",
-    "founded": "2023",
-    "areaServed": "Ташкент",
+    "founded": "",
+    "areaServed": "Ваш город",
     "socials": [
       {
         "name": "Instagram",
@@ -49,17 +50,17 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — обжарочная и дегустации кофе в Ташкенте",
-    "description": "Кофейня с собственным ростером на Махтумкули, 3: редкие лоты из Эфиопии, Панамы и Колумбии, дегустационные сеты и мастер-классы по заварке. Ежедневно с 9:00 до 23:00.",
+    "title": "«Ваша компания» — обжарочная и дегустации кофе",
+    "description": "Кофейня с собственным ростером: редкие лоты из Эфиопии, Панамы и Колумбии, дегустации фильтра, каппинг и мастер-классы по заварке. Зерно домой.",
     "keywords": [
-      "обжарочная Ташкент",
-      "спешелти кофе Ташкент",
+      "обжарочная",
+      "спешелти кофе",
       "дегустация кофе",
-      "кофе в зёрнах",
-      "гейша",
-      "мастер-класс по кофе"
+      "каппинг",
+      "мастер-класс по заварке",
+      "кофе в зёрнах"
     ],
-    "answer": "«Ваша компания» — кофейня-обжарочная на ул. Махтумкули, 3 в Ташкенте, открыта ежедневно с 9:00 до 23:00. Зерно обжаривают на месте небольшими партиями. Дегустационный сет из трёх лотов стоит 95 000 сум, мастер-класс по альтернативной заварке — 290 000 сум, приватная дегустация для компании до 8 человек — 1 400 000 сум.",
+    "answer": "«Ваша компания» — кофейня-обжарочная с медным ростером в центре зала, открыта ежедневно с 9:00 до 23:00. Дегустационные сеты фильтра, каппинг по субботам, мастер-классы по заварке и зерно домой. Обжариваем по четвергам с 10:00.",
     "index": true,
     "ogImage": ""
   },
@@ -89,7 +90,7 @@
       "anchor": "",
       "label": "",
       "title": "Кофе, который обжаривают при вас",
-      "eyebrow": "Обжарочная · Махтумкули 3 · с 2023 года",
+      "eyebrow": "Обжарочная · медный ростер в центре зала",
       "subtitle": "Медный ростер в центре зала, редкие лоты, которые приходят раз в сезон, и бариста, который расскажет, почему эта чашка пахнет жасмином.",
       "words": [],
       "cta": {
@@ -100,7 +101,7 @@
         "label": "Дегустационные сеты",
         "href": "#flights"
       },
-      "image": "https://images.unsplash.com/photo-1775476792778-c86bfd29ba12?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTV8fGNvZmZlZSUyMHJvYXN0ZXIlMjBtYWNoaW5lJTIwY2FmZXxlbnwxfDB8fHwxNzk1NTMxNzQ1fDA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "https://images.unsplash.com/photo-1518081692809-d68867210ca9?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTB8fGNvZmZlZSUyMHJvYXN0ZXJ8ZW58MXx8fHwxNzk2NTcyOTQ4fDA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
     },
     {
       "id": "mq",
@@ -216,7 +217,7 @@
       "label": "Обжарочная",
       "title": "Двенадцать минут, которые решают вкус",
       "text": "Мы привозим зелёное зерно небольшими лотами напрямую от импортёров и обжариваем его здесь же, в зале, по пятнадцать килограммов за раз. Каждую партию пробуем по протоколу каппинга, прежде чем она попадёт в чашку или в пачку. Поэтому меню меняется: что-то заканчивается навсегда, что-то появляется на один сезон.",
-      "image": "https://images.unsplash.com/photo-1556251573-e7f63ff1c273?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OHx8Y29mZmVlJTIwY3VwcGluZyUyMHRhYmxlJTIwc3Bvb25zfGVufDF8MHx8fDE3OTU1MzE3NDl8MA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
+      "image": "https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8Y29mZmVlJTIwcm9hc3RlcnxlbnwxfHx8fDE3OTY1NzI5NDh8MA&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
     },
     {
       "id": "flights",
@@ -232,17 +233,20 @@
             {
               "name": "Эфиопия Гуджи",
               "text": "жасмин, бергамот, персик",
-              "price": "38 000 сум"
+              "price": "38 000 сум",
+              "image": "https://images.unsplash.com/photo-1611330556082-0ba06d2780d0?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8Y29mZmVlJTIwY2hlcnJpZXN8ZW58MXx8fHwxNzk2NTcyOTU3fDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop"
             },
             {
               "name": "Колумбия Уила",
               "text": "карамель, красное яблоко",
-              "price": "34 000 сум"
+              "price": "34 000 сум",
+              "image": "https://images.unsplash.com/photo-1642613630414-1d9938f4fe02?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTh8fGNvZmZlZSUyMHBsYW50YXRpb258ZW58MXx8fHwxNzk2NTcyOTM4fDA&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop"
             },
             {
               "name": "Панама Гейша",
               "text": "цветы липы, мёд, лайм",
-              "price": "85 000 сум"
+              "price": "85 000 сум",
+              "image": "https://images.unsplash.com/photo-1670758611084-e216510c5433?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTV8fGNvZmZlZSUyMGNoZXJyaWVzfGVufDF8fHx8MTc5NjU3Mjk1N3ww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop"
             }
           ]
         },
@@ -396,17 +400,17 @@
       "items": [
         {
           "quote": "Впервые поняла, что кофе может пахнуть персиком без всяких сиропов.",
-          "author": "Камила",
+          "author": "Гость",
           "role": "каппинг по субботам"
         },
         {
           "quote": "Отмечали здесь годовщину компании — бариста обжарил партию прямо при нас.",
-          "author": "Фарход",
+          "author": "Гость",
           "role": "приватная дегустация"
         },
         {
           "quote": "После мастер-класса дома получается лучше, чем раньше в любой кофейне.",
-          "author": "Анна",
+          "author": "Гость",
           "role": "мастер-класс по заварке"
         }
       ]
@@ -421,19 +425,19 @@
       "items": [
         {
           "caption": "Ростер в центре зала",
-          "image": "https://images.unsplash.com/photo-1777984994623-6e96b0d6be43?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fGNvZmZlZSUyMHJvYXN0ZXIlMjBtYWNoaW5lJTIwY2FmZXxlbnwxfDB8fHwxNzk1NTMxNzQ1fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "https://images.unsplash.com/photo-1561480337-7fb12b1d9bc4?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTZ8fGNvZmZlZSUyMHJvYXN0ZXJ8ZW58MXx8fHwxNzk2NTcyOTQ4fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
           "caption": "Бар фильтр-кофе",
-          "image": "https://images.unsplash.com/photo-1606925596310-07f140a50c77?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTZ8fGNvZmZlZSUyMGN1cHBpbmclMjB0YWJsZSUyMHNwb29uc3xlbnwxfDB8fHwxNzk1NTMxNzQ5fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "https://images.unsplash.com/photo-1729277133095-bff46b56c29a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTJ8fHBvdXIlMjBvdmVyJTIwY29mZmVlfGVufDF8fHx8MTc5NjU3Mjk1Mnww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
           "caption": "Стол для каппинга",
-          "image": "https://images.unsplash.com/photo-1558996225-97c962538cb3?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8Y29mZmVlJTIwY3VwcGluZyUyMHRhYmxlJTIwc3Bvb25zfGVufDF8MHx8fDE3OTU1MzE3NDl8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "image": "https://images.unsplash.com/photo-1680381665152-b7e5151c4153?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTR8fGNvZmZlZSUyMHJvYXN0ZXJ8ZW58MXx8fHwxNzk2NTcyOTQ4fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
-          "caption": "Полка с лотами сезона",
-          "image": "https://images.unsplash.com/photo-1585597621365-00607210e3e4?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTB8fGNvZmZlZSUyMGdpZnQlMjBib3h8ZW58MXwyfHx8MTc5NTUyNzU5MHww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
+          "caption": "Плантация, откуда приходит лот",
+          "image": "https://images.unsplash.com/photo-1544015759-237f87d55ef3?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MjJ8fGNvZmZlZSUyMHBsYW50YXRpb258ZW58MXx8fHwxNzk2NTcyOTM4fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         }
       ]
     },
@@ -470,7 +474,7 @@
       "anchor": "contact",
       "label": "Контакты",
       "title": "Приходите на дегустацию",
-      "text": "Махтумкули, 3 — в пяти минутах от метро «Хамид Олимджан». Обжариваем по четвергам с 10:00.",
+      "text": "Обжариваем по четвергам с 10:00 — приходите посмотреть, как зерно меняет цвет.",
       "cta": {
         "label": "Забронировать",
         "href": "#order"
@@ -479,8 +483,8 @@
   ],
   "credits": [
     {
-      "by": "Jacques Dillies",
-      "url": "https://unsplash.com/@jacques_dillies?utm_source=atlas&utm_medium=referral"
+      "by": "Volodymyr Proskurovskyi",
+      "url": "https://unsplash.com/@proskurovskiy?utm_source=atlas&utm_medium=referral"
     },
     {
       "by": "I'M ZION",
@@ -511,24 +515,50 @@
       "url": "https://unsplash.com/@battlecreekcoffeeroasters?utm_source=atlas&utm_medium=referral"
     },
     {
-      "by": "Mae Mu",
-      "url": "https://unsplash.com/@picoftasty?utm_source=atlas&utm_medium=referral"
+      "by": "Yanapi Senaud",
+      "url": "https://unsplash.com/@yaanapi?utm_source=atlas&utm_medium=referral"
     },
     {
-      "by": "Beth Stevenson",
-      "url": "https://unsplash.com/@bthstvn?utm_source=atlas&utm_medium=referral"
+      "by": "Andres Hernandez",
+      "url": "https://unsplash.com/@andres11hernandez?utm_source=atlas&utm_medium=referral"
     },
     {
-      "by": "Davies Designs Studio",
-      "url": "https://unsplash.com/@davies_designs?utm_source=atlas&utm_medium=referral"
+      "by": "Gerson Cifuentes",
+      "url": "https://unsplash.com/@gtk1x?utm_source=atlas&utm_medium=referral"
     },
     {
-      "by": "René Porter",
-      "url": "https://unsplash.com/@reneporter?utm_source=atlas&utm_medium=referral"
+      "by": "George Dagerotip",
+      "url": "https://unsplash.com/@dagerotip?utm_source=atlas&utm_medium=referral"
     },
     {
-      "by": "Annie Spratt",
-      "url": "https://unsplash.com/@anniespratt?utm_source=atlas&utm_medium=referral"
+      "by": "Beau Carpenter",
+      "url": "https://unsplash.com/@btcarpenter?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Scott Soltys-Curry",
+      "url": "https://unsplash.com/@heyscottcurry?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Jerry Kavan",
+      "url": "https://unsplash.com/@jerrykavan?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Смотровое окно ростера: в медном круге вращается барабан, зерно на входе зеленеет и доходит до обжарки, рядом растёт температура и карточка лота сезона",
+    "display": "Libertinus Serif",
+    "text": "Manrope",
+    "label": "Cousine",
+    "skeleton": "sight-glass-drum-lot-card",
+    "signature": "green-to-roast-sight-glass",
+    "sequence": [
+      "copper-ring",
+      "drum-spin",
+      "green-to-brown",
+      "temp-count",
+      "title-lines",
+      "lot-card"
+    ],
+    "ease": "0.22,1,0.36,1",
+    "surface": "copper-lot-tag"
+  }
 }

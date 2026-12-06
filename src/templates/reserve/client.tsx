@@ -68,3 +68,46 @@ export function RoastCurve({ steps, axis }: { steps: { title: string; text: stri
     </div>
   )
 }
+
+type Lot = { name: string; text?: string; price: string; image?: string }
+
+/** «Лоты сезона» — вкладки по лотам фильтра: фото места, ноты чипами, цена чашки. */
+export function LotCard({ lots, lang = 'ru', href = '#flights' }: { lots: Lot[]; lang?: string; href?: string }) {
+  const [i, setI] = useState(0)
+  const l = lots[i]
+  if (!l) return null
+  const notes = (l.text || '').split(',').map((x) => x.trim()).filter(Boolean)
+  const L = (ru: string, uz: string, en: string) => (lang === 'uz' ? uz : lang === 'en' ? en : ru)
+  return (
+    <div className="rs-lot">
+      <p className="rs-lot__head">
+        <span>{L('Лоты сезона', 'Mavsum lotlari', 'Lots this season')}</span>
+        <span>
+          {String(i + 1).padStart(2, '0')} / {String(lots.length).padStart(2, '0')}
+        </span>
+      </p>
+      <div className="rs-lot__tabs" role="tablist">
+        {lots.map((x, k) => (
+          <button key={x.name} type="button" role="tab" aria-selected={k === i} className={k === i ? 'is-on' : ''} onClick={() => setI(k)}>
+            {x.name.split(' ')[0]}
+          </button>
+        ))}
+      </div>
+      <div className="rs-lot__body" key={i}>
+        {l.image ? <img src={l.image} alt="" loading="lazy" /> : null}
+        <div>
+          <h3>{l.name}</h3>
+          <ul>
+            {notes.map((n) => (
+              <li key={n}>{n}</li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <a className="rs-lot__foot" href={href}>
+        <span>{L('Чашка фильтра', 'Bir chashka filtr', 'A cup of filter')}</span>
+        <b>{l.price}</b>
+      </a>
+    </div>
+  )
+}
