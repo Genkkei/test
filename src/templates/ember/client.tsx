@@ -85,7 +85,7 @@ export function OpenNow({ hours, lang = 'ru' }: { hours: string[]; lang?: string
     return () => clearInterval(id)
   }, [hours, lang])
   return (
-    <span className="em-open" data-open={isOpen || undefined} suppressHydrationWarning>
+    <span className="em-open" data-live={isOpen || undefined} suppressHydrationWarning>
       <i />
       {text || pick(lang, { ru: 'Часы работы', uz: 'Ish vaqti', en: 'Opening hours' })}
     </span>
@@ -105,5 +105,49 @@ export function EmberHeader({ children }: { children: React.ReactNode }) {
     <header ref={ref} className="em-header">
       {children}
     </header>
+  )
+}
+
+type FireItem = { name: string; text?: string; price: string; image?: string }
+type FireGroup = { name: string; items: FireItem[] }
+
+/** «Огонь сегодня» — вкладки по очагам (первые две группы меню), температура жара, три блюда с этого огня. */
+export function FireBoard({ groups, lang = 'ru' }: { groups: FireGroup[]; lang?: string }) {
+  const fires = groups.slice(0, 2)
+  const temps = [380, 650]
+  const [i, setI] = useState(0)
+  const g = fires[i]
+  if (!g) return null
+  const photo = g.items.find((x) => x.image)?.image
+  return (
+    <div className="o-board">
+      <p className="o-board__head">
+        <span>{pick(lang, { ru: 'Огонь сегодня', uz: 'Bugungi olov', en: 'On the fire today' })}</span>
+        <i aria-hidden="true" />
+      </p>
+      <div className="o-board__tabs" role="tablist">
+        {fires.map((f, k) => (
+          <button key={f.name} type="button" role="tab" aria-selected={k === i} className={k === i ? 'is-on' : ''} onClick={() => setI(k)}>
+            {f.name}
+          </button>
+        ))}
+      </div>
+      <div className="o-board__body" key={i}>
+        {photo ? <img className="o-board__photo" src={photo} alt="" loading="lazy" /> : null}
+        <div className="o-board__temp">
+          <b>{temps[i] ?? 400}°</b>
+          <span>{pick(lang, { ru: 'жар у очага', uz: 'o‘choq harorati', en: 'heat at the hearth' })}</span>
+          <em style={{ ['--t' as string]: String((temps[i] ?? 400) / 700) }} aria-hidden="true" />
+        </div>
+        <ul>
+          {g.items.slice(0, 3).map((it) => (
+            <li key={it.name}>
+              <span>{it.name}</span>
+              <b>{it.price}</b>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
   )
 }

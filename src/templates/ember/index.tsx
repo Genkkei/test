@@ -6,7 +6,7 @@ import { Marquee, MobileMenu } from '@/motion/widgets'
 import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, palette, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
-import { EmberHeader, FireCanvas, OpenNow } from './client'
+import { EmberHeader, FireBoard, OpenNow } from './client'
 
 /* УГЛИ — Noma, Dishoom, Kalm Kitchen: тёплая темнота, живой огонь, меню как печатная карта
    на кремовой бумаге посреди тёмного зала. Кнопки — овальные «таблички», разделители — орнамент. */
@@ -90,59 +90,73 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
-/** Светлая тема (яркость фона > 0.55): огонь — тёплым свечением, тексту не нужна тёмная тень. */
-function isLight(hex: string): boolean {
-  const n = parseInt(hex.slice(1), 16)
-  return (0.2126 * ((n >> 16) & 255) + 0.7152 * ((n >> 8) & 255) + 0.0722 * (n & 255)) / 255 > 0.55
-}
+const SPARKS = Array.from({ length: 16 }, (_, i) => ({ x: (i * 37) % 100, d: 5 + ((i * 7) % 6), w: (i * 0.73) % 6, s: 2 + (i % 3) }))
 
 function Hero({ section: s, site }: SectionProps<'hero'>) {
-  const t = site.theme
   const b = site.business
+  const menu = site.sections.find((x) => x.type === 'menu') as unknown as { groups?: { name: string; items: { name: string; text?: string; price: string; image?: string }[] }[] } | undefined
+  const words = (s.title || site.name).split(' ')
   return (
-    <section id={s.anchor || undefined} className={`s s-hero em-hero${isLight(t.bg) ? ' em-hero--light' : ''}`}>
-      <FireCanvas colors={[t.bg, t.accent, t.fg, t.surface]} />
-      <div className="em-hero__inner">
-        {s.eyebrow ? (
-          <p className="em-hero__eyebrow" data-reveal="fade">
-            {s.eyebrow}
-          </p>
-        ) : null}
-        <h1 className="em-hero__title" data-split="words">
-          {s.title || site.name}
-        </h1>
-        {s.subtitle ? (
-          <p className="em-hero__sub" data-reveal="up" data-delay="0.4">
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="em-hero__ctas" data-reveal="fade" data-delay="0.55">
-          {s.cta.label ? (
-            <a className="em-btn em-btn--fire" href={s.cta.href || '#'} data-magnetic>
-              {s.cta.label}
-            </a>
-          ) : null}
-          {s.ctaSecondary.label ? (
-            <a className="em-btn" href={s.ctaSecondary.href || '#'}>
-              {s.ctaSecondary.label}
-            </a>
-          ) : null}
-        </div>
+    <section id={s.anchor || undefined} className="s s-hero o-hero">
+      <div className="o-hero__photo">
+        {s.image ? <img src={s.image} alt="" fetchPriority="high" /> : null}
       </div>
-      <dl className="em-hero__facts" data-reveal="fade" data-delay="0.8">
-        <div>
-          <dt>{pick(site.lang, { ru: 'Адрес', uz: 'Manzil', en: 'Address' })}</dt>
-          <dd>{b.street}</dd>
+      <span className="o-hero__heat" aria-hidden="true" />
+      <div className="o-hero__sparks" aria-hidden="true">
+        {SPARKS.map((p, i) => (
+          <i key={i} style={{ ['--x' as string]: `${p.x}%`, ['--d' as string]: `${p.d}s`, ['--w' as string]: `${p.w}s`, ['--s' as string]: `${p.s}px` }} />
+        ))}
+      </div>
+      <div className="o-hero__shade" aria-hidden="true" />
+      <div className="o-hero__inner">
+        <div className="o-hero__text">
+          {s.eyebrow ? <p className="o-hero__eyebrow">{s.eyebrow}</p> : null}
+          <h1 className="o-hero__title" aria-label={s.title || site.name}>
+            {words.map((w, i) => (
+              <span key={i} className="o-word" aria-hidden="true">
+                <span style={{ ['--i' as string]: String(i) }}>{w}</span>
+              </span>
+            )).flatMap((el, i) => (i ? [' ', el] : [el]))}
+          </h1>
+          {s.subtitle ? <p className="o-hero__sub">{s.subtitle}</p> : null}
+          <div className="o-hero__ctas">
+            {s.cta.label ? (
+              <a className="em-btn em-btn--fire" href={s.cta.href || '#'}>
+                {s.cta.label}
+              </a>
+            ) : null}
+            {s.ctaSecondary.label ? (
+              <a className="em-btn" href={s.ctaSecondary.href || '#'}>
+                {s.ctaSecondary.label}
+              </a>
+            ) : null}
+          </div>
         </div>
-        <div>
-          <dt>{pick(site.lang, { ru: 'Часы', uz: 'Ish vaqti', en: 'Hours' })}</dt>
-          <dd>{b.hours.map((h) => humanHours(h, site.lang)).join(', ')}</dd>
-        </div>
-        <div>
-          <dt>{pick(site.lang, { ru: 'Бронь', uz: 'Bron', en: 'Bookings' })}</dt>
-          <dd>{b.phone}</dd>
-        </div>
-      </dl>
+        {menu?.groups?.length ? <FireBoard groups={menu.groups} lang={site.lang} /> : null}
+      </div>
+      <p className="o-hero__hours">
+        <OpenNow hours={b.hours} lang={site.lang} />
+        <span>{b.hours.map((h) => humanHours(h, site.lang)).join(' · ')}</span>
+      </p>
+    </section>
+  )
+}
+
+function About({ section: s, site }: SectionProps<'about'>) {
+  return (
+    <section id={s.anchor || undefined} className="s o-about">
+      <figure className="o-about__photo" data-reveal="clip">
+        {s.image ? <img src={s.image} alt={s.title} loading="lazy" /> : null}
+      </figure>
+      <div className="o-about__board" data-reveal="up">
+        {s.label ? <p className="s__label">{s.label}</p> : null}
+        <h2 className="s__title" data-split="lines">
+          {s.title}
+        </h2>
+        {s.text.split('\n').map((p, i) => (
+          <p key={i}>{p}</p>
+        ))}
+      </div>
     </section>
   )
 }
@@ -247,5 +261,5 @@ function Gallery({ section: s, site, art }: SectionProps<'gallery'>) {
 export const template: TemplateDef = {
   ...meta,
   Shell,
-  sections: { hero: Hero, menu: Menu, team: Team, marquee: MarqueeSec, gallery: Gallery },
+  sections: { hero: Hero, about: About, menu: Menu, team: Team, marquee: MarqueeSec, gallery: Gallery },
 }

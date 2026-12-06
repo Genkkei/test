@@ -9,35 +9,36 @@
     "olov.genkai.workers.dev"
   ],
   "theme": {
-    "bg": "#f7efe6",
-    "fg": "#2a1712",
-    "accent": "#d9481f",
-    "muted": "#7d665b",
-    "surface": "#efe2d4",
-    "line": "#e3d2c2",
-    "display": "Prata",
+    "bg": "#110b08",
+    "fg": "#f4e9dc",
+    "accent": "#ff6a2b",
+    "muted": "#a8968a",
+    "surface": "#1c1410",
+    "line": "#33251d",
+    "display": "Vollkorn SC",
     "body": "Manrope",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "Restaurant",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-12",
-    "email": "info@company.uz",
-    "street": "ул. Амира Темура, 41",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@company.example",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "",
     "country": "UZ",
-    "postalCode": "100060",
-    "lat": "41.3236",
-    "lng": "69.2803",
+    "postalCode": "",
+    "lat": "",
+    "lng": "",
     "hours": [
       "Mo-Th 12:00-00:00",
       "Fr-Su 12:00-02:00"
     ],
     "priceRange": "$$$",
-    "founded": "2023",
-    "areaServed": "Ташкент",
+    "founded": "",
+    "areaServed": "Ваш город",
     "socials": [
       {
         "name": "Instagram",
@@ -50,24 +51,24 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — ресторан открытого огня в Ташкенте, бронь столов",
-    "description": "Современная узбекская кухня на дровах, углях и тандыре в центре Ташкента. Шашлык из мраморной говядины, самса из печи, вина региона. Бронь до 02:00.",
+    "title": "«Ваша компания» — ресторан открытого огня, бронь столов",
+    "description": "Современная узбекская кухня на дровах, углях и в тандыре. Шашлык из мраморной говядины, самса из печи, вина региона. Бронь каждый вечер.",
     "keywords": [
-      "ресторан Ташкент",
+      "ресторан на углях",
       "гриль на углях",
       "узбекская кухня",
-      "ресторан на Амира Темура",
+      "ресторан открытого огня",
       "бронирование столов",
-      "банкет Ташкент"
+      "банкет"
     ],
     "ogImage": "",
-    "answer": "«Ваша компания» — ресторан открытого огня на ул. Амира Темура, 41 в Ташкенте: современная узбекская кухня с печи, мангала и тандыра. Средний чек — 250–350 тысяч сум на гостя, открыто ежедневно с 12:00, в пятницу и выходные — до 02:00. Столы бронируются по телефону +998 71 200-00-12.",
+    "answer": "«Ваша компания» — ресторан открытого огня: современная узбекская кухня с печи, мангала и тандыра. Средний чек — 250–350 тысяч сум на гостя, открыто ежедневно с 12:00, в пятницу и выходные — до 02:00. Столы бронируются по телефону.",
     "index": true
   },
   "nav": {
     "cta": {
       "label": "Забронировать",
-      "href": "tel:+998712000012"
+      "href": "tel:+998000000000"
     }
   },
   "sections": [
@@ -77,19 +78,19 @@
       "enabled": true,
       "anchor": "",
       "label": "",
-      "title": "Всё, что вкусно, начинается с огня",
-      "eyebrow": "«Ваша компания» · ресторан открытого огня · Ташкент",
-      "subtitle": "Узбекская кухня, которую мы готовим так, как это делали веками, — на дровах урюка, углях саксаула и в глиняном тандыре. Только смотрим на неё свежими глазами.",
+      "title": "Всё вкусное начинается с огня",
+      "eyebrow": "Ресторан открытого огня · тандыр, мангал, печь",
+      "subtitle": "Узбекская кухня на дровах урюка, углях саксаула и в глиняном тандыре — как веками, только свежим взглядом.",
       "words": [],
       "cta": {
         "label": "Забронировать стол",
-        "href": "tel:+998712000012"
+        "href": "tel:+998000000000"
       },
       "ctaSecondary": {
         "label": "Меню",
         "href": "#menu"
       },
-      "image": ""
+      "image": "https://images.unsplash.com/photo-1558030137-d464dd688b00?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OHx8Z3JpbGwlMjBjb2FscyUyMG1lYXR8ZW58MXx8fHwxNzk2NTYwNjU3fDA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
     },
     {
       "id": "about",
@@ -98,8 +99,8 @@
       "anchor": "kitchen",
       "label": "Кухня",
       "title": "Мы не прячем огонь на кухне — он в центре зала",
-      "text": "Открытая кухня на 12 метров: печь, мангал и два тандыра. Вы видите, как поднимается лепёшка, как тает жир на шампуре и как шеф пробует соус.\nМясо берём у фермеров Джизака и выдерживаем сами 21 день. Овощи — с рынка Чорсу каждое утро. Хлеб печём к открытию и до последнего гостя.",
-      "image": ""
+      "text": "Открытая кухня на 12 метров: печь, мангал и два тандыра. Видно, как поднимается лепёшка, как тает жир на шампуре и как шеф пробует соус.\nМясо берём у фермеров и выдерживаем сами 21 день. Овощи — с рынка каждое утро. Хлеб печём к открытию и до последнего гостя.",
+      "image": "https://images.unsplash.com/photo-1550927001-03fd6b9e9262?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NHx8b3BlbiUyMGZpcmUlMjBraXRjaGVufGVufDF8fHx8MTc5NjU2MDY2MXww&ixlib=rb-4.1.0&w=1600&q=78&auto=format&fit=crop"
     },
     {
       "id": "mq",
@@ -112,8 +113,8 @@
         "Урюковые дрова",
         "Тандыр",
         "Сухая выдержка 21 день",
-        "Сезонные овощи Чорсу",
-        "Вина Узбекистана"
+        "Овощи с утреннего рынка",
+        "Вина региона"
       ]
     },
     {
@@ -130,7 +131,8 @@
             {
               "name": "Лепёшка с кунжутом",
               "text": "с каймаком и мёдом",
-              "price": "22 000"
+              "price": "22 000",
+              "image": "https://images.unsplash.com/photo-1792201250028-96208957ab0e?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8M3x8dGFuZG9vciUyMGJyZWFkfGVufDF8fHx8MTc5NjU2MDY2Nnww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop"
             },
             {
               "name": "Самса с бараниной",
@@ -150,12 +152,14 @@
             {
               "name": "Шашлык из мраморной говядины",
               "text": "сухая выдержка 21 день",
-              "price": "145 000"
+              "price": "145 000",
+              "image": "https://images.unsplash.com/photo-1720945977615-5f4b56ea21f7?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTR8fGdyaWxsZWQlMjBsYW1ifGVufDF8fHx8MTc5NjU2MDY3NXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop"
             },
             {
               "name": "Каре ягнёнка",
               "text": "зира, гранатовый соус",
-              "price": "168 000"
+              "price": "168 000",
+              "image": "https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MjF8fGdyaWxsZWQlMjBsYW1ifGVufDF8fHx8MTc5NjU2MDY3NXww&ixlib=rb-4.1.0&w=900&q=78&auto=format&fit=crop"
             },
             {
               "name": "Перепёлки на углях",
@@ -173,7 +177,7 @@
           "name": "Холодное и сезонное",
           "items": [
             {
-              "name": "Ачичук с томатами Чорсу",
+              "name": "Ачичук с томатами",
               "text": "",
               "price": "36 000"
             },
@@ -215,19 +219,17 @@
       "title": "Кухня, которой не стыдно у огня",
       "items": [
         {
-          "name": "Шерзод Рахимов",
-          "role": "шеф-повар и основатель",
-          "image": ""
+          "name": "Шеф-повар",
+          "role": "ведёт мангал и печь",
+          "image": "https://images.unsplash.com/photo-1790008882064-ead7b48cf13e?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MjF8fGNoZWYlMjBncmlsbHxlbnwxfHx8fDE3OTY1NjA2Njh8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
-          "name": "Анвар Юсупов",
-          "role": "мастер тандыра",
-          "image": ""
+          "name": "Мастер тандыра",
+          "role": "лепёшка, самса, тандыр-гушт"
         },
         {
-          "name": "Камила Ахмедова",
-          "role": "кондитер",
-          "image": ""
+          "name": "Кондитер",
+          "role": "десерты на углях"
         }
       ]
     },
@@ -237,27 +239,27 @@
       "enabled": true,
       "anchor": "",
       "label": "Зал",
-      "title": "Вечер в «Ваша компания»",
+      "title": "Вечер у огня",
       "items": [
         {
-          "caption": "Открытая кухня и печь",
-          "image": ""
+          "caption": "Печь на урюковых дровах",
+          "image": "https://images.unsplash.com/photo-1706011465964-7a226eea129a?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OHx8b3BlbiUyMGZpcmUlMjBraXRjaGVufGVufDF8fHx8MTc5NjU2MDY2MXww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
-          "caption": "Тандыр-гушт",
-          "image": ""
+          "caption": "Лепёшки в тандыре",
+          "image": "https://images.unsplash.com/photo-1792582427557-14fa39dbe877?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8dGFuZG9vciUyMGJyZWFkfGVufDF8fHx8MTc5NjU2MDY2Nnww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
-          "caption": "Терраса летом",
-          "image": ""
+          "caption": "Каре ягнёнка",
+          "image": "https://images.unsplash.com/photo-1734987052573-0fbe611842ae?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMGxhbWJ8ZW58MXx8fHwxNzk2NTYwNjc1fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
-          "caption": "Шашлык на углях саксаула",
-          "image": ""
+          "caption": "Мясо над саксаулом",
+          "image": "https://images.unsplash.com/photo-1589854880846-842b8fe2ba4b?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTZ8fGdyaWxsJTIwY29hbHMlMjBtZWF0fGVufDF8fHx8MTc5NjU2MDY1N3ww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
-          "caption": "Банкетный зал на 40 гостей",
-          "image": ""
+          "caption": "Зал вечером",
+          "image": "https://images.unsplash.com/photo-1793569340675-e53f0e0ffca2?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTJ8fHJlc3RhdXJhbnQlMjBkYXJrJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NTYwNjc5fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         }
       ]
     },
@@ -299,18 +301,18 @@
       "title": "Что говорят гости",
       "items": [
         {
-          "quote": "Тандыр-гушт тает, а лепёшку приносят ещё горячей. Лучший ужин в городе для гостей из-за границы.",
-          "author": "Дилноза",
+          "quote": "Тандыр-гушт тает, а лепёшку приносят ещё горячей. Привели гостей из-за границы — были в восторге.",
+          "author": "Гостья",
           "role": "ужин с партнёрами"
         },
         {
           "quote": "Сели у открытой кухни и весь вечер смотрели на огонь. Шеф сам подошёл рассказать про выдержку мяса.",
-          "author": "Алексей",
-          "role": "гость"
+          "author": "Гость",
+          "role": "ужин у кухни"
         },
         {
-          "quote": "Отмечали юбилей отца на 30 человек — зал, меню и торт сделали без единой накладки.",
-          "author": "Бехзод",
+          "quote": "Отмечали юбилей на 30 человек — зал, меню и торт сделали без единой накладки.",
+          "author": "Гость",
           "role": "банкет"
         }
       ]
@@ -325,7 +327,7 @@
       "items": [
         {
           "q": "Как забронировать стол?",
-          "a": "По телефону +998 71 200-00-12 или в Telegram @yourcompany ежедневно с 11:00. Бронь держим 20 минут, на пятницу и субботу лучше бронировать за 2–3 дня."
+          "a": "По телефону +998 00 000-00-00 или в Telegram ежедневно с 11:00. Бронь держим 20 минут, на пятницу и субботу лучше бронировать за 2–3 дня."
         },
         {
           "q": "Какой средний чек?",
@@ -359,7 +361,7 @@
       "text": "Позвоните — подберём стол у кухни, на террасе или в тихом углу.",
       "cta": {
         "label": "Позвонить и забронировать",
-        "href": "tel:+998712000012"
+        "href": "tel:+998000000000"
       }
     }
   ],
@@ -369,5 +371,69 @@
     "description": "Сайт для ресторана, гриль-бара или кафе. Огонь и искры на WebGL, меню как печатная карта, кнопка брони, статус «открыто до», шеф и галерея.",
     "features": [],
     "forSale": true
+  },
+  "credits": [
+    {
+      "by": "Emerson Vieira",
+      "url": "https://unsplash.com/@emersonvieira?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Valentin Kremer",
+      "url": "https://unsplash.com/@vbk_media?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Bernd 📷 Dittrich",
+      "url": "https://unsplash.com/@hdbernd?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "alaa turkman",
+      "url": "https://unsplash.com/@aalat?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Diego Arenas de Rodrigo",
+      "url": "https://unsplash.com/@diegoarenasderodrigo?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Stefan Vibes",
+      "url": "https://unsplash.com/@eusuntvibes?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Ambitious Studio* | Rick Barrett",
+      "url": "https://unsplash.com/@weareambitious?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "毛 祥",
+      "url": "https://unsplash.com/@mw960367054?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Snappr",
+      "url": "https://unsplash.com/@snappr?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Ben McLeod",
+      "url": "https://unsplash.com/@ben_mcleod?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Valeriia Ruban",
+      "url": "https://unsplash.com/@valeriiya?utm_source=atlas&utm_medium=referral"
+    }
+  ],
+  "craft": {
+    "concept": "Угли как сцена: кадр раскрывается снизу линией жара, над ней летят искры, а карточка «Огонь сегодня» показывает, что сейчас на тандыре и мангале",
+    "display": "Vollkorn SC",
+    "text": "Manrope",
+    "label": "Martian Mono",
+    "skeleton": "coal-photo-heat-line-fire-board",
+    "signature": "heat-line-rise",
+    "sequence": [
+      "coals-glow",
+      "heat-line",
+      "photo-rise",
+      "sparks",
+      "title-words",
+      "fire-board"
+    ],
+    "ease": "0.16,1,0.3,1",
+    "surface": "charred-board"
   }
 }

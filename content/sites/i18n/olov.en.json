@@ -9,17 +9,17 @@
     }
   },
   "seo": {
-    "title": "Your Company — open-fire restaurant in Tashkent, table booking",
-    "description": "Modern Uzbek cooking over wood, embers and tandoor in central Tashkent. Marbled beef shashlik, oven-baked samsa, regional wines. Open for bookings until 02:00.",
+    "title": "Your Company — open-fire restaurant, table booking",
+    "description": "Modern Uzbek cooking over wood, embers and a tandoor. Marbled beef shashlik, oven-baked samsa, regional wines. Bookings every evening.",
     "keywords": [
-      "restaurant Tashkent",
+      "open-fire restaurant",
       "charcoal grill",
       "Uzbek cuisine",
-      "restaurant on Amir Temur",
+      "tandoor",
       "table booking",
-      "banquet Tashkent"
+      "banquet"
     ],
-    "answer": "Your Company is an open-fire restaurant at 41 Amir Temur St., Tashkent: modern Uzbek dishes from the oven, the grill and the tandoor. The average bill is 250–350 thousand UZS per guest; open daily from 12:00, until 02:00 on Fridays and weekends. Book a table on +998 71 200-00-12."
+    "answer": "Your Company is an open-fire restaurant: modern Uzbek dishes from the oven, the grill and the tandoor. The average bill is 250–350 thousand UZS per guest; open daily from 12:00, until 02:00 on Fridays and weekends. Book a table by phone."
   },
   "listing": {
     "price": "",
@@ -28,10 +28,10 @@
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "41 Amir Temur St.",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent"
+    "street": "Your address",
+    "city": "Your city",
+    "region": "",
+    "areaServed": "Your city"
   },
   "sections": [
     {
@@ -39,8 +39,8 @@
       "type": "hero",
       "label": "",
       "title": "Everything delicious starts with fire",
-      "eyebrow": "Your Company · open-fire restaurant · Tashkent",
-      "subtitle": "Uzbek food cooked the way it has been for centuries — over apricot wood, saxaul embers and in a clay tandoor. We just look at it with fresh eyes.",
+      "eyebrow": "Open-fire restaurant · tandoor, grill, oven",
+      "subtitle": "Uzbek food over apricot wood, saxaul embers and in a clay tandoor — the way it has been for centuries, seen with fresh eyes.",
       "words": [],
       "cta": {
         "label": "Book a table",
@@ -57,7 +57,7 @@
       "type": "about",
       "label": "Kitchen",
       "title": "We don’t hide the fire in the kitchen — it’s in the middle of the room",
-      "text": "A 12-metre open kitchen: an oven, a grill and two tandoors. You see the flatbread rise, the fat melt on the skewer and the chef taste the sauce.\nOur meat comes from farmers in Jizzakh and we dry-age it ourselves for 21 days. Vegetables come from Chorsu market every morning. Bread is baked from opening until the last guest.",
+      "text": "A 12-metre open kitchen: an oven, a grill and two tandoors. You see the flatbread rise, the fat melt on the skewer and the chef taste the sauce.\nWe buy meat from farmers and dry-age it ourselves for 21 days. Vegetables come from the market every morning. Bread is baked for opening and until the last guest.",
       "image": ""
     },
     {
@@ -69,8 +69,8 @@
         "Apricot wood",
         "Tandoor",
         "21-day dry ageing",
-        "Seasonal produce from Chorsu",
-        "Wines of Uzbekistan"
+        "Vegetables from the morning market",
+        "Regional wines"
       ]
     },
     {
@@ -128,7 +128,7 @@
           "name": "Cold and seasonal",
           "items": [
             {
-              "name": "Achichuk with Chorsu tomatoes",
+              "name": "Achichuk with tomatoes",
               "text": "",
               "price": "36 000"
             },
@@ -168,19 +168,16 @@
       "title": "A kitchen that holds its own by the fire",
       "items": [
         {
-          "name": "Sherzod Rakhimov",
-          "role": "head chef and founder",
-          "image": ""
+          "name": "Head chef",
+          "role": "runs the grill and the oven"
         },
         {
-          "name": "Anvar Yusupov",
-          "role": "tandoor master",
-          "image": ""
+          "name": "Tandoor master",
+          "role": "flatbread, samsa, tandir gosht"
         },
         {
-          "name": "Kamila Akhmedova",
-          "role": "pastry chef",
-          "image": ""
+          "name": "Pastry chef",
+          "role": "desserts over embers"
         }
       ]
     },
@@ -188,26 +185,26 @@
       "id": "gallery",
       "type": "gallery",
       "label": "The room",
-      "title": "An evening at Your Company",
+      "title": "An evening by the fire",
       "items": [
         {
-          "caption": "Open kitchen and oven",
+          "caption": "Oven on apricot wood",
           "image": ""
         },
         {
-          "caption": "Tandir gosht",
+          "caption": "Flatbread in the tandoor",
           "image": ""
         },
         {
-          "caption": "The terrace in summer",
+          "caption": "Rack of lamb",
           "image": ""
         },
         {
-          "caption": "Shashlik over saxaul embers",
+          "caption": "Meat over saxaul",
           "image": ""
         },
         {
-          "caption": "Banquet room for 40 guests",
+          "caption": "The room at night",
           "image": ""
         }
       ]
@@ -246,18 +243,18 @@
       "title": "What guests say",
       "items": [
         {
-          "quote": "The tandir gosht melts and the bread arrives still hot. The best dinner in town for guests from abroad.",
-          "author": "Dilnoza",
+          "quote": "Tandir gosht melts and the flatbread arrives still hot. We brought guests from abroad — they loved it.",
+          "author": "Guest",
           "role": "dinner with partners"
         },
         {
-          "quote": "We sat by the open kitchen and watched the fire all evening. The chef came over himself to talk about dry-ageing.",
-          "author": "Alexey",
-          "role": "guest"
+          "quote": "We sat by the open kitchen and watched the fire all evening. The chef came over to tell us about dry ageing.",
+          "author": "Guest",
+          "role": "dinner by the kitchen"
         },
         {
-          "quote": "We celebrated my father’s anniversary with 30 guests — the room, the menu and the cake went off without a single hitch.",
-          "author": "Behzod",
+          "quote": "We celebrated a jubilee for 30 people — room, menu and cake without a single hitch.",
+          "author": "Guest",
           "role": "banquet"
         }
       ]
@@ -270,7 +267,7 @@
       "items": [
         {
           "q": "How do I book a table?",
-          "a": "By phone on +998 71 200-00-12 or on Telegram @yourcompany, daily from 11:00. We hold a booking for 20 minutes; for Friday and Saturday, book 2–3 days ahead."
+          "a": "By phone on +998 00 000-00-00 or on Telegram daily from 11:00. We hold a booking for 20 minutes; for Friday and Saturday book 2–3 days ahead."
         },
         {
           "q": "What is the average bill?",
