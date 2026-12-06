@@ -5,7 +5,6 @@ import { Head, Shell as Sec, humanHours } from '@/components/sections'
 import { navLinks, type SectionProps, type TemplateDef } from '../types'
 import { meta } from './meta'
 import { pick, ui } from '@/lib/i18n'
-import { Spotlight } from './client'
 
 /*
  * СЦЕНА — театр в духе Barbican, National Theatre и Sadler’s Wells: бархатный занавес
@@ -96,59 +95,65 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
 }
 
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const works = site.sections.find((x) => x.type === 'works') as unknown as { anchor?: string; items?: { title: string; category?: string; year?: string; text?: string; image?: string }[] } | undefined
+  const next = works?.items?.[0]
+  const title = s.title || site.name
+  const L = (ru: string, uz: string, en: string) => pick(site.lang, { ru, uz, en })
   return (
-    <section id={s.anchor || undefined} className="s s-hero stage-hero">
-      <div className="stage-boards" aria-hidden="true" />
-      <Spotlight />
-      <div className="stage-hero__inner">
-        {s.eyebrow ? (
-          <p className="stage-hero__eyebrow stage-in" style={{ ['--d' as string]: '1.3s' }}>
-            {s.eyebrow}
-          </p>
-        ) : null}
-        <h1 className="stage-hero__title">
-          <span data-split="chars" data-delay="1.1">
-            {s.title || site.name}
-          </span>
-        </h1>
-        {s.words.length ? (
-          <p className="stage-hero__bill stage-in" style={{ ['--d' as string]: '1.6s' }}>
-            {s.words.map((w, i) => (
-              <span key={i}>{w}</span>
-            ))}
-          </p>
-        ) : null}
-        {s.subtitle ? (
-          <p className="stage-hero__sub stage-in" style={{ ['--d' as string]: '1.75s' }}>
-            {s.subtitle}
-          </p>
-        ) : null}
-        <div className="stage-hero__ctas stage-in" style={{ ['--d' as string]: '1.9s' }}>
-          {s.cta.label ? (
-            <a className="stage-btn" href={s.cta.href || '#'} data-magnetic>
-              {s.cta.label}
-            </a>
-          ) : null}
-          {s.ctaSecondary.label ? (
-            <a className="stage-btn stage-btn--ghost" href={s.ctaSecondary.href || '#'}>
-              {s.ctaSecondary.label}
-            </a>
-          ) : null}
+    <section id={s.anchor || undefined} className="s s-hero sh-hero">
+      <div className="sh-hero__stage">{s.image ? <img src={s.image} alt="" fetchPriority="high" /> : null}</div>
+      <div className="sh-hero__spot" aria-hidden="true" />
+      <div className="sh-hero__shade" aria-hidden="true" />
+      <div className="sh-curtain sh-curtain--l" aria-hidden="true" />
+      <div className="sh-curtain sh-curtain--r" aria-hidden="true" />
+      <div className="sh-valance" aria-hidden="true" />
+      <div className="sh-hero__inner">
+        <div className="sh-hero__text">
+          {s.eyebrow ? <p className="sh-hero__eyebrow">{s.eyebrow}</p> : null}
+          <h1 className="sh-hero__title" aria-label={title}>
+            {title.split(' ').map((w, i) => (
+              <span key={i} className="sh-w" aria-hidden="true">
+                <span style={{ ['--i' as string]: String(i) }}>{w}</span>
+              </span>
+            )).flatMap((el, i) => (i ? [' ', el] : [el]))}
+          </h1>
+          {s.subtitle ? <p className="sh-hero__sub">{s.subtitle}</p> : null}
+          <div className="sh-hero__ctas">
+            {s.cta.label ? (
+              <a className="stage-btn" href={s.cta.href || '#'}>
+                {s.cta.label}
+              </a>
+            ) : null}
+            {s.ctaSecondary.label ? (
+              <a className="stage-btn stage-btn--ghost" href={s.ctaSecondary.href || '#'}>
+                {s.ctaSecondary.label}
+              </a>
+            ) : null}
+          </div>
         </div>
+        {next ? (
+          <a className="sh-bill" href={`#${works?.anchor || 'season'}`}>
+            <p className="sh-bill__bells">
+              <span>{L('Звонки', 'Qo‘ng‘iroqlar', 'Bells')}</span>
+              <i aria-hidden="true" />
+              <i aria-hidden="true" />
+              <i aria-hidden="true" />
+            </p>
+            {next.image ? <img className="sh-bill__img" src={next.image} alt="" loading="lazy" /> : null}
+            <p className="sh-bill__kicker">{L('Ближайший спектакль', 'Yaqin spektakl', 'Next performance')}</p>
+            <h2 className="sh-bill__title">{next.title}</h2>
+            {next.category ? <p className="sh-bill__cat">{next.category}</p> : null}
+            <p className="sh-bill__foot">
+              <b>{next.year}</b>
+              <span>{L('Вся афиша →', 'Butun afisha →', 'Full season →')}</span>
+            </p>
+          </a>
+        ) : null}
       </div>
-      <div className="stage-lights" aria-hidden="true">
-        {Array.from({ length: 24 }, (_, i) => (
-          <i key={i} style={{ ['--i' as string]: String(i) }} />
-        ))}
-      </div>
-      <div className="stage-curtain stage-curtain--l" aria-hidden="true" />
-      <div className="stage-curtain stage-curtain--r" aria-hidden="true" />
-      <div className="stage-valance" aria-hidden="true" />
     </section>
   )
 }
 
-/** Афиша сезона — строки с огромной датой курсивом. */
 function Works({ section: s }: SectionProps<'works'>) {
   return (
     <Sec id={s.anchor} type="works" className="stage-season-sec">
