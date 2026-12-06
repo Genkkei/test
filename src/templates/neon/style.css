@@ -55,15 +55,46 @@
 .neon-hero__sub { margin-top: 20px; max-width: 48ch; color: color-mix(in srgb, var(--fg) 78%, transparent); }
 .neon-hero__ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
 
-.neon-bowl { position: relative; z-index: 1; color: #f3ede4; justify-self: center; width: min(100%, 520px); }
-.neon-bowl svg { width: 100%; display: block; filter: drop-shadow(0 30px 40px rgb(0 0 0 / .6)); }
-.neon-bowl svg > path:nth-last-of-type(1) { color: #e9e2d6; }
 .neon-steam { position: absolute; left: 20%; right: 20%; bottom: 70%; height: 240px; display: flex; justify-content: space-around; pointer-events: none; }
 .neon-steam i { width: 40px; height: 100%; border-radius: 50%; background: linear-gradient(to top, rgb(255 255 255 / .5), transparent); filter: blur(14px); animation: neonSteam 4.5s ease-in infinite; transform-origin: bottom; }
 .neon-steam i:nth-child(2) { animation-delay: 1.4s; }
 .neon-steam i:nth-child(3) { animation-delay: 2.8s; }
 @keyframes neonSteam { 0% { transform: translateY(40px) scaleY(.4) scaleX(1); opacity: 0; } 30% { opacity: .9; } 100% { transform: translateY(-80px) scaleY(1.2) scaleX(1.8); opacity: 0; } }
 .reduce-motion .neon-steam i, .reduce-motion .neon-sign { animation: none; }
+
+/* ramendo: снимок миски, нарезанный на ленты-лапшинки; ленты поднимаются пучками, потом включается вывеска.
+   Всё на CSS с первой отрисовки: без скрипта первый экран собирается так же. Кривая сайта — --r-ease. */
+.r-hero { --r-ease: cubic-bezier(.3, 1.25, .4, 1); grid-template-columns: minmax(0, 1fr) auto; align-items: end; padding-bottom: clamp(48px, 7vh, 90px); isolation: isolate; }
+.r-hero__noodles { position: absolute; inset: 0; z-index: -3; display: flex; overflow: hidden; background: #050407; }
+.r-hero__noodles span { position: relative; flex: 1 1 0; overflow: hidden; transform: translateY(102%); animation: rNoodle 1.25s var(--r-ease) both; animation-delay: calc(.12s + var(--o) * .075s); }
+.r-hero__noodles span + span { margin-left: -1px; }
+.r-hero__noodles img { position: absolute; top: 0; height: 100%; width: calc(100% * 12 + 12px); max-width: none; left: calc(var(--i) * (-100% + 1px)); object-fit: cover; object-position: 60% 55%; }
+/* лента тянется вверх с небольшим перебором и оседает, как лапша на палочках */
+@keyframes rNoodle { 0% { transform: translateY(102%); } 100% { transform: none; } }
+.r-hero__shade { position: absolute; inset: 0; z-index: -2; pointer-events: none; background: linear-gradient(90deg, rgb(8 7 11 / .9) 0%, rgb(8 7 11 / .62) 42%, rgb(8 7 11 / .1) 75%), linear-gradient(0deg, rgb(8 7 11 / .85), transparent 45%); animation: rFade 1s ease-out 1s both; }
+@keyframes rFade { from { opacity: 0; } }
+.r-hero__steam { left: auto; right: 14%; width: 34%; bottom: 30%; height: 46%; z-index: -1; opacity: .7; animation: rFade 1.2s ease-out 1.3s both; }
+.r-hero__sign { grid-column: 2; grid-row: 1; position: relative; z-index: 1; align-self: start; margin-top: 8px; writing-mode: vertical-rl; padding: 16px 10px; border: 2px solid var(--cyan); border-radius: 10px; font-size: clamp(34px, 4.4vw, 64px); line-height: 1; letter-spacing: .12em; color: #fff; text-shadow: 0 0 6px #fff, 0 0 18px var(--cyan), 0 0 40px var(--cyan); box-shadow: 0 0 22px -4px var(--cyan), inset 0 0 18px -6px var(--cyan); background: rgb(8 7 11 / .45); animation: rSign 1.4s steps(1, end) 1.55s both; }
+@keyframes rSign { 0% { opacity: .1; box-shadow: none; text-shadow: none; } 14% { opacity: 1; } 20% { opacity: .15; text-shadow: none; } 34%, 100% { opacity: 1; } }
+.r-hero__inner { grid-column: 1; grid-row: 1; max-width: 62rem; }
+.r-hero__eyebrow { font-family: 'PT Mono', monospace; color: var(--amber); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; animation: neonIn .9s var(--ease) 1.25s both; }
+/* название целыми словами: кегль от длинного слова и высоты экрана, слово не рвётся */
+.r-hero__title { display: flex; flex-wrap: wrap; column-gap: .22em; font-size: min(190px, 17svh, calc(92cqi / var(--len) * 1.9)); }
+.r-hero__inner { container-type: inline-size; }
+.r-word { white-space: nowrap; animation-delay: 1.9s, 3.6s; }
+.r-word + .r-word { animation-delay: 2.05s, 3.8s; }
+.r-hero__rot { animation: neonIn .9s var(--ease) 2.5s both; }
+.r-hero__sub { animation: neonIn .9s var(--ease) 2.62s both; }
+.r-hero__ctas { animation: neonIn .9s var(--ease) 2.74s both; }
+@media (max-width: 760px) {
+  .r-hero { grid-template-columns: 1fr; padding-top: 110px; }
+  .r-hero__sign { position: absolute; right: var(--pad); top: 86px; font-size: 30px; padding: 10px 6px; }
+  .r-hero__shade { background: linear-gradient(0deg, rgb(8 7 11 / .95) 0%, rgb(8 7 11 / .78) 48%, rgb(8 7 11 / .2) 80%); }
+  .r-hero__noodles img { object-position: 62% 30%; }
+  .r-hero__steam { right: 10%; width: 60%; bottom: 52%; }
+}
+.reduce-motion .r-hero__noodles span, .reduce-motion .r-hero__sign, .reduce-motion .r-hero__shade, .reduce-motion .r-hero [class*='r-hero__'] { animation: none; transform: none; }
+@media (prefers-reduced-motion: reduce) { .r-hero__noodles span { animation-duration: .01s; animation-delay: 0s; } }
 
 /* лента */
 .tpl-neon .neon-ticker { padding: 0; border-block: 1px solid var(--line); background: #08070b; }

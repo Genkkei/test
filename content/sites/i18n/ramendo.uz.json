@@ -14,24 +14,24 @@
     "features": []
   },
   "seo": {
-    "title": "«Sizning kompaniyangiz» — Toshkentda tungi soat ikkigacha ramen-bar",
-    "description": "O‘n sakkiz soatlik sho‘rvadagi tonkotsu, shoyu va miso ramen, gyoza va takoyaki. Chipta avtomati orqali buyurtma, dam olish kunlari 2:00 gacha. Toshkent bo‘ylab yetkazib berish.",
+    "title": "«Sizning kompaniyangiz» — tungi soat ikkigacha ramen-bar",
+    "description": "O‘n sakkiz soatlik sho‘rvadagi tonkotsu, shoyu va miso ramen, gyoza va takoyaki. Chipta avtomati orqali buyurtma, dam olish kunlari 2:00 gacha. Shahar bo‘ylab yetkazib berish.",
     "keywords": [
-      "ramen Toshkent",
-      "yapon oshxonasi Toshkent",
+      "ramen",
+      "yapon oshxonasi",
       "tonkotsu",
       "gyoza",
-      "Toshkentda tunda ovqatlanish",
+      "tunda ovqatlanish",
       "ramen yetkazib berish"
     ],
-    "answer": "«Sizning kompaniyangiz» — Toshkent, Mustaqillik ko‘chasi, 59A dagi ramen-bar. 12:00 dan yarim tungacha, juma va dam olish kunlari — 2:00 gacha ishlaydi. Tonkotsu ramen 79 000 so‘m, shoyu — 72 000 so‘m, miso — 74 000 so‘m, gyoza — 39 000 so‘m. Buyurtma kirishdagi chipta avtomati orqali, yetkazib berish bor."
+    "answer": "«Sizning kompaniyangiz» — shahringizdagi ramen-bar. 12:00 dan yarim tungacha, juma va dam olish kunlari — 2:00 gacha ishlaydi. Tonkotsu ramen 79 000 so‘m, shoyu — 72 000 so‘m, miso — 74 000 so‘m, gyoza — 39 000 so‘m. Buyurtma kirishdagi chipta avtomati orqali, yetkazib berish bor."
   },
   "business": {
     "legalName": "«Sizning kompaniyangiz» MChJ",
-    "street": "Mustaqillik ko‘chasi, 59A",
-    "city": "Toshkent",
-    "region": "Toshkent",
-    "areaServed": "Toshkent",
+    "street": "",
+    "city": "Sizning shahringiz",
+    "region": "",
+    "areaServed": "Sizning shahringiz",
     "socials": [
       {
         "name": "Instagram"
@@ -49,7 +49,7 @@
       "id": "hero",
       "type": "hero",
       "title": "«Sizning kompaniyangiz»",
-      "eyebrow": "Ramen-bar · Mustaqillik 59A · 02:00 gacha",
+      "eyebrow": "Ramen-bar · peshtaxtada 18 o‘rin · 02:00 gacha",
       "subtitle": "Mol suyagidan sho‘rva o‘n sakkiz soat qaynaydi, lag‘monni har tong cho‘zamiz, tuxumni bir kecha-kunduz marinadlaymiz. Avtomatdan chipta oling va peshtaxtaga o‘tiring.",
       "words": [
         "tonkotsu",
@@ -84,7 +84,7 @@
       "type": "about",
       "label": "Bar",
       "title": "Peshtaxta yonida o‘n sakkiz o‘rin va bitta qozon",
-      "text": "Oshpaz Timur Fukuokadagi ustadan o‘rgangan va u yerdan bir qoidani olib kelgan: oxirigacha pishgan bitta sho‘rva o‘nta o‘rtachasidan yaxshiroq. 120 litrlik qozon peshtaxtaning ortida turadi — ko‘pikni qanday olishlari va lag‘monni qanday cho‘zishlari ko‘rinib turadi. Baland gaplashamiz, tez va issiq yeymiz.",
+      "text": "Oshpaz Fukuokadagi ustadan o‘rgangan va u yerdan bir qoidani olib kelgan: oxirigacha pishgan bitta sho‘rva o‘nta o‘rtachasidan yaxshiroq. 120 litrlik qozon peshtaxtaning ortida turadi — ko‘pikni qanday olishlari va lag‘monni qanday cho‘zishlari ko‘rinib turadi. Baland gaplashamiz, tez va issiq yeymiz.",
       "image": ""
     },
     {
@@ -244,17 +244,17 @@
       "items": [
         {
           "quote": "Shaharda tungi soat birda shaurma emas, haqiqiy issiq sho‘rva beradigan yagona joy.",
-          "author": "Kamila",
+          "author": "Smenadan keyingi mehmon",
           "role": "barmen"
         },
         {
           "quote": "Chipta avtomati avvaliga hayron qoldirdi, endi esa bu kechaning eng yaxshi qismi.",
-          "author": "Jasur",
-          "role": "juma mehmoni"
+          "author": "Juma mehmoni",
+          "role": "doimiy mehmon"
         },
         {
           "quote": "To‘rt qalampirli achchiqlik — haqiqiy. Beshinchisini do‘stlarimdan hali hech kim yengolmadi.",
-          "author": "Li Min",
+          "author": "Peshtaxta mehmoni",
           "role": "talaba"
         }
       ]
