@@ -14,24 +14,24 @@
     "features": []
   },
   "seo": {
-    "title": "Your Company — turnkey solar panels in Tashkent",
+    "title": "Your Company — turnkey solar panels",
     "description": "We design and install solar systems for homes, shops and factories: sizing, panels and inverters, grid connection and service. Engineer visits are free.",
     "keywords": [
-      "solar panels Tashkent",
+      "solar panels",
       "home solar system",
       "solar installation",
       "inverter",
       "turnkey solar plant",
       "green energy Uzbekistan"
     ],
-    "answer": "Your Company designs and installs turnkey solar systems in Tashkent and the region. A 5 kW home system starts at 38,000,000 UZS installed, a 10 kW system at 69,000,000 UZS; installation takes 2–4 days. The engineer visit and sizing are free, and our workmanship carries a 5-year warranty."
+    "answer": "Your Company designs and installs turnkey solar systems in your city and the region. A 5 kW home system starts at 38,000,000 UZS installed, a 10 kW system at 69,000,000 UZS; installation takes 2–4 days. The engineer visit and sizing are free, and our workmanship carries a 5-year warranty."
   },
   "business": {
     "legalName": "Your Company LLC",
-    "street": "166 Muqimiy St",
-    "city": "Tashkent",
-    "region": "Tashkent",
-    "areaServed": "Tashkent and Tashkent region",
+    "street": "",
+    "city": "Your city",
+    "region": "",
+    "areaServed": "Your city and region",
     "socials": [
       {
         "name": "Instagram"
@@ -50,7 +50,7 @@
       "type": "hero",
       "label": "",
       "title": "Your roof can do the work",
-      "eyebrow": "Installing across Tashkent and the region",
+      "eyebrow": "Installing across your city and the region",
       "subtitle": "Solar systems for homes and businesses: we size the system, mount the panels and inverter, connect to the grid and service it. Daytime power, from the sun.",
       "words": [
         "550 W panels",
@@ -153,7 +153,7 @@
         {
           "value": "300",
           "suffix": "+",
-          "label": "sunny days a year in Tashkent"
+          "label": "sunny days a year in Uzbekistan"
         },
         {
           "value": "3",
@@ -239,19 +239,19 @@
       "title": "Where the sun already works",
       "items": [
         {
-          "caption": "House in Yunusabad · 8 kW",
+          "caption": "House · 8 kW",
           "image": ""
         },
         {
-          "caption": "Warehouse in Sergeli · 60 kW",
+          "caption": "Warehouse · 60 kW",
           "image": ""
         },
         {
-          "caption": "Farm in Parkent · 20 kW",
+          "caption": "Farm · 20 kW",
           "image": ""
         },
         {
-          "caption": "Shop in Chilanzar · 15 kW",
+          "caption": "Shop · 15 kW",
           "image": ""
         }
       ]
@@ -264,17 +264,17 @@
       "items": [
         {
           "quote": "In summer the power bill dropped almost to zero, and the app shows what each panel produced.",
-          "author": "Bahrom",
+          "author": "Homeowner",
           "role": "8 kW home"
         },
         {
           "quote": "They designed our warehouse system, told us honestly half the roof was shaded and suggested fewer panels.",
-          "author": "Olga",
+          "author": "Logistics company",
           "role": "logistics company"
         },
         {
           "quote": "During outages our lights and boiler keep running — the batteries last the whole evening.",
-          "author": "Sanjar",
+          "author": "Homeowner",
           "role": "backup power"
         }
       ]

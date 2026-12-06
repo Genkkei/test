@@ -15,29 +15,27 @@
     "muted": "#5f6b64",
     "surface": "#ecece3",
     "line": "#d8dacf",
-    "display": "Jura",
+    "display": "Rubik",
     "body": "Onest",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "HomeAndConstructionBusiness",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-82",
+    "phone": "+998 00 000-00-00",
     "email": "info@company.uz",
-    "street": "ул. Мукими, 166",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "street": "",
+    "city": "Ваш город",
+    "region": "",
     "country": "UZ",
-    "postalCode": "100115",
-    "lat": "41.2789",
-    "lng": "69.2236",
+    "postalCode": "",
     "hours": [
       "Mo-Fr 09:00-18:00",
       "Sa 10:00-15:00"
     ],
     "priceRange": "$$$",
-    "founded": "2020",
-    "areaServed": "Ташкент и Ташкентская область",
+    "areaServed": "Ваш город и область",
     "socials": [
       {
         "name": "Instagram",
@@ -54,10 +52,10 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — солнечные панели в Ташкенте под ключ",
+    "title": "«Ваша компания» — солнечные панели под ключ",
     "description": "Проектируем и монтируем солнечные станции для домов, магазинов и производств: расчёт мощности, панели и инверторы, подключение к сети и сервис. Выезд инженера бесплатно.",
     "keywords": [
-      "солнечные панели Ташкент",
+      "солнечные панели",
       "солнечная станция для дома",
       "монтаж солнечных панелей",
       "инвертор",
@@ -66,7 +64,7 @@
     ],
     "ogImage": "",
     "index": true,
-    "answer": "«Ваша компания» проектирует и устанавливает солнечные станции под ключ в Ташкенте и области. Станция для частного дома на 5 кВт — от 38 000 000 сум с монтажом, на 10 кВт — от 69 000 000 сум; монтаж занимает 2–4 дня. Выезд инженера и расчёт мощности бесплатны, на работы даём гарантию 5 лет."
+    "answer": "«Ваша компания» проектирует и устанавливает солнечные станции под ключ в вашем городе и области. Станция для частного дома на 5 кВт — от 38 000 000 сум с монтажом, на 10 кВт — от 69 000 000 сум; монтаж занимает 2–4 дня. Выезд инженера и расчёт мощности бесплатны, на работы даём гарантию 5 лет."
   },
   "nav": {
     "cta": {
@@ -88,7 +86,7 @@
       "anchor": "",
       "label": "",
       "title": "Ваша крыша может работать",
-      "eyebrow": "Монтируем по Ташкенту и области",
+      "eyebrow": "Монтируем по городу и области",
       "subtitle": "Солнечные станции для домов и бизнеса: считаем мощность, ставим панели и инвертор, подключаем к сети и обслуживаем. Электричество днём — от солнца.",
       "words": [
         "Панели 550 Вт",
@@ -103,7 +101,7 @@
         "label": "Как мы работаем",
         "href": "#process"
       },
-      "image": "https://images.unsplash.com/photo-1662340711617-d2de3572eb3e?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTV8fHNvbGFyJTIwcGFuZWwlMjBtYWNybyUyMHN1bmxpZ2h0fGVufDF8MHx8fDE3OTU1Mjc2MDd8MA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
+      "image": "https://images.unsplash.com/photo-1768839722298-0491a671634d?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Nnx8c29sYXIlMjBwYW5lbHMlMjByb29mJTIwaW5zdGFsbGF0aW9ufGVufDF8MHx8fDE3OTU1Mjc2MTB8MA&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
     },
     {
       "id": "mq",
@@ -199,7 +197,7 @@
         {
           "value": "300",
           "suffix": "+",
-          "label": "солнечных дней в году в Ташкенте"
+          "label": "солнечных дней в году в Узбекистане"
         },
         {
           "value": "3",
@@ -291,19 +289,19 @@
       "title": "Где уже работает солнце",
       "items": [
         {
-          "caption": "Дом в Юнусабаде · 8 кВт",
+          "caption": "Дом · 8 кВт",
           "image": "https://images.unsplash.com/photo-1655300256486-4ec7251bf84e?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8OXx8c29sYXIlMjBwYW5lbHMlMjByb29mJTIwaW5zdGFsbGF0aW9ufGVufDF8MHx8fDE3OTU1Mjc2MTB8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
-          "caption": "Склад в Сергели · 60 кВт",
+          "caption": "Склад · 60 кВт",
           "image": "https://images.unsplash.com/photo-1544245607-99ac92ec1da5?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTJ8fHNvbGFyJTIwcGFuZWxzJTIwcm9vZiUyMGluc3RhbGxhdGlvbnxlbnwxfDB8fHwxNzk1NTI3NjEwfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
-          "caption": "Ферма в Паркенте · 20 кВт",
+          "caption": "Ферма · 20 кВт",
           "image": "https://images.unsplash.com/photo-1719848575774-897ac64a13fd?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTF8fHNvbGFyJTIwcGFuZWwlMjBtYWNybyUyMHN1bmxpZ2h0fGVufDF8MHx8fDE3OTU1Mjc2MDd8MA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         },
         {
-          "caption": "Магазин на Чиланзаре · 15 кВт",
+          "caption": "Магазин · 15 кВт",
           "image": "https://images.unsplash.com/photo-1711214622639-42bb82a167e8?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTR8fHNvbGFyJTIwcGFuZWxzJTIwcm9vZiUyMGluc3RhbGxhdGlvbnxlbnwxfDB8fHwxNzk1NTI3NjEwfDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop"
         }
       ]
@@ -318,17 +316,17 @@
       "items": [
         {
           "quote": "Летом счёт за свет стал почти нулевым, а в приложении видно, сколько дала каждая панель.",
-          "author": "Бахром",
+          "author": "Владелец дома",
           "role": "дом 8 кВт"
         },
         {
           "quote": "Сделали проект для склада, честно сказали, что половина крыши в тени, и предложили поставить меньше панелей.",
-          "author": "Ольга",
+          "author": "Логистическая компания",
           "role": "логистическая компания"
         },
         {
           "quote": "При отключениях дома работают свет и котёл — аккумуляторы держат весь вечер.",
-          "author": "Санжар",
+          "author": "Владелец дома",
           "role": "резервное питание"
         }
       ]
@@ -397,6 +395,30 @@
     {
       "by": "Michael Roberts",
       "url": "https://unsplash.com/@mvroberts?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Sasun Bughdaryan",
+      "url": "https://unsplash.com/@sasun1990?utm_source=atlas&utm_medium=referral"
     }
-  ]
+  ],
+  "craft": {
+    "concept": "Снимок солнечных панелей под решёткой тёмных ячеек: солнце проходит по дуге, и ячейки за ним волной вспыхивают бликом и открывают крышу",
+    "display": "Rubik",
+    "text": "Onest",
+    "label": "Iosevka Charon Mono",
+    "skeleton": "cell-grid-window",
+    "signature": "sun-wave-cells",
+    "sequence": [
+      "arc",
+      "sun",
+      "cells-wave",
+      "photo",
+      "title-words",
+      "sub",
+      "ctas",
+      "dial"
+    ],
+    "ease": "0.45,0,0.1,1",
+    "surface": "pv-cell"
+  }
 }

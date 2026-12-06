@@ -114,38 +114,62 @@ function Shell({ site, children }: { site: Site; children: React.ReactNode }) {
   )
 }
 
+/*
+ * Первый экран (craft: cell-grid-window / sun-wave-cells): снимок панелей во весь экран под решёткой тёмных
+ * ячеек. Солнце поднимается по дуге, и ячейки волной за ним вспыхивают бликом и открывают снимок; потом
+ * название целыми словами из-под маски. Всё — CSS с первой отрисовки, без ожидания скрипта.
+ */
+const COLS = 12
+const ROWS = 6
 function Hero({ section: s, site }: SectionProps<'hero'>) {
+  const title = s.title || site.name
+  const words = title.split(/\s+/).filter(Boolean)
+  const len = Math.max(6, ...words.map((w) => w.length))
   return (
-    <section id={s.anchor || undefined} className="s s-hero spark-hero">
-      <div className="spark-hero__inner">
-        <div className="spark-hero__text">
+    <section id={s.anchor || undefined} className="s s-hero spark-hero q-hero">
+      <div className="q-hero__photo" aria-hidden="true">
+        {s.image ? <img src={s.image} alt="" fetchPriority="high" decoding="async" /> : null}
+      </div>
+      <div className="q-hero__cells" aria-hidden="true">
+        {Array.from({ length: COLS * ROWS }, (_, i) => {
+          const c = i % COLS
+          const r = Math.floor(i / COLS)
+          return <i key={i} style={{ '--d': `${(0.55 + (c / (COLS - 1)) * 1.15 + (r / (ROWS - 1)) * 0.22).toFixed(3)}s` } as React.CSSProperties} />
+        })}
+      </div>
+      <svg className="q-hero__sky" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+        <path className="q-hero__arc" d="M-20 290 Q500 -150 1020 290" pathLength={1} />
+      </svg>
+      <span className="q-hero__sun" aria-hidden="true" />
+      <div className="spark-hero__inner q-hero__inner">
+        <div className="spark-hero__text q-hero__text">
           {s.eyebrow ? (
-            <p className="spark-chip" data-reveal="fade">
+            <p className="spark-chip q-hero__eyebrow">
               <i aria-hidden="true" /> {s.eyebrow}
             </p>
           ) : null}
-          <h1 className="spark-hero__title">
-            <span data-split="lines">{s.title || site.name}</span>
+          <h1 className="spark-hero__title q-hero__title" style={{ '--len': len } as React.CSSProperties} aria-label={title}>
+            {words.map((w, i) => (
+              <span key={i} className="q-word" aria-hidden="true">
+                <span style={{ '--i': i } as React.CSSProperties}>{w}</span>
+              </span>
+            ))}
           </h1>
-          {s.subtitle ? (
-            <p className="spark-hero__sub" data-reveal="up" data-delay="0.45">
-              {s.subtitle}
-            </p>
-          ) : null}
-          <div className="spark-hero__ctas" data-reveal="up" data-delay="0.6">
+          {s.subtitle ? <p className="spark-hero__sub q-hero__sub">{s.subtitle}</p> : null}
+          <div className="spark-hero__ctas q-hero__ctas">
             {s.cta.label ? (
-              <a className="spark-btn" href={s.cta.href || '#'} data-magnetic>
+              <a className="spark-btn q-btn" href={s.cta.href || '#'} data-magnetic>
                 {s.cta.label} <span aria-hidden="true">→</span>
               </a>
             ) : null}
             {s.ctaSecondary.label ? (
-              <a className="spark-btn spark-btn--ghost" href={s.ctaSecondary.href || '#'}>
+              <a className="spark-btn spark-btn--ghost q-btn q-btn--ghost" href={s.ctaSecondary.href || '#'}>
                 {s.ctaSecondary.label}
               </a>
             ) : null}
           </div>
         </div>
-        <div className="spark-hero__panel" data-reveal="up" data-delay="0.3">
+        <div className="spark-hero__panel q-hero__panel">
           <SunDial lang={site.lang} />
           {s.words.length ? (
             <ul className="spark-hero__specs">
