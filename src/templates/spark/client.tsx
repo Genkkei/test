@@ -84,7 +84,7 @@ export function SunDial({ lang, kw = 10 }: { lang: string; kw?: number }) {
         </span>
         <span className="spark-dial__note">
           {up
-            ? pick(lang, { ru: `сейчас дала бы станция на ${kw} кВт в Ташкенте`, uz: `hozir Toshkentda ${kw} kVt stansiya beradigan quvvat`, en: `a ${kw} kW system in Tashkent would be giving now` })
+            ? pick(lang, { ru: `сейчас дала бы станция на ${kw} кВт`, uz: `hozir ${kw} kVt stansiya beradigan quvvat`, en: `a ${kw} kW system would be giving now` })
             : pick(lang, { ru: 'солнце село — днём станция снова начнёт работать', uz: 'quyosh botdi — kunduzi stansiya yana ishlaydi', en: 'the sun has set — the system resumes in the morning' })}
         </span>
       </figcaption>
@@ -123,7 +123,7 @@ export function Calc({ lang }: { lang: string }) {
           <dd>≈ {area} {pick(lang, { ru: 'м²', uz: 'm²', en: 'm²' })}</dd>
         </div>
       </dl>
-      <p className="spark-calc__hint">{pick(lang, { ru: 'Ориентир по среднему солнцу Ташкента. Точный расчёт — после бесплатного выезда инженера.', uz: 'Toshkentning o‘rtacha quyoshi bo‘yicha taxmin. Aniq hisob — muhandisning bepul tashrifidan keyin.', en: 'An estimate based on Tashkent’s average sun. An exact quote follows a free engineer visit.' })}</p>
+      <p className="spark-calc__hint">{pick(lang, { ru: 'Ориентир по среднему солнцу Узбекистана. Точный расчёт — после бесплатного выезда инженера.', uz: 'O‘zbekistonning o‘rtacha quyoshi bo‘yicha taxmin. Aniq hisob — muhandisning bepul tashrifidan keyin.', en: 'An estimate based on Uzbekistan’s average sun. An exact quote follows a free engineer visit.' })}</p>
     </div>
   )
 }

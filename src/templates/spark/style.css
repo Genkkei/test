@@ -203,3 +203,58 @@
 @media (max-width: 860px) { .spark-footer__grid, .spark-footer__facts { grid-template-columns: 1fr; } }
 
 .tpl-spark .mmenu__panel a { font-weight: 700; letter-spacing: -.04em; }
+
+/* ---------- Первый экран: снимок под решёткой ячеек, солнце по дуге, ячейки открываются волной ---------- */
+.tpl-spark { --q-ease: cubic-bezier(.45, 0, .1, 1); --q-cell: #0c1a2e; }
+.tpl-spark .q-hero { position: relative; isolation: isolate; overflow: hidden; min-height: min(100svh, 980px); display: grid; align-items: end; padding: clamp(90px, 11vw, 160px) 0 clamp(72px, 7vw, 104px); background: var(--q-cell); color: #f6f4ec; }
+.q-hero__photo { position: absolute; inset: 0; z-index: -3; }
+.q-hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 72%; transform: scale(1.08); animation: qPhoto 3.2s var(--q-ease) .4s both; }
+@keyframes qPhoto { from { transform: scale(1.16); filter: saturate(.4) brightness(.6); } }
+.q-hero::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(90deg, rgb(8 16 28 / .55) 0%, rgb(8 16 28 / .2) 55%, transparent 80%), linear-gradient(180deg, rgb(8 16 28 / .3) 0%, transparent 30%, rgb(8 16 28 / .5) 62%, rgb(8 16 28 / .88) 100%); }
+/* Решётка ячеек: тёмное стекло с шинами; по очереди вспыхивает бликом и становится прозрачной. */
+.q-hero__cells { position: absolute; inset: 0; z-index: -2; display: grid; grid-template-columns: repeat(12, 1fr); grid-template-rows: repeat(6, 1fr); gap: 3px; padding: 3px; pointer-events: none; }
+.q-hero__cells i { display: block; background: var(--q-cell); background-image: linear-gradient(90deg, transparent 32%, rgb(170 190 220 / .14) 32% 33%, transparent 33% 66%, rgb(170 190 220 / .14) 66% 67%, transparent 67%); opacity: 0; animation: qCell 1.1s var(--q-ease) var(--d) backwards; }
+@keyframes qCell {
+  0% { opacity: 1; background-color: var(--q-cell); }
+  35% { opacity: 1; background-color: color-mix(in srgb, var(--accent) 70%, #fff); }
+  100% { opacity: 0; background-color: var(--accent); }
+}
+/* Дуга солнца и само солнце: дуга прочерчивается, солнце идёт по ней слева направо и остаётся высоко справа. */
+.q-hero__sky { position: absolute; left: 0; top: 0; width: 100%; height: 62%; z-index: -1; overflow: visible; pointer-events: none; }
+.q-hero__arc { fill: none; stroke: color-mix(in srgb, var(--accent) 70%, #fff); stroke-width: 1.4; stroke-dasharray: .006 .012; opacity: .7; clip-path: inset(0 100% 0 0); animation: qArc 1.9s var(--q-ease) .2s forwards; }
+@keyframes qArc { to { clip-path: inset(0 0 0 0); } }
+.q-hero__sun { position: absolute; z-index: -1; left: 0; top: 0; width: clamp(54px, 6vw, 96px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, #fff1a8 0 20%, #ffd23f 38%, var(--accent) 54%, color-mix(in srgb, var(--accent) 45%, transparent) 62%, transparent 70%); box-shadow: 0 0 120px 40px color-mix(in srgb, var(--accent) 45%, transparent); offset-path: path('M -40 520 Q 700 -200 1500 300'); offset-rotate: 0deg; offset-distance: 62%; animation: qSun 2.2s var(--q-ease) .25s backwards; pointer-events: none; }
+@keyframes qSun { from { offset-distance: 2%; opacity: 0; } 12% { opacity: 1; } }
+.q-hero__inner { position: relative; align-items: end; }
+.q-hero__text { container-type: inline-size; gap: clamp(16px, 2vw, 26px); }
+.q-hero__eyebrow { background: rgb(255 255 255 / .1); color: #f6f4ec; border-color: rgb(255 255 255 / .2); backdrop-filter: blur(6px); animation: qUp .7s var(--q-ease) 1.15s backwards; }
+/* Название целыми словами: кегль — от самого длинного слова и ширины колонки. */
+.q-hero__title { color: #fff; font-weight: 600; font-size: min(118px, 11.5svh, calc(100cqi / var(--len, 8) * 1.72)); line-height: .92; letter-spacing: -.04em; hyphens: none; overflow-wrap: normal; }
+.q-word { display: block; overflow: hidden; padding: .1em 0 .06em; margin: -.1em 0 -.06em; white-space: nowrap; }
+.q-word > span { display: inline-block; animation: qRise 1s var(--q-ease) backwards; animation-delay: calc(1.25s + var(--i) * 70ms); }
+@keyframes qRise { from { transform: translateY(130%); } }
+.q-hero__sub { color: rgb(246 244 236 / .82); animation: qUp .8s var(--q-ease) 1.6s backwards; }
+.q-hero__ctas { animation: qUp .8s var(--q-ease) 1.72s backwards; }
+@keyframes qUp { from { opacity: 0; transform: translateY(18px); } }
+.tpl-spark .q-btn { background: var(--accent); color: #10201a; }
+.tpl-spark .q-btn:hover { background: #fff; color: #10201a; }
+.tpl-spark .q-btn--ghost { background: transparent; color: #fff; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .45); }
+.tpl-spark .q-btn--ghost:hover { background: rgb(255 255 255 / .12); color: #fff; }
+.tpl-spark .q-btn:active { transform: scale(.97); transition-duration: .12s; }
+.q-hero__panel { background: rgb(255 255 255 / .94); color: var(--fg); border: 0; animation: qPanel 1s var(--q-ease) 1.9s backwards; }
+@keyframes qPanel { from { opacity: 0; transform: translateY(26px) scale(.98); } }
+@media (max-width: 960px) {
+  .tpl-spark .q-hero { min-height: auto; padding-top: clamp(150px, 42vw, 260px); }
+  .q-hero__cells { grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(9, 1fr); }
+  .q-hero__sky { height: 34%; }
+  .q-hero__sun { offset-path: path('M -30 300 Q 200 -60 460 120'); }
+  .q-hero__title { font-size: min(76px, calc(100cqi / var(--len, 8) * 1.66)); }
+  .q-hero::after { background: linear-gradient(180deg, rgb(8 16 28 / .25) 0%, rgb(8 16 28 / .45) 30%, rgb(8 16 28 / .72) 60%, rgb(8 16 28 / .92) 100%); }
+  .q-hero__photo img { object-position: 62% 78%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .q-hero__photo img, .q-hero__cells i, .q-hero__arc, .q-hero__sun, .q-word > span, .q-hero__eyebrow, .q-hero__sub, .q-hero__ctas, .q-hero__panel { animation: none; }
+  .q-hero__arc { clip-path: none; }
+}
+.reduce-motion .q-hero__photo img, .reduce-motion .q-hero__cells i, .reduce-motion .q-hero__arc, .reduce-motion .q-hero__sun, .reduce-motion .q-word > span, .reduce-motion .q-hero__eyebrow, .reduce-motion .q-hero__sub, .reduce-motion .q-hero__ctas, .reduce-motion .q-hero__panel { animation: none; }
+.reduce-motion .q-hero__arc { clip-path: none; }
