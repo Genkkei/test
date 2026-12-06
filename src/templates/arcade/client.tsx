@@ -87,3 +87,51 @@ export function Crosshair() {
   }, [])
   return <span ref={ref} className="arcade-cross" aria-hidden="true" />
 }
+
+type Zone = { title: string; text: string; price?: string }
+
+/** Карта мест: зоны — вкладки, места — клетки; занятые меняются, как в живом зале. */
+export function SeatMap({ zones, lang = 'ru', href = '#contact' }: { zones: Zone[]; lang?: string; href?: string }) {
+  const list = zones.slice(0, 3).map((z, i) => ({ ...z, seats: Math.min(40, Number((z.text.match(/\d+/) || [])[0]) || [40, 15, 5][i] || 10) }))
+  const [zi, setZi] = useState(0)
+  const [tick, setTick] = useState(0)
+  useEffect(() => {
+    if (document.documentElement.classList.contains('reduce-motion')) return
+    const id = setInterval(() => setTick((t) => t + 1), 2600)
+    return () => clearInterval(id)
+  }, [])
+  const z = list[zi]
+  if (!z) return null
+  const busy = (k: number) => ((k * 7 + zi * 3 + (k % 5 === tick % 5 ? 1 : 0)) % 3) !== 0
+  const free = Array.from({ length: z.seats }, (_, k) => k).filter((k) => !busy(k)).length
+  const L = (ru: string, uz: string, en: string) => (lang === 'uz' ? uz : lang === 'en' ? en : ru)
+  return (
+    <div className="rp-map">
+      <p className="rp-map__head">
+        <span>
+          <i aria-hidden="true" />
+          {L('Свободные места', 'Bo‘sh joylar', 'Free seats')}
+        </span>
+        <b suppressHydrationWarning>
+          {free}/{z.seats}
+        </b>
+      </p>
+      <div className="rp-map__tabs" role="tablist">
+        {list.map((x, k) => (
+          <button key={x.title} type="button" role="tab" aria-selected={k === zi} className={k === zi ? 'is-on' : ''} onClick={() => setZi(k)}>
+            {x.title}
+          </button>
+        ))}
+      </div>
+      <div className="rp-map__grid" key={zi} style={{ ['--cols' as string]: String(z.seats > 20 ? 10 : 5) }} suppressHydrationWarning>
+        {Array.from({ length: z.seats }, (_, k) => (
+          <span key={k} className={busy(k) ? 'is-busy' : ''} style={{ ['--k' as string]: String(k) }} />
+        ))}
+      </div>
+      <a className="rp-map__foot" href={href}>
+        <span>{z.price}</span>
+        <b>{L('Занять место →', 'Joy olish →', 'Grab a seat →')}</b>
+      </a>
+    </div>
+  )
+}

@@ -14,28 +14,29 @@
     "muted": "#7d86a3",
     "surface": "#0f121c",
     "line": "#1f2436",
-    "display": "Pixelify Sans",
+    "display": "Jura",
     "body": "Exo 2",
-    "motion": 1
+    "motion": 1,
+    "actor": "none"
   },
   "business": {
     "type": "EntertainmentBusiness",
     "legalName": "ООО «Ваша компания»",
-    "phone": "+998 71 200-00-84",
-    "email": "info@company.uz",
-    "street": "ул. Амира Темура, 60, цокольный этаж",
-    "city": "Ташкент",
-    "region": "Ташкент",
+    "phone": "+998 00 000-00-00",
+    "email": "info@company.example",
+    "street": "Ваш адрес",
+    "city": "Ваш город",
+    "region": "",
     "country": "UZ",
-    "postalCode": "100000",
-    "lat": "41.3305",
-    "lng": "69.2851",
+    "postalCode": "",
+    "lat": "",
+    "lng": "",
     "hours": [
       "Mo-Su 00:00-23:59"
     ],
     "priceRange": "$",
-    "founded": "2022",
-    "areaServed": "Ташкент",
+    "founded": "",
+    "areaServed": "Ваш город",
     "socials": [
       {
         "name": "Telegram",
@@ -56,11 +57,11 @@
     ]
   },
   "seo": {
-    "title": "«Ваша компания» — компьютерный клуб и киберспорт в Ташкенте",
-    "description": "Компьютерный клуб в Ташкенте: 60 игровых ПК с RTX и мониторами 240 Гц, буткемп на пятерых, PlayStation 5 и VR. Круглосуточно, турниры каждые выходные.",
+    "title": "«Ваша компания» — компьютерный клуб и киберспорт-арена",
+    "description": "Компьютерный клуб: 60 игровых ПК с RTX и мониторами 240 Гц, буткемп на пятерых, PlayStation 5 и VR. Круглосуточно, турниры каждые выходные.",
     "keywords": [
-      "компьютерный клуб Ташкент",
-      "киберспорт Ташкент",
+      "компьютерный клуб",
+      "киберспорт",
       "буткемп",
       "PS5 аренда",
       "VR клуб",
@@ -68,7 +69,7 @@
     ],
     "ogImage": "",
     "index": true,
-    "answer": "«Ваша компания» — компьютерный клуб на ул. Амира Темура, 60 в Ташкенте, открыт круглосуточно. Час в общем зале — 15 000 сум, в VIP — 25 000 сум, буткемп на пятерых — 120 000 сум в час, ночной пакет с 22:00 до 8:00 — 70 000 сум. 60 ПК с RTX 4070 и мониторами 240 Гц, четыре PlayStation 5 и VR-зона. Турниры по CS2 и Dota 2 — каждые выходные."
+    "answer": "«Ваша компания» — компьютерный клуб, открыт круглосуточно. Час в общем зале — 15 000 сум, в VIP — 25 000 сум, буткемп на пятерых — 120 000 сум в час, ночной пакет с 22:00 до 8:00 — 70 000 сум. 60 ПК с RTX 4070 и мониторами 240 Гц, четыре PlayStation 5 и VR-зона. Турниры по CS2 и Dota 2 — каждые выходные."
   },
   "nav": {
     "cta": {
@@ -90,7 +91,7 @@
       "anchor": "",
       "label": "",
       "title": "«Ваша компания»",
-      "eyebrow": "Компьютерный клуб · 24/7 · Ташкент",
+      "eyebrow": "Компьютерный клуб · 24/7 · киберспорт-арена",
       "subtitle": "60 игровых ПК на 240 Гц, буткемп для команды, PlayStation 5 и VR. Приходите поиграть после пар или готовиться к турниру всей пятёркой.",
       "words": [
         "CS2",
@@ -107,7 +108,7 @@
         "label": "Тарифы",
         "href": "#plans"
       },
-      "image": ""
+      "image": "https://images.unsplash.com/photo-1758410473735-c76baff30a79?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8NXx8ZXNwb3J0cyUyMGFyZW5hJTIwZW1wdHl8ZW58MXwwfHx8MTc5NTUzMTc1N3ww&ixlib=rb-4.1.0&w=2400&q=78&auto=format&fit=crop"
     },
     {
       "id": "mq",
@@ -253,7 +254,7 @@
           "category": "5v5 · 16 команд",
           "year": "суббота, 12:00",
           "text": "Взнос 250 000 сум с команды, призовой фонд — 5 000 000 сум.",
-          "image": "",
+          "image": "https://images.unsplash.com/photo-1770067665792-9975acdec4fb?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MXx8ZXNwb3J0cyUyMGFyZW5hJTIwZW1wdHl8ZW58MXwwfHx8MTc5NTUzMTc1N3ww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
           "href": ""
         },
         {
@@ -261,7 +262,7 @@
           "category": "5v5 · 8 команд",
           "year": "пятница, 22:00",
           "text": "Каждую пятницу, очки складываются за месяц.",
-          "image": "",
+          "image": "https://images.unsplash.com/photo-1758410473607-e78a23fd6e57?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8N3x8ZXNwb3J0cyUyMGFyZW5hJTIwZW1wdHl8ZW58MXwwfHx8MTc5NTUzMTc1N3ww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
           "href": ""
         },
         {
@@ -269,7 +270,7 @@
           "category": "32 игрока",
           "year": "воскресенье, 15:00",
           "text": "На PlayStation 5, олимпийская система.",
-          "image": "",
+          "image": "https://images.unsplash.com/photo-1544652478-6653e09f18a2?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8MTN8fGdhbWluZyUyMHNldHVwJTIwbmVvbiUyMGRhcmslMjBrZXlib2FyZHxlbnwxfDB8fHwxNzk1NTMxNzU0fDA&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
           "href": ""
         },
         {
@@ -277,7 +278,7 @@
           "category": "5v5 · 12 команд",
           "year": "в конце месяца",
           "text": "Трансляция на Twitch с комментаторами.",
-          "image": "",
+          "image": "https://images.unsplash.com/photo-1767455471543-055dbc6c6700?ixid=M3wxMTQyNjcwfDB8MXxzZWFyY2h8Mnx8ZXNwb3J0cyUyMGFyZW5hJTIwZW1wdHl8ZW58MXwwfHx8MTc5NTUzMTc1N3ww&ixlib=rb-4.1.0&w=1200&q=78&auto=format&fit=crop",
           "href": ""
         }
       ]
@@ -344,5 +345,41 @@
       }
     }
   ],
-  "lang": "ru"
+  "lang": "ru",
+  "credits": [
+    {
+      "by": "Raman Shaunia",
+      "url": "https://unsplash.com/@romasha?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Kai Kuczera",
+      "url": "https://unsplash.com/@kaikuczera?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Axville",
+      "url": "https://unsplash.com/@axville?utm_source=atlas&utm_medium=referral"
+    },
+    {
+      "by": "Invisible",
+      "url": "https://unsplash.com/@invisiblelity?utm_source=atlas&utm_medium=referral"
+    }
+  ],
+  "craft": {
+    "concept": "Арена после смерти в матче: экран чёрный, HUD отсчитывает «возрождение через 3…2…1», зал проявляется полосами развёртки, а на стекле — карта свободных мест по зонам",
+    "display": "Jura",
+    "text": "Exo 2",
+    "label": "Cousine",
+    "skeleton": "respawn-hud-seat-map",
+    "signature": "respawn-countdown-scan",
+    "sequence": [
+      "hud-black",
+      "countdown",
+      "scan-bands",
+      "photo",
+      "title-chars",
+      "seat-map"
+    ],
+    "ease": "0.65,0,0.35,1",
+    "surface": "hud-glass-panel"
+  }
 }
